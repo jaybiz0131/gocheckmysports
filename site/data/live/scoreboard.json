@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T20:11:33Z",
+ "fetched_at": "2026-11-28T20:16:31Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1448,10 +1448,10 @@
     {
      "id": "401858314",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "2:00 - 4th",
-     "detail": "2:00",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-11-28T17:00Z",
      "network": "ABC",
@@ -1463,7 +1463,7 @@
       "mascot": "Orange",
       "rank": null,
       "score": "17",
-      "record": "5-6",
+      "record": "5-7",
       "periods": [
        "7",
        "3",
@@ -1482,7 +1482,7 @@
       "mascot": "Fighting Irish",
       "rank": 4,
       "score": "52",
-      "record": "10-1",
+      "record": "11-1",
       "periods": [
        "21",
        "14",
@@ -1513,27 +1513,28 @@
        "team": "183"
       }
      ],
-     "situation": "2nd & 6 at SYR 41",
-     "possession": "87",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 1,
-     "progress": 0.9666666666666667,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": true,
      "venue": "JMA Wireless Dome",
      "venue_id": "1964",
      "venue_city": "Syracuse",
      "venue_state": "NY",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-11-28T20:16:31Z"
     },
     {
      "id": "401858311",
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "1:55 - 4th",
-     "detail": "1:55",
+     "status_short": "1:09 - 4th",
+     "detail": "1:09",
      "period": 4,
      "start_utc": "2026-11-28T17:00Z",
      "network": "ESPN",
@@ -1544,13 +1545,13 @@
       "school": "Miami",
       "mascot": "Hurricanes",
       "rank": 7,
-      "score": "44",
+      "score": "45",
       "record": "10-1",
       "periods": [
        "7",
        "21",
        "10",
-       "6"
+       "7"
       ],
       "id": "2390",
       "color": "#f47423",
@@ -1595,12 +1596,12 @@
        "team": "2390"
       }
      ],
-     "situation": "",
-     "possession": "",
-     "red_zone": true,
+     "situation": "1st & 10 at BC 36",
+     "possession": "103",
+     "red_zone": false,
      "to_home": 0,
      "to_away": 0,
-     "progress": 0.9680555555555556,
+     "progress": 0.9808333333333333,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
@@ -1614,8 +1615,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "1:17 - 4th",
-     "detail": "1:17",
+     "status_short": "0:30 - 4th",
+     "detail": "0:30",
      "period": 4,
      "start_utc": "2026-11-28T17:00Z",
      "network": "ESPN2",
@@ -1667,7 +1668,7 @@
       {
        "cat": "RUSH",
        "name": "M. Skinner",
-       "line": "16 CAR, 116 YDS, 1 TD",
+       "line": "17 CAR, 118 YDS, 1 TD",
        "team": "96"
       },
       {
@@ -1677,12 +1678,12 @@
        "team": "96"
       }
      ],
-     "situation": "3rd & 6 at UK 41",
+     "situation": "",
      "possession": "96",
      "red_zone": false,
-     "to_home": 3,
+     "to_home": 2,
      "to_away": 0,
-     "progress": 0.9786111111111111,
+     "progress": 0.9916666666666667,
      "venue_indoor": false,
      "venue": "Kroger Field",
      "venue_id": "3683",
@@ -1743,13 +1744,13 @@
       {
        "cat": "PASS",
        "name": "L. Fahey",
-       "line": "16/33, 219 YDS, 2 TD",
+       "line": "16/34, 219 YDS, 2 TD",
        "team": "194"
       },
       {
        "cat": "RUSH",
        "name": "B. Jackson",
-       "line": "23 CAR, 144 YDS, 3 TD",
+       "line": "24 CAR, 170 YDS, 3 TD",
        "team": "194"
       },
       {
@@ -1759,8 +1760,8 @@
        "team": "194"
       }
      ],
-     "situation": "4th & 6 at MICH 29",
-     "possession": "130",
+     "situation": "3rd & 1 at MICH 38",
+     "possession": "194",
      "red_zone": false,
      "to_home": 3,
      "to_away": 2,
@@ -1925,7 +1926,7 @@
       "provider": "Draft Kings",
       "detail": "WAKE -14",
       "spread": -14.0,
-      "total": 55.5,
+      "total": 54.5,
       "favorite": "home"
      }
     },
@@ -3960,11 +3961,1428 @@
      "final_seen_utc": "2026-11-28T03:57:18Z"
     },
     {
-     "id": "401858313",
+     "id": "401869954",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-11-28T17:00Z",
+     "network": "ESPNU",
+     "home": {
+      "abbr": "GASO",
+      "full": "Georgia Southern Eagles",
+      "name": "GA Southern",
+      "school": "Georgia Southern",
+      "mascot": "Eagles",
+      "rank": null,
+      "score": "41",
+      "record": "8-4",
+      "periods": [
+       "3",
+       "21",
+       "10",
+       "7"
+      ],
+      "id": "290",
+      "color": "#041e42",
+      "alt_color": "#a3aaae"
+     },
+     "away": {
+      "abbr": "LT",
+      "full": "Louisiana Tech Bulldogs",
+      "name": "Louisiana Tech",
+      "school": "Louisiana Tech",
+      "mascot": "Bulldogs",
+      "rank": null,
+      "score": "3",
+      "record": "9-3",
+      "periods": [
+       "0",
+       "3",
+       "0",
+       "0"
+      ],
+      "id": "2348",
+      "color": "#003087",
+      "alt_color": "#cb333b"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Johnson",
+       "line": "18/25, 176 YDS",
+       "team": "290"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Samuel",
+       "line": "5 CAR, 62 YDS, 1 TD",
+       "team": "290"
+      },
+      {
+       "cat": "REC",
+       "name": "A. Taylor",
+       "line": "6 REC, 82 YDS, 1 TD",
+       "team": "290"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Allen E. Paulson Stadium",
+     "venue_id": "3608",
+     "venue_city": "Statesboro",
+     "venue_state": "GA",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-11-28T20:16:31Z"
+    },
+    {
+     "id": "401858537",
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "End of 4th",
+     "status_short": "3:23 - 4th",
+     "detail": "3:23",
+     "period": 4,
+     "start_utc": "2026-11-28T17:30Z",
+     "network": "BTN",
+     "home": {
+      "abbr": "NU",
+      "full": "Northwestern Wildcats",
+      "name": "Northwestern",
+      "school": "Northwestern",
+      "mascot": "Wildcats",
+      "rank": null,
+      "score": "24",
+      "record": "6-5",
+      "periods": [
+       "0",
+       "10",
+       "14",
+       "0"
+      ],
+      "id": "77",
+      "color": "#492f92",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "ILL",
+      "full": "Illinois Fighting Illini",
+      "name": "Illinois",
+      "school": "Illinois",
+      "mascot": "Fighting Illini",
+      "rank": null,
+      "score": "17",
+      "record": "6-5",
+      "periods": [
+       "3",
+       "0",
+       "7",
+       "7"
+      ],
+      "id": "356",
+      "color": "#ff5f05",
+      "alt_color": "#13294b"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "N. Marchiol",
+       "line": "14/20, 133 YDS, 2 TD, 1 INT",
+       "team": "77"
+      },
+      {
+       "cat": "RUSH",
+       "name": "C. Komolafe",
+       "line": "16 CAR, 117 YDS, 1 TD",
+       "team": "77"
+      },
+      {
+       "cat": "REC",
+       "name": "C. Dixon",
+       "line": "6 REC, 71 YDS, 1 TD",
+       "team": "356"
+      }
+     ],
+     "situation": "",
+     "possession": "77",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 0,
+     "progress": 0.9436111111111112,
+     "venue_indoor": false,
+     "venue": "Ryan Field",
+     "venue_id": "11823",
+     "venue_city": "Evanston",
+     "venue_state": "IL",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401856758",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "3:54 - 3rd",
+     "detail": "3:54",
+     "period": 3,
+     "start_utc": "2026-11-28T17:45Z",
+     "network": "SEC Network",
+     "home": {
+      "abbr": "ARK",
+      "full": "Arkansas Razorbacks",
+      "name": "Arkansas",
+      "school": "Arkansas",
+      "mascot": "Razorbacks",
+      "rank": null,
+      "score": "10",
+      "record": "4-7",
+      "periods": [
+       "0",
+       "10",
+       "0"
+      ],
+      "id": "8",
+      "color": "#a32136",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "LSU",
+      "full": "LSU Tigers",
+      "name": "LSU",
+      "school": "LSU",
+      "mascot": "Tigers",
+      "rank": null,
+      "score": "19",
+      "record": "6-5",
+      "periods": [
+       "7",
+       "3",
+       "9"
+      ],
+      "id": "99",
+      "color": "#461d76",
+      "alt_color": "#fdd023"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "S. Leavitt",
+       "line": "22/32, 221 YDS",
+       "team": "99"
+      },
+      {
+       "cat": "RUSH",
+       "name": "D. Jones",
+       "line": "18 CAR, 115 YDS, 2 TD",
+       "team": "99"
+      },
+      {
+       "cat": "REC",
+       "name": "T. Green",
+       "line": "5 REC, 81 YDS",
+       "team": "99"
+      }
+     ],
+     "situation": "3rd & 1 at LSU 41",
+     "possession": "8",
+     "red_zone": false,
+     "to_home": 0,
+     "to_away": 1,
+     "progress": 0.685,
+     "venue_indoor": false,
+     "venue": "Donald W. Reynolds Razorback Stadium",
+     "venue_id": "3887",
+     "venue_city": "Fayetteville",
+     "venue_state": "AR",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401862837",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "13:01 - 3rd",
+     "detail": "13:01",
+     "period": 3,
+     "start_utc": "2026-11-28T18:00Z",
+     "network": "ESPN+",
+     "home": {
+      "abbr": "ECU",
+      "full": "East Carolina Pirates",
+      "name": "East Carolina",
+      "school": "East Carolina",
+      "mascot": "Pirates",
+      "rank": null,
+      "score": "10",
+      "record": "7-4",
+      "periods": [
+       "7",
+       "3",
+       "0"
+      ],
+      "id": "151",
+      "color": "#582c83",
+      "alt_color": "#ffc72c"
+     },
+     "away": {
+      "abbr": "FAU",
+      "full": "Florida Atlantic Owls",
+      "name": "FAU",
+      "school": "Florida Atlantic",
+      "mascot": "Owls",
+      "rank": null,
+      "score": "35",
+      "record": "7-4",
+      "periods": [
+       "14",
+       "21",
+       "0"
+      ],
+      "id": "2226",
+      "color": "#003366",
+      "alt_color": "#cc0000"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "C. Veltkamp",
+       "line": "11/14, 146 YDS, 1 TD",
+       "team": "2226"
+      },
+      {
+       "cat": "RUSH",
+       "name": "A. Gray",
+       "line": "10 CAR, 24 YDS",
+       "team": "151"
+      },
+      {
+       "cat": "REC",
+       "name": "D. Henry",
+       "line": "2 REC, 78 YDS",
+       "team": "2226"
+      }
+     ],
+     "situation": "1st & 10 at FAU 44",
+     "possession": "2226",
+     "red_zone": false,
+     "to_home": 2,
+     "to_away": 2,
+     "progress": 0.5330555555555556,
+     "venue_indoor": false,
+     "venue": "Dowdy-Ficklen Stadium",
+     "venue_id": "3699",
+     "venue_city": "Greenville",
+     "venue_state": "NC",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401870804",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "7:41 - 3rd",
+     "detail": "7:41",
+     "period": 3,
+     "start_utc": "2026-11-28T18:00Z",
+     "network": "ESPN+",
+     "home": {
+      "abbr": "WKU",
+      "full": "Western Kentucky Hilltoppers",
+      "name": "Western KY",
+      "school": "Western Kentucky",
+      "mascot": "Hilltoppers",
+      "rank": null,
+      "score": "10",
+      "record": "4-7",
+      "periods": [
+       "0",
+       "10",
+       "0"
+      ],
+      "id": "98",
+      "color": "#e13a3e",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "KENN",
+      "full": "Kennesaw State Owls",
+      "name": "Kennesaw St",
+      "school": "Kennesaw State",
+      "mascot": "Owls",
+      "rank": null,
+      "score": "20",
+      "record": "5-6",
+      "periods": [
+       "7",
+       "13",
+       "0"
+      ],
+      "id": "338",
+      "color": "#fdbb30",
+      "alt_color": "#0b1315"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "L. Varnes",
+       "line": "11/19, 169 YDS, 1 TD",
+       "team": "338"
+      },
+      {
+       "cat": "RUSH",
+       "name": "B. Woods III",
+       "line": "9 CAR, 99 YDS, 1 TD",
+       "team": "338"
+      },
+      {
+       "cat": "REC",
+       "name": "D. Gary",
+       "line": "4 REC, 78 YDS",
+       "team": "338"
+      }
+     ],
+     "situation": "3rd & 8 at WKU 37",
+     "possession": "98",
+     "red_zone": false,
+     "to_home": 2,
+     "to_away": 0,
+     "progress": 0.6219444444444444,
+     "venue_indoor": false,
+     "venue": "Houchens Industries-L.T. Smith Stadium",
+     "venue_id": "3796",
+     "venue_city": "Bowling Green",
+     "venue_state": "KY",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401871102",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "End of 3rd",
+     "detail": "0:00",
+     "period": 3,
+     "start_utc": "2026-11-28T18:00Z",
+     "network": "ESPN+",
+     "home": {
+      "abbr": "ULM",
+      "full": "UL Monroe Warhawks",
+      "name": "UL Monroe",
+      "school": "UL Monroe",
+      "mascot": "Warhawks",
+      "rank": null,
+      "score": "10",
+      "record": "2-9",
+      "periods": [
+       "3",
+       "0",
+       "7"
+      ],
+      "id": "2433",
+      "color": "#840029",
+      "alt_color": "#fdb913"
+     },
+     "away": {
+      "abbr": "MRSH",
+      "full": "Marshall Thundering Herd",
+      "name": "Marshall",
+      "school": "Marshall",
+      "mascot": "Thundering Herd",
+      "rank": null,
+      "score": "17",
+      "record": "6-5",
+      "periods": [
+       "3",
+       "7",
+       "7"
+      ],
+      "id": "276",
+      "color": "#00b140",
+      "alt_color": "#000000"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "A. Carlisle",
+       "line": "14/18, 117 YDS",
+       "team": "2433"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Barbie",
+       "line": "10 CAR, 47 YDS, 1 TD",
+       "team": "276"
+      },
+      {
+       "cat": "REC",
+       "name": "X. Turner-Bradshaw",
+       "line": "4 REC, 40 YDS",
+       "team": "276"
+      }
+     ],
+     "situation": "2nd & 7 at MRSH 4",
+     "possession": "276",
+     "red_zone": false,
+     "to_home": 1,
+     "to_away": 2,
+     "progress": 0.75,
+     "venue_indoor": false,
+     "venue": "Malone Stadium",
+     "venue_id": "3817",
+     "venue_city": "Monroe",
+     "venue_state": "LA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401871103",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "5:28 - 3rd",
+     "detail": "5:28",
+     "period": 3,
+     "start_utc": "2026-11-28T18:00Z",
+     "network": "ESPN+",
+     "home": {
+      "abbr": "ODU",
+      "full": "Old Dominion Monarchs",
+      "name": "Old Dominion",
+      "school": "Old Dominion",
+      "mascot": "Monarchs",
+      "rank": null,
+      "score": "7",
+      "record": "3-8",
+      "periods": [
+       "7",
+       "0",
+       "0"
+      ],
+      "id": "295",
+      "color": "#003768",
+      "alt_color": "#a1d2f1"
+     },
+     "away": {
+      "abbr": "USM",
+      "full": "Southern Miss Golden Eagles",
+      "name": "Southern Miss",
+      "school": "Southern Miss",
+      "mascot": "Golden Eagles",
+      "rank": null,
+      "score": "24",
+      "record": "3-8",
+      "periods": [
+       "7",
+       "7",
+       "10"
+      ],
+      "id": "2572",
+      "color": "#ffc72c",
+      "alt_color": "#231f20"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "J. White",
+       "line": "17/25, 225 YDS, 1 TD",
+       "team": "2572"
+      },
+      {
+       "cat": "RUSH",
+       "name": "S. Robinson",
+       "line": "11 CAR, 32 YDS",
+       "team": "2572"
+      },
+      {
+       "cat": "REC",
+       "name": "M. Sanders",
+       "line": "5 REC, 91 YDS",
+       "team": "2572"
+      }
+     ],
+     "situation": "1st & 10 at USM 42",
+     "possession": "295",
+     "red_zone": false,
+     "to_home": 1,
+     "to_away": 0,
+     "progress": 0.6588888888888889,
+     "venue_indoor": false,
+     "venue": "S.B. Ballard Stadium",
+     "venue_id": "3918",
+     "venue_city": "Norfolk",
+     "venue_state": "VA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401856875",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "4:34 - 2nd",
+     "detail": "4:34",
+     "period": 2,
+     "start_utc": "2026-11-28T19:00Z",
+     "network": "TNT",
+     "home": {
+      "abbr": "COLO",
+      "full": "Colorado Buffaloes",
+      "name": "Colorado",
+      "school": "Colorado",
+      "mascot": "Buffaloes",
+      "rank": null,
+      "score": "22",
+      "record": "4-7",
+      "periods": [
+       "15",
+       "7"
+      ],
+      "id": "38",
+      "color": "#cfb87c",
+      "alt_color": "#000000"
+     },
+     "away": {
+      "abbr": "UCF",
+      "full": "UCF Knights",
+      "name": "UCF",
+      "school": "UCF",
+      "mascot": "Knights",
+      "rank": null,
+      "score": "7",
+      "record": "6-5",
+      "periods": [
+       "7",
+       "0"
+      ],
+      "id": "2116",
+      "color": "#000000",
+      "alt_color": "#b4a169"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "A. Barnett III",
+       "line": "6/8, 94 YDS, 1 TD",
+       "team": "2116"
+      },
+      {
+       "cat": "RUSH",
+       "name": "D. Henderson II",
+       "line": "6 CAR, 58 YDS, 1 TD",
+       "team": "38"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Derry",
+       "line": "2 REC, 62 YDS, 1 TD",
+       "team": "2116"
+      }
+     ],
+     "situation": "2nd & 10 at COLO 40",
+     "possession": "38",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.42388888888888887,
+     "venue_indoor": false,
+     "venue": "Folsom Field",
+     "venue_id": "3726",
+     "venue_city": "Boulder",
+     "venue_state": "CO",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401856878",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "3:54 - 2nd",
+     "detail": "3:54",
+     "period": 2,
+     "start_utc": "2026-11-28T19:00Z",
+     "network": "ESPN+",
+     "home": {
+      "abbr": "ISU",
+      "full": "Iowa State Cyclones",
+      "name": "Iowa State",
+      "school": "Iowa State",
+      "mascot": "Cyclones",
+      "rank": null,
+      "score": "17",
+      "record": "5-6",
+      "periods": [
+       "0",
+       "17"
+      ],
+      "id": "66",
+      "color": "#ae192d",
+      "alt_color": "#ffc72a"
+     },
+     "away": {
+      "abbr": "KSU",
+      "full": "Kansas State Wildcats",
+      "name": "Kansas St",
+      "school": "Kansas State",
+      "mascot": "Wildcats",
+      "rank": null,
+      "score": "10",
+      "record": "4-7",
+      "periods": [
+       "7",
+       "3"
+      ],
+      "id": "2306",
+      "color": "#330a57",
+      "alt_color": "#e2e3e4"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "J. Raynor",
+       "line": "5/8, 140 YDS",
+       "team": "66"
+      },
+      {
+       "cat": "RUSH",
+       "name": "A. Flora",
+       "line": "9 CAR, 99 YDS, 2 TD",
+       "team": "66"
+      },
+      {
+       "cat": "REC",
+       "name": "A. Flora",
+       "line": "1 REC, 65 YDS",
+       "team": "66"
+      }
+     ],
+     "situation": "1st & 10 at KSU 33",
+     "possession": "2306",
+     "red_zone": false,
+     "to_home": 2,
+     "to_away": 3,
+     "progress": 0.435,
+     "venue_indoor": false,
+     "venue": "Jack Trice Stadium",
+     "venue_id": "3772",
+     "venue_city": "Ames",
+     "venue_state": "IA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401862841",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "1:14 - 2nd",
+     "detail": "1:14",
+     "period": 2,
+     "start_utc": "2026-11-28T19:00Z",
+     "network": "ESPN+",
+     "home": {
+      "abbr": "RICE",
+      "full": "Rice Owls",
+      "name": "Rice",
+      "school": "Rice",
+      "mascot": "Owls",
+      "rank": null,
+      "score": "10",
+      "record": "2-9",
+      "periods": [
+       "3",
+       "7"
+      ],
+      "id": "242",
+      "color": "#00205b",
+      "alt_color": "#c1c6c8"
+     },
+     "away": {
+      "abbr": "ARMY",
+      "full": "Army Black Knights",
+      "name": "Army",
+      "school": "Army",
+      "mascot": "Black Knights",
+      "rank": null,
+      "score": "21",
+      "record": "5-5",
+      "periods": [
+       "7",
+       "14"
+      ],
+      "id": "349",
+      "color": "#000000",
+      "alt_color": "#d3bc8d"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "G. Ochoa",
+       "line": "2/4, 36 YDS",
+       "team": "242"
+      },
+      {
+       "cat": "RUSH",
+       "name": "B. Luter",
+       "line": "3 CAR, 83 YDS, 1 TD",
+       "team": "349"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Brown",
+       "line": "2 REC, 36 YDS",
+       "team": "242"
+      }
+     ],
+     "situation": "4th & 8 at RICE 36",
+     "possession": "242",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.47944444444444445,
+     "venue_indoor": false,
+     "venue": "First Community Stadium",
+     "venue_id": "3895",
+     "venue_city": "Houston",
+     "venue_state": "TX",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401869947",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "4:13 - 2nd",
+     "detail": "4:13",
+     "period": 2,
+     "start_utc": "2026-11-28T19:00Z",
+     "network": "ESPN+",
+     "home": {
+      "abbr": "JMU",
+      "full": "James Madison Dukes",
+      "name": "James Madison",
+      "school": "James Madison",
+      "mascot": "Dukes",
+      "rank": null,
+      "score": "17",
+      "record": "8-3",
+      "periods": [
+       "14",
+       "3"
+      ],
+      "id": "256",
+      "color": "#450084",
+      "alt_color": "#cbb677"
+     },
+     "away": {
+      "abbr": "CCU",
+      "full": "Coastal Carolina Chanticleers",
+      "name": "Coastal",
+      "school": "Coastal Carolina",
+      "mascot": "Chanticleers",
+      "rank": null,
+      "score": "10",
+      "record": "4-7",
+      "periods": [
+       "3",
+       "7"
+      ],
+      "id": "324",
+      "color": "#006f71",
+      "alt_color": "#a27752"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "O. Lopez",
+       "line": "6/14, 97 YDS, 1 TD",
+       "team": "324"
+      },
+      {
+       "cat": "RUSH",
+       "name": "S. Cromwell",
+       "line": "8 CAR, 95 YDS, 1 TD",
+       "team": "256"
+      },
+      {
+       "cat": "REC",
+       "name": "C. Scott",
+       "line": "2 REC, 34 YDS",
+       "team": "256"
+      }
+     ],
+     "situation": "",
+     "possession": "324",
+     "red_zone": true,
+     "to_home": 3,
+     "to_away": 2,
+     "progress": 0.4297222222222222,
+     "venue_indoor": false,
+     "venue": "Bridgeforth Stadium",
+     "venue_id": "3651",
+     "venue_city": "Harrisonburg",
+     "venue_state": "VA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401869959",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "0:32 - 2nd",
+     "detail": "0:32",
+     "period": 2,
+     "start_utc": "2026-11-28T19:00Z",
+     "network": "ESPN+",
+     "home": {
+      "abbr": "GAST",
+      "full": "Georgia State Panthers",
+      "name": "Georgia St",
+      "school": "Georgia State",
+      "mascot": "Panthers",
+      "rank": null,
+      "score": "21",
+      "record": "5-6",
+      "periods": [
+       "7",
+       "14"
+      ],
+      "id": "2247",
+      "color": "#0039a6",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "UL",
+      "full": "Louisiana Ragin' Cajuns",
+      "name": "Louisiana",
+      "school": "Louisiana",
+      "mascot": "Ragin' Cajuns",
+      "rank": null,
+      "score": "10",
+      "record": "8-3",
+      "periods": [
+       "7",
+       "3"
+      ],
+      "id": "309",
+      "color": "#ce181e",
+      "alt_color": "#000000"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "A. Pereira",
+       "line": "15/17, 148 YDS, 2 TD",
+       "team": "2247"
+      },
+      {
+       "cat": "RUSH",
+       "name": "D. Murray Jr.",
+       "line": "8 CAR, 88 YDS, 1 TD",
+       "team": "2247"
+      },
+      {
+       "cat": "REC",
+       "name": "K. Wade",
+       "line": "2 REC, 49 YDS",
+       "team": "309"
+      }
+     ],
+     "situation": "1st & 10 at UL 40",
+     "possession": "2247",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 2,
+     "progress": 0.4911111111111111,
+     "venue_indoor": false,
+     "venue": "Center Parc Stadium",
+     "venue_id": "4246",
+     "venue_city": "Atlanta",
+     "venue_state": "GA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401871063",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "3:35 - 2nd",
+     "detail": "3:35",
+     "period": 2,
+     "start_utc": "2026-11-28T19:00Z",
+     "network": "ESPN+",
+     "home": {
+      "abbr": "MOST",
+      "full": "Missouri State Bears",
+      "name": "Missouri St",
+      "school": "Missouri State",
+      "mascot": "Bears",
+      "rank": null,
+      "score": "21",
+      "record": "4-7",
+      "periods": [
+       "7",
+       "14"
+      ],
+      "id": "2623",
+      "color": "#5e0009",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "LIB",
+      "full": "Liberty Flames",
+      "name": "Liberty",
+      "school": "Liberty",
+      "mascot": "Flames",
+      "rank": null,
+      "score": "21",
+      "record": "10-1",
+      "periods": [
+       "7",
+       "14"
+      ],
+      "id": "2335",
+      "color": "#0a254e",
+      "alt_color": "#b72025"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "D. Purdie",
+       "line": "8/9, 146 YDS, 1 TD",
+       "team": "2335"
+      },
+      {
+       "cat": "RUSH",
+       "name": "D. Purdie",
+       "line": "3 CAR, 66 YDS, 2 TD",
+       "team": "2335"
+      },
+      {
+       "cat": "REC",
+       "name": "I. Myers",
+       "line": "7 REC, 89 YDS",
+       "team": "2623"
+      }
+     ],
+     "situation": "1st & 10 at LIB 8",
+     "possession": "2335",
+     "red_zone": false,
+     "to_home": 2,
+     "to_away": 2,
+     "progress": 0.44027777777777777,
+     "venue_indoor": false,
+     "venue": "Robert W. Plaster Stadium",
+     "venue_id": "3878",
+     "venue_city": "Springfield",
+     "venue_state": "MO",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401871082",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "2:00 - 2nd",
+     "detail": "2:00",
+     "period": 2,
+     "start_utc": "2026-11-28T19:00Z",
+     "network": "ESPN+",
+     "home": {
+      "abbr": "FIU",
+      "full": "Florida International Panthers",
+      "name": "FIU",
+      "school": "Florida International",
+      "mascot": "Panthers",
+      "rank": null,
+      "score": "7",
+      "record": "4-7",
+      "periods": [
+       "7",
+       "0"
+      ],
+      "id": "2229",
+      "color": "#091f3f",
+      "alt_color": "#c3993f"
+     },
+     "away": {
+      "abbr": "SHSU",
+      "full": "Sam Houston Bearkats",
+      "name": "Sam Houston",
+      "school": "Sam Houston",
+      "mascot": "Bearkats",
+      "rank": null,
+      "score": "3",
+      "record": "1-10",
+      "periods": [
+       "3",
+       "0"
+      ],
+      "id": "2534",
+      "color": "#f56423",
+      "alt_color": "#ffffff"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "J. Kohl",
+       "line": "13/17, 130 YDS, 1 TD, 1 INT",
+       "team": "2229"
+      },
+      {
+       "cat": "RUSH",
+       "name": "D. Lyons",
+       "line": "10 CAR, 37 YDS",
+       "team": "2229"
+      },
+      {
+       "cat": "REC",
+       "name": "E. Nelson Jr.",
+       "line": "3 REC, 74 YDS",
+       "team": "2229"
+      }
+     ],
+     "situation": "1st & 5 at SHSU 34",
+     "possession": "2229",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.4666666666666667,
+     "venue_indoor": false,
+     "venue": "Pitbull Stadium",
+     "venue_id": "2031",
+     "venue_city": "Miami",
+     "venue_state": "FL",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401871083",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "1:52 - 2nd",
+     "detail": "1:52",
+     "period": 2,
+     "start_utc": "2026-11-28T19:00Z",
+     "network": "ESPN+",
+     "home": {
+      "abbr": "MTSU",
+      "full": "Middle Tennessee Blue Raiders",
+      "name": "MTSU",
+      "school": "Middle Tennessee",
+      "mascot": "Blue Raiders",
+      "rank": null,
+      "score": "28",
+      "record": "6-5",
+      "periods": [
+       "14",
+       "14"
+      ],
+      "id": "2393",
+      "color": "#036eb7",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "NMSU",
+      "full": "New Mexico State Aggies",
+      "name": "New Mexico St",
+      "school": "New Mexico State",
+      "mascot": "Aggies",
+      "rank": null,
+      "score": "7",
+      "record": "3-8",
+      "periods": [
+       "0",
+       "7"
+      ],
+      "id": "166",
+      "color": "#7e141b",
+      "alt_color": "#231f20"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "R. Gagliano",
+       "line": "8/8, 160 YDS, 3 TD",
+       "team": "2393"
+      },
+      {
+       "cat": "RUSH",
+       "name": "T. Brown",
+       "line": "7 CAR, 68 YDS",
+       "team": "2393"
+      },
+      {
+       "cat": "REC",
+       "name": "C. Lacy",
+       "line": "4 REC, 108 YDS, 2 TD",
+       "team": "2393"
+      }
+     ],
+     "situation": "",
+     "possession": "166",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 2,
+     "progress": 0.4688888888888889,
+     "venue_indoor": false,
+     "venue": "Johnny \"Red\" Floyd Stadium",
+     "venue_id": "3725",
+     "venue_city": "Murfreesboro",
+     "venue_state": "TN",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401858317",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "10:04 - 1st",
+     "detail": "10:04",
+     "period": 1,
+     "start_utc": "2026-11-28T20:00Z",
+     "network": "CW",
+     "home": {
+      "abbr": "VT",
+      "full": "Virginia Tech Hokies",
+      "name": "Virginia Tech",
+      "school": "Virginia Tech",
+      "mascot": "Hokies",
+      "rank": null,
+      "score": "0",
+      "record": "6-5",
+      "periods": [
+       "0"
+      ],
+      "id": "259",
+      "color": "#6a2c3e",
+      "alt_color": "#cf4520"
+     },
+     "away": {
+      "abbr": "UVA",
+      "full": "Virginia Cavaliers",
+      "name": "Virginia",
+      "school": "Virginia",
+      "mascot": "Cavaliers",
+      "rank": null,
+      "score": "0",
+      "record": "6-5",
+      "periods": [
+       "0"
+      ],
+      "id": "258",
+      "color": "#232d4b",
+      "alt_color": "#f84c1e"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "B. Pribula",
+       "line": "4/4, 43 YDS",
+       "team": "258"
+      },
+      {
+       "cat": "RUSH",
+       "name": "S. Beebe",
+       "line": "2 CAR, 19 YDS",
+       "team": "258"
+      },
+      {
+       "cat": "REC",
+       "name": "D. Twitty",
+       "line": "2 REC, 24 YDS",
+       "team": "258"
+      }
+     ],
+     "situation": "1st & Goal at VT 3",
+     "possession": "258",
+     "red_zone": true,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.08222222222222222,
+     "venue_indoor": false,
+     "venue": "Lane Stadium",
+     "venue_id": "3799",
+     "venue_city": "Blacksburg",
+     "venue_state": "VA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401869939",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "6:31 - 1st",
+     "detail": "6:31",
+     "period": 1,
+     "start_utc": "2026-11-28T20:00Z",
+     "network": "ESPN+",
+     "home": {
+      "abbr": "ARST",
+      "full": "Arkansas State Red Wolves",
+      "name": "Arkansas St",
+      "school": "Arkansas State",
+      "mascot": "Red Wolves",
+      "rank": null,
+      "score": "0",
+      "record": "4-7",
+      "periods": [
+       "0"
+      ],
+      "id": "2032",
+      "color": "#cc092f",
+      "alt_color": "#000000"
+     },
+     "away": {
+      "abbr": "TROY",
+      "full": "Troy Trojans",
+      "name": "Troy",
+      "school": "Troy",
+      "mascot": "Trojans",
+      "rank": null,
+      "score": "0",
+      "record": "4-7",
+      "periods": [
+       "0"
+      ],
+      "id": "2653",
+      "color": "#862633",
+      "alt_color": "#b1b1b1"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "G. Crowder",
+       "line": "2/2, 23 YDS",
+       "team": "2653"
+      },
+      {
+       "cat": "RUSH",
+       "name": "K. Clay",
+       "line": "3 CAR, 9 YDS",
+       "team": "2032"
+      },
+      {
+       "cat": "REC",
+       "name": "N. Burris",
+       "line": "2 REC, 20 YDS",
+       "team": "2032"
+      }
+     ],
+     "situation": "2nd & 8 at TROY 30",
+     "possession": "2653",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.1413888888888889,
+     "venue_indoor": false,
+     "venue": "Centennial Bank Stadium",
+     "venue_id": "3625",
+     "venue_city": "Jonesboro",
+     "venue_state": "AR",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401856764",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "12:03 - 1st",
+     "detail": "12:03",
+     "period": 1,
+     "start_utc": "2026-11-28T20:10Z",
+     "network": "ESPNEWS",
+     "home": {
+      "abbr": "CLEM",
+      "full": "Clemson Tigers",
+      "name": "Clemson",
+      "school": "Clemson",
+      "mascot": "Tigers",
+      "rank": null,
+      "score": "0",
+      "record": "7-4",
+      "periods": [
+       "0"
+      ],
+      "id": "228",
+      "color": "#f56600",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "SC",
+      "full": "South Carolina Gamecocks",
+      "name": "South Carolina",
+      "school": "South Carolina",
+      "mascot": "Gamecocks",
+      "rank": null,
+      "score": "0",
+      "record": "6-5",
+      "periods": [
+       "0"
+      ],
+      "id": "2579",
+      "color": "#73000a",
+      "alt_color": "#000000"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "T. Pearman",
+       "line": "3/3, 31 YDS",
+       "team": "228"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Green",
+       "line": "1 CAR, 11 YDS",
+       "team": "228"
+      },
+      {
+       "cat": "REC",
+       "name": "G. Sellars III",
+       "line": "1 REC, 17 YDS",
+       "team": "228"
+      }
+     ],
+     "situation": "2nd & 10 at SC 47",
+     "possession": "228",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.049166666666666664,
+     "venue_indoor": false,
+     "venue": "Memorial Stadium (Clemson, SC)",
+     "venue_id": "3836",
+     "venue_city": "Clemson",
+     "venue_state": "SC",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401858313",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
      "detail": "0:00",
      "period": 4,
      "start_utc": "2026-11-28T17:00Z",
@@ -3977,7 +5395,7 @@
       "mascot": "Tar Heels",
       "rank": null,
       "score": "35",
-      "record": "5-6",
+      "record": "6-6",
       "periods": [
        "14",
        "0",
@@ -3996,7 +5414,7 @@
       "mascot": "Wolfpack",
       "rank": null,
       "score": "6",
-      "record": "5-6",
+      "record": "5-7",
       "periods": [
        "0",
        "6",
@@ -4027,19 +5445,20 @@
        "team": "153"
       }
      ],
-     "situation": "1st & 10 at UNC 19",
-     "possession": "152",
-     "red_zone": true,
-     "to_home": 0,
-     "to_away": 0,
-     "progress": 1.0,
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Kenan Stadium",
      "venue_id": "3787",
      "venue_city": "Chapel Hill",
      "venue_state": "NC",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-11-28T20:16:31Z"
     },
     {
      "id": "401861969",
@@ -4289,1403 +5708,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-11-28T20:11:33Z"
-    },
-    {
-     "id": "401869954",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:50 - 4th",
-     "detail": "1:50",
-     "period": 4,
-     "start_utc": "2026-11-28T17:00Z",
-     "network": "ESPNU",
-     "home": {
-      "abbr": "GASO",
-      "full": "Georgia Southern Eagles",
-      "name": "GA Southern",
-      "school": "Georgia Southern",
-      "mascot": "Eagles",
-      "rank": null,
-      "score": "40",
-      "record": "7-4",
-      "periods": [
-       "3",
-       "21",
-       "10",
-       "6"
-      ],
-      "id": "290",
-      "color": "#041e42",
-      "alt_color": "#a3aaae"
-     },
-     "away": {
-      "abbr": "LT",
-      "full": "Louisiana Tech Bulldogs",
-      "name": "Louisiana Tech",
-      "school": "Louisiana Tech",
-      "mascot": "Bulldogs",
-      "rank": null,
-      "score": "3",
-      "record": "9-2",
-      "periods": [
-       "0",
-       "3",
-       "0",
-       "0"
-      ],
-      "id": "2348",
-      "color": "#003087",
-      "alt_color": "#cb333b"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "M. Johnson",
-       "line": "18/25, 176 YDS",
-       "team": "290"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Samuel",
-       "line": "5 CAR, 62 YDS, 1 TD",
-       "team": "290"
-      },
-      {
-       "cat": "REC",
-       "name": "A. Taylor",
-       "line": "6 REC, 82 YDS, 1 TD",
-       "team": "290"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": true,
-     "to_home": 0,
-     "to_away": 0,
-     "progress": 0.9694444444444444,
-     "venue_indoor": false,
-     "venue": "Allen E. Paulson Stadium",
-     "venue_id": "3608",
-     "venue_city": "Statesboro",
-     "venue_state": "GA",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401858537",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "5:48 - 4th",
-     "detail": "5:48",
-     "period": 4,
-     "start_utc": "2026-11-28T17:30Z",
-     "network": "BTN",
-     "home": {
-      "abbr": "NU",
-      "full": "Northwestern Wildcats",
-      "name": "Northwestern",
-      "school": "Northwestern",
-      "mascot": "Wildcats",
-      "rank": null,
-      "score": "24",
-      "record": "6-5",
-      "periods": [
-       "0",
-       "10",
-       "14",
-       "0"
-      ],
-      "id": "77",
-      "color": "#492f92",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "ILL",
-      "full": "Illinois Fighting Illini",
-      "name": "Illinois",
-      "school": "Illinois",
-      "mascot": "Fighting Illini",
-      "rank": null,
-      "score": "17",
-      "record": "6-5",
-      "periods": [
-       "3",
-       "0",
-       "7",
-       "7"
-      ],
-      "id": "356",
-      "color": "#ff5f05",
-      "alt_color": "#13294b"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "N. Marchiol",
-       "line": "14/20, 133 YDS, 2 TD, 1 INT",
-       "team": "77"
-      },
-      {
-       "cat": "RUSH",
-       "name": "C. Komolafe",
-       "line": "14 CAR, 91 YDS, 1 TD",
-       "team": "77"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Dixon",
-       "line": "6 REC, 71 YDS, 1 TD",
-       "team": "356"
-      }
-     ],
-     "situation": "2nd & 4 at NU 47",
-     "possession": "77",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 1,
-     "progress": 0.9033333333333333,
-     "venue_indoor": false,
-     "venue": "Ryan Field",
-     "venue_id": "11823",
-     "venue_city": "Evanston",
-     "venue_state": "IL",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401856758",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "6:33 - 3rd",
-     "detail": "6:33",
-     "period": 3,
-     "start_utc": "2026-11-28T17:45Z",
-     "network": "SEC Network",
-     "home": {
-      "abbr": "ARK",
-      "full": "Arkansas Razorbacks",
-      "name": "Arkansas",
-      "school": "Arkansas",
-      "mascot": "Razorbacks",
-      "rank": null,
-      "score": "10",
-      "record": "4-7",
-      "periods": [
-       "0",
-       "10",
-       "0"
-      ],
-      "id": "8",
-      "color": "#a32136",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "LSU",
-      "full": "LSU Tigers",
-      "name": "LSU",
-      "school": "LSU",
-      "mascot": "Tigers",
-      "rank": null,
-      "score": "19",
-      "record": "6-5",
-      "periods": [
-       "7",
-       "3",
-       "9"
-      ],
-      "id": "99",
-      "color": "#461d76",
-      "alt_color": "#fdd023"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "S. Leavitt",
-       "line": "22/32, 221 YDS",
-       "team": "99"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Jones",
-       "line": "18 CAR, 115 YDS, 2 TD",
-       "team": "99"
-      },
-      {
-       "cat": "REC",
-       "name": "T. Green",
-       "line": "5 REC, 81 YDS",
-       "team": "99"
-      }
-     ],
-     "situation": "1st & 10 at ARK 39",
-     "possession": "8",
-     "red_zone": false,
-     "to_home": 0,
-     "to_away": 1,
-     "progress": 0.6408333333333334,
-     "venue_indoor": false,
-     "venue": "Donald W. Reynolds Razorback Stadium",
-     "venue_id": "3887",
-     "venue_city": "Fayetteville",
-     "venue_state": "AR",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401862837",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "Halftime",
-     "detail": "0:00",
-     "period": 2,
-     "start_utc": "2026-11-28T18:00Z",
-     "network": "ESPN+",
-     "home": {
-      "abbr": "ECU",
-      "full": "East Carolina Pirates",
-      "name": "East Carolina",
-      "school": "East Carolina",
-      "mascot": "Pirates",
-      "rank": null,
-      "score": "10",
-      "record": "7-4",
-      "periods": [
-       "7",
-       "3"
-      ],
-      "id": "151",
-      "color": "#582c83",
-      "alt_color": "#ffc72c"
-     },
-     "away": {
-      "abbr": "FAU",
-      "full": "Florida Atlantic Owls",
-      "name": "FAU",
-      "school": "Florida Atlantic",
-      "mascot": "Owls",
-      "rank": null,
-      "score": "35",
-      "record": "7-4",
-      "periods": [
-       "14",
-       "21"
-      ],
-      "id": "2226",
-      "color": "#003366",
-      "alt_color": "#cc0000"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "C. Veltkamp",
-       "line": "9/12, 142 YDS, 1 TD",
-       "team": "2226"
-      },
-      {
-       "cat": "RUSH",
-       "name": "A. Gray",
-       "line": "10 CAR, 24 YDS",
-       "team": "151"
-      },
-      {
-       "cat": "REC",
-       "name": "D. Henry",
-       "line": "2 REC, 78 YDS",
-       "team": "2226"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 2,
-     "to_away": 2,
-     "progress": 0.5,
-     "venue_indoor": false,
-     "venue": "Dowdy-Ficklen Stadium",
-     "venue_id": "3699",
-     "venue_city": "Greenville",
-     "venue_state": "NC",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401870804",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "11:27 - 3rd",
-     "detail": "11:27",
-     "period": 3,
-     "start_utc": "2026-11-28T18:00Z",
-     "network": "ESPN+",
-     "home": {
-      "abbr": "WKU",
-      "full": "Western Kentucky Hilltoppers",
-      "name": "Western KY",
-      "school": "Western Kentucky",
-      "mascot": "Hilltoppers",
-      "rank": null,
-      "score": "10",
-      "record": "4-7",
-      "periods": [
-       "0",
-       "10",
-       "0"
-      ],
-      "id": "98",
-      "color": "#e13a3e",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "KENN",
-      "full": "Kennesaw State Owls",
-      "name": "Kennesaw St",
-      "school": "Kennesaw State",
-      "mascot": "Owls",
-      "rank": null,
-      "score": "20",
-      "record": "5-6",
-      "periods": [
-       "7",
-       "13",
-       "0"
-      ],
-      "id": "338",
-      "color": "#fdbb30",
-      "alt_color": "#0b1315"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "L. Varnes",
-       "line": "11/19, 169 YDS, 1 TD",
-       "team": "338"
-      },
-      {
-       "cat": "RUSH",
-       "name": "B. Woods III",
-       "line": "9 CAR, 99 YDS, 1 TD",
-       "team": "338"
-      },
-      {
-       "cat": "REC",
-       "name": "D. Gary",
-       "line": "4 REC, 78 YDS",
-       "team": "338"
-      }
-     ],
-     "situation": "1st & 10 at WKU 2",
-     "possession": "98",
-     "red_zone": false,
-     "to_home": 2,
-     "to_away": 0,
-     "progress": 0.5591666666666667,
-     "venue_indoor": false,
-     "venue": "Houchens Industries-L.T. Smith Stadium",
-     "venue_id": "3796",
-     "venue_city": "Bowling Green",
-     "venue_state": "KY",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401871102",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "2:43 - 3rd",
-     "detail": "2:43",
-     "period": 3,
-     "start_utc": "2026-11-28T18:00Z",
-     "network": "ESPN+",
-     "home": {
-      "abbr": "ULM",
-      "full": "UL Monroe Warhawks",
-      "name": "UL Monroe",
-      "school": "UL Monroe",
-      "mascot": "Warhawks",
-      "rank": null,
-      "score": "10",
-      "record": "2-9",
-      "periods": [
-       "3",
-       "0",
-       "7"
-      ],
-      "id": "2433",
-      "color": "#840029",
-      "alt_color": "#fdb913"
-     },
-     "away": {
-      "abbr": "MRSH",
-      "full": "Marshall Thundering Herd",
-      "name": "Marshall",
-      "school": "Marshall",
-      "mascot": "Thundering Herd",
-      "rank": null,
-      "score": "17",
-      "record": "6-5",
-      "periods": [
-       "3",
-       "7",
-       "7"
-      ],
-      "id": "276",
-      "color": "#00b140",
-      "alt_color": "#000000"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "A. Carlisle",
-       "line": "14/18, 117 YDS",
-       "team": "2433"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Barbie",
-       "line": "10 CAR, 47 YDS, 1 TD",
-       "team": "276"
-      },
-      {
-       "cat": "REC",
-       "name": "X. Turner-Bradshaw",
-       "line": "4 REC, 40 YDS",
-       "team": "276"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 1,
-     "to_away": 2,
-     "progress": 0.7047222222222222,
-     "venue_indoor": false,
-     "venue": "Malone Stadium",
-     "venue_id": "3817",
-     "venue_city": "Monroe",
-     "venue_state": "LA",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401871103",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "8:30 - 3rd",
-     "detail": "8:30",
-     "period": 3,
-     "start_utc": "2026-11-28T18:00Z",
-     "network": "ESPN+",
-     "home": {
-      "abbr": "ODU",
-      "full": "Old Dominion Monarchs",
-      "name": "Old Dominion",
-      "school": "Old Dominion",
-      "mascot": "Monarchs",
-      "rank": null,
-      "score": "7",
-      "record": "3-8",
-      "periods": [
-       "7",
-       "0",
-       "0"
-      ],
-      "id": "295",
-      "color": "#003768",
-      "alt_color": "#a1d2f1"
-     },
-     "away": {
-      "abbr": "USM",
-      "full": "Southern Miss Golden Eagles",
-      "name": "Southern Miss",
-      "school": "Southern Miss",
-      "mascot": "Golden Eagles",
-      "rank": null,
-      "score": "24",
-      "record": "3-8",
-      "periods": [
-       "7",
-       "7",
-       "10"
-      ],
-      "id": "2572",
-      "color": "#ffc72c",
-      "alt_color": "#231f20"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. White",
-       "line": "17/25, 225 YDS, 1 TD",
-       "team": "2572"
-      },
-      {
-       "cat": "RUSH",
-       "name": "S. Robinson",
-       "line": "11 CAR, 32 YDS",
-       "team": "2572"
-      },
-      {
-       "cat": "REC",
-       "name": "M. Sanders",
-       "line": "5 REC, 91 YDS",
-       "team": "2572"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 1,
-     "to_away": 0,
-     "progress": 0.6083333333333334,
-     "venue_indoor": false,
-     "venue": "S.B. Ballard Stadium",
-     "venue_id": "3918",
-     "venue_city": "Norfolk",
-     "venue_state": "VA",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401856875",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "5:59 - 2nd",
-     "detail": "5:59",
-     "period": 2,
-     "start_utc": "2026-11-28T19:00Z",
-     "network": "TNT",
-     "home": {
-      "abbr": "COLO",
-      "full": "Colorado Buffaloes",
-      "name": "Colorado",
-      "school": "Colorado",
-      "mascot": "Buffaloes",
-      "rank": null,
-      "score": "22",
-      "record": "4-7",
-      "periods": [
-       "15",
-       "7"
-      ],
-      "id": "38",
-      "color": "#cfb87c",
-      "alt_color": "#000000"
-     },
-     "away": {
-      "abbr": "UCF",
-      "full": "UCF Knights",
-      "name": "UCF",
-      "school": "UCF",
-      "mascot": "Knights",
-      "rank": null,
-      "score": "7",
-      "record": "6-5",
-      "periods": [
-       "7",
-       "0"
-      ],
-      "id": "2116",
-      "color": "#000000",
-      "alt_color": "#b4a169"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "A. Barnett III",
-       "line": "5/6, 97 YDS, 1 TD",
-       "team": "2116"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Henderson II",
-       "line": "6 CAR, 58 YDS, 1 TD",
-       "team": "38"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Derry",
-       "line": "1 REC, 65 YDS, 1 TD",
-       "team": "2116"
-      }
-     ],
-     "situation": "4th & 10 at UCF 26",
-     "possession": "2116",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.4002777777777778,
-     "venue_indoor": false,
-     "venue": "Folsom Field",
-     "venue_id": "3726",
-     "venue_city": "Boulder",
-     "venue_state": "CO",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401856878",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "4:26 - 2nd",
-     "detail": "4:26",
-     "period": 2,
-     "start_utc": "2026-11-28T19:00Z",
-     "network": "ESPN+",
-     "home": {
-      "abbr": "ISU",
-      "full": "Iowa State Cyclones",
-      "name": "Iowa State",
-      "school": "Iowa State",
-      "mascot": "Cyclones",
-      "rank": null,
-      "score": "9",
-      "record": "5-6",
-      "periods": [
-       "0",
-       "9"
-      ],
-      "id": "66",
-      "color": "#ae192d",
-      "alt_color": "#ffc72a"
-     },
-     "away": {
-      "abbr": "KSU",
-      "full": "Kansas State Wildcats",
-      "name": "Kansas St",
-      "school": "Kansas State",
-      "mascot": "Wildcats",
-      "rank": null,
-      "score": "10",
-      "record": "4-7",
-      "periods": [
-       "7",
-       "3"
-      ],
-      "id": "2306",
-      "color": "#330a57",
-      "alt_color": "#e2e3e4"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Raynor",
-       "line": "5/8, 140 YDS",
-       "team": "66"
-      },
-      {
-       "cat": "RUSH",
-       "name": "A. Flora",
-       "line": "8 CAR, 46 YDS, 1 TD",
-       "team": "66"
-      },
-      {
-       "cat": "REC",
-       "name": "A. Flora",
-       "line": "1 REC, 65 YDS",
-       "team": "66"
-      }
-     ],
-     "situation": "1st & 10 at ISU 47",
-     "possession": "66",
-     "red_zone": false,
-     "to_home": 2,
-     "to_away": 3,
-     "progress": 0.4261111111111111,
-     "venue_indoor": false,
-     "venue": "Jack Trice Stadium",
-     "venue_id": "3772",
-     "venue_city": "Ames",
-     "venue_state": "IA",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401862841",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:56 - 2nd",
-     "detail": "1:56",
-     "period": 2,
-     "start_utc": "2026-11-28T19:00Z",
-     "network": "ESPN+",
-     "home": {
-      "abbr": "RICE",
-      "full": "Rice Owls",
-      "name": "Rice",
-      "school": "Rice",
-      "mascot": "Owls",
-      "rank": null,
-      "score": "10",
-      "record": "2-9",
-      "periods": [
-       "3",
-       "7"
-      ],
-      "id": "242",
-      "color": "#00205b",
-      "alt_color": "#c1c6c8"
-     },
-     "away": {
-      "abbr": "ARMY",
-      "full": "Army Black Knights",
-      "name": "Army",
-      "school": "Army",
-      "mascot": "Black Knights",
-      "rank": null,
-      "score": "21",
-      "record": "5-5",
-      "periods": [
-       "7",
-       "14"
-      ],
-      "id": "349",
-      "color": "#000000",
-      "alt_color": "#d3bc8d"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "G. Ochoa",
-       "line": "2/4, 36 YDS",
-       "team": "242"
-      },
-      {
-       "cat": "RUSH",
-       "name": "B. Luter",
-       "line": "3 CAR, 83 YDS, 1 TD",
-       "team": "349"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Brown",
-       "line": "2 REC, 36 YDS",
-       "team": "242"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.4677777777777778,
-     "venue_indoor": false,
-     "venue": "First Community Stadium",
-     "venue_id": "3895",
-     "venue_city": "Houston",
-     "venue_state": "TX",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401869947",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "5:03 - 2nd",
-     "detail": "5:03",
-     "period": 2,
-     "start_utc": "2026-11-28T19:00Z",
-     "network": "ESPN+",
-     "home": {
-      "abbr": "JMU",
-      "full": "James Madison Dukes",
-      "name": "James Madison",
-      "school": "James Madison",
-      "mascot": "Dukes",
-      "rank": null,
-      "score": "17",
-      "record": "8-3",
-      "periods": [
-       "14",
-       "3"
-      ],
-      "id": "256",
-      "color": "#450084",
-      "alt_color": "#cbb677"
-     },
-     "away": {
-      "abbr": "CCU",
-      "full": "Coastal Carolina Chanticleers",
-      "name": "Coastal",
-      "school": "Coastal Carolina",
-      "mascot": "Chanticleers",
-      "rank": null,
-      "score": "10",
-      "record": "4-7",
-      "periods": [
-       "3",
-       "7"
-      ],
-      "id": "324",
-      "color": "#006f71",
-      "alt_color": "#a27752"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "O. Lopez",
-       "line": "6/13, 97 YDS, 1 TD",
-       "team": "324"
-      },
-      {
-       "cat": "RUSH",
-       "name": "S. Cromwell",
-       "line": "8 CAR, 95 YDS, 1 TD",
-       "team": "256"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Scott",
-       "line": "2 REC, 34 YDS",
-       "team": "256"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 2,
-     "progress": 0.41583333333333333,
-     "venue_indoor": false,
-     "venue": "Bridgeforth Stadium",
-     "venue_id": "3651",
-     "venue_city": "Harrisonburg",
-     "venue_state": "VA",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401869959",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "2:00 - 2nd",
-     "detail": "2:00",
-     "period": 2,
-     "start_utc": "2026-11-28T19:00Z",
-     "network": "ESPN+",
-     "home": {
-      "abbr": "GAST",
-      "full": "Georgia State Panthers",
-      "name": "Georgia St",
-      "school": "Georgia State",
-      "mascot": "Panthers",
-      "rank": null,
-      "score": "21",
-      "record": "5-6",
-      "periods": [
-       "7",
-       "14"
-      ],
-      "id": "2247",
-      "color": "#0039a6",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "UL",
-      "full": "Louisiana Ragin' Cajuns",
-      "name": "Louisiana",
-      "school": "Louisiana",
-      "mascot": "Ragin' Cajuns",
-      "rank": null,
-      "score": "7",
-      "record": "8-3",
-      "periods": [
-       "7",
-       "0"
-      ],
-      "id": "309",
-      "color": "#ce181e",
-      "alt_color": "#000000"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "A. Pereira",
-       "line": "14/16, 126 YDS, 2 TD",
-       "team": "2247"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Murray Jr.",
-       "line": "8 CAR, 88 YDS, 1 TD",
-       "team": "2247"
-      },
-      {
-       "cat": "REC",
-       "name": "K. Wade",
-       "line": "2 REC, 49 YDS",
-       "team": "309"
-      }
-     ],
-     "situation": "",
-     "possession": "309",
-     "red_zone": true,
-     "to_home": 3,
-     "to_away": 2,
-     "progress": 0.4666666666666667,
-     "venue_indoor": false,
-     "venue": "Center Parc Stadium",
-     "venue_id": "4246",
-     "venue_city": "Atlanta",
-     "venue_state": "GA",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401871063",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "5:57 - 2nd",
-     "detail": "5:57",
-     "period": 2,
-     "start_utc": "2026-11-28T19:00Z",
-     "network": "ESPN+",
-     "home": {
-      "abbr": "MOST",
-      "full": "Missouri State Bears",
-      "name": "Missouri St",
-      "school": "Missouri State",
-      "mascot": "Bears",
-      "rank": null,
-      "score": "21",
-      "record": "4-7",
-      "periods": [
-       "7",
-       "14"
-      ],
-      "id": "2623",
-      "color": "#5e0009",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "LIB",
-      "full": "Liberty Flames",
-      "name": "Liberty",
-      "school": "Liberty",
-      "mascot": "Flames",
-      "rank": null,
-      "score": "21",
-      "record": "10-1",
-      "periods": [
-       "7",
-       "14"
-      ],
-      "id": "2335",
-      "color": "#0a254e",
-      "alt_color": "#b72025"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "D. Purdie",
-       "line": "8/9, 146 YDS, 1 TD",
-       "team": "2335"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Purdie",
-       "line": "3 CAR, 66 YDS, 2 TD",
-       "team": "2335"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Person",
-       "line": "3 REC, 81 YDS",
-       "team": "2335"
-      }
-     ],
-     "situation": "3rd & 6 at MOST 29",
-     "possession": "2623",
-     "red_zone": false,
-     "to_home": 2,
-     "to_away": 2,
-     "progress": 0.4008333333333333,
-     "venue_indoor": false,
-     "venue": "Robert W. Plaster Stadium",
-     "venue_id": "3878",
-     "venue_city": "Springfield",
-     "venue_state": "MO",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401871082",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "4:09 - 2nd",
-     "detail": "4:09",
-     "period": 2,
-     "start_utc": "2026-11-28T19:00Z",
-     "network": "ESPN+",
-     "home": {
-      "abbr": "FIU",
-      "full": "Florida International Panthers",
-      "name": "FIU",
-      "school": "Florida International",
-      "mascot": "Panthers",
-      "rank": null,
-      "score": "7",
-      "record": "4-7",
-      "periods": [
-       "7",
-       "0"
-      ],
-      "id": "2229",
-      "color": "#091f3f",
-      "alt_color": "#c3993f"
-     },
-     "away": {
-      "abbr": "SHSU",
-      "full": "Sam Houston Bearkats",
-      "name": "Sam Houston",
-      "school": "Sam Houston",
-      "mascot": "Bearkats",
-      "rank": null,
-      "score": "3",
-      "record": "1-10",
-      "periods": [
-       "3",
-       "0"
-      ],
-      "id": "2534",
-      "color": "#f56423",
-      "alt_color": "#ffffff"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Kohl",
-       "line": "10/14, 81 YDS, 1 TD, 1 INT",
-       "team": "2229"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Lyons",
-       "line": "10 CAR, 37 YDS",
-       "team": "2229"
-      },
-      {
-       "cat": "REC",
-       "name": "E. Nelson Jr.",
-       "line": "2 REC, 35 YDS",
-       "team": "2229"
-      }
-     ],
-     "situation": "1st & 10 at FIU 12",
-     "possession": "2229",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.43083333333333335,
-     "venue_indoor": false,
-     "venue": "Pitbull Stadium",
-     "venue_id": "2031",
-     "venue_city": "Miami",
-     "venue_state": "FL",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401871083",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "2:26 - 2nd",
-     "detail": "2:26",
-     "period": 2,
-     "start_utc": "2026-11-28T19:00Z",
-     "network": "ESPN+",
-     "home": {
-      "abbr": "MTSU",
-      "full": "Middle Tennessee Blue Raiders",
-      "name": "MTSU",
-      "school": "Middle Tennessee",
-      "mascot": "Blue Raiders",
-      "rank": null,
-      "score": "28",
-      "record": "6-5",
-      "periods": [
-       "14",
-       "14"
-      ],
-      "id": "2393",
-      "color": "#036eb7",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "NMSU",
-      "full": "New Mexico State Aggies",
-      "name": "New Mexico St",
-      "school": "New Mexico State",
-      "mascot": "Aggies",
-      "rank": null,
-      "score": "7",
-      "record": "3-8",
-      "periods": [
-       "0",
-       "7"
-      ],
-      "id": "166",
-      "color": "#7e141b",
-      "alt_color": "#231f20"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "R. Gagliano",
-       "line": "7/7, 145 YDS, 3 TD",
-       "team": "2393"
-      },
-      {
-       "cat": "RUSH",
-       "name": "T. Brown",
-       "line": "7 CAR, 68 YDS",
-       "team": "2393"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Lacy",
-       "line": "3 REC, 93 YDS, 2 TD",
-       "team": "2393"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": 0.45944444444444443,
-     "venue_indoor": false,
-     "venue": "Johnny \"Red\" Floyd Stadium",
-     "venue_id": "3725",
-     "venue_city": "Murfreesboro",
-     "venue_state": "TN",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401858317",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "14:40 - 1st",
-     "detail": "14:40",
-     "period": 1,
-     "start_utc": "2026-11-28T20:00Z",
-     "network": "CW",
-     "home": {
-      "abbr": "VT",
-      "full": "Virginia Tech Hokies",
-      "name": "Virginia Tech",
-      "school": "Virginia Tech",
-      "mascot": "Hokies",
-      "rank": null,
-      "score": "0",
-      "record": "6-5",
-      "periods": [
-       "0"
-      ],
-      "id": "259",
-      "color": "#6a2c3e",
-      "alt_color": "#cf4520"
-     },
-     "away": {
-      "abbr": "UVA",
-      "full": "Virginia Cavaliers",
-      "name": "Virginia",
-      "school": "Virginia",
-      "mascot": "Cavaliers",
-      "rank": null,
-      "score": "0",
-      "record": "6-5",
-      "periods": [
-       "0"
-      ],
-      "id": "258",
-      "color": "#232d4b",
-      "alt_color": "#f84c1e"
-     },
-     "leaders": [],
-     "situation": "1st & 10 at UVA 25",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.02,
-     "venue_indoor": false,
-     "venue": "Lane Stadium",
-     "venue_id": "3799",
-     "venue_city": "Blacksburg",
-     "venue_state": "VA",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401869939",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "7:41 - 1st",
-     "detail": "7:41",
-     "period": 1,
-     "start_utc": "2026-11-28T20:00Z",
-     "network": "ESPN+",
-     "home": {
-      "abbr": "ARST",
-      "full": "Arkansas State Red Wolves",
-      "name": "Arkansas St",
-      "school": "Arkansas State",
-      "mascot": "Red Wolves",
-      "rank": null,
-      "score": "0",
-      "record": "4-7",
-      "periods": [
-       "0"
-      ],
-      "id": "2032",
-      "color": "#cc092f",
-      "alt_color": "#000000"
-     },
-     "away": {
-      "abbr": "TROY",
-      "full": "Troy Trojans",
-      "name": "Troy",
-      "school": "Troy",
-      "mascot": "Trojans",
-      "rank": null,
-      "score": "0",
-      "record": "4-7",
-      "periods": [
-       "0"
-      ],
-      "id": "2653",
-      "color": "#862633",
-      "alt_color": "#b1b1b1"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "T. Owens",
-       "line": "3/4, 21 YDS",
-       "team": "2032"
-      },
-      {
-       "cat": "RUSH",
-       "name": "K. Clay",
-       "line": "3 CAR, 9 YDS",
-       "team": "2032"
-      },
-      {
-       "cat": "REC",
-       "name": "N. Burris",
-       "line": "2 REC, 20 YDS",
-       "team": "2032"
-      }
-     ],
-     "situation": "4th & 17 at TROY 35",
-     "possession": "2032",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.12194444444444444,
-     "venue_indoor": false,
-     "venue": "Centennial Bank Stadium",
-     "venue_id": "3625",
-     "venue_city": "Jonesboro",
-     "venue_state": "AR",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401856764",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "11/28 - 3:10 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-11-28T20:10Z",
-     "network": "ESPNEWS",
-     "home": {
-      "abbr": "CLEM",
-      "full": "Clemson Tigers",
-      "name": "Clemson",
-      "school": "Clemson",
-      "mascot": "Tigers",
-      "rank": null,
-      "score": "0",
-      "record": "7-4",
-      "periods": [],
-      "id": "228",
-      "color": "#f56600",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "SC",
-      "full": "South Carolina Gamecocks",
-      "name": "South Carolina",
-      "school": "South Carolina",
-      "mascot": "Gamecocks",
-      "rank": null,
-      "score": "0",
-      "record": "6-5",
-      "periods": [],
-      "id": "2579",
-      "color": "#73000a",
-      "alt_color": "#000000"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "L. Sellers",
-       "line": "2187 YDS, 17 TD, 8 INT",
-       "team": "2579"
-      },
-      {
-       "cat": "RUSH",
-       "name": "L. Sellers",
-       "line": "113 CAR, 661 YDS, 7 TD",
-       "team": "2579"
-      },
-      {
-       "cat": "REC",
-       "name": "M. Bennett Jr.",
-       "line": "42 REC, 558 YDS, 5 TD",
-       "team": "2579"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Memorial Stadium (Clemson, SC)",
-     "venue_id": "3836",
-     "venue_city": "Clemson",
-     "venue_state": "SC",
-     "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "SC -7",
-      "spread": 7.0,
-      "total": 43.5,
-      "favorite": "away"
-     }
     },
     {
      "id": "401858316",
@@ -6073,7 +6095,7 @@
       "provider": "Draft Kings",
       "detail": "BGSU -4",
       "spread": -4.0,
-      "total": 40.5,
+      "total": 39.5,
       "favorite": "home"
      }
     },
