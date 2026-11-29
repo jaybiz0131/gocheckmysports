@@ -1,16 +1,244 @@
 {
- "fetched_at": "2026-11-29T20:51:00Z",
+ "fetched_at": "2026-11-29T21:36:01Z",
  "leagues": [
   {
    "league": "NFL",
    "games": [
     {
-     "id": "401873087",
+     "id": "401873093",
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "2:00 - 4th",
-     "detail": "2:00",
+     "status_short": "3:23 - 1st",
+     "detail": "3:23",
+     "period": 1,
+     "start_utc": "2026-11-29T21:05Z",
+     "network": "CBS",
+     "home": {
+      "abbr": "LAC",
+      "full": "Los Angeles Chargers",
+      "name": "Chargers",
+      "school": "Los Angeles",
+      "mascot": "Chargers",
+      "rank": null,
+      "score": "7",
+      "record": "1-9",
+      "periods": [
+       "7"
+      ],
+      "id": "24",
+      "color": "#0080c6",
+      "alt_color": "#ffc20e"
+     },
+     "away": {
+      "abbr": "NE",
+      "full": "New England Patriots",
+      "name": "Patriots",
+      "school": "New England",
+      "mascot": "Patriots",
+      "rank": null,
+      "score": "0",
+      "record": "5-5",
+      "periods": [
+       "0"
+      ],
+      "id": "17",
+      "color": "#002a5c",
+      "alt_color": "#c60c30"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "D. Uiagalelei",
+       "line": "4/7, 44 YDS",
+       "team": "24"
+      },
+      {
+       "cat": "RUSH",
+       "name": "O. Hampton",
+       "line": "6 CAR, 52 YDS, 1 TD",
+       "team": "24"
+      },
+      {
+       "cat": "REC",
+       "name": "T. Harris",
+       "line": "2 REC, 22 YDS",
+       "team": "24"
+      }
+     ],
+     "situation": "",
+     "possession": "24",
+     "red_zone": true,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.19361111111111112,
+     "venue_indoor": false,
+     "venue": "SoFi Stadium",
+     "venue_id": "7065",
+     "venue_city": "Inglewood",
+     "venue_state": "CA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401873092",
+     "league": "NFL",
+     "state": "in",
+     "completed": false,
+     "status_short": "10:47 - 1st",
+     "detail": "10:47",
+     "period": 1,
+     "start_utc": "2026-11-29T21:25Z",
+     "network": "Fox",
+     "home": {
+      "abbr": "ARI",
+      "full": "Arizona Cardinals",
+      "name": "Cardinals",
+      "school": "Arizona",
+      "mascot": "Cardinals",
+      "rank": null,
+      "score": "0",
+      "record": "3-8",
+      "periods": [
+       "0"
+      ],
+      "id": "22",
+      "color": "#a40227",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "WSH",
+      "full": "Washington Commanders",
+      "name": "Commanders",
+      "school": "Washington",
+      "mascot": "Commanders",
+      "rank": null,
+      "score": "0",
+      "record": "4-5-1",
+      "periods": [
+       "0"
+      ],
+      "id": "28",
+      "color": "#5a1414",
+      "alt_color": "#ffb612"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "J. Daniels",
+       "line": "2/3, 20 YDS",
+       "team": "28"
+      },
+      {
+       "cat": "RUSH",
+       "name": "T. Allgeier",
+       "line": "1 CAR, 9 YDS",
+       "team": "22"
+      },
+      {
+       "cat": "REC",
+       "name": "S. Diggs",
+       "line": "2 REC, 20 YDS",
+       "team": "28"
+      }
+     ],
+     "situation": "2nd & 3 at ARI 20",
+     "possession": "22",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.07027777777777777,
+     "venue_indoor": true,
+     "venue": "State Farm Stadium",
+     "venue_id": "3970",
+     "venue_city": "Glendale",
+     "venue_state": "AZ",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401873091",
+     "league": "NFL",
+     "state": "in",
+     "completed": false,
+     "status_short": "10:39 - 1st",
+     "detail": "10:39",
+     "period": 1,
+     "start_utc": "2026-11-29T21:25Z",
+     "network": "Fox",
+     "home": {
+      "abbr": "SF",
+      "full": "San Francisco 49ers",
+      "name": "49ers",
+      "school": "San Francisco",
+      "mascot": "49ers",
+      "rank": null,
+      "score": "3",
+      "record": "9-1",
+      "periods": [
+       "3"
+      ],
+      "id": "25",
+      "color": "#aa0000",
+      "alt_color": "#b3995d"
+     },
+     "away": {
+      "abbr": "SEA",
+      "full": "Seattle Seahawks",
+      "name": "Seahawks",
+      "school": "Seattle",
+      "mascot": "Seahawks",
+      "rank": null,
+      "score": "0",
+      "record": "6-4",
+      "periods": [
+       "0"
+      ],
+      "id": "26",
+      "color": "#002a5c",
+      "alt_color": "#69be28"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Jones",
+       "line": "1/3, 7 YDS",
+       "team": "25"
+      },
+      {
+       "cat": "RUSH",
+       "name": "C. McCaffrey",
+       "line": "3 CAR, 18 YDS",
+       "team": "25"
+      },
+      {
+       "cat": "REC",
+       "name": "C. McCaffrey",
+       "line": "1 REC, 7 YDS",
+       "team": "25"
+      }
+     ],
+     "situation": "",
+     "possession": "25",
+     "red_zone": true,
+     "to_home": 2,
+     "to_away": 3,
+     "progress": 0.07250000000000001,
+     "venue_indoor": false,
+     "venue": "Levi's Stadium",
+     "venue_id": "4738",
+     "venue_city": "Santa Clara",
+     "venue_state": "CA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401873087",
+     "league": "NFL",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-11-29T18:00Z",
      "network": "CBS",
@@ -22,7 +250,7 @@
       "mascot": "Bengals",
       "rank": null,
       "score": "19",
-      "record": "7-3",
+      "record": "8-3",
       "periods": [
        "6",
        "3",
@@ -40,13 +268,13 @@
       "school": "New Orleans",
       "mascot": "Saints",
       "rank": null,
-      "score": "3",
-      "record": "3-7",
+      "score": "9",
+      "record": "3-8",
       "periods": [
        "0",
        "0",
        "3",
-       "0"
+       "6"
       ],
       "id": "18",
       "color": "#d3bc8d",
@@ -56,7 +284,7 @@
       {
        "cat": "PASS",
        "name": "T. Shough",
-       "line": "16/32, 171 YDS, 1 INT",
+       "line": "20/38, 238 YDS, 1 TD, 1 INT",
        "team": "18"
       },
       {
@@ -68,31 +296,32 @@
       {
        "cat": "REC",
        "name": "C. Olave",
-       "line": "5 REC, 75 YDS",
+       "line": "7 REC, 129 YDS",
        "team": "18"
       }
      ],
-     "situation": "4th & 5 at CIN 31",
-     "possession": "4",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 1,
-     "to_away": 0,
-     "progress": 0.9666666666666667,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Paycor Stadium",
      "venue_id": "3874",
      "venue_city": "Cincinnati",
      "venue_state": "OH",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-11-29T21:06:00Z"
     },
     {
      "id": "401873088",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "4:52 - 4th",
-     "detail": "4:52",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-11-29T18:00Z",
      "network": "Fox",
@@ -104,7 +333,7 @@
       "mascot": "Colts",
       "rank": null,
       "score": "30",
-      "record": "3-8",
+      "record": "3-9",
       "periods": [
        "7",
        "16",
@@ -123,7 +352,7 @@
       "mascot": "Giants",
       "rank": null,
       "score": "34",
-      "record": "6-3-1",
+      "record": "7-3-1",
       "periods": [
        "6",
        "14",
@@ -138,7 +367,7 @@
       {
        "cat": "PASS",
        "name": "J.J. McCarthy",
-       "line": "12/21, 256 YDS, 1 TD, 1 INT",
+       "line": "13/22, 268 YDS, 1 TD, 1 INT",
        "team": "19"
       },
       {
@@ -154,27 +383,28 @@
        "team": "19"
       }
      ],
-     "situation": "1st & 10 at NYG 19",
-     "possession": "19",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.9188888888888889,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Lucas Oil Stadium",
      "venue_id": "3812",
      "venue_city": "Indianapolis",
      "venue_state": "IN",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-11-29T21:11:01Z"
     },
     {
      "id": "401873089",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "12:32 - 4th",
-     "detail": "12:32",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-11-29T18:00Z",
      "network": "CBS",
@@ -185,13 +415,13 @@
       "school": "Miami",
       "mascot": "Dolphins",
       "rank": null,
-      "score": "6",
-      "record": "1-9",
+      "score": "12",
+      "record": "1-10",
       "periods": [
        "0",
        "3",
        "3",
-       "0"
+       "6"
       ],
       "id": "15",
       "color": "#008e97",
@@ -204,13 +434,13 @@
       "school": "New York",
       "mascot": "Jets",
       "rank": null,
-      "score": "20",
-      "record": "3-8",
+      "score": "23",
+      "record": "4-8",
       "periods": [
        "3",
        "14",
        "0",
-       "3"
+       "6"
       ],
       "id": "20",
       "color": "#115740",
@@ -220,7 +450,7 @@
       {
        "cat": "PASS",
        "name": "G. Smith",
-       "line": "13/21, 219 YDS, 1 TD",
+       "line": "14/22, 243 YDS, 1 TD",
        "team": "20"
       },
       {
@@ -232,31 +462,32 @@
       {
        "cat": "REC",
        "name": "G. Wilson",
-       "line": "3 REC, 70 YDS",
+       "line": "4 REC, 94 YDS",
        "team": "20"
       }
      ],
-     "situation": "2nd & 2 at NYJ 48",
-     "possession": "20",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.7911111111111111,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
      "venue_city": "Miami Gardens",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-11-29T21:26:00Z"
     },
     {
      "id": "401873084",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "3:39 - 4th",
-     "detail": "3:39",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-11-29T18:00Z",
      "network": "Fox",
@@ -268,7 +499,7 @@
       "mascot": "Vikings",
       "rank": null,
       "score": "28",
-      "record": "7-3",
+      "record": "8-3",
       "periods": [
        "14",
        "0",
@@ -287,7 +518,7 @@
       "mascot": "Falcons",
       "rank": null,
       "score": "14",
-      "record": "3-7",
+      "record": "3-8",
       "periods": [
        "0",
        "7",
@@ -301,9 +532,9 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "M. Penix Jr.",
-       "line": "14/21, 175 YDS, 3 INT",
-       "team": "1"
+       "name": "K. Cousins",
+       "line": "19/29, 186 YDS, 1 TD, 1 INT",
+       "team": "16"
       },
       {
        "cat": "RUSH",
@@ -318,27 +549,28 @@
        "team": "1"
       }
      ],
-     "situation": "1st & 10 at MIN 19",
-     "possession": "16",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 3,
-     "to_away": 1,
-     "progress": 0.9391666666666667,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": true,
      "venue": "U.S. Bank Stadium",
      "venue_id": "5239",
      "venue_city": "Minneapolis",
      "venue_state": "MN",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-11-29T21:01:00Z"
     },
     {
      "id": "401873090",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "4:02 - 4th",
-     "detail": "4:02",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-11-29T18:00Z",
      "network": "Fox",
@@ -349,13 +581,13 @@
       "school": "Jacksonville",
       "mascot": "Jaguars",
       "rank": null,
-      "score": "34",
-      "record": "7-3",
+      "score": "37",
+      "record": "8-3",
       "periods": [
        "7",
        "21",
        "3",
-       "3"
+       "6"
       ],
       "id": "30",
       "color": "#007487",
@@ -369,7 +601,7 @@
       "mascot": "Titans",
       "rank": null,
       "score": "20",
-      "record": "1-9",
+      "record": "1-10",
       "periods": [
        "7",
        "3",
@@ -384,13 +616,13 @@
       {
        "cat": "PASS",
        "name": "T. Lawrence",
-       "line": "25/30, 258 YDS",
+       "line": "25/31, 258 YDS",
        "team": "30"
       },
       {
        "cat": "RUSH",
        "name": "T. Pollard",
-       "line": "19 CAR, 74 YDS",
+       "line": "20 CAR, 75 YDS",
        "team": "10"
       },
       {
@@ -400,28 +632,29 @@
        "team": "10"
       }
      ],
-     "situation": "3rd & 6 at TEN 13",
-     "possession": "30",
-     "red_zone": true,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.9327777777777777,
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "EverBank Stadium",
      "venue_id": "3712",
      "venue_city": "Jacksonville",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-11-29T21:11:01Z"
     },
     {
      "id": "401873085",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "2:54 - 4th",
-     "detail": "2:54",
-     "period": 4,
+     "state": "post",
+     "completed": true,
+     "status_short": "Final/OT",
+     "detail": "4:30",
+     "period": 5,
      "start_utc": "2026-11-29T18:00Z",
      "network": "CBS",
      "home": {
@@ -431,13 +664,14 @@
       "school": "Houston",
       "mascot": "Texans",
       "rank": null,
-      "score": "23",
-      "record": "4-6",
+      "score": "26",
+      "record": "5-6",
       "periods": [
        "3",
        "3",
        "7",
-       "10"
+       "10",
+       "3"
       ],
       "id": "34",
       "color": "#021018",
@@ -451,12 +685,13 @@
       "mascot": "Ravens",
       "rank": null,
       "score": "23",
-      "record": "4-7",
+      "record": "4-8",
       "periods": [
        "7",
        "6",
        "7",
-       "3"
+       "3",
+       "0"
       ],
       "id": "33",
       "color": "#29126f",
@@ -466,269 +701,36 @@
       {
        "cat": "PASS",
        "name": "C.J. Stroud",
-       "line": "24/37, 304 YDS, 2 TD",
+       "line": "26/42, 346 YDS, 2 TD",
        "team": "34"
       },
       {
        "cat": "RUSH",
        "name": "D. Henry",
-       "line": "15 CAR, 74 YDS",
+       "line": "20 CAR, 83 YDS",
        "team": "33"
       },
       {
        "cat": "REC",
        "name": "Z. Flowers",
-       "line": "4 REC, 96 YDS, 1 TD",
+       "line": "5 REC, 110 YDS, 1 TD",
        "team": "33"
       }
      ],
-     "situation": "1st & 10 at BAL 39",
-     "possession": "33",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 3,
-     "to_away": 2,
-     "progress": 0.9516666666666667,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Reliant Stadium",
      "venue_id": "3891",
      "venue_city": "Houston",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401873093",
-     "league": "NFL",
-     "state": "pre",
-     "completed": false,
-     "status_short": "11/29 - 4:05 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-11-29T21:05Z",
-     "network": "CBS",
-     "home": {
-      "abbr": "LAC",
-      "full": "Los Angeles Chargers",
-      "name": "Chargers",
-      "school": "Los Angeles",
-      "mascot": "Chargers",
-      "rank": null,
-      "score": "0",
-      "record": "1-9",
-      "periods": [],
-      "id": "24",
-      "color": "#0080c6",
-      "alt_color": "#ffc20e"
-     },
-     "away": {
-      "abbr": "NE",
-      "full": "New England Patriots",
-      "name": "Patriots",
-      "school": "New England",
-      "mascot": "Patriots",
-      "rank": null,
-      "score": "0",
-      "record": "5-5",
-      "periods": [],
-      "id": "17",
-      "color": "#002a5c",
-      "alt_color": "#c60c30"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "T. DeVito",
-       "line": "132 YDS, 1 TD, 1 INT",
-       "team": "17"
-      },
-      {
-       "cat": "RUSH",
-       "name": "O. Hampton",
-       "line": "138 CAR, 563 YDS, 4 TD",
-       "team": "24"
-      },
-      {
-       "cat": "REC",
-       "name": "D. Douglas",
-       "line": "32 REC, 438 YDS, 4 TD",
-       "team": "17"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "SoFi Stadium",
-     "venue_id": "7065",
-     "venue_city": "Inglewood",
-     "venue_state": "CA",
-     "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "NE -3",
-      "spread": 3.0,
-      "total": 36.5,
-      "favorite": "away"
-     }
-    },
-    {
-     "id": "401873092",
-     "league": "NFL",
-     "state": "pre",
-     "completed": false,
-     "status_short": "11/29 - 4:25 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-11-29T21:25Z",
-     "network": "Fox",
-     "home": {
-      "abbr": "ARI",
-      "full": "Arizona Cardinals",
-      "name": "Cardinals",
-      "school": "Arizona",
-      "mascot": "Cardinals",
-      "rank": null,
-      "score": "0",
-      "record": "3-8",
-      "periods": [],
-      "id": "22",
-      "color": "#a40227",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "WSH",
-      "full": "Washington Commanders",
-      "name": "Commanders",
-      "school": "Washington",
-      "mascot": "Commanders",
-      "rank": null,
-      "score": "0",
-      "record": "4-5-1",
-      "periods": [],
-      "id": "28",
-      "color": "#5a1414",
-      "alt_color": "#ffb612"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Daniels",
-       "line": "1788 YDS, 10 TD, 2 INT",
-       "team": "28"
-      },
-      {
-       "cat": "RUSH",
-       "name": "T. Allgeier",
-       "line": "101 CAR, 406 YDS, 2 TD",
-       "team": "22"
-      },
-      {
-       "cat": "REC",
-       "name": "T. McBride",
-       "line": "87 REC, 689 YDS, 5 TD",
-       "team": "22"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": true,
-     "venue": "State Farm Stadium",
-     "venue_id": "3970",
-     "venue_city": "Glendale",
-     "venue_state": "AZ",
-     "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "WSH -6",
-      "spread": 6.0,
-      "total": 42.5,
-      "favorite": "away"
-     }
-    },
-    {
-     "id": "401873091",
-     "league": "NFL",
-     "state": "pre",
-     "completed": false,
-     "status_short": "11/29 - 4:25 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-11-29T21:25Z",
-     "network": "Fox",
-     "home": {
-      "abbr": "SF",
-      "full": "San Francisco 49ers",
-      "name": "49ers",
-      "school": "San Francisco",
-      "mascot": "49ers",
-      "rank": null,
-      "score": "0",
-      "record": "9-1",
-      "periods": [],
-      "id": "25",
-      "color": "#aa0000",
-      "alt_color": "#b3995d"
-     },
-     "away": {
-      "abbr": "SEA",
-      "full": "Seattle Seahawks",
-      "name": "Seahawks",
-      "school": "Seattle",
-      "mascot": "Seahawks",
-      "rank": null,
-      "score": "0",
-      "record": "6-4",
-      "periods": [],
-      "id": "26",
-      "color": "#002a5c",
-      "alt_color": "#69be28"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "S. Darnold",
-       "line": "1478 YDS, 10 TD, 9 INT",
-       "team": "26"
-      },
-      {
-       "cat": "RUSH",
-       "name": "C. McCaffrey",
-       "line": "127 CAR, 568 YDS, 11 TD",
-       "team": "25"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Smith-Njigba",
-       "line": "79 REC, 1207 YDS, 10 TD",
-       "team": "26"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Levi's Stadium",
-     "venue_id": "4738",
-     "venue_city": "Santa Clara",
-     "venue_state": "CA",
-     "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "SEA -1.5",
-      "spread": 1.5,
-      "total": 40.5,
-      "favorite": "away"
-     }
+     "line": null,
+     "final_seen_utc": "2026-11-29T21:26:00Z"
     },
     {
      "id": "401873086",
@@ -8311,9 +8313,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "8:47 - 1st",
-     "detail": "8:47",
-     "period": 1,
+     "status_short": "2:57 - 2nd",
+     "detail": "2:57",
+     "period": 2,
      "start_utc": "2026-11-29T20:30Z",
      "network": "DAZN CLE",
      "home": {
@@ -8323,10 +8325,11 @@
       "school": "Cleveland",
       "mascot": "Cavaliers",
       "rank": null,
-      "score": "7",
+      "score": "47",
       "record": "9-10",
       "periods": [
-       "7"
+       "29",
+       "18"
       ],
       "id": "5",
       "color": "#860038",
@@ -8339,10 +8342,11 @@
       "school": "Miami",
       "mascot": "Heat",
       "rank": null,
-      "score": "11",
+      "score": "53",
       "record": "11-7",
       "periods": [
-       "11"
+       "36",
+       "17"
       ],
       "id": "14",
       "color": "#98002e",
@@ -8354,7 +8358,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.1036111111111111,
+     "progress": 0.4508333333333333,
      "venue_indoor": true,
      "venue": "Rocket Arena",
      "venue_id": "3417",
@@ -8366,11 +8370,11 @@
     {
      "id": "401910051",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "11/29 - 4:00 PM EST",
+     "status_short": "End of 1st",
      "detail": "0.0",
-     "period": 0,
+     "period": 1,
      "start_utc": "2026-11-29T21:00Z",
      "network": "Spectrum Sports Net",
      "home": {
@@ -8380,9 +8384,11 @@
       "school": "Memphis",
       "mascot": "Grizzlies",
       "rank": null,
-      "score": "0",
+      "score": "16",
       "record": "15-5",
-      "periods": [],
+      "periods": [
+       "16"
+      ],
       "id": "29",
       "color": "#5d76a9",
       "alt_color": "#12173f"
@@ -8394,9 +8400,11 @@
       "school": "Los Angeles",
       "mascot": "Lakers",
       "rank": null,
-      "score": "0",
+      "score": "33",
       "record": "15-4",
-      "periods": [],
+      "periods": [
+       "33"
+      ],
       "id": "13",
       "color": "#552583",
       "alt_color": "#fdb927"
@@ -8407,29 +8415,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.125,
      "venue_indoor": true,
      "venue": "FedExForum",
      "venue_id": "1392",
      "venue_city": "Memphis",
      "venue_state": "TN",
      "venue_country": "",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "LAL -4.5",
-      "spread": 4.5,
-      "total": 229.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401910052",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "11/29 - 4:00 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "1:27 - 1st",
+     "detail": "1:27",
+     "period": 1,
      "start_utc": "2026-11-29T21:00Z",
      "network": "NBA TV",
      "home": {
@@ -8439,9 +8441,11 @@
       "school": "San Antonio",
       "mascot": "Spurs",
       "rank": null,
-      "score": "0",
+      "score": "20",
       "record": "16-4",
-      "periods": [],
+      "periods": [
+       "20"
+      ],
       "id": "24",
       "color": "#000000",
       "alt_color": "#c4ced4"
@@ -8453,9 +8457,11 @@
       "school": "Boston",
       "mascot": "Celtics",
       "rank": null,
-      "score": "0",
+      "score": "23",
       "record": "12-7",
-      "periods": [],
+      "periods": [
+       "23"
+      ],
       "id": "2",
       "color": "#008348",
       "alt_color": "#ffffff"
@@ -8466,20 +8472,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.22583333333333333,
      "venue_indoor": true,
      "venue": "Frost Bank Center",
      "venue_id": "780",
      "venue_city": "San Antonio",
      "venue_state": "TX",
      "venue_country": "",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "SA -3.5",
-      "spread": -3.5,
-      "total": 215.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401910053",
@@ -8593,8 +8593,8 @@
      "venue_country": "",
      "line": {
       "provider": "Draft Kings",
-      "detail": "DET -4.5",
-      "spread": -4.5,
+      "detail": "DET -3.5",
+      "spread": -3.5,
       "total": 206.5,
       "favorite": "home"
      }
@@ -8713,7 +8713,7 @@
       "provider": "Draft Kings",
       "detail": "DEN -2.5",
       "spread": 2.5,
-      "total": 223.5,
+      "total": 224.5,
       "favorite": "away"
      }
     },
@@ -8770,9 +8770,9 @@
      "venue_country": "",
      "line": {
       "provider": "Draft Kings",
-      "detail": "POR -10.5",
-      "spread": -10.5,
-      "total": 228.5,
+      "detail": "POR -11.5",
+      "spread": -11.5,
+      "total": 229.5,
       "favorite": "home"
      }
     },
@@ -8829,9 +8829,9 @@
      "venue_country": "",
      "line": {
       "provider": "Draft Kings",
-      "detail": "GS -2.5",
-      "spread": -2.5,
-      "total": 216.5,
+      "detail": "GS -3.5",
+      "spread": -3.5,
+      "total": 215.5,
       "favorite": "home"
      }
     },
@@ -8904,9 +8904,9 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "End of 2nd",
-     "detail": "0:00",
-     "period": 2,
+     "status_short": "2:11 - 3rd",
+     "detail": "2:11",
+     "period": 3,
      "start_utc": "2026-11-29T19:00Z",
      "network": "NHL Net",
      "home": {
@@ -8916,11 +8916,12 @@
       "school": "Chicago",
       "mascot": "Blackhawks",
       "rank": null,
-      "score": "2",
+      "score": "3",
       "record": "10-14-2",
       "periods": [
        "2",
-       "0"
+       "0",
+       "1"
       ],
       "id": "4",
       "color": "#e31937",
@@ -8937,7 +8938,8 @@
       "record": "18-4-6",
       "periods": [
        "1",
-       "1"
+       "1",
+       "0"
       ],
       "id": "30",
       "color": "#124734",
@@ -8949,7 +8951,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6666666666666666,
+     "progress": 0.9636111111111111,
      "venue_indoor": true,
      "venue": "United Center",
      "venue_id": "1847",
