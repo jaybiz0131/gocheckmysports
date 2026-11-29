@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T21:06:00Z",
+ "fetched_at": "2026-11-29T21:11:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -90,10 +90,10 @@
     {
      "id": "401873088",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:07 - 4th",
-     "detail": "1:07",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-11-29T18:00Z",
      "network": "Fox",
@@ -105,7 +105,7 @@
       "mascot": "Colts",
       "rank": null,
       "score": "30",
-      "record": "3-8",
+      "record": "3-9",
       "periods": [
        "7",
        "16",
@@ -124,7 +124,7 @@
       "mascot": "Giants",
       "rank": null,
       "score": "34",
-      "record": "6-3-1",
+      "record": "7-3-1",
       "periods": [
        "6",
        "14",
@@ -155,27 +155,28 @@
        "team": "19"
       }
      ],
-     "situation": "2nd & 12 at IND 45",
-     "possession": "19",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 2,
-     "progress": 0.9813888888888889,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Lucas Oil Stadium",
      "venue_id": "3812",
      "venue_city": "Indianapolis",
      "venue_state": "IN",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-11-29T21:11:01Z"
     },
     {
      "id": "401873089",
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "5:34 - 4th",
-     "detail": "5:34",
+     "status_short": "3:13 - 4th",
+     "detail": "3:13",
      "period": 4,
      "start_utc": "2026-11-29T18:00Z",
      "network": "CBS",
@@ -237,12 +238,12 @@
        "team": "20"
       }
      ],
-     "situation": "2nd & 17 at NYJ 47",
+     "situation": "1st & 10 at MIA 34",
      "possession": "15",
      "red_zone": false,
-     "to_home": 2,
+     "to_home": 1,
      "to_away": 3,
-     "progress": 0.9072222222222222,
+     "progress": 0.946388888888889,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
@@ -337,10 +338,10 @@
     {
      "id": "401873090",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:10 - 4th",
-     "detail": "0:10",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-11-29T18:00Z",
      "network": "Fox",
@@ -352,7 +353,7 @@
       "mascot": "Jaguars",
       "rank": null,
       "score": "37",
-      "record": "7-3",
+      "record": "8-3",
       "periods": [
        "7",
        "21",
@@ -371,7 +372,7 @@
       "mascot": "Titans",
       "rank": null,
       "score": "20",
-      "record": "1-9",
+      "record": "1-10",
       "periods": [
        "7",
        "3",
@@ -402,28 +403,29 @@
        "team": "10"
       }
      ],
-     "situation": "1st & 10 at JAX 20",
-     "possession": "30",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 2,
-     "to_away": 0,
-     "progress": 0.9972222222222222,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "EverBank Stadium",
      "venue_id": "3712",
      "venue_city": "Jacksonville",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-11-29T21:11:01Z"
     },
     {
      "id": "401873085",
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "End of 4th",
-     "detail": "0:00",
-     "period": 4,
+     "status_short": "7:41 - OT",
+     "detail": "7:41",
+     "period": 5,
      "start_utc": "2026-11-29T18:00Z",
      "network": "CBS",
      "home": {
@@ -439,7 +441,8 @@
        "3",
        "3",
        "7",
-       "10"
+       "10",
+       "0"
       ],
       "id": "34",
       "color": "#021018",
@@ -458,7 +461,8 @@
        "7",
        "6",
        "7",
-       "3"
+       "3",
+       "0"
       ],
       "id": "33",
       "color": "#29126f",
@@ -474,7 +478,7 @@
       {
        "cat": "RUSH",
        "name": "D. Henry",
-       "line": "19 CAR, 86 YDS",
+       "line": "20 CAR, 83 YDS",
        "team": "33"
       },
       {
@@ -484,11 +488,11 @@
        "team": "33"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "4th & 6 at BAL 44",
+     "possession": "33",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 1,
+     "to_home": 2,
+     "to_away": 2,
      "progress": 1.0,
      "venue_indoor": true,
      "venue": "Reliant Stadium",
@@ -503,8 +507,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "15:00 - 1st",
-     "detail": "15:00",
+     "status_short": "12:20 - 1st",
+     "detail": "12:20",
      "period": 1,
      "start_utc": "2026-11-29T21:05Z",
      "network": "CBS",
@@ -540,13 +544,32 @@
       "color": "#002a5c",
       "alt_color": "#c60c30"
      },
-     "leaders": [],
-     "situation": "",
-     "possession": "",
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "D. Uiagalelei",
+       "line": "1/2, 6 YDS",
+       "team": "24"
+      },
+      {
+       "cat": "RUSH",
+       "name": "R. Stevenson",
+       "line": "1 CAR, 8 YDS",
+       "team": "17"
+      },
+      {
+       "cat": "REC",
+       "name": "K. Vidal",
+       "line": "1 REC, 6 YDS",
+       "team": "24"
+      }
+     ],
+     "situation": "1st & 10 at NE 43",
+     "possession": "17",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.02,
+     "progress": 0.04444444444444445,
      "venue_indoor": false,
      "venue": "SoFi Stadium",
      "venue_id": "7065",
@@ -8292,8 +8315,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "2:41 - 1st",
-     "detail": "2:41",
+     "status_short": "End of 1st",
+     "detail": "0.0",
      "period": 1,
      "start_utc": "2026-11-29T20:30Z",
      "network": "DAZN CLE",
@@ -8304,10 +8327,10 @@
       "school": "Cleveland",
       "mascot": "Cavaliers",
       "rank": null,
-      "score": "24",
+      "score": "29",
       "record": "9-10",
       "periods": [
-       "24"
+       "29"
       ],
       "id": "5",
       "color": "#860038",
@@ -8320,10 +8343,10 @@
       "school": "Miami",
       "mascot": "Heat",
       "rank": null,
-      "score": "27",
+      "score": "36",
       "record": "11-7",
       "periods": [
-       "27"
+       "36"
       ],
       "id": "14",
       "color": "#98002e",
@@ -8335,7 +8358,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.20527777777777778,
+     "progress": 0.125,
      "venue_indoor": true,
      "venue": "Rocket Arena",
      "venue_id": "3417",
@@ -8347,11 +8370,11 @@
     {
      "id": "401910051",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "11/29 - 4:00 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "11:55 - 1st",
+     "detail": "11:55",
+     "period": 1,
      "start_utc": "2026-11-29T21:00Z",
      "network": "Spectrum Sports Net",
      "home": {
@@ -8363,7 +8386,9 @@
       "rank": null,
       "score": "0",
       "record": "15-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "29",
       "color": "#5d76a9",
       "alt_color": "#12173f"
@@ -8377,7 +8402,9 @@
       "rank": null,
       "score": "0",
       "record": "15-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "13",
       "color": "#552583",
       "alt_color": "#fdb927"
@@ -8388,29 +8415,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.0513888888888889,
      "venue_indoor": true,
      "venue": "FedExForum",
      "venue_id": "1392",
      "venue_city": "Memphis",
      "venue_state": "TN",
      "venue_country": "",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "LAL -4.5",
-      "spread": 4.5,
-      "total": 228.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401910052",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "11/29 - 4:00 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "11:56 - 1st",
+     "detail": "11:56",
+     "period": 1,
      "start_utc": "2026-11-29T21:00Z",
      "network": "NBA TV",
      "home": {
@@ -8422,7 +8443,9 @@
       "rank": null,
       "score": "0",
       "record": "16-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "24",
       "color": "#000000",
       "alt_color": "#c4ced4"
@@ -8436,7 +8459,9 @@
       "rank": null,
       "score": "0",
       "record": "12-7",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2",
       "color": "#008348",
       "alt_color": "#ffffff"
@@ -8447,20 +8472,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.05111111111111111,
      "venue_indoor": true,
      "venue": "Frost Bank Center",
      "venue_id": "780",
      "venue_city": "San Antonio",
      "venue_state": "TX",
      "venue_country": "",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "SA -3.5",
-      "spread": -3.5,
-      "total": 215.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401910053",
@@ -8810,9 +8829,9 @@
      "venue_country": "",
      "line": {
       "provider": "Draft Kings",
-      "detail": "GS -2.5",
-      "spread": -2.5,
-      "total": 216.5,
+      "detail": "GS -3.5",
+      "spread": -3.5,
+      "total": 215.5,
       "favorite": "home"
      }
     },
@@ -8885,8 +8904,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "19:42 - 3rd",
-     "detail": "19:42",
+     "status_short": "15:54 - 3rd",
+     "detail": "15:54",
      "period": 3,
      "start_utc": "2026-11-29T19:00Z",
      "network": "NHL Net",
@@ -8932,7 +8951,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6716666666666667,
+     "progress": 0.735,
      "venue_indoor": true,
      "venue": "United Center",
      "venue_id": "1847",
