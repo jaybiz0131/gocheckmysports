@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T00:04:21Z",
+ "fetched_at": "2026-11-29T00:06:33Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1450,8 +1450,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "10:08 - 4th",
-     "detail": "10:08",
+     "status_short": "9:15 - 4th",
+     "detail": "9:15",
      "period": 4,
      "start_utc": "2026-11-28T21:15Z",
      "network": "SEC Network",
@@ -1481,13 +1481,13 @@
       "school": "Oklahoma",
       "mascot": "Sooners",
       "rank": 17,
-      "score": "24",
+      "score": "31",
       "record": "7-4",
       "periods": [
        "0",
        "7",
        "17",
-       "0"
+       "7"
       ],
       "id": "201",
       "color": "#990000",
@@ -1513,12 +1513,12 @@
        "team": "142"
       }
      ],
-     "situation": "1st & 10 at MIZ 3",
-     "possession": "201",
-     "red_zone": true,
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
      "to_home": 3,
      "to_away": 1,
-     "progress": 0.8311111111111111,
+     "progress": 0.8458333333333333,
      "venue_indoor": false,
      "venue": "Memorial Stadium",
      "venue_id": "3838",
@@ -2194,11 +2194,11 @@
     {
      "id": "401856765",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "11/28 - 7:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "15:00 - 1st",
+     "detail": "15:00",
+     "period": 1,
      "start_utc": "2026-11-29T00:00Z",
      "network": "ESPN",
      "home": {
@@ -2210,7 +2210,9 @@
       "rank": null,
       "score": "0",
       "record": "4-7",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "238",
       "color": "#000000",
       "alt_color": "#cfae70"
@@ -2224,50 +2226,27 @@
       "rank": 5,
       "score": "0",
       "record": "9-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2633",
       "color": "#ff8200",
       "alt_color": "#ffffff"
      },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Curtis",
-       "line": "2080 YDS, 10 TD, 8 INT",
-       "team": "238"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Bishop",
-       "line": "248 CAR, 1215 YDS, 13 TD",
-       "team": "2633"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Sherrill",
-       "line": "69 REC, 996 YDS, 5 TD",
-       "team": "238"
-      }
-     ],
-     "situation": "",
+     "leaders": [],
+     "situation": "1st & 10 at TENN 25",
      "possession": "",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": false,
      "venue": "FirstBank Stadium",
      "venue_id": "3973",
      "venue_city": "Nashville",
      "venue_state": "TN",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "TENN -14",
-      "spread": 14.0,
-      "total": 42.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401858538",
@@ -4075,8 +4054,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "2:44 - 4th",
-     "detail": "2:44",
+     "status_short": "2:23 - 4th",
+     "detail": "2:23",
      "period": 4,
      "start_utc": "2026-11-28T21:00Z",
      "network": "ESPNU",
@@ -4122,13 +4101,13 @@
       {
        "cat": "PASS",
        "name": "R. Burton",
-       "line": "11/23, 132 YDS, 1 TD",
+       "line": "11/24, 132 YDS, 1 TD",
        "team": "5"
       },
       {
        "cat": "RUSH",
        "name": "B. Haygood",
-       "line": "27 CAR, 85 YDS, 1 TD",
+       "line": "28 CAR, 89 YDS, 1 TD",
        "team": "249"
       },
       {
@@ -4138,12 +4117,12 @@
        "team": "249"
       }
      ],
-     "situation": "4th & 3 at UAB 46",
-     "possession": "5",
+     "situation": "",
+     "possession": "249",
      "red_zone": false,
      "to_home": 0,
      "to_away": 0,
-     "progress": 0.9544444444444444,
+     "progress": 0.9602777777777778,
      "venue_indoor": false,
      "venue": "DATCU Stadium",
      "venue_id": "3825",
@@ -4157,8 +4136,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "11:54 - 4th",
-     "detail": "11:54",
+     "status_short": "11:40 - 4th",
+     "detail": "11:40",
      "period": 4,
      "start_utc": "2026-11-28T21:15Z",
      "network": "BTN",
@@ -4169,13 +4148,13 @@
       "school": "Rutgers",
       "mascot": "Scarlet Knights",
       "rank": null,
-      "score": "20",
+      "score": "21",
       "record": "3-8",
       "periods": [
        "7",
        "7",
        "0",
-       "6"
+       "7"
       ],
       "id": "164",
       "color": "#ce0e2d",
@@ -4209,9 +4188,9 @@
       },
       {
        "cat": "RUSH",
-       "name": "C. Thevenin",
-       "line": "9 CAR, 71 YDS",
-       "team": "164"
+       "name": "J. Patterson",
+       "line": "15 CAR, 73 YDS",
+       "team": "127"
       },
       {
        "cat": "REC",
@@ -4225,7 +4204,7 @@
      "red_zone": false,
      "to_home": 0,
      "to_away": 1,
-     "progress": 0.8016666666666666,
+     "progress": 0.8055555555555556,
      "venue_indoor": false,
      "venue": "SHI Stadium",
      "venue_id": "6577",
@@ -4239,8 +4218,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "11:22 - 2nd",
-     "detail": "11:22",
+     "status_short": "9:28 - 2nd",
+     "detail": "9:28",
      "period": 2,
      "start_utc": "2026-11-28T23:00Z",
      "network": "USA Net",
@@ -4288,7 +4267,7 @@
       {
        "cat": "RUSH",
        "name": "D. Riley",
-       "line": "5 CAR, 45 YDS, 1 TD",
+       "line": "6 CAR, 46 YDS, 1 TD",
        "team": "68"
       },
       {
@@ -4298,12 +4277,12 @@
        "team": "68"
       }
      ],
-     "situation": "3rd & 2 at BOIS 43",
+     "situation": "2nd & 14 at BOIS 46",
      "possession": "68",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.3105555555555556,
+     "progress": 0.3422222222222222,
      "venue_indoor": false,
      "venue": "Canvas Stadium",
      "venue_id": "5388",
@@ -4317,8 +4296,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "0:18 - 1st",
-     "detail": "0:18",
+     "status_short": "0:13 - 1st",
+     "detail": "0:13",
      "period": 1,
      "start_utc": "2026-11-28T23:15Z",
      "network": "ESPN2",
@@ -4358,7 +4337,7 @@
       {
        "cat": "PASS",
        "name": "D. Mestemaker",
-       "line": "2/3, 75 YDS, 1 TD",
+       "line": "2/4, 75 YDS, 1 TD",
        "team": "197"
       },
       {
@@ -4374,12 +4353,12 @@
        "team": "197"
       }
      ],
-     "situation": "",
+     "situation": "1st & 10 at OKST 25",
      "possession": "",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.245,
+     "progress": 0.24638888888888888,
      "venue_indoor": false,
      "venue": "Boone Pickens Stadium",
      "venue_id": "3646",
@@ -4393,8 +4372,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "10:38 - 1st",
-     "detail": "10:38",
+     "status_short": "9:41 - 1st",
+     "detail": "9:41",
      "period": 1,
      "start_utc": "2026-11-28T23:30Z",
      "network": "CW",
@@ -4439,9 +4418,9 @@
       },
       {
        "cat": "RUSH",
-       "name": "L. Sutton",
-       "line": "2 CAR, 6 YDS",
-       "team": "21"
+       "name": "J. Dugger",
+       "line": "2 CAR, 44 YDS",
+       "team": "265"
       },
       {
        "cat": "REC",
@@ -4450,12 +4429,12 @@
        "team": "21"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 12 at SDSU 29",
+     "possession": "265",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.07277777777777777,
+     "progress": 0.08861111111111111,
      "venue_indoor": false,
      "venue": "Martin Stadium",
      "venue_id": "3820",
@@ -7272,8 +7251,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "7:55 - 4th",
-     "detail": "7:55",
+     "status_short": "7:08 - 4th",
+     "detail": "7:08",
      "period": 4,
      "start_utc": "2026-11-28T22:00Z",
      "network": "MNMT",
@@ -7303,13 +7282,13 @@
       "school": "Orlando",
       "mascot": "Magic",
       "rank": null,
-      "score": "102",
+      "score": "106",
       "record": "7-10",
       "periods": [
        "30",
        "38",
        "27",
-       "7"
+       "11"
       ],
       "id": "19",
       "color": "#0150b5",
@@ -7321,7 +7300,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8680555555555556,
+     "progress": 0.8811111111111112,
      "venue_indoor": true,
      "venue": "Capital One Arena",
      "venue_id": "1823",
@@ -7335,8 +7314,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "38.7 - 2nd",
-     "detail": "38.7",
+     "status_short": "Halftime",
+     "detail": "0.0",
      "period": 2,
      "start_utc": "2026-11-28T23:00Z",
      "network": "DAZN (YES)",
@@ -7347,11 +7326,11 @@
       "school": "Charlotte",
       "mascot": "Hornets",
       "rank": null,
-      "score": "46",
+      "score": "50",
       "record": "4-13",
       "periods": [
        "21",
-       "25"
+       "29"
       ],
       "id": "30",
       "color": "#008ca8",
@@ -7364,11 +7343,11 @@
       "school": "Brooklyn",
       "mascot": "Nets",
       "rank": null,
-      "score": "70",
+      "score": "73",
       "record": "4-14",
       "periods": [
        "39",
-       "31"
+       "34"
       ],
       "id": "17",
       "color": "#000000",
@@ -7638,8 +7617,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "20:00 - 2nd",
-     "detail": "20:00",
+     "status_short": "18:56 - 2nd",
+     "detail": "18:56",
      "period": 2,
      "start_utc": "2026-11-28T23:00Z",
      "network": "The Spot - MTN",
@@ -7683,7 +7662,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3333333333333333,
+     "progress": 0.3511111111111111,
      "venue_indoor": true,
      "venue": "Amerant Bank Arena",
      "venue_id": "1840",
@@ -8158,7 +8137,7 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "DAL -155",
+      "detail": "DAL -148",
       "spread": -1.5,
       "total": 5.5,
       "favorite": "home"
