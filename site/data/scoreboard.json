@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T05:37:02Z",
+ "fetched_at": "2026-11-29T06:07:03Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2214,94 +2214,12 @@
    "league": "CFB",
    "games": [
     {
-     "id": "401856873",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "2:18 - 4th",
-     "detail": "2:18",
-     "period": 4,
-     "start_utc": "2026-11-29T02:00Z",
-     "network": "Fox",
-     "home": {
-      "abbr": "ARIZ",
-      "full": "Arizona Wildcats",
-      "name": "Arizona",
-      "school": "Arizona",
-      "mascot": "Wildcats",
-      "rank": 16,
-      "score": "42",
-      "record": "8-3",
-      "periods": [
-       "14",
-       "28",
-       "0",
-       "0"
-      ],
-      "id": "12",
-      "color": "#cc0033",
-      "alt_color": "#003366"
-     },
-     "away": {
-      "abbr": "ASU",
-      "full": "Arizona State Sun Devils",
-      "name": "Arizona St",
-      "school": "Arizona State",
-      "mascot": "Sun Devils",
-      "rank": null,
-      "score": "21",
-      "record": "6-5",
-      "periods": [
-       "7",
-       "0",
-       "7",
-       "7"
-      ],
-      "id": "9",
-      "color": "#ffc627",
-      "alt_color": "#8c1d40"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Fette",
-       "line": "30/53, 369 YDS, 2 TD",
-       "team": "9"
-      },
-      {
-       "cat": "RUSH",
-       "name": "C. Mack",
-       "line": "15 CAR, 53 YDS, 1 TD",
-       "team": "9"
-      },
-      {
-       "cat": "REC",
-       "name": "R. Harris",
-       "line": "12 REC, 173 YDS, 2 TD",
-       "team": "9"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 0,
-     "to_away": 0,
-     "progress": 0.9616666666666667,
-     "venue_indoor": false,
-     "venue": "Casino Del Sol Stadium",
-     "venue_id": "3619",
-     "venue_city": "Tucson",
-     "venue_state": "AZ",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
      "id": "401856874",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "2:00 - 4th",
-     "detail": "2:00",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-11-29T02:30Z",
      "network": "ESPN2",
@@ -2312,13 +2230,13 @@
       "school": "Houston",
       "mascot": "Cougars",
       "rank": 18,
-      "score": "20",
-      "record": "8-3",
+      "score": "30",
+      "record": "9-3",
       "periods": [
        "14",
        "0",
        "3",
-       "3"
+       "13"
       ],
       "id": "248",
       "color": "#c8102e",
@@ -2331,13 +2249,13 @@
       "school": "Baylor",
       "mascot": "Bears",
       "rank": null,
-      "score": "19",
-      "record": "6-5",
+      "score": "27",
+      "record": "6-6",
       "periods": [
        "0",
        "13",
        "3",
-       "3"
+       "11"
       ],
       "id": "239",
       "color": "#154734",
@@ -2347,35 +2265,36 @@
       {
        "cat": "PASS",
        "name": "D. Lagway",
-       "line": "18/34, 216 YDS, 1 INT",
+       "line": "20/39, 266 YDS, 1 INT",
        "team": "239"
       },
       {
        "cat": "RUSH",
        "name": "C. Knighten",
-       "line": "10 CAR, 122 YDS, 2 TD",
+       "line": "12 CAR, 133 YDS, 3 TD",
        "team": "239"
       },
       {
        "cat": "REC",
        "name": "G. Freeman",
-       "line": "8 REC, 84 YDS",
+       "line": "9 REC, 90 YDS",
        "team": "239"
       }
      ],
      "situation": "",
-     "possession": "248",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 1,
-     "progress": 0.9666666666666667,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "TDECU Stadium",
      "venue_id": "4728",
      "venue_city": "Houston",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-11-29T06:07:03Z"
     },
     {
      "id": "401856879",
@@ -3710,6 +3629,89 @@
      "final_seen_utc": "2026-11-29T03:27:02Z"
     },
     {
+     "id": "401856873",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-11-29T02:00Z",
+     "network": "Fox",
+     "home": {
+      "abbr": "ARIZ",
+      "full": "Arizona Wildcats",
+      "name": "Arizona",
+      "school": "Arizona",
+      "mascot": "Wildcats",
+      "rank": 16,
+      "score": "42",
+      "record": "9-3",
+      "periods": [
+       "14",
+       "28",
+       "0",
+       "0"
+      ],
+      "id": "12",
+      "color": "#cc0033",
+      "alt_color": "#003366"
+     },
+     "away": {
+      "abbr": "ASU",
+      "full": "Arizona State Sun Devils",
+      "name": "Arizona St",
+      "school": "Arizona State",
+      "mascot": "Sun Devils",
+      "rank": null,
+      "score": "21",
+      "record": "6-6",
+      "periods": [
+       "7",
+       "0",
+       "7",
+       "7"
+      ],
+      "id": "9",
+      "color": "#ffc627",
+      "alt_color": "#8c1d40"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "J. Fette",
+       "line": "30/53, 369 YDS, 2 TD",
+       "team": "9"
+      },
+      {
+       "cat": "RUSH",
+       "name": "C. Mack",
+       "line": "15 CAR, 53 YDS, 1 TD",
+       "team": "9"
+      },
+      {
+       "cat": "REC",
+       "name": "R. Harris",
+       "line": "12 REC, 173 YDS, 2 TD",
+       "team": "9"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Casino Del Sol Stadium",
+     "venue_id": "3619",
+     "venue_city": "Tucson",
+     "venue_state": "AZ",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-11-29T05:52:02Z"
+    },
+    {
      "id": "401856763",
      "league": "CFB",
      "state": "post",
@@ -4793,8 +4795,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "14:10 - 4th",
-     "detail": "14:10",
+     "status_short": "3:31 - 4th",
+     "detail": "3:31",
      "period": 4,
      "start_utc": "2026-11-29T02:30Z",
      "network": "USA Net",
@@ -4805,13 +4807,13 @@
       "school": "Utah State",
       "mascot": "Aggies",
       "rank": null,
-      "score": "34",
+      "score": "37",
       "record": "4-7",
       "periods": [
        "3",
        "10",
        "14",
-       "7"
+       "10"
       ],
       "id": "328",
       "color": "#0f2439",
@@ -4824,13 +4826,13 @@
       "school": "Texas State",
       "mascot": "Bobcats",
       "rank": null,
-      "score": "17",
+      "score": "24",
       "record": "7-4",
       "periods": [
        "3",
        "7",
        "7",
-       "0"
+       "7"
       ],
       "id": "326",
       "color": "#501214",
@@ -4840,7 +4842,7 @@
       {
        "cat": "PASS",
        "name": "M. Hillstead",
-       "line": "17/28, 323 YDS, 1 TD",
+       "line": "18/31, 326 YDS, 1 TD",
        "team": "328"
       },
       {
@@ -4856,12 +4858,12 @@
        "team": "328"
       }
      ],
-     "situation": "1st & 10 at USU 42",
-     "possession": "328",
+     "situation": "2nd & 12 at TXST 10",
+     "possession": "326",
      "red_zone": false,
      "to_home": 0,
      "to_away": 0,
-     "progress": 0.7638888888888888,
+     "progress": 0.9413888888888888,
      "venue_indoor": false,
      "venue": "Maverik Stadium",
      "venue_id": "3905",
@@ -4875,9 +4877,9 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "End of 3rd",
-     "detail": "0:00",
-     "period": 3,
+     "status_short": "6:04 - 4th",
+     "detail": "6:04",
+     "period": 4,
      "start_utc": "2026-11-29T03:00Z",
      "network": "CW",
      "home": {
@@ -4887,12 +4889,13 @@
       "school": "Fresno State",
       "mascot": "Bulldogs",
       "rank": null,
-      "score": "7",
+      "score": "10",
       "record": "6-5",
       "periods": [
        "7",
        "0",
-       "0"
+       "0",
+       "3"
       ],
       "id": "278",
       "color": "#b1102b",
@@ -4905,12 +4908,13 @@
       "school": "Oregon State",
       "mascot": "Beavers",
       "rank": null,
-      "score": "24",
+      "score": "38",
       "record": "6-5",
       "periods": [
        "7",
        "14",
-       "3"
+       "3",
+       "14"
       ],
       "id": "204",
       "color": "#dc4405",
@@ -4920,7 +4924,7 @@
       {
        "cat": "PASS",
        "name": "M. Murphy",
-       "line": "17/22, 186 YDS, 2 TD",
+       "line": "20/26, 258 YDS, 2 TD",
        "team": "204"
       },
       {
@@ -4932,16 +4936,16 @@
       {
        "cat": "REC",
        "name": "J. Legree",
-       "line": "8 REC, 72 YDS, 1 TD",
+       "line": "10 REC, 123 YDS, 1 TD",
        "team": "204"
       }
      ],
-     "situation": "1st & 10 at ORST 44",
-     "possession": "278",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
      "to_home": 1,
      "to_away": 1,
-     "progress": 0.75,
+     "progress": 0.8988888888888888,
      "venue_indoor": false,
      "venue": "Valley Children's Stadium",
      "venue_id": "3660",
@@ -4955,9 +4959,9 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "Halftime",
-     "detail": "0:00",
-     "period": 2,
+     "status_short": "8:39 - 3rd",
+     "detail": "8:39",
+     "period": 3,
      "start_utc": "2026-11-29T04:00Z",
      "network": "MW+",
      "home": {
@@ -4971,7 +4975,8 @@
       "record": "3-8",
       "periods": [
        "0",
-       "10"
+       "10",
+       "0"
       ],
       "id": "62",
       "color": "#005737",
@@ -4988,7 +4993,8 @@
       "record": "2-9",
       "periods": [
        "7",
-       "3"
+       "3",
+       "0"
       ],
       "id": "16",
       "color": "#00573C",
@@ -4998,7 +5004,7 @@
       {
        "cat": "PASS",
        "name": "B. Jurgensen",
-       "line": "20/29, 174 YDS",
+       "line": "22/32, 186 YDS",
        "team": "62"
       },
       {
@@ -5015,11 +5021,11 @@
       }
      ],
      "situation": "",
-     "possession": "",
+     "possession": "16",
      "red_zone": false,
      "to_home": 1,
      "to_away": 2,
-     "progress": 0.5,
+     "progress": 0.6058333333333333,
      "venue_indoor": false,
      "venue": "Clarence T.C. Ching Athletics Complex",
      "venue_id": "7220",
@@ -9181,11 +9187,11 @@
     {
      "id": "401892822",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:49 - 3rd",
-     "detail": "1:49",
-     "period": 3,
+     "state": "post",
+     "completed": true,
+     "status_short": "Final/OT",
+     "detail": "0:00",
+     "period": 4,
      "start_utc": "2026-11-29T03:00Z",
      "network": "KONG",
      "home": {
@@ -9196,9 +9202,10 @@
       "mascot": "Kraken",
       "rank": null,
       "score": "2",
-      "record": "12-10-1",
+      "record": "",
       "periods": [
        "2",
+       "0",
        "0",
        "0"
       ],
@@ -9213,11 +9220,12 @@
       "school": "Edmonton",
       "mascot": "Oilers",
       "rank": null,
-      "score": "1",
-      "record": "17-7-4",
+      "score": "3",
+      "record": "",
       "periods": [
        "0",
        "0",
+       "2",
        "1"
       ],
       "id": "6",
@@ -9230,14 +9238,15 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9697222222222223,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Climate Pledge Arena",
      "venue_id": "7224",
      "venue_city": "Seattle",
      "venue_state": "WA",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-11-29T05:47:02Z"
     }
    ]
   },
