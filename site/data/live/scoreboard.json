@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:06:01Z",
+ "fetched_at": "2026-11-29T18:11:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "14:29 - 1st",
-     "detail": "14:29",
+     "status_short": "10:37 - 1st",
+     "detail": "10:37",
      "period": 1,
      "start_utc": "2026-11-29T18:00Z",
      "network": "CBS",
@@ -50,16 +50,28 @@
       {
        "cat": "PASS",
        "name": "J. Burrow",
-       "line": "1, 0 YDS",
+       "line": "2/4, 45 YDS",
+       "team": "4"
+      },
+      {
+       "cat": "RUSH",
+       "name": "S. Perine",
+       "line": "2 CAR, 10 YDS",
+       "team": "4"
+      },
+      {
+       "cat": "REC",
+       "name": "A. Iosivas",
+       "line": "1 REC, 43 YDS",
        "team": "4"
       }
      ],
-     "situation": "2nd & 15 at CIN 23",
+     "situation": "2nd & 10 at NO 15",
      "possession": "4",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.02,
+     "progress": 0.07305555555555557,
      "venue_indoor": false,
      "venue": "Paycor Stadium",
      "venue_id": "3874",
@@ -73,8 +85,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "15:00 - 1st",
-     "detail": "15:00",
+     "status_short": "11:59 - 1st",
+     "detail": "11:59",
      "period": 1,
      "start_utc": "2026-11-29T18:00Z",
      "network": "Fox",
@@ -85,10 +97,10 @@
       "school": "Indianapolis",
       "mascot": "Colts",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "3-8",
       "periods": [
-       "0"
+       "7"
       ],
       "id": "11",
       "color": "#003b75",
@@ -118,18 +130,24 @@
        "team": "19"
       },
       {
+       "cat": "RUSH",
+       "name": "J. Taylor",
+       "line": "2 CAR, 33 YDS, 1 TD",
+       "team": "11"
+      },
+      {
        "cat": "REC",
        "name": "D. Mooney",
        "line": "1 REC, -2 YDS",
        "team": "19"
       }
      ],
-     "situation": "2nd & 12 at NYG 18",
-     "possession": "19",
-     "red_zone": false,
+     "situation": "",
+     "possession": "11",
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.02,
+     "progress": 0.05027777777777778,
      "venue_indoor": true,
      "venue": "Lucas Oil Stadium",
      "venue_id": "3812",
@@ -143,8 +161,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "13:43 - 1st",
-     "detail": "13:43",
+     "status_short": "13:06 - 1st",
+     "detail": "13:06",
      "period": 1,
      "start_utc": "2026-11-29T18:00Z",
      "network": "CBS",
@@ -184,13 +202,13 @@
       {
        "cat": "PASS",
        "name": "G. Smith",
-       "line": "1/1, 14 YDS",
+       "line": "1/2, 14 YDS",
        "team": "20"
       },
       {
        "cat": "RUSH",
        "name": "B. Hall",
-       "line": "2 CAR, -1 YDS",
+       "line": "2 CAR, 0 YDS",
        "team": "20"
       },
       {
@@ -200,12 +218,12 @@
        "team": "20"
       }
      ],
-     "situation": "3rd & 11 at NYJ 48",
-     "possession": "20",
+     "situation": "1st & 10 at MIA 9",
+     "possession": "15",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.0213888888888889,
+     "progress": 0.031666666666666676,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
@@ -219,8 +237,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "14:48 - 1st",
-     "detail": "14:48",
+     "status_short": "11:34 - 1st",
+     "detail": "11:34",
      "period": 1,
      "start_utc": "2026-11-29T18:00Z",
      "network": "Fox",
@@ -256,13 +274,32 @@
       "color": "#a71930",
       "alt_color": "#000000"
      },
-     "leaders": [],
-     "situation": "",
-     "possession": "16",
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Penix Jr.",
+       "line": "2/2, 10 YDS",
+       "team": "1"
+      },
+      {
+       "cat": "RUSH",
+       "name": "B. Robinson",
+       "line": "4 CAR, 21 YDS",
+       "team": "1"
+      },
+      {
+       "cat": "REC",
+       "name": "D. London",
+       "line": "1 REC, 6 YDS",
+       "team": "1"
+      }
+     ],
+     "situation": "4th & 1 at ATL 48",
+     "possession": "1",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.02,
+     "progress": 0.05722222222222223,
      "venue_indoor": true,
      "venue": "U.S. Bank Stadium",
      "venue_id": "5239",
@@ -276,8 +313,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "13:21 - 1st",
-     "detail": "13:21",
+     "status_short": "11:02 - 1st",
+     "detail": "11:02",
      "period": 1,
      "start_utc": "2026-11-29T18:00Z",
      "network": "Fox",
@@ -323,7 +360,7 @@
       {
        "cat": "RUSH",
        "name": "T. Pollard",
-       "line": "2 CAR, 8 YDS",
+       "line": "3 CAR, 15 YDS",
        "team": "10"
       },
       {
@@ -333,12 +370,12 @@
        "team": "10"
       }
      ],
-     "situation": "2nd & 2 at TEN 47",
+     "situation": "1st & 5 at JAX 32",
      "possession": "10",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.027499999999999997,
+     "progress": 0.06611111111111112,
      "venue_indoor": false,
      "venue": "EverBank Stadium",
      "venue_id": "3712",
@@ -352,8 +389,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "13:43 - 1st",
-     "detail": "13:43",
+     "status_short": "11:30 - 1st",
+     "detail": "11:30",
      "period": 1,
      "start_utc": "2026-11-29T18:00Z",
      "network": "CBS",
@@ -364,10 +401,10 @@
       "school": "Houston",
       "mascot": "Texans",
       "rank": null,
-      "score": "0",
+      "score": "3",
       "record": "4-6",
       "periods": [
-       "0"
+       "3"
       ],
       "id": "34",
       "color": "#021018",
@@ -393,28 +430,28 @@
       {
        "cat": "PASS",
        "name": "C.J. Stroud",
-       "line": "1/2, 6 YDS",
+       "line": "3/5, 45 YDS",
        "team": "34"
       },
       {
        "cat": "RUSH",
        "name": "D. Montgomery",
-       "line": "1 CAR, 5 YDS",
+       "line": "2 CAR, 3 YDS",
        "team": "34"
       },
       {
        "cat": "REC",
-       "name": "M. Harrison Jr.",
-       "line": "1 REC, 6 YDS",
+       "name": "T. Dell",
+       "line": "1 REC, 37 YDS",
        "team": "34"
       }
      ],
-     "situation": "2nd & 10 at HOU 40",
+     "situation": "",
      "possession": "34",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.0213888888888889,
+     "progress": 0.05833333333333332,
      "venue_indoor": true,
      "venue": "Reliant Stadium",
      "venue_id": "3891",
@@ -8179,8 +8216,8 @@
      "league": "Soccer",
      "state": "in",
      "completed": false,
-     "status_short": "76'",
-     "detail": "76'",
+     "status_short": "81'",
+     "detail": "81'",
      "period": 2,
      "start_utc": "2026-11-29T16:30Z",
      "network": "USA Net",
@@ -8763,7 +8800,7 @@
       "provider": "Draft Kings",
       "detail": "GS -2.5",
       "spread": -2.5,
-      "total": 215.5,
+      "total": 216.5,
       "favorite": "home"
      }
     },
