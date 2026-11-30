@@ -1,91 +1,9 @@
 {
- "fetched_at": "2026-11-30T00:31:22Z",
+ "fetched_at": "2026-11-30T01:06:05Z",
  "leagues": [
   {
    "league": "NFL",
    "games": [
-    {
-     "id": "401873091",
-     "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:48 - 4th",
-     "detail": "0:48",
-     "period": 4,
-     "start_utc": "2026-11-29T21:25Z",
-     "network": "Fox",
-     "home": {
-      "abbr": "SF",
-      "full": "San Francisco 49ers",
-      "name": "49ers",
-      "school": "San Francisco",
-      "mascot": "49ers",
-      "rank": null,
-      "score": "20",
-      "record": "9-1",
-      "periods": [
-       "3",
-       "0",
-       "7",
-       "10"
-      ],
-      "id": "25",
-      "color": "#aa0000",
-      "alt_color": "#b3995d"
-     },
-     "away": {
-      "abbr": "SEA",
-      "full": "Seattle Seahawks",
-      "name": "Seahawks",
-      "school": "Seattle",
-      "mascot": "Seahawks",
-      "rank": null,
-      "score": "17",
-      "record": "6-4",
-      "periods": [
-       "0",
-       "17",
-       "0",
-       "0"
-      ],
-      "id": "26",
-      "color": "#002a5c",
-      "alt_color": "#69be28"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "M. Jones",
-       "line": "18/35, 225 YDS, 2 TD, 1 INT",
-       "team": "25"
-      },
-      {
-       "cat": "RUSH",
-       "name": "Z. Charbonnet",
-       "line": "15 CAR, 58 YDS",
-       "team": "26"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Smith-Njigba",
-       "line": "7 REC, 138 YDS, 1 TD",
-       "team": "26"
-      }
-     ],
-     "situation": "3rd & 19 at SEA 13",
-     "possession": "26",
-     "red_zone": false,
-     "to_home": 1,
-     "to_away": 0,
-     "progress": 0.9866666666666667,
-     "venue_indoor": false,
-     "venue": "Levi's Stadium",
-     "venue_id": "4738",
-     "venue_city": "Santa Clara",
-     "venue_state": "CA",
-     "venue_country": "USA",
-     "line": null
-    },
     {
      "id": "401873087",
      "league": "NFL",
@@ -751,6 +669,89 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-11-30T00:26:21Z"
+    },
+    {
+     "id": "401873091",
+     "league": "NFL",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-11-29T21:25Z",
+     "network": "Fox",
+     "home": {
+      "abbr": "SF",
+      "full": "San Francisco 49ers",
+      "name": "49ers",
+      "school": "San Francisco",
+      "mascot": "49ers",
+      "rank": null,
+      "score": "20",
+      "record": "10-1",
+      "periods": [
+       "3",
+       "0",
+       "7",
+       "10"
+      ],
+      "id": "25",
+      "color": "#aa0000",
+      "alt_color": "#b3995d"
+     },
+     "away": {
+      "abbr": "SEA",
+      "full": "Seattle Seahawks",
+      "name": "Seahawks",
+      "school": "Seattle",
+      "mascot": "Seahawks",
+      "rank": null,
+      "score": "17",
+      "record": "6-5",
+      "periods": [
+       "0",
+       "17",
+       "0",
+       "0"
+      ],
+      "id": "26",
+      "color": "#002a5c",
+      "alt_color": "#69be28"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Jones",
+       "line": "18/35, 225 YDS, 2 TD, 1 INT",
+       "team": "25"
+      },
+      {
+       "cat": "RUSH",
+       "name": "Z. Charbonnet",
+       "line": "15 CAR, 58 YDS",
+       "team": "26"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Smith-Njigba",
+       "line": "7 REC, 138 YDS, 1 TD",
+       "team": "26"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Levi's Stadium",
+     "venue_id": "4738",
+     "venue_city": "Santa Clara",
+     "venue_state": "CA",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-11-30T00:36:22Z"
     },
     {
      "id": "401873086",
@@ -8589,9 +8590,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "6:56 - 3rd",
-     "detail": "6:56",
-     "period": 3,
+     "status_short": "6:36 - 4th",
+     "detail": "6:36",
+     "period": 4,
      "start_utc": "2026-11-29T23:00Z",
      "network": "",
      "home": {
@@ -8601,12 +8602,13 @@
       "school": "Detroit",
       "mascot": "Pistons",
       "rank": null,
-      "score": "64",
+      "score": "89",
       "record": "12-6",
       "periods": [
        "18",
        "34",
-       "12"
+       "23",
+       "14"
       ],
       "id": "8",
       "color": "#1d428a",
@@ -8619,12 +8621,13 @@
       "school": "Orlando",
       "mascot": "Magic",
       "rank": null,
-      "score": "59",
+      "score": "95",
       "record": "8-10",
       "periods": [
        "29",
        "23",
-       "7"
+       "29",
+       "14"
       ],
       "id": "19",
       "color": "#0150b5",
@@ -8636,7 +8639,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6344444444444445,
+     "progress": 0.89,
      "venue_indoor": true,
      "venue": "Little Caesars Arena",
      "venue_id": "5404",
@@ -8650,9 +8653,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "8:12 - 3rd",
-     "detail": "8:12",
-     "period": 3,
+     "status_short": "6:53 - 4th",
+     "detail": "6:53",
+     "period": 4,
      "start_utc": "2026-11-29T23:00Z",
      "network": "",
      "home": {
@@ -8662,12 +8665,13 @@
       "school": "New York",
       "mascot": "Knicks",
       "rank": null,
-      "score": "65",
+      "score": "90",
       "record": "12-7",
       "periods": [
        "22",
        "30",
-       "13"
+       "23",
+       "15"
       ],
       "id": "18",
       "color": "#1d428a",
@@ -8680,12 +8684,13 @@
       "school": "Atlanta",
       "mascot": "Hawks",
       "rank": null,
-      "score": "83",
+      "score": "116",
       "record": "12-6",
       "periods": [
        "37",
        "34",
-       "12"
+       "32",
+       "13"
       ],
       "id": "1",
       "color": "#c8102e",
@@ -8697,7 +8702,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6133333333333333,
+     "progress": 0.8852777777777778,
      "venue_indoor": true,
      "venue": "Madison Square Garden",
      "venue_id": "1830",
@@ -8711,9 +8716,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "7:28 - 3rd",
-     "detail": "7:28",
-     "period": 3,
+     "status_short": "8:53 - 4th",
+     "detail": "8:53",
+     "period": 4,
      "start_utc": "2026-11-29T23:00Z",
      "network": "",
      "home": {
@@ -8723,12 +8728,13 @@
       "school": "Toronto",
       "mascot": "Raptors",
       "rank": null,
-      "score": "68",
+      "score": "93",
       "record": "7-11",
       "periods": [
        "30",
        "22",
-       "16"
+       "35",
+       "6"
       ],
       "id": "28",
       "color": "#d91244",
@@ -8741,12 +8747,13 @@
       "school": "Denver",
       "mascot": "Nuggets",
       "rank": null,
-      "score": "74",
+      "score": "95",
       "record": "11-6",
       "periods": [
        "27",
        "25",
-       "22"
+       "35",
+       "8"
       ],
       "id": "7",
       "color": "#0e2240",
@@ -8758,7 +8765,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6255555555555555,
+     "progress": 0.8519444444444444,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
@@ -8772,9 +8779,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "Halftime",
-     "detail": "0.0",
-     "period": 2,
+     "status_short": "35.4 - 3rd",
+     "detail": "35.4",
+     "period": 3,
      "start_utc": "2026-11-29T23:00Z",
      "network": "BlazerVision",
      "home": {
@@ -8784,11 +8791,12 @@
       "school": "Portland",
       "mascot": "Trail Blazers",
       "rank": null,
-      "score": "50",
+      "score": "73",
       "record": "13-6",
       "periods": [
        "25",
-       "25"
+       "25",
+       "23"
       ],
       "id": "22",
       "color": "#e03a3e",
@@ -8801,11 +8809,12 @@
       "school": "New Orleans",
       "mascot": "Pelicans",
       "rank": null,
-      "score": "54",
+      "score": "82",
       "record": "6-14",
       "periods": [
        "23",
-       "31"
+       "31",
+       "28"
       ],
       "id": "3",
       "color": "#0a2240",
@@ -8817,7 +8826,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.375,
+     "progress": 0.625,
      "venue_indoor": true,
      "venue": "Moda Center",
      "venue_id": "3423",
@@ -8940,7 +8949,7 @@
       "provider": "DraftKings",
       "detail": "MIN -9.5",
       "spread": 9.5,
-      "total": 220.5,
+      "total": 219.5,
       "favorite": "away"
      }
     }
@@ -9014,11 +9023,11 @@
     {
      "id": "401892824",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "5:14 - 3rd",
-     "detail": "5:14",
-     "period": 3,
+     "state": "post",
+     "completed": true,
+     "status_short": "Final/OT",
+     "detail": "0:00",
+     "period": 4,
      "start_utc": "2026-11-29T22:00Z",
      "network": "NESN",
      "home": {
@@ -9028,11 +9037,12 @@
       "school": "Boston",
       "mascot": "Bruins",
       "rank": null,
-      "score": "3",
-      "record": "15-9-1",
+      "score": "4",
+      "record": "",
       "periods": [
        "2",
        "0",
+       "1",
        "1"
       ],
       "id": "1",
@@ -9046,11 +9056,12 @@
       "school": "Vancouver",
       "mascot": "Canucks",
       "rank": null,
-      "score": "2",
-      "record": "6-21-1",
+      "score": "3",
+      "record": "",
       "periods": [
        "0",
        "2",
+       "1",
        "0"
       ],
       "id": "22",
@@ -9063,14 +9074,15 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9127777777777778,
+     "progress": null,
      "venue_indoor": true,
      "venue": "TD Garden",
      "venue_id": "1824",
      "venue_city": "Boston",
      "venue_state": "MA",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-11-30T01:06:05Z"
     }
    ]
   },
