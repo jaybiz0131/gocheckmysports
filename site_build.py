@@ -7945,7 +7945,23 @@ def _scores_days(sb):
     # and read "Live 0" with that game a day tab away. Until the cut the build cadence has always
     # used for a slate's day (cadence.DAY_CUT_HOURS, 4 AM ET), the landing page is the day before
     # while one of its games is still listed with Live. Each day keeps its own page and URL.
-    now = _build_now()
+    held = held_day(today, lambda d: [g for _l, g in days.get(d) or []])
+    if held != today:
+        opening = held
+    if undated:
+        days.setdefault(opening, []).extend(undated)
+    return days, opening
+
+
+def held_day(today, games_of, now=None):
+    """S-CHECKIN item 4, Jack's ruling of November 26, 2026: THE DAY ROLLS OVER HONESTLY. While a game
+    that kicked off on the previous ET day is still live after midnight ET, the home and the Scores
+    page open on that day, until the game is final; the next run after it opens on the new day. A
+    West Coast or late game is never shown as yesterday while it is on. Only the selection holds:
+    every label keeps its real date. A card the feed never closed holds nothing past the cut the
+    build cadence uses for a slate's day (cadence.DAY_CUT_HOURS, 4 AM ET). `games_of(iso day)` lists
+    that day's games. Returns the iso day to open on."""
+    now = now or _build_now()
     try:
         import cadence as _cad
         cut = _cad.DAY_CUT_HOURS
@@ -7953,11 +7969,20 @@ def _scores_days(sb):
         cut = 4
     if now.astimezone(_ET).hour < cut:
         prev = (datetime.date.fromisoformat(today) - datetime.timedelta(days=1)).isoformat()
-        if any(_s60.tab_of(g, now) == "live" for _l, g in days.get(prev) or []):
-            opening = prev
-    if undated:
-        days.setdefault(opening, []).extend(undated)
-    return days, opening
+        if any(_s60.tab_of(g, now) == "live" for g in games_of(prev) or []):
+            return prev
+    return today
+
+
+def _slate_day_iso():
+    """The slate's day (cadence.slate_day: until 4 AM ET, the day before). The home's re-read is keyed
+    to it, so a home built before midnight keeps taking the re-reads of a game still on after it,
+    and the one that rolls the board to the new day."""
+    try:
+        import cadence as _cad
+        return _cad.slate_day(_build_now()).isoformat()
+    except Exception:
+        return _mf()["date"]
 
 
 def _scores_url(day_iso, part, opening=None):
@@ -11201,11 +11226,16 @@ WB_TABS_JS = """
     cur = day;
     return true;
   }
-  document.addEventListener('gcm:live', function(){ if (!cur || !show(cur)) show(opening()); });
+  /* S-CHECKIN item 4: a re-read carries the day its build would open on (data-wb="open"), so after
+     midnight the board stays on the day a late game is still on and rolls to the new day with the
+     re-read that has it final. A day the reader chose stays chosen. */
+  var picked = false;
+  document.addEventListener('gcm:live', function(){ if (!(picked && cur && show(cur))) show(opening()); });
   tabs.forEach(function(t){
     t.addEventListener('click', function(ev){
       if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button) return;
       ev.preventDefault();
+      picked = true;
       show(t.getAttribute('data-day'));
     });
   });
@@ -11221,6 +11251,8 @@ WB_TABS_JS = """
      paint, and this repeats the same answer through `hidden`, so it moves nothing. */
   function played(sec){ return !sec.hasAttribute('data-cut-unplayed') && !sec.querySelector('article[data-state="pre"],article[data-state="in"]'); }
   function opening(){
+    var o = document.querySelector('.wb-day[data-wb="open"]');
+    if (o) return o.getAttribute('data-day');
     days = document.querySelectorAll('.wb-day');
     var bd = document.querySelector('.wb-board');
     var today = (bd && bd.getAttribute('data-today')) || '';
@@ -11239,6 +11271,7 @@ WB_TABS_JS = """
     var el = document.getElementById(id);
     var sec = el && (el.classList.contains('wb-day') ? el : el.closest('.wb-day'));
     if (!sec || !show(sec.getAttribute('data-day'))) return false;
+    picked = true;
     el.scrollIntoView();
     return true;
   }
@@ -11345,7 +11378,9 @@ def week_board(sb):
     # its day counts as unplayed when choosing the open day, and the section says so for the script.
     cut_unplayed = {k.astimezone(_ET).date() for k, g in all_games
                     if str(g.get("id")) in HOME_HIDE and str(g.get("state") or "") in ("pre", "in")}
-    open_lab = _wb_open_day(by_day, today, cut_unplayed)
+    # S-CHECKIN item 4: after midnight, the day before while one of its games is still live
+    _held = held_day(m["date"], lambda d: [g for k, g in all_games if k.astimezone(_ET).date().isoformat() == d])
+    open_lab = _wb_open_day(by_day, datetime.date.fromisoformat(_held), cut_unplayed)
     for d in sorted(by_day):
         rows = by_day[d]
         lab = d.strftime("%a").lower()
@@ -11391,7 +11426,7 @@ def week_board(sb):
             for w in _carriage.WINDOW_ORDER if w in sw) + '</div>'
     count_line = _mf_count_line(BOARD_LEAGUES)
     _orn = _sb_ornament([g for _k, g in all_games])
-    band = f"""<section class="scoreband sb-hero sb-hero-inner{'' if _orn else ' no-orn'}"{live_root("home", m["date"])} aria-label="This week">
+    band = f"""<section class="scoreband sb-hero sb-hero-inner{'' if _orn else ' no-orn'}"{live_root("home", _slate_day_iso())} aria-label="This week">
   <div class="sb-bg" aria-hidden="true"></div>
   <div class="sb-scrim" aria-hidden="true"></div>
   <div class="wrap sb-inner">

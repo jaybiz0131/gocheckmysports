@@ -234,9 +234,13 @@ def _cases(tree):
 
     secs = re.split(r'(?=<section class="bd-mod wb-day")', hp["board"])
     secs = [s for s in secs if s]
+    # S-CHECKIN: the file carries one day fewer than the page, and the day it leaves out is never the one the
+    # page opens on. It was the last day; on a Monday the last day of the board's week IS the open day, the
+    # file had no section to keep it on, and this case was red on main all day (November 30, 2026).
+    drop = max((i for i, sec in enumerate(secs) if 'data-wb="open"' not in sec.split(">", 1)[0]), default=len(secs) - 1)
     hat = _later(_asof(hm), 1)
     hdoc = {"v": 1, "asof_utc": hat, "day": hroot["data-live-day"], "look": hroot["data-live-look"],
-            "parts": dict(hp, count=count(hat), board="".join(secs[:-1]))}
+            "parts": dict(hp, count=count(hat), board="".join(sec for i, sec in enumerate(secs) if i != drop))}
     # every case reads on a fixed clock: two minutes after the page's reading, or after the file's
     fresh, hfresh = _later(asof, 0, 2), _later(_asof(hm), 0, 2)
     # the aged case: a day on, and past every kickoff the page draws (the next day's page holds

@@ -187,11 +187,18 @@ def window(now, sb, ahead=HOLD_AHEAD_HOURS):
     return "off", nxt
 
 
-def hold(now, sb, started=None, ahead=HOLD_AHEAD_HOURS):
+def hold(now, sb, started=None, ahead=HOLD_AHEAD_HOURS, was_on=False):
     """What the workflow's loop does after this tick: {'live', 'sleep', 'handover'}. live: re-read
     the board now. sleep: seconds until the next tick, 0 to end the run. handover: the run has
     reached HOLD_MAX_MIN with the window still on or near, so it dispatches the next run.
-    `ahead`: how many hours off a kickoff may be and still be waited for (ahead_hours)."""
+    `ahead`: how many hours off a kickoff may be and still be waited for (ahead_hours).
+    `was_on`: the board the pages read now (the last re-read) still has the window on.
+
+    S-CHECKIN: THE LAST FINAL IS READ. On Sunday November 29 the night game went final at about
+    11:25 PM ET. The tick that saw it found the window off and ended the run with nothing written:
+    a build had landed four minutes before, under MIN_GAP_MIN, and an "off" window wrote no re-read.
+    The pages kept the 11:21 PM board, the game in play, for 127 minutes, until a cron tick at
+    1:27 AM built the final. A window that closes on this tick is re-read once more, then the run ends."""
     now = now.astimezone(UTC)
     state, nxt = window(now, sb, ahead)
     if state == "on":
@@ -200,7 +207,7 @@ def hold(now, sb, started=None, ahead=HOLD_AHEAD_HOURS):
         until = (nxt - datetime.timedelta(minutes=NEAR_BEFORE_MIN) - now).total_seconds()
         nap = int(max(60, min(until, HOLD_WAKE_MIN * 60)))
     else:
-        return {"live": False, "sleep": 0, "handover": False}
+        return {"live": bool(was_on), "sleep": 0, "handover": False}
     spent = (now - started.astimezone(UTC)).total_seconds() if started else 0
     if spent + nap > HOLD_MAX_MIN * 60:
         return {"live": state == "on", "sleep": 0, "handover": True}
@@ -347,6 +354,14 @@ def tick(argv):
         prev = json.load(open(scoreboard.OUT, encoding="utf-8"))
     except Exception:
         prev = {}
+    try:
+        import live_board
+        shown = json.load(open(os.path.join(live_board.OUT, "scoreboard.json"), encoding="utf-8"))
+    except Exception:
+        shown = {}
+    # the board the pages read now: the newer of the last build's snapshot and the last re-read
+    if str(prev.get("fetched_at") or "") > str(shown.get("fetched_at") or ""):
+        shown = prev
     # S-DONE: every tick reads the feed. The committed snapshot is the last BUILD's, and a slate
     # it never held (a Tuesday's college games under Monday night's file) was never fetched.
     cur = scoreboard.refresh()
@@ -357,7 +372,7 @@ def tick(argv):
         plan["live"] = False
     else:
         due, why = decide(now, cur, prev, last)
-        plan = hold(now, cur, started, ahead)
+        plan = hold(now, cur, started, ahead, was_on=window(now, shown, ahead)[0] == "on")
     if plan["live"]:
         # the re-read: the board as the site's own renderer draws it, committed under
         # site/data/live/ for the pages to read. A render that fails costs this tick's re-read
@@ -462,6 +477,17 @@ def canary():
     h = hold(t("2026-11-25T01:30Z"), _sb(_g(7, "in", "2026-11-25T00:00Z")), t("2026-11-24T20:11Z"))
     if h != {"live": True, "sleep": 0, "handover": True}:
         fails.append(f"cadence hold: at the run's limit with a game on it re-reads once more and hands over, got {h}")
+    # S-CHECKIN: Sunday November 29, the night game final at 11:26 PM ET, a build four minutes before
+    sun_on = _sb(_g(11, "in", "2026-11-30T01:20Z", "8:12 - 4th"))
+    sun_fin = _sb(_g(11, "post", "2026-11-30T01:20Z", "Final"))
+    h = hold(t("2026-11-30T04:26Z"), sun_fin, t("2026-11-30T03:01Z"), BRIDGE_AHEAD_HOURS,
+             was_on=window(t("2026-11-30T04:26Z"), sun_on)[0] == "on")
+    if h != {"live": True, "sleep": 0, "handover": False}:
+        fails.append(f"cadence hold: the tick that finds the last game final re-reads the board once more and ends, got {h}")
+    h = hold(t("2026-11-30T06:28Z"), sun_fin, t("2026-11-30T06:28Z"), BRIDGE_AHEAD_HOURS,
+             was_on=window(t("2026-11-30T06:28Z"), sun_fin)[0] == "on")
+    if h != {"live": False, "sleep": 0, "handover": False}:
+        fails.append(f"cadence hold: with the final already on the pages a run ends with nothing to write, got {h}")
     if LIVE_EVERY_MIN > 10:
         fails.append(f"cadence: the re-read is every {LIVE_EVERY_MIN} minutes; the stamp must stay inside 15")
     # the Tuesday defect itself: the committed snapshot is Monday night's and holds no Tuesday game

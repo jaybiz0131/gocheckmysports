@@ -1,0 +1,7 @@
+== main's hold() with the two new cases
+RED: canary raised TypeError hold() got an unexpected keyword argument 'was_on'
+== plant: an off window never re-reads
+1 finding(s)
+FAIL cadence hold: the tick that finds the last game final re-reads the board once more and ends, got {'live': False, 'sleep': 0, 'handover': False}
+== restored
+0 finding(s)
