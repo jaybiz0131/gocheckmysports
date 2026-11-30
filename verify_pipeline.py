@@ -3440,6 +3440,10 @@ def layer1_canary():
     fails.extend(_run(FIXTURE_TEST, "honest counts", lambda: _hnc.honest_canary(_built_tree()) + _hnc.honest_canary(_fixture_tree())))
     # S-DONE point 3: a name on every card, and on the slate a line and conditions (or why not) on every game to come
     fails.extend(_run(FIXTURE_TEST, "readable", lambda: _hnc.late_night() + _hnc.readable(_built_tree()) + _hnc.readable(_fixture_tree(), slate=True)))
+    # S-CHECKIN item 4 (Jack, November 26): after midnight the home and Scores stay on the day a late
+    # game is still on, every label keeps its real date, and the home rolls with the re-read that has it final
+    import rollover_canary as _roc
+    fails.extend(_run(FIXTURE_TEST, "rollover", lambda: _roc.rollover()))
     import live_canary as _lvc
     fails.extend(_run(FIXTURE_TEST, "live", lambda: _lvc.live_canary(_fixture_tree())))   # S-DONE: the board re-read in place, no deploy
     fails.extend(_run(FIXTURE_TEST, "runner", _runner_canary))   # S-61: a canary cannot return a failing status
