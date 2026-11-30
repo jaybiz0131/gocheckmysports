@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T03:21:33Z",
+ "fetched_at": "2026-11-30T03:51:32Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,9 +9,9 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "7:07 - 3rd",
-     "detail": "7:07",
-     "period": 3,
+     "status_short": "10:20 - 4th",
+     "detail": "10:20",
+     "period": 4,
      "start_utc": "2026-11-30T01:20Z",
      "network": "NBC",
      "home": {
@@ -21,11 +21,12 @@
       "school": "Cleveland",
       "mascot": "Browns",
       "rank": null,
-      "score": "10",
+      "score": "13",
       "record": "6-4",
       "periods": [
        "0",
        "10",
+       "3",
        "0"
       ],
       "id": "5",
@@ -39,12 +40,13 @@
       "school": "Las Vegas",
       "mascot": "Raiders",
       "rank": null,
-      "score": "10",
+      "score": "13",
       "record": "4-7",
       "periods": [
        "0",
        "3",
-       "7"
+       "7",
+       "3"
       ],
       "id": "13",
       "color": "#000000",
@@ -54,28 +56,28 @@
       {
        "cat": "PASS",
        "name": "D. Watson",
-       "line": "16/25, 190 YDS, 1 TD",
+       "line": "20/29, 218 YDS, 1 TD",
        "team": "5"
       },
       {
        "cat": "RUSH",
        "name": "A. Jeanty",
-       "line": "13 CAR, 34 YDS",
+       "line": "14 CAR, 45 YDS",
        "team": "13"
       },
       {
        "cat": "REC",
-       "name": "J. Jeudy",
-       "line": "5 REC, 70 YDS, 1 TD",
-       "team": "5"
+       "name": "M. Mayer",
+       "line": "5 REC, 73 YDS, 1 TD",
+       "team": "13"
       }
      ],
-     "situation": "1st & 10 at CLE 40",
-     "possession": "5",
+     "situation": "2nd & 10 at LV 44",
+     "possession": "13",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.6313888888888889,
+     "progress": 0.8277777777777777,
      "venue_indoor": false,
      "venue": "Huntington Bank Field",
      "venue_id": "3679",
@@ -8846,10 +8848,10 @@
     {
      "id": "401910059",
      "league": "NBA",
-     "state": "in",
-     "completed": false,
-     "status_short": "7:21 - 4th",
-     "detail": "7:21",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0.0",
      "period": 4,
      "start_utc": "2026-11-30T01:30Z",
      "network": "ClipperVision",
@@ -8860,13 +8862,13 @@
       "school": "Golden State",
       "mascot": "Warriors",
       "rank": null,
-      "score": "91",
-      "record": "10-9",
+      "score": "105",
+      "record": "11-9",
       "periods": [
        "22",
        "28",
        "30",
-       "11"
+       "25"
       ],
       "id": "9",
       "color": "#fdb927",
@@ -8879,13 +8881,13 @@
       "school": "LA",
       "mascot": "Clippers",
       "rank": null,
-      "score": "92",
-      "record": "4-14",
+      "score": "103",
+      "record": "4-15",
       "periods": [
        "31",
        "28",
        "25",
-       "8"
+       "19"
       ],
       "id": "12",
       "color": "#12173f",
@@ -8897,23 +8899,24 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8775,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Chase Center",
      "venue_id": "6270",
      "venue_city": "San Francisco",
      "venue_state": "CA",
      "venue_country": "",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-11-30T03:46:32Z"
     },
     {
      "id": "401910060",
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "Halftime",
-     "detail": "0.0",
-     "period": 2,
+     "status_short": "2:13 - 3rd",
+     "detail": "2:13",
+     "period": 3,
      "start_utc": "2026-11-30T02:00Z",
      "network": "DAZN MIN",
      "home": {
@@ -8923,11 +8926,12 @@
       "school": "Sacramento",
       "mascot": "Kings",
       "rank": null,
-      "score": "47",
+      "score": "64",
       "record": "2-16",
       "periods": [
        "27",
-       "20"
+       "20",
+       "17"
       ],
       "id": "23",
       "color": "#5a2d81",
@@ -8940,11 +8944,12 @@
       "school": "Minnesota",
       "mascot": "Timberwolves",
       "rank": null,
-      "score": "61",
+      "score": "80",
       "record": "14-6",
       "periods": [
        "25",
-       "36"
+       "36",
+       "19"
       ],
       "id": "16",
       "color": "#266092",
@@ -8956,7 +8961,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.375,
+     "progress": 0.7130555555555556,
      "venue_indoor": true,
      "venue": "Golden 1 Center",
      "venue_id": "5310",
