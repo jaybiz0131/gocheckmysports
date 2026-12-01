@@ -1,8 +1,8 @@
 {
  "day": "2026-12-01",
  "first_poll": "2026-12-01T00:00:47Z",
- "last_change": "2026-12-01T00:00:47Z",
- "last_poll": "2026-12-01T00:00:57Z",
+ "last_change": "2026-12-01T00:05:44Z",
+ "last_poll": "2026-12-01T00:05:53Z",
  "source": "ESPN NFL injuries feed",
  "teams": {
   "1": {
@@ -1099,6 +1099,15 @@
   "27": {
    "capped": true,
    "designations": {
+    "3120590": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-11-30T23:49Z",
+     "first_seen": "2026-12-01T00:05:44Z",
+     "name": "Easton Stick",
+     "pos": "QB",
+     "status": "Out"
+    },
     "3909013": {
      "changed_at": null,
      "detail": "",
@@ -1111,20 +1120,38 @@
     "4034790": {
      "changed_at": null,
      "detail": "Ankle",
-     "feed_date": "2026-11-28T23:45Z",
+     "feed_date": "2026-11-30T23:49Z",
      "first_seen": "2026-12-01T00:00:47Z",
      "name": "Antoine Winfield Jr.",
      "pos": "S",
      "status": "Out"
     },
-    "4429511": {
+    "4427140": {
      "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-11-30T23:49Z",
+     "first_seen": "2026-12-01T00:05:44Z",
+     "name": "Trevor Keegan",
+     "pos": "G",
+     "status": "Out"
+    },
+    "4429007": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-11-30T23:49Z",
+     "first_seen": "2026-12-01T00:05:44Z",
+     "name": "DeMonte Capehart",
+     "pos": "DT",
+     "status": "Out"
+    },
+    "4429511": {
+     "changed_at": "2026-12-01T00:05:44Z",
      "detail": "Back",
-     "feed_date": "2026-11-27T20:42Z",
+     "feed_date": "2026-11-30T23:49Z",
      "first_seen": "2026-12-01T00:00:47Z",
      "name": "SirVocea Dennis",
      "pos": "LB",
-     "status": "Questionable"
+     "status": "Out"
     },
     "4608810": {
      "changed_at": null,
@@ -1134,10 +1161,28 @@
      "name": "Tez Johnson",
      "pos": "WR",
      "status": "Questionable"
+    },
+    "4685549": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-11-30T23:49Z",
+     "first_seen": "2026-12-01T00:05:44Z",
+     "name": "Billy Schrauth",
+     "pos": "G",
+     "status": "Out"
     }
    },
    "id": "27",
    "players": {
+    "3120590": {
+     "feed_date": "2026-11-30T23:49Z",
+     "first_seen": "2026-12-01T00:05:44Z",
+     "jersey": "",
+     "name": "Easton Stick",
+     "pos": "QB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
     "4034790": {
      "feed_date": "2026-11-28T23:45Z",
      "first_seen": "2026-12-01T00:00:47Z",
@@ -1250,7 +1295,7 @@
     },
     "4034948": {
      "changed_at": null,
-     "detail": "Wrist",
+     "detail": "",
      "feed_date": "2026-11-29T00:29Z",
      "first_seen": "2026-12-01T00:00:47Z",
      "name": "Feleipe Franks",
@@ -1268,7 +1313,7 @@
     },
     "4714157": {
      "changed_at": null,
-     "detail": "Calf",
+     "detail": "",
      "feed_date": "2026-11-30T21:17Z",
      "first_seen": "2026-12-01T00:00:47Z",
      "name": "Thomas Incoom",
@@ -1277,7 +1322,17 @@
     }
    },
    "id": "29",
-   "players": {},
+   "players": {
+    "3117253": {
+     "feed_date": "2026-11-29T00:27Z",
+     "first_seen": "2026-12-01T00:05:44Z",
+     "jersey": "",
+     "name": "Bobby Okereke",
+     "pos": "LB",
+     "reason": "Foot",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": null,
    "rows_returned": 25,
