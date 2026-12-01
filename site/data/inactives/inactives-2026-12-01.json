@@ -1,8 +1,8 @@
 {
  "day": "2026-12-01",
  "first_poll": "2026-12-01T00:00:47Z",
- "last_change": "2026-12-01T00:05:44Z",
- "last_poll": "2026-12-01T00:05:53Z",
+ "last_change": "2026-12-01T00:11:16Z",
+ "last_poll": "2026-12-01T00:11:24Z",
  "source": "ESPN NFL injuries feed",
  "teams": {
   "1": {
@@ -333,6 +333,24 @@
      "pos": "C",
      "status": "Out"
     },
+    "3122132": {
+     "changed_at": null,
+     "detail": "Knee",
+     "feed_date": "2026-11-30T23:59Z",
+     "first_seen": "2026-12-01T00:11:16Z",
+     "name": "Myles Garrett",
+     "pos": "DE",
+     "status": "Questionable"
+    },
+    "4242154": {
+     "changed_at": null,
+     "detail": "Toe",
+     "feed_date": "2026-11-30T23:58Z",
+     "first_seen": "2026-12-01T00:11:16Z",
+     "name": "Kam Curl",
+     "pos": "S",
+     "status": "Questionable"
+    },
     "4362474": {
      "changed_at": null,
      "detail": "Hamstring",
@@ -341,6 +359,15 @@
      "name": "Steve Avila",
      "pos": "G",
      "status": "Out"
+    },
+    "4430737": {
+     "changed_at": null,
+     "detail": "Toe",
+     "feed_date": "2026-11-30T23:59Z",
+     "first_seen": "2026-12-01T00:11:16Z",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "status": "Questionable"
     }
    },
    "id": "14",
@@ -1287,7 +1314,7 @@
     "3117253": {
      "changed_at": null,
      "detail": "Foot",
-     "feed_date": "2026-11-29T00:27Z",
+     "feed_date": "2026-11-30T23:56Z",
      "first_seen": "2026-12-01T00:00:47Z",
      "name": "Bobby Okereke",
      "pos": "LB",
@@ -1305,10 +1332,37 @@
     "4036063": {
      "changed_at": null,
      "detail": "Ankle",
-     "feed_date": "2026-11-29T01:34Z",
+     "feed_date": "2026-11-30T23:56Z",
      "first_seen": "2026-12-01T00:00:47Z",
      "name": "Patrick Jones II",
      "pos": "LB",
+     "status": "Out"
+    },
+    "4240595": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-11-30T23:56Z",
+     "first_seen": "2026-12-01T00:11:16Z",
+     "name": "Marco Wilson",
+     "pos": "CB",
+     "status": "Out"
+    },
+    "4428993": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-11-30T23:56Z",
+     "first_seen": "2026-12-01T00:11:16Z",
+     "name": "Haynes King",
+     "pos": "QB",
+     "status": "Out"
+    },
+    "4431077": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-11-30T23:56Z",
+     "first_seen": "2026-12-01T00:11:16Z",
+     "name": "TeRah Edwards",
+     "pos": "DT",
      "status": "Out"
     },
     "4714157": {
@@ -1319,6 +1373,15 @@
      "name": "Thomas Incoom",
      "pos": "LB",
      "status": "Questionable"
+    },
+    "4874515": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-11-30T23:56Z",
+     "first_seen": "2026-12-01T00:11:16Z",
+     "name": "Sam Hecht",
+     "pos": "C",
+     "status": "Out"
     }
    },
    "id": "29",
@@ -1330,6 +1393,51 @@
      "name": "Bobby Okereke",
      "pos": "LB",
      "reason": "Foot",
+     "via": "poll"
+    },
+    "4036063": {
+     "feed_date": "2026-11-30T23:56Z",
+     "first_seen": "2026-12-01T00:11:16Z",
+     "jersey": "",
+     "name": "Patrick Jones II",
+     "pos": "LB",
+     "reason": "Ankle",
+     "via": "poll"
+    },
+    "4240595": {
+     "feed_date": "2026-11-30T23:56Z",
+     "first_seen": "2026-12-01T00:11:16Z",
+     "jersey": "",
+     "name": "Marco Wilson",
+     "pos": "CB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4428993": {
+     "feed_date": "2026-11-30T23:56Z",
+     "first_seen": "2026-12-01T00:11:16Z",
+     "jersey": "",
+     "name": "Haynes King",
+     "pos": "QB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4431077": {
+     "feed_date": "2026-11-30T23:56Z",
+     "first_seen": "2026-12-01T00:11:16Z",
+     "jersey": "",
+     "name": "TeRah Edwards",
+     "pos": "DT",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4874515": {
+     "feed_date": "2026-11-30T23:56Z",
+     "first_seen": "2026-12-01T00:11:16Z",
+     "jersey": "",
+     "name": "Sam Hecht",
+     "pos": "C",
+     "reason": "Coach's Decision",
      "via": "poll"
     }
    },
