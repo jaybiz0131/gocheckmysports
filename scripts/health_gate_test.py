@@ -10,6 +10,7 @@ the late college games were on (as read at 01:25 UTC November 22, when this fixt
   python3 scripts/health_gate_test.py      # exit 1 on any failure
 """
 import datetime as dt
+import hashlib
 import json
 import os
 import sys
@@ -17,6 +18,11 @@ import sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(HERE, "scripts"))
 UTC = dt.timezone.utc
+# THE FAMILY PIN (the check-in of December 1, 2026). scripts/health_gate.py is one file, byte for byte the same on Sports
+# and Crypto: the desk is chosen at run time, never by an edit. This is its sha256, and the same constant is in
+# gocheckmycrypto's copy of this test. A change to the gate is made on both desks in the same session and both pins move
+# together; a desk whose file drifts goes red here before it can decide a mail differently from its twin.
+FAMILY_PIN = "3f10c4b7683894b6089f0395608a53f0b95f381d6d411d0532f955ec6afdabfd"
 
 
 def guarded(fails, msg, fn):
@@ -101,6 +107,11 @@ def unit():
                                          R("2026-11-25T23:10:00Z", "workflow_dispatch", "completed", "Health gate (7 AM Eastern) (start)", 2),
                                          R("2026-11-25T15:00:00Z", "workflow_dispatch", i=3),
                                          R("2026-11-25T23:39:00Z", i=4), R("2026-11-24T22:07:04Z", i=5)], 4) == 2)
+    guarded(fails, "the family pin: scripts/health_gate.py is byte for byte the file Crypto runs (sha256 pinned on both desks)",
+            lambda: hashlib.sha256(open(os.path.join(HERE, "scripts", "health_gate.py"), "rb").read()).hexdigest() == FAMILY_PIN)
+    guarded(fails, "the family file reads the Board by its prices' own time, and by the envelope's for a build before the field (Crypto's reading; Sports never calls it)",
+            lambda: hg.board_asof({"as_of_utc": "2026-11-30T07:00:00Z", "data": {"prices_as_of_utc": "2026-11-30T13:19:51Z"}}) == u("2026-11-30T13:19:51Z")
+            and hg.board_asof({"as_of_utc": "2026-11-30T07:00:00Z"}) == u("2026-11-30T07:00:00Z"))
     return fails
 
 

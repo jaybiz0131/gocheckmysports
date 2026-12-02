@@ -1,0 +1,33 @@
+scripts/n1_workflows_test.py with the skipped-step cases, on main's .github/workflows (ea9bffe), 2026-12-02T02:30:13Z
+N-1 workflows (Sports)
+  ok   inactives.yml: the Worker dispatches it, so no GitHub cron
+  ok   inactives.yml: still takes workflow_dispatch with its reconcile input
+  ok   inactives.yml: the poller never commits site/data/scoreboard.json (the score cadence's file)
+  ok   inactives.yml: a push that cannot land after its retries warns and exits 0, never 1
+  ok   scores-cadence.yml: a push that cannot land after its retries warns and exits 0, never 1
+  ok   conditions-report.yml: a push that cannot land after its retries warns and exits 0, never 1
+  ok   scores-cadence.yml: keeps its crons until the Worker deploy that dispatches it is live
+  ok   scores-cadence.yml: the tick loops on cadence.py's sleep and stages the snapshot and the re-read by name
+  ok   scores-cadence.yml: the job's timeout is past cadence.HOLD_MAX_MIN, so a holding run hands over before GitHub ends it
+  ok   scores-cadence.yml: the hand-over dispatches this workflow with the job's own token (actions: write, no secret)
+  ok   scores-cadence.yml: the hand-over names itself (by=handover), so the run it starts does not step aside for the one ending
+  ok   scores-cadence.yml: a run started while another holds the window steps aside in its first step; no concurrency group queues it
+  ok   inactives.yml: the Worker-dispatched run starts the scores run when none is running (its own job, actions: write, warns, never fails)
+  ok   sports-news-brief.yml: the Worker-dispatched run starts the scores run when none is running (its own job, actions: write, warns, never fails)
+  ok   scores-cadence.yml: a tick that raises warns and commits nothing; it never fails the run
+  ok   verify: a dead source feed (exit 3) opens its issue and warns; only another status fails the job
+  ok   the brief: an Edition gap is a warning beside its issue, never a failed run (N-1 class A, as on Crypto)
+  ok   every workflow: a one-line run: holds no ': ' or ' #' outside a block (YAML would not parse it)
+  ok   health.yml exists and runs scripts/health_gate.py at 7 AM Eastern (11:03 and 12:03 UTC)
+  ok   health.yml takes the desk's own start (the by input, named in the run's title, handed to the script)
+  ok   inactives.yml: the same job starts the day's health gate when none has run since 7 AM ET (warns, never fails)
+  ok   sports-news-brief.yml: the same job starts the day's health gate when none has run since 7 AM ET (warns, never fails)
+  ok   health.yml reads 30 hours of history and pushes nothing
+  ok   the trap is seen: `always() && steps.wrap.outputs.rc == '0'` runs when wrap was skipped (the line both desks had)
+  ok   the trap is seen in a folded condition too, and for each step it reads
+  ok   a condition that first asks whether the step ran is not the trap; nor is != '0', nor == '01', nor another step's outcome
+  FAIL every workflow: no condition reads a step's output against '0' unless that step ran (a skipped step's output is null, and null == '0' is true) [sports-news-brief.yml:421 (steps.wrap)]
+  FAIL the brief: the edition flags are closed only by a run whose own wrap step ran and exited 0 (never by a run that stood down)
+
+N-1 workflows: FAIL (2 failure(s))
+exit=1

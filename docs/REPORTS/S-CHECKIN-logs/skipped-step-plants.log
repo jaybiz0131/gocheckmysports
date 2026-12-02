@@ -1,0 +1,24 @@
+Plants, each restored from a saved copy, 2026-12-02T02:30:31Z
+== PLANT: the workflow line as main had it (outcome not asked)
+  FAIL every workflow: no condition reads a step's output against '0' unless that step ran (a skipped step's output is null, and null == '0' is true) [sports-news-brief.yml:425 (steps.wrap)]
+  FAIL the brief: the edition flags are closed only by a run whose own wrap step ran and exited 0 (never by a run that stood down)
+N-1 workflows: FAIL (2 failure(s))
+exit=1
+== PLANT: another step's outcome asked in place of wrap's
+  FAIL every workflow: no condition reads a step's output against '0' unless that step ran (a skipped step's output is null, and null == '0' is true) [sports-news-brief.yml:425 (steps.wrap)]
+  FAIL the brief: the edition flags are closed only by a run whose own wrap step ran and exited 0 (never by a run that stood down)
+N-1 workflows: FAIL (2 failure(s))
+exit=1
+== PLANT: the detector switched off, with the workflow line as main had it
+  FAIL the trap is seen: `always() && steps.wrap.outputs.rc == '0'` runs when wrap was skipped (the line both desks had)
+  FAIL the trap is seen in a folded condition too, and for each step it reads
+  FAIL a condition that first asks whether the step ran is not the trap; nor is != '0', nor == '01', nor another step's outcome
+  FAIL the brief: the edition flags are closed only by a run whose own wrap step ran and exited 0 (never by a run that stood down)
+N-1 workflows: FAIL (4 failure(s))
+exit=1
+== PLANT: a new folded condition elsewhere in the brief reads a step's exit code against 0
+  FAIL every workflow: no condition reads a step's output against '0' unless that step ran (a skipped step's output is null, and null == '0' is true) [sports-news-brief.yml:559 (steps.publish)]
+N-1 workflows: FAIL (1 failure(s))
+exit=1
+== RESTORED
+N-1 workflows: PASS (0 failure(s))

@@ -418,7 +418,11 @@ jobs:
       # one stale issue per failed slot (25 on the crypto desk). A served slot
       # closes them all with a note naming this run. Observability only.
       - name: Clear the edition flags once an edition is served
-        if: always() && steps.wrap.outputs.rc == '0'
+        # THE STEP MUST HAVE RUN (the check-in of December 1, 2026). A skipped step has no outputs,
+        # GitHub reads the missing rc as null, and null == '0' is true: on Crypto a run the slot guard
+        # stood down closed the flag of that evening's unpublished Brief (issue 134, run 46772006405),
+        # reading the status file the canary's replay had left behind. outcome is asked first.
+        if: always() && steps.wrap.outcome == 'success' && steps.wrap.outputs.rc == '0'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
