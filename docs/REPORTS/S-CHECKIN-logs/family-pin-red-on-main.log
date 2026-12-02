@@ -1,0 +1,24 @@
+scripts/health_gate_test.py with the family pin, on main's scripts/health_gate.py (ea9bffe), 2026-12-02T02:17:13Z
+N-1 health gate (Sports)
+  ok   Nov 21: three findings, 12:23 PM to 3:43 PM ET, 3:43 PM to 7:42 PM ET, and 7:42 PM ET to the check
+  ok   the overnight gap from 05:48 to 17:23 is no finding: no game had kicked off by 07:48
+  ok   the same day read every 30 minutes through 12:00 UTC is no finding
+  ok   the gate reads the build snapshots and the re-reads
+  ok   the same day with a re-read every five minutes through 12:00 UTC is no finding
+  ok   a site built at 6:01 AM ET is no finding; one not built for 25 hours is
+  ok   a final is never 'on'; a game 5 hours past kickoff with no final is no longer 'on'
+  ok   one gate a day: 6:03 AM ET stands down, 7:03 runs, a second 7 AM run stands down, a dispatch runs
+  ok   the 6:03 AM ET run that stood down is not today's gate: the 7:03 one still runs
+  ok   start: 6:40 PM ET and no gate today: starts the gate
+  ok   start: before 7 AM ET: does not start the gate
+  ok   start: GitHub's cron ran today: does not start the gate
+  ok   start: a gate the desk started is still running: does not start the gate
+  ok   start: only a hand dispatch today: starts the gate
+  ok   start: the runs could not be read: does not start the gate
+  ok   a gate the desk started keeps the day's rule: it runs when none ran, stands down when one did; a hand dispatch always runs
+  ok   today's gates: the cron's and the desk's own count, a hand dispatch and this run do not
+  FAIL the family pin: scripts/health_gate.py is byte for byte the file Crypto runs (sha256 pinned on both desks)
+  FAIL the family file reads the Board by its prices' own time, and by the envelope's for a build before the field (Crypto's reading; Sports never calls it) [AttributeError: module 'health_gate' has no attribute 'board_asof']
+
+N-1 health gate: FAIL (2 failure(s))
+exit=1

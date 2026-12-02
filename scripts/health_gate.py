@@ -129,6 +129,13 @@ def start_due(now, runs):
 
 # ---- the checks, pure -------------------------------------------------------------------------
 
+def board_asof(markets):
+    """When the Board's prices were read: the feed's own prices_as_of_utc (C-DONE, 25 November 2026), or the
+    envelope's as_of_utc, the oldest read on the Board, for a build that predates the field."""
+    m = markets or {}
+    return utc((m.get("data") or {}).get("prices_as_of_utc")) or utc(m.get("as_of_utc"))
+
+
 def site_finding(now, built):
     if built is None:
         return "The site's build stamp (/stamp.txt) could not be read."
@@ -288,7 +295,8 @@ def earlier_gates_today(now, this_run):
 
 
 def start(argv=()):
-    """--start: run by the scores-start job of the poller and the brief. Never fails that job."""
+    """--start: run by the desk's Worker-dispatched runs (Sports: the scores-start job of the poller and the
+    brief; Crypto: the health-start job of the watcher and the morning read, C-CHECKIN). Never fails that job."""
     now = datetime.datetime.now(UTC)
     due, why = start_due(now, gate_runs())
     if not due:
@@ -333,10 +341,10 @@ def main(argv):
     if desk == "crypto":
         br, mk = feed(base, "brief/latest"), feed(base, "markets")
         findings = crypto_findings(now, built, utc((br or {}).get("as_of_utc")),
-                                   utc((mk or {}).get("as_of_utc")), utc((mk or {}).get("built_utc")))
+                                   board_asof(mk), utc((mk or {}).get("built_utc")))
         stamps = [f"| Site build | {et(built)} |",
                   f"| Newest Brief or morning read | {et(utc((br or {}).get('as_of_utc')))} |",
-                  f"| Board prices / built | {et(utc((mk or {}).get('as_of_utc')))} / {et(utc((mk or {}).get('built_utc')))} |"]
+                  f"| Board prices / built | {et(board_asof(mk))} / {et(utc((mk or {}).get('built_utc')))} |"]
     else:
         snaps = git_snapshots(since)
         findings = [f for f in [site_finding(now, built)] if f]
