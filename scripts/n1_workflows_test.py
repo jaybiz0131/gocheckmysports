@@ -47,6 +47,42 @@ def push_block(txt):
     return m.group(0) if m else ""
 
 
+def conditions(txt):
+    """Every `if:` condition in a workflow, as (line number, text); a folded block is joined to one line."""
+    out, lines, i = [], txt.split("\n"), 0
+    while i < len(lines):
+        m = re.match(r"^(\s*)(?:- )?if:\s*(.*)$", lines[i])
+        if m:
+            indent, val, n = len(m.group(1)), m.group(2).strip(), i + 1
+            if val in (">", ">-", "|", "|-", ""):
+                parts, j = [], i + 1
+                while j < len(lines) and (not lines[j].strip() or len(lines[j]) - len(lines[j].lstrip()) > indent):
+                    parts.append(lines[j].strip())
+                    j += 1
+                val, i = " ".join(x for x in parts if x), j - 1
+            out.append((n, val))
+        i += 1
+    return out
+
+
+def skipped_reads_as_zero(txt):
+    """Conditions that compare a step's output with '0' and do not require that step to have run: (line, step id).
+
+    The check-in of December 1, 2026. A skipped step has no outputs. GitHub reads the missing value as null, and
+    null == '0' is TRUE (unlike types are both made numbers, and both are 0). On Crypto the step that closes the
+    "Edition stage failed" issues was written `if: always() && steps.wrap.outputs.rc == '0'`: in a run the slot
+    guard stood down, wrap never ran, the condition held, the step read the status file the canary's own replay
+    had left in the checkout, and it closed issue #134, the flag of that evening's unpublished Brief, 26 minutes
+    after it opened, with a note saying an edition had been served (run 46772006405). The same line was on Sports.
+    A condition on a step's exit status asks first whether the step ran: steps.ID.outcome == 'success'."""
+    bad = []
+    for n, cond in conditions(txt):
+        for sid in re.findall(r"steps\.([\w-]+)\.outputs\.[\w-]+\s*==\s*'?0'?(?![\w.'])", cond):
+            if not re.search(r"steps\.%s\.(?:outcome|conclusion)\s*==\s*'success'" % re.escape(sid), cond):
+                bad.append((n, sid))
+    return bad
+
+
 def unit():
     fails = []
     print("N-1 workflows (Sports)")
@@ -122,6 +158,27 @@ def unit():
                 lambda job=job: re.search(r"python3 scripts/health_gate\.py --start \|\| echo \"::warning::", job))
     guarded(fails, "health.yml reads 30 hours of history and pushes nothing",
             lambda: h and "--shallow-since" in h and "git push" not in h and "sports-publish" not in h)
+    # the check-in of December 1, 2026: a skipped step's output is null, and null == '0' is true
+    guarded(fails, "the trap is seen: `always() && steps.wrap.outputs.rc == '0'` runs when wrap was skipped (the line both desks had)",
+            lambda: skipped_reads_as_zero("        if: always() && steps.wrap.outputs.rc == '0'\n") == [(1, "wrap")])
+    guarded(fails, "the trap is seen in a folded condition too, and for each step it reads",
+            lambda: skipped_reads_as_zero("      - name: x\n        if: >-\n          always() && steps.a.outputs.rc == '0'\n          && steps.b-2.outputs.n == 0\n        run: true\n")
+            == [(2, "a"), (2, "b-2")])
+    guarded(fails, "a condition that first asks whether the step ran is not the trap; nor is != '0', nor == '01', nor another step's outcome",
+            lambda: not skipped_reads_as_zero("        if: always() && steps.wrap.outcome == 'success' && steps.wrap.outputs.rc == '0'\n"
+                                              "        if: always() && steps.wrap.outputs.rc != '' && steps.wrap.outputs.rc != '0'\n"
+                                              "        if: steps.wrap.outputs.rc == '01'\n")
+            and skipped_reads_as_zero("        if: steps.guard.outcome == 'success' && steps.wrap.outputs.rc == '0'\n") == [(1, "wrap")])
+    import glob as _glob2
+    traps = []
+    for path in sorted(_glob2.glob(os.path.join(WF, "*.yml"))):
+        traps += [f"{os.path.basename(path)}:{n} (steps.{sid})" for n, sid in skipped_reads_as_zero(open(path, encoding="utf-8").read())]
+    guarded(fails, "every workflow: no condition reads a step's output against '0' unless that step ran (a skipped step's output is null, and null == '0' is true)"
+            + (f" [{', '.join(traps[:4])}]" if traps else ""), lambda: not traps)
+    _brief = read("sports-news-brief.yml")
+    _clear = [c for n, c in conditions(_brief) if "steps.wrap.outputs.rc == '0'" in c]
+    guarded(fails, "the brief: the edition flags are closed only by a run whose own wrap step ran and exited 0 (never by a run that stood down)",
+            lambda: len(_clear) == 1 and "steps.wrap.outcome == 'success'" in _clear[0] and "close_edition_flags.py" in _brief)
     return fails
 
 
