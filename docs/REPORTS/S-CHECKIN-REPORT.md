@@ -1,4 +1,61 @@
-# S-CHECKIN report, November 30, 2026
+# S-CHECKIN report
+
+Two sessions. The check of December 1, 2026 is first; the report of November 30, 2026 follows it unchanged.
+
+## The check of December 1, 2026
+
+One Claude Code cloud session, opened Tuesday, December 1, 2026, 9:07 PM ET (02:07 UTC December 2), on gocheckmysports with gocheckmycrypto attached (push) and gcm-newsroom attached read-only. The brief names it the other way round (opened on Crypto, Sports attached); both halves were done. U-5 form: one line per item. No trailer on any commit.
+
+### Opener
+
+- `docs/RULES.md` body hash `2b3ddc0f60f3f5433f9ef67409833dcc53186b1e486d4d4c6942eb0b9d365211`, equal to its header (Crypto's copy `4179b2ac...568d`, equal to its own header). Read: RULES.md, HANDOFF.md, TESTS.md, HEALTH.md, the S-DONE report, the report of November 30 below, main at `ea9bffe`.
+- Items 3 and 4 of the brief were built and merged on November 30 (`83c61ef`). This session took the reads again from the run history and production, and built what the reads found.
+
+### Merges
+
+| # | What | Tip | Merge | Onto | Pushed (UTC, Dec 2) | Gate | Production |
+|---|---|---|---|---|---|---|---|
+| 1 | The health gate one file on both desks, with its pin; a skipped step is not exit 0 (`s-checkin`) | `a734ea9` | `822d7c7` | `ea9bffe` | 02:48:01 | `S-CHECKIN-logs/gate-a734ea9.log`: chain exit 0, LAYER 1 CANARY: PASS, 70 fixture tests, 3 live-canary warnings, all older than this session (plate fit at 320 on five college team pages and at 340 on two; Lighthouse absent here); 02:30:57 to 02:47:46, load 0.45 at start, 2.61 at end. The merged tree equals the gated tree (main had not moved). `[skip netlify]`: the merge changes no page, and this desk's ignore rule counts `scripts/` and `.github/` as the site's, so without the marker it would have built | no build: the merge touches `scripts/`, `.github/`, `docs/` and `CLAUDE.md` only; stamp read after it: `ea9bffe`, built 11:00:48Z Dec 1, read 02:49 UTC |
+| 2 | The S-DONE scorecard, this report, the Worker patch for Jack (documents only) | named in its merge commit | | | | its gate's status is in its merge commit's message | no build |
+
+- U-8 on merge 1: HEAD `822d7c7` = origin/main `822d7c7`, 0 ahead. The push-time gate on CI for `822d7c7` (verify-sports-pipeline run 426) was in progress at this writing.
+- Two gate runs on `40aaf9d` were stopped by this desk before they ended and nothing was pushed from either: the first (02:18 to 02:27 UTC) printed that the browser halves of three checks had not run, because this container did not set `PLAYWRIGHT_NODE_MODULES` and had no Python Playwright; both were supplied and the gate that counts ran every check. The second was stopped to add the skipped-step fix to the same merge.
+
+### Item 3: the Worker tick
+
+- `scores-cadence.yml`, Nov 26 00:00 UTC to Dec 2 02:15 UTC: 48 runs, 48 success. Trigger of each, in `S-CHECKIN-logs/scores-runs-2026-11-26-to-12-02.tsv`: 24 `schedule` (GitHub's cron); 24 `workflow_dispatch` by `github-actions[bot]`, of which 21 the job's hand-over and 3 the evening brief's start job (Dec 1, 6:40, 7:10 and 8:10 PM ET); **0 from the Worker**.
+- Worker status page at a due minute, Dec 1 9:15:04 PM ET: `due_this_tick` `[]`, `token_ok` true (`worker-status-2026-12-02T0215Z.json`). The Worker dispatched `inactives.yml` 60 times in the same two days (started by `jaybiz0131`), so its token and its clock work.
+- Source, gcm-newsroom main `6804db2` (unchanged since Nov 25): `scoresDue` since `86a6329` (Nov 22), four times in `worker.js`; `wrangler.toml` cron `*/5 * * * *`. Cause, unchanged: the deployed Worker predates `86a6329`. No source diff is needed; the deploy is the fix.
+- Windows since Nov 26, the longest gap between readings and the oldest the public stamp got: Thanksgiving (three games) 5.1 min, about 5 min; Fri Nov 27 5.3 min; Sun Nov 29 126.8 min from 11:21 PM to 1:28 AM ET at the end of LV at CLE, 127 min (cause fixed Nov 30, `cadence.hold`); **Mon Nov 30 (CAR at TB 8:15 PM ET): 41 readings 8:00 PM to 11:20 PM ET, longest gap 5.15 min (309 s), stamp about 5 min old at most on main plus up to 5 on the raw host** (`window-2026-11-30.log`). Monday's run was started by a GitHub cron tick at 2:39 PM ET (#112) and handed over at 8:00 PM (#114).
+- S-DONE point 1: red, with this evidence, in `S-DONE-REPORT.md`.
+
+### Item 4: the day rolls over honestly
+
+- Built Nov 30 (`site_build.held_day`, the gate's `rollover` check). Production by stamp `ea9bffe` (it holds `83c61ef`), read Dec 1 9:37 PM ET at 375 and 1440: build `ea9bffe` on the home and Scores, no page wider than the viewport, the home's re-read key `data-live-day` 2026-12-01, the home open on Thu Dec 3 (the first day with a game not yet played), "Scores as of 6:00 AM ET, refreshed every 5 minutes from Thu 8:15 PM ET" (`prod-read-ea9bffe.json`).
+- Not yet seen on production: a game live past midnight ET. None has been since the merge (Monday's final was read at 11:20 PM ET).
+
+### Built from what the reads found
+
+- **The health gate is one file on both desks.** `scripts/health_gate.py` here is now Crypto's file byte for byte (sha256 `3f10c4b7...abfd`; Sports gained `board_asof`, which it never calls), and `FAMILY_PIN` in each desk's `scripts/health_gate_test.py` holds it. Red on main: 2 findings (`family-pin-red-on-main.log`). Plants, each caught (`family-pin-plants.log`): Sports' threshold edited on this desk alone (caught by the pin only: no other Sports case reads `SCORES_GAP_HOURS`); the Board read from the envelope alone; one trailing newline. `docs/HEALTH.md` on both desks says so, with the hours the gate has run at.
+- **A skipped step is not exit 0.** Found in Crypto's logs: its "Edition stage failed" issue of Dec 1 was closed 26 minutes after it opened by a run that had stood down. The closing step's condition, `steps.wrap.outputs.rc == '0'`, is true when wrap is skipped (the output is null, and a workflow reads null == '0' as true). The same line was in `sports-news-brief.yml`; the job is off here, so nothing was closed wrongly on this desk. Now `steps.wrap.outcome == 'success' && ...`, and `scripts/n1_workflows_test.py` reads every workflow for a step output compared with '0' without it. Red on main: 2 findings (`skipped-step-red-on-main.log`). Plants, each caught (`skipped-step-plants.log`): the line as main had it; another step's outcome asked; the detector switched off; a new folded condition of the same kind elsewhere.
+- Tests after merge 1: 70 fixture tests gate, as before; the new cases run inside two of them (`scripts/health_gate_test.py` and `scripts/n1_workflows_test.py`, both in the gate's inline group). Byte pins: every existing pin held; one new pin, `FAMILY_PIN` (the sha256 of `scripts/health_gate.py`), which has no old value.
+
+### Open
+
+- A late game live after midnight ET on production (item 4), read at the next check.
+- The health gate's hour on a weekday: Mon Nov 30 at 5:00 PM ET, Tue Dec 1 at 6:40 PM (the poller's and the brief's start); Sat and Sun at 11:00 AM. One mail a day holds; "7 AM" does not, until the Worker dispatches the gate (Jack's, item 2 below).
+- Count of record (Worker `/counts/today`, 9:49 PM ET Dec 1): gocheckmysports production ready 1 for 2026-12-01 (the 6:00 AM build of `ea9bffe`), none from this session; gocheckmycrypto ready 2 (the morning read and the evening run), none from this session.
+- IndexNow: not sent; no merge of this session changed an indexed page.
+
+### Jack's
+
+1. **Deploy the Worker from current gcm-newsroom main** (unchanged since S-DONE; this alone turns point 1 green): `cd ~/Desktop/"Berno Projects"/gcm-newsroom && git pull origin main`, check `git log -1 --format=%h -- slot-trigger/src/worker.js` prints `86a6329` or later and `grep -c scoresDue slot-trigger/src/worker.js` prints 4, then `cd slot-trigger && npx wrangler deploy`. Proof after: at a minute ending in 5 between 10 AM and 2:59 AM ET, `curl -s https://gcm-slot-trigger.gocheckmybrands.workers.dev/` lists `gocheckmysports/scores-cadence` in `due_this_tick`.
+2. **Optional, in the same deploy, one patch:** `git apply ../gocheckmysports/docs/REPORTS/S-CHECKIN-worker.patch` from gcm-newsroom's root, before `npx wrangler deploy`. It holds S-DONE's patch (the status page names its build and the scores schedule, so a deploy can be checked at any minute) and dispatches `health.yml` on both desks at 7:05 AM ET with `by=start`, which makes that run the day's gate and stands every later one down. It replaces `S-DONE-worker.patch` and Crypto's `C-DONE-worker-health-dispatch.patch`: the two do not apply together (both edit the same lines; Crypto's report of November 30 said they did), and Crypto's dispatches with no input, which the gate has read since November 30 as a hand dispatch that is not the day's gate. Checked against main `6804db2`: `git apply --check` clean; the Worker's four test files pass with it (95, 13, 31 and 18 cases); its new test seen red three ways (`S-CHECKIN-logs/worker-patch-plants.log`). Proof after: the status page prints `build`; at 7:05 AM ET `due_this_tick` lists `gocheckmysports/health` and `gocheckmycrypto/health`.
+3. Nothing else. No Netlify setting and no Worker code was changed by this desk.
+
+---
+
+## The report of November 30, 2026
 
 One Claude Code cloud session opened on gocheckmycrypto with gocheckmysports attached (push) and gcm-newsroom attached
 read-only, Monday, November 30, 2026, 10:04 AM ET. U-5 form: one line per item. No trailer on any commit.
