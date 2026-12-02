@@ -1,0 +1,32 @@
+S-CHECKIN-worker.patch on gcm-newsroom main 6804db2: its new test seen red by planting, each restored from a saved copy, 2026-12-02T02:26:57Z
+== PLANT: the dispatch drops the by input (the gate would read it as a hand dispatch)
+  FAIL gocheckmysports: the health dispatch names main and by=start
+  FAIL gocheckmycrypto: the health dispatch names main and by=start
+health dispatch: 11 passed, 2 failed
+exit=1
+== PLANT: the dispatch at 6:05 AM ET (before the gate hour)
+  FAIL 7:05 AM EST = 12:05Z fires, both desks
+  FAIL the tick's five minutes fire
+  FAIL 11:05Z in EST is 6:05 AM: does not fire (a run before 7 AM ET stands down)
+  FAIL 7:05 AM EDT = 11:05Z fires
+  FAIL gocheckmysports: the health dispatch names main and by=start
+  FAIL gocheckmycrypto: the health dispatch names main and by=start
+  FAIL fireDue reports both health dispatches
+health dispatch: 6 passed, 7 failed
+exit=1
+== PLANT: Crypto left out
+  FAIL 7:05 AM EST = 12:05Z fires, both desks
+  FAIL the tick's five minutes fire
+  FAIL 7:05 AM EDT = 11:05Z fires
+  FAIL it dispatches health.yml on Sports and Crypto, each as the desk's own start
+  FAIL 2026-07-14: one health dispatch a desk across 288 ticks, got 1
+  FAIL 2026-12-02: one health dispatch a desk across 288 ticks, got 1
+  FAIL gocheckmycrypto: the health dispatch names main and by=start
+  FAIL fireDue reports both health dispatches
+health dispatch: 5 passed, 8 failed
+exit=1
+== RESTORED
+  counts and hit routes: 95 passed, 0 failed
+health dispatch: 13 passed, 0 failed
+morning.test: 31 passed, 0 failed
+n1.test: 18 passed, 0 failed
