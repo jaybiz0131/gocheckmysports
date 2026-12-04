@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T23:05:01Z",
+ "fetched_at": "2026-12-04T23:10:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2352,11 +2352,11 @@
     {
      "id": "401869535",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/4 - 6:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "12:53 - 1st",
+     "detail": "12:53",
+     "period": 1,
      "start_utc": "2026-12-04T23:00Z",
      "network": "CBSSN",
      "home": {
@@ -2368,7 +2368,9 @@
       "rank": null,
       "score": "0",
       "record": "11-1",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2335",
       "color": "#0a254e",
       "alt_color": "#b72025"
@@ -2382,7 +2384,9 @@
       "rank": null,
       "score": "0",
       "record": "9-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "55",
       "color": "#cc0000",
       "alt_color": "#000000"
@@ -2391,41 +2395,35 @@
       {
        "cat": "PASS",
        "name": "C. Creel",
-       "line": "2660 YDS, 19 TD, 9 INT",
+       "line": "2/3, 8 YDS",
        "team": "55"
       },
       {
        "cat": "RUSH",
        "name": "C. Creel",
-       "line": "176 CAR, 951 YDS, 10 TD",
+       "line": "1 CAR, 6 YDS",
        "team": "55"
       },
       {
        "cat": "REC",
-       "name": "M. Jackson",
-       "line": "42 REC, 850 YDS, 8 TD",
-       "team": "2335"
+       "name": "K. Lando",
+       "line": "1 REC, 5 YDS",
+       "team": "55"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 7 at JXST 39",
+     "possession": "55",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.03527777777777777,
      "venue_indoor": false,
      "venue": "Williams Stadium (VA)",
      "venue_id": "3992",
      "venue_city": "Lynchburg",
      "venue_state": "VA",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "LIB -13.5",
-      "spread": -13.5,
-      "total": 50.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401869546",
