@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:06:00Z",
+ "fetched_at": "2026-12-05T18:11:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2042,8 +2042,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "9:39 - 2nd",
-     "detail": "9:39",
+     "status_short": "8:41 - 2nd",
+     "detail": "8:41",
      "period": 2,
      "start_utc": "2026-12-05T17:00Z",
      "network": "ABC",
@@ -2054,11 +2054,11 @@
       "school": "Miami",
       "mascot": "Hurricanes",
       "rank": 6,
-      "score": "7",
+      "score": "20",
       "record": "11-1",
       "periods": [
        "7",
-       "0"
+       "13"
       ],
       "id": "2390",
       "color": "#f47423",
@@ -2085,13 +2085,13 @@
       {
        "cat": "PASS",
        "name": "D. Mensah",
-       "line": "6/7, 59 YDS",
+       "line": "7/8, 69 YDS, 1 TD",
        "team": "2390"
       },
       {
        "cat": "RUSH",
        "name": "M. Fletcher Jr.",
-       "line": "7 CAR, 36 YDS, 1 TD",
+       "line": "8 CAR, 49 YDS, 2 TD",
        "team": "2390"
       },
       {
@@ -2101,12 +2101,12 @@
        "team": "2390"
       }
      ],
-     "situation": "3rd & 8 at WAKE 10",
-     "possession": "2390",
+     "situation": "",
+     "possession": "",
      "red_zone": true,
      "to_home": 2,
      "to_away": 3,
-     "progress": 0.33916666666666667,
+     "progress": 0.3552777777777778,
      "venue_indoor": false,
      "venue": "Bank of America Stadium",
      "venue_id": "3628",
@@ -2691,8 +2691,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "8:59 - 2nd",
-     "detail": "8:59",
+     "status_short": "6:19 - 2nd",
+     "detail": "6:19",
      "period": 2,
      "start_utc": "2026-12-05T17:00Z",
      "network": "ESPN",
@@ -2734,7 +2734,7 @@
       {
        "cat": "PASS",
        "name": "J. Richter",
-       "line": "10/13, 51 YDS",
+       "line": "11/15, 59 YDS",
        "team": "2649"
       },
       {
@@ -2750,12 +2750,12 @@
        "team": "2649"
       }
      ],
-     "situation": "",
-     "possession": "2084",
+     "situation": "2nd & 10 at TOL 31",
+     "possession": "2649",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.3502777777777778,
+     "progress": 0.3947222222222222,
      "venue_indoor": true,
      "venue": "Ford Field",
      "venue_id": "3727",
@@ -3068,8 +3068,8 @@
      "league": "Soccer",
      "state": "in",
      "completed": false,
-     "status_short": "69'",
-     "detail": "69'",
+     "status_short": "74'",
+     "detail": "74'",
      "period": 2,
      "start_utc": "2026-12-05T16:35Z",
      "network": "Peacock",
@@ -3125,8 +3125,8 @@
      "league": "Soccer",
      "state": "in",
      "completed": false,
-     "status_short": "36'",
-     "detail": "36'",
+     "status_short": "41'",
+     "detail": "41'",
      "period": 1,
      "start_utc": "2026-12-05T17:30Z",
      "network": "NBC",
@@ -3365,11 +3365,11 @@
     {
      "id": "401892859",
      "league": "NHL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/5 - 1:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "18:03 - 1st",
+     "detail": "18:03",
+     "period": 1,
      "start_utc": "2026-12-05T18:00Z",
      "network": "DSN",
      "home": {
@@ -3381,7 +3381,9 @@
       "rank": null,
       "score": "0",
       "record": "16-10-1",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "1",
       "color": "#231f20",
       "alt_color": "#fdb71a"
@@ -3395,7 +3397,9 @@
       "rank": null,
       "score": "0",
       "record": "10-15-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "5",
       "color": "#e30526",
       "alt_color": "#ffffff"
@@ -3406,29 +3410,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.03250000000000001,
      "venue_indoor": true,
      "venue": "TD Garden",
      "venue_id": "1824",
      "venue_city": "Boston",
      "venue_state": "MA",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "BOS -175",
-      "spread": -1.5,
-      "total": 5.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401892860",
      "league": "NHL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/5 - 1:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "18:58 - 1st",
+     "detail": "18:58",
+     "period": 1,
      "start_utc": "2026-12-05T18:00Z",
      "network": "ESPN+",
      "home": {
@@ -3440,7 +3438,9 @@
       "rank": null,
       "score": "0",
       "record": "14-10-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "10",
       "color": "#c41230",
       "alt_color": "#013a81"
@@ -3454,7 +3454,9 @@
       "rank": null,
       "score": "0",
       "record": "17-9-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "26",
       "color": "#e51937",
       "alt_color": "#002d62"
@@ -3465,20 +3467,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.02,
      "venue_indoor": true,
      "venue": "Bell Centre",
      "venue_id": "1831",
      "venue_city": "Montreal",
      "venue_state": "QC",
      "venue_country": "Canada",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "MTL -112",
-      "spread": -1.5,
-      "total": 5.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401892861",
