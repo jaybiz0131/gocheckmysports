@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T19:01:00Z",
+ "fetched_at": "2026-12-05T19:31:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2042,8 +2042,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "12:54 - 3rd",
-     "detail": "12:54",
+     "status_short": "End of 3rd",
+     "detail": "0:00",
      "period": 3,
      "start_utc": "2026-12-05T17:00Z",
      "network": "ABC",
@@ -2054,12 +2054,12 @@
       "school": "Miami",
       "mascot": "Hurricanes",
       "rank": 6,
-      "score": "24",
+      "score": "31",
       "record": "11-1",
       "periods": [
        "7",
        "17",
-       "0"
+       "7"
       ],
       "id": "2390",
       "color": "#f47423",
@@ -2072,12 +2072,12 @@
       "school": "Wake Forest",
       "mascot": "Demon Deacons",
       "rank": 7,
-      "score": "17",
+      "score": "24",
       "record": "11-1",
       "periods": [
        "7",
        "10",
-       "0"
+       "7"
       ],
       "id": "154",
       "color": "#ceb888",
@@ -2087,28 +2087,28 @@
       {
        "cat": "PASS",
        "name": "G. Lopez",
-       "line": "8/11, 117 YDS, 1 TD, 1 INT",
+       "line": "11/14, 187 YDS, 2 TD, 1 INT",
        "team": "154"
       },
       {
        "cat": "RUSH",
        "name": "M. Fletcher Jr.",
-       "line": "9 CAR, 49 YDS, 2 TD",
+       "line": "13 CAR, 61 YDS, 2 TD",
        "team": "2390"
       },
       {
        "cat": "REC",
-       "name": "C. Hernandez",
-       "line": "5 REC, 62 YDS, 1 TD",
-       "team": "154"
+       "name": "M. Toney",
+       "line": "8 REC, 92 YDS",
+       "team": "2390"
       }
      ],
-     "situation": "1st & 15 at WAKE 45",
+     "situation": "1st & 10 at MIA 41",
      "possession": "154",
      "red_zone": false,
      "to_home": 1,
      "to_away": 1,
-     "progress": 0.535,
+     "progress": 0.75,
      "venue_indoor": false,
      "venue": "Bank of America Stadium",
      "venue_id": "3628",
@@ -2693,9 +2693,9 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "Halftime",
-     "detail": "0:00",
-     "period": 2,
+     "status_short": "4:08 - 3rd",
+     "detail": "4:08",
+     "period": 3,
      "start_utc": "2026-12-05T17:00Z",
      "network": "ESPN",
      "home": {
@@ -2708,6 +2708,7 @@
       "score": "0",
       "record": "9-3",
       "periods": [
+       "0",
        "0",
        "0"
       ],
@@ -2722,11 +2723,12 @@
       "school": "Toledo",
       "mascot": "Rockets",
       "rank": null,
-      "score": "7",
+      "score": "10",
       "record": "10-2",
       "periods": [
        "7",
-       "0"
+       "0",
+       "3"
       ],
       "id": "2649",
       "color": "#0b2240",
@@ -2736,28 +2738,28 @@
       {
        "cat": "PASS",
        "name": "J. Richter",
-       "line": "14/18, 95 YDS",
+       "line": "21/27, 194 YDS",
        "team": "2649"
       },
       {
        "cat": "RUSH",
-       "name": "C. Miller",
-       "line": "10 CAR, 50 YDS, 1 TD",
+       "name": "C. Walendzak",
+       "line": "13 CAR, 65 YDS",
        "team": "2649"
       },
       {
        "cat": "REC",
-       "name": "D. Barnett Jr.",
-       "line": "6 REC, 70 YDS",
+       "name": "A. Dabbs",
+       "line": "8 REC, 85 YDS",
        "team": "2649"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at TOL 33",
+     "possession": "2084",
      "red_zone": false,
      "to_home": 0,
      "to_away": 2,
-     "progress": 0.5,
+     "progress": 0.6811111111111111,
      "venue_indoor": true,
      "venue": "Ford Field",
      "venue_id": "3727",
@@ -3122,10 +3124,10 @@
     {
      "id": "401878747",
      "league": "Soccer",
-     "state": "in",
-     "completed": false,
-     "status_short": "73'",
-     "detail": "73'",
+     "state": "post",
+     "completed": true,
+     "status_short": "FT",
+     "detail": "90'+4'",
      "period": 2,
      "start_utc": "2026-12-05T17:30Z",
      "network": "NBC",
@@ -3137,7 +3139,7 @@
       "mascot": "Nottingham Forest",
       "rank": null,
       "score": "0",
-      "record": "3-4-6",
+      "record": "3-5-6",
       "periods": [],
       "id": "393",
       "color": "",
@@ -3151,7 +3153,7 @@
       "mascot": "Brighton & Hove Albion",
       "rank": null,
       "score": "0",
-      "record": "7-2-4",
+      "record": "7-3-4",
       "periods": [],
       "id": "331",
       "color": "",
@@ -3170,11 +3172,8 @@
      "venue_city": "Nottingham",
      "venue_state": "",
      "venue_country": "England",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "BHA +140",
-      "total": 2.5
-     }
+     "line": null,
+     "final_seen_utc": "2026-12-05T19:26:00Z"
     },
     {
      "id": "401879214",
@@ -3229,7 +3228,7 @@
      "venue_country": "England",
      "line": {
       "provider": "DraftKings",
-      "detail": "MNC +110",
+      "detail": "MNC +105",
       "total": 3.5
      }
     }
@@ -3293,7 +3292,7 @@
       "provider": "Draft Kings",
       "detail": "BOS -5.5",
       "spread": 5.5,
-      "total": 207.5,
+      "total": 206.5,
       "favorite": "away"
      }
     },
@@ -3352,7 +3351,7 @@
       "provider": "Draft Kings",
       "detail": "POR -4.5",
       "spread": -4.5,
-      "total": 224.5,
+      "total": 223.5,
       "favorite": "home"
      }
     }
@@ -3366,9 +3365,9 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "End of 1st",
-     "detail": "0:00",
-     "period": 1,
+     "status_short": "6:34 - 2nd",
+     "detail": "6:34",
+     "period": 2,
      "start_utc": "2026-12-05T18:00Z",
      "network": "DSN",
      "home": {
@@ -3378,9 +3377,10 @@
       "school": "Boston",
       "mascot": "Bruins",
       "rank": null,
-      "score": "2",
+      "score": "4",
       "record": "16-10-1",
       "periods": [
+       "2",
        "2"
       ],
       "id": "1",
@@ -3397,7 +3397,8 @@
       "score": "1",
       "record": "10-15-3",
       "periods": [
-       "1"
+       "1",
+       "0"
       ],
       "id": "5",
       "color": "#e30526",
@@ -3409,7 +3410,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3333333333333333,
+     "progress": 0.5572222222222222,
      "venue_indoor": true,
      "venue": "TD Garden",
      "venue_id": "1824",
@@ -3423,8 +3424,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "19:58 - 2nd",
-     "detail": "19:58",
+     "status_short": "3:55 - 2nd",
+     "detail": "3:55",
      "period": 2,
      "start_utc": "2026-12-05T18:00Z",
      "network": "ESPN+",
@@ -3435,11 +3436,11 @@
       "school": "Montreal",
       "mascot": "Canadiens",
       "rank": null,
-      "score": "1",
+      "score": "2",
       "record": "14-10-5",
       "periods": [
        "1",
-       "0"
+       "1"
       ],
       "id": "10",
       "color": "#c41230",
@@ -3452,11 +3453,11 @@
       "school": "Florida",
       "mascot": "Panthers",
       "rank": null,
-      "score": "1",
+      "score": "2",
       "record": "17-9-3",
       "periods": [
        "1",
-       "0"
+       "1"
       ],
       "id": "26",
       "color": "#e51937",
@@ -3468,7 +3469,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3338888888888889,
+     "progress": 0.6013888888888889,
      "venue_indoor": true,
      "venue": "Bell Centre",
      "venue_id": "1831",
@@ -3480,11 +3481,11 @@
     {
      "id": "401892861",
      "league": "NHL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/5 - 2:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "8:13 - 1st",
+     "detail": "8:13",
+     "period": 1,
      "start_utc": "2026-12-05T19:00Z",
      "network": "CBJNHL",
      "home": {
@@ -3494,9 +3495,11 @@
       "school": "Nashville",
       "mascot": "Predators",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "15-7-6",
-      "periods": [],
+      "periods": [
+       "1"
+      ],
       "id": "27",
       "color": "#fdba31",
       "alt_color": "#002d62"
@@ -3510,7 +3513,9 @@
       "rank": null,
       "score": "0",
       "record": "11-14-1",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "29",
       "color": "#002d62",
       "alt_color": "#e31937"
@@ -3521,20 +3526,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.19638888888888886,
      "venue_indoor": true,
      "venue": "Bridgestone Arena",
      "venue_id": "1834",
      "venue_city": "Nashville",
      "venue_state": "TN",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "NSH -125",
-      "spread": -1.5,
-      "total": 6.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401892862",
