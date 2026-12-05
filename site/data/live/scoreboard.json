@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T02:30:00Z",
+ "fetched_at": "2026-12-05T02:35:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2042,8 +2042,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "7:00 - 2nd",
-     "detail": "7:00",
+     "status_short": "6:00 - 2nd",
+     "detail": "6:00",
      "period": 2,
      "start_utc": "2026-12-05T01:00Z",
      "network": "ABC",
@@ -2054,11 +2054,11 @@
       "school": "Utah",
       "mascot": "Utes",
       "rank": 2,
-      "score": "7",
+      "score": "14",
       "record": "12-0",
       "periods": [
        "0",
-       "7"
+       "14"
       ],
       "id": "254",
       "color": "#be0000",
@@ -2084,9 +2084,9 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "T. Castellanos",
-       "line": "7/17, 106 YDS, 1 TD",
-       "team": "2641"
+       "name": "D. Dampier",
+       "line": "6/12, 141 YDS, 2 TD, 1 INT",
+       "team": "254"
       },
       {
        "cat": "RUSH",
@@ -2096,17 +2096,17 @@
       },
       {
        "cat": "REC",
-       "name": "C. Whittemore",
-       "line": "2 REC, 47 YDS, 1 TD",
+       "name": "B. Pegan",
+       "line": "3 REC, 76 YDS, 1 TD",
        "team": "254"
       }
      ],
-     "situation": "1st & 10 at TTU 45",
-     "possession": "254",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.3833333333333333,
+     "progress": 0.4,
      "venue_indoor": true,
      "venue": "AT&T Stadium",
      "venue_id": "3687",
@@ -2350,6 +2350,240 @@
      }
     },
     {
+     "id": "401869546",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "5:23 - 3rd",
+     "detail": "5:23",
+     "period": 3,
+     "start_utc": "2026-12-05T00:00Z",
+     "network": "ESPN",
+     "home": {
+      "abbr": "GASO",
+      "full": "Georgia Southern Eagles",
+      "name": "GA Southern",
+      "school": "Georgia Southern",
+      "mascot": "Eagles",
+      "rank": null,
+      "score": "24",
+      "record": "8-4",
+      "periods": [
+       "14",
+       "10",
+       "0"
+      ],
+      "id": "290",
+      "color": "#041e42",
+      "alt_color": "#a3aaae"
+     },
+     "away": {
+      "abbr": "LT",
+      "full": "Louisiana Tech Bulldogs",
+      "name": "Louisiana Tech",
+      "school": "Louisiana Tech",
+      "mascot": "Bulldogs",
+      "rank": null,
+      "score": "17",
+      "record": "9-3",
+      "periods": [
+       "7",
+       "10",
+       "0"
+      ],
+      "id": "2348",
+      "color": "#003087",
+      "alt_color": "#cb333b"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Johnson",
+       "line": "18/30, 271 YDS, 2 TD, 1 INT",
+       "team": "290"
+      },
+      {
+       "cat": "RUSH",
+       "name": "B. Baker",
+       "line": "7 CAR, 23 YDS",
+       "team": "2348"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Dallas",
+       "line": "9 REC, 93 YDS",
+       "team": "290"
+      }
+     ],
+     "situation": "2nd & 10 at GASO 28",
+     "possession": "2348",
+     "red_zone": false,
+     "to_home": 0,
+     "to_away": 0,
+     "progress": 0.6602777777777777,
+     "venue_indoor": false,
+     "venue": "Allen E. Paulson Stadium",
+     "venue_id": "3608",
+     "venue_city": "Statesboro",
+     "venue_state": "GA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401869542",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "Halftime",
+     "detail": "0:00",
+     "period": 2,
+     "start_utc": "2026-12-05T01:00Z",
+     "network": "CBS",
+     "home": {
+      "abbr": "BOIS",
+      "full": "Boise State Broncos",
+      "name": "Boise St",
+      "school": "Boise State",
+      "mascot": "Broncos",
+      "rank": null,
+      "score": "21",
+      "record": "10-2",
+      "periods": [
+       "8",
+       "13"
+      ],
+      "id": "68",
+      "color": "#0033a0",
+      "alt_color": "#d64309"
+     },
+     "away": {
+      "abbr": "SDSU",
+      "full": "San Diego State Aztecs",
+      "name": "San Diego St",
+      "school": "San Diego State",
+      "mascot": "Aztecs",
+      "rank": null,
+      "score": "3",
+      "record": "6-6",
+      "periods": [
+       "0",
+       "3"
+      ],
+      "id": "21",
+      "color": "#a6192e",
+      "alt_color": "#000000"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Madsen",
+       "line": "11/18, 118 YDS, 1 INT",
+       "team": "68"
+      },
+      {
+       "cat": "RUSH",
+       "name": "D. Riley",
+       "line": "11 CAR, 43 YDS",
+       "team": "68"
+      },
+      {
+       "cat": "REC",
+       "name": "Q. Williams Jr.",
+       "line": "2 REC, 38 YDS",
+       "team": "68"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": 2,
+     "to_away": 3,
+     "progress": 0.5,
+     "venue_indoor": false,
+     "venue": "Albertsons Stadium",
+     "venue_id": "3653",
+     "venue_city": "Boise",
+     "venue_state": "ID",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401874049",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "7:25 - 1st",
+     "detail": "7:25",
+     "period": 1,
+     "start_utc": "2026-12-05T02:00Z",
+     "network": "Fox",
+     "home": {
+      "abbr": "UNM",
+      "full": "New Mexico Lobos",
+      "name": "New Mexico",
+      "school": "New Mexico",
+      "mascot": "Lobos",
+      "rank": null,
+      "score": "0",
+      "record": "10-2",
+      "periods": [
+       "0"
+      ],
+      "id": "167",
+      "color": "#ba0c2f",
+      "alt_color": "#a7a8aa"
+     },
+     "away": {
+      "abbr": "NDSU",
+      "full": "North Dakota State Bison",
+      "name": "N Dakota St",
+      "school": "North Dakota State",
+      "mascot": "Bison",
+      "rank": null,
+      "score": "0",
+      "record": "10-2",
+      "periods": [
+       "0"
+      ],
+      "id": "2449",
+      "color": "#01402A",
+      "alt_color": "#ffffff"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "N. Hayes",
+       "line": "2/6, 25 YDS",
+       "team": "2449"
+      },
+      {
+       "cat": "RUSH",
+       "name": "M. Mitchell",
+       "line": "1 CAR, 5 YDS",
+       "team": "2449"
+      },
+      {
+       "cat": "REC",
+       "name": "R. Kessel",
+       "line": "1 REC, 14 YDS",
+       "team": "2449"
+      }
+     ],
+     "situation": "1st & 10 at UNM 31",
+     "possession": "167",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.12638888888888888,
+     "venue_indoor": false,
+     "venue": "University Stadium (NM)",
+     "venue_id": "3971",
+     "venue_city": "Albuquerque",
+     "venue_state": "NM",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401869535",
      "league": "CFB",
      "state": "post",
@@ -2431,240 +2665,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-05T02:20:00Z"
-    },
-    {
-     "id": "401869546",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "8:53 - 3rd",
-     "detail": "8:53",
-     "period": 3,
-     "start_utc": "2026-12-05T00:00Z",
-     "network": "ESPN",
-     "home": {
-      "abbr": "GASO",
-      "full": "Georgia Southern Eagles",
-      "name": "GA Southern",
-      "school": "Georgia Southern",
-      "mascot": "Eagles",
-      "rank": null,
-      "score": "24",
-      "record": "8-4",
-      "periods": [
-       "14",
-       "10",
-       "0"
-      ],
-      "id": "290",
-      "color": "#041e42",
-      "alt_color": "#a3aaae"
-     },
-     "away": {
-      "abbr": "LT",
-      "full": "Louisiana Tech Bulldogs",
-      "name": "Louisiana Tech",
-      "school": "Louisiana Tech",
-      "mascot": "Bulldogs",
-      "rank": null,
-      "score": "17",
-      "record": "9-3",
-      "periods": [
-       "7",
-       "10",
-       "0"
-      ],
-      "id": "2348",
-      "color": "#003087",
-      "alt_color": "#cb333b"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "M. Johnson",
-       "line": "18/30, 271 YDS, 2 TD, 1 INT",
-       "team": "290"
-      },
-      {
-       "cat": "RUSH",
-       "name": "T. Kukuk",
-       "line": "4 CAR, 20 YDS",
-       "team": "2348"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Dallas",
-       "line": "9 REC, 93 YDS",
-       "team": "290"
-      }
-     ],
-     "situation": "1st & 10 at 50",
-     "possession": "2348",
-     "red_zone": false,
-     "to_home": 0,
-     "to_away": 0,
-     "progress": 0.6019444444444444,
-     "venue_indoor": false,
-     "venue": "Allen E. Paulson Stadium",
-     "venue_id": "3608",
-     "venue_city": "Statesboro",
-     "venue_state": "GA",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401869542",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:29 - 2nd",
-     "detail": "0:29",
-     "period": 2,
-     "start_utc": "2026-12-05T01:00Z",
-     "network": "CBS",
-     "home": {
-      "abbr": "BOIS",
-      "full": "Boise State Broncos",
-      "name": "Boise St",
-      "school": "Boise State",
-      "mascot": "Broncos",
-      "rank": null,
-      "score": "21",
-      "record": "10-2",
-      "periods": [
-       "8",
-       "13"
-      ],
-      "id": "68",
-      "color": "#0033a0",
-      "alt_color": "#d64309"
-     },
-     "away": {
-      "abbr": "SDSU",
-      "full": "San Diego State Aztecs",
-      "name": "San Diego St",
-      "school": "San Diego State",
-      "mascot": "Aztecs",
-      "rank": null,
-      "score": "3",
-      "record": "6-6",
-      "periods": [
-       "0",
-       "3"
-      ],
-      "id": "21",
-      "color": "#a6192e",
-      "alt_color": "#000000"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "M. Madsen",
-       "line": "11/18, 118 YDS, 1 INT",
-       "team": "68"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Riley",
-       "line": "11 CAR, 43 YDS",
-       "team": "68"
-      },
-      {
-       "cat": "REC",
-       "name": "Q. Williams Jr.",
-       "line": "2 REC, 38 YDS",
-       "team": "68"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 2,
-     "to_away": 3,
-     "progress": 0.4919444444444444,
-     "venue_indoor": false,
-     "venue": "Albertsons Stadium",
-     "venue_id": "3653",
-     "venue_city": "Boise",
-     "venue_state": "ID",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401874049",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "9:13 - 1st",
-     "detail": "9:13",
-     "period": 1,
-     "start_utc": "2026-12-05T02:00Z",
-     "network": "Fox",
-     "home": {
-      "abbr": "UNM",
-      "full": "New Mexico Lobos",
-      "name": "New Mexico",
-      "school": "New Mexico",
-      "mascot": "Lobos",
-      "rank": null,
-      "score": "0",
-      "record": "10-2",
-      "periods": [
-       "0"
-      ],
-      "id": "167",
-      "color": "#ba0c2f",
-      "alt_color": "#a7a8aa"
-     },
-     "away": {
-      "abbr": "NDSU",
-      "full": "North Dakota State Bison",
-      "name": "N Dakota St",
-      "school": "North Dakota State",
-      "mascot": "Bison",
-      "rank": null,
-      "score": "0",
-      "record": "10-2",
-      "periods": [
-       "0"
-      ],
-      "id": "2449",
-      "color": "#01402A",
-      "alt_color": "#ffffff"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "N. Hayes",
-       "line": "1/3, 11 YDS",
-       "team": "2449"
-      },
-      {
-       "cat": "RUSH",
-       "name": "M. Mitchell",
-       "line": "1 CAR, 5 YDS",
-       "team": "2449"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Kiel",
-       "line": "1 REC, 11 YDS",
-       "team": "2449"
-      }
-     ],
-     "situation": "1st & 10 at NDSU 17",
-     "possession": "2449",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.09638888888888889,
-     "venue_indoor": false,
-     "venue": "University Stadium (NM)",
-     "venue_id": "3971",
-     "venue_city": "Albuquerque",
-     "venue_state": "NM",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401869536",
@@ -3236,8 +3236,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "50.2 - 4th",
-     "detail": "50.2",
+     "status_short": "32.5 - 4th",
+     "detail": "32.5",
      "period": 4,
      "start_utc": "2026-12-05T00:00Z",
      "network": "Prime Video",
@@ -3267,13 +3267,13 @@
       "school": "Philadelphia",
       "mascot": "76ers",
       "rank": null,
-      "score": "94",
+      "score": "96",
       "record": "18-5",
       "periods": [
        "28",
        "31",
        "23",
-       "12"
+       "14"
       ],
       "id": "20",
       "color": "#1d428a",
@@ -3363,8 +3363,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "4:44 - 3rd",
-     "detail": "4:44",
+     "status_short": "2:14 - 3rd",
+     "detail": "2:14",
      "period": 3,
      "start_utc": "2026-12-05T00:00Z",
      "network": "NBC Sports BA",
@@ -3393,12 +3393,12 @@
       "school": "San Jose",
       "mascot": "Sharks",
       "rank": null,
-      "score": "3",
+      "score": "4",
       "record": "12-17-2",
       "periods": [
        "0",
        "3",
-       "0"
+       "1"
       ],
       "id": "18",
       "color": "#00788a",
@@ -3410,7 +3410,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9211111111111111,
+     "progress": 0.9627777777777777,
      "venue_indoor": true,
      "venue": "UBS Arena",
      "venue_id": "7226",
@@ -3424,8 +3424,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "4:19 - 2nd",
-     "detail": "4:19",
+     "status_short": "1:06 - 2nd",
+     "detail": "1:06",
      "period": 2,
      "start_utc": "2026-12-05T01:00Z",
      "network": "CHSN",
@@ -3436,11 +3436,11 @@
       "school": "St. Louis",
       "mascot": "Blues",
       "rank": null,
-      "score": "1",
+      "score": "2",
       "record": "14-11-3",
       "periods": [
        "1",
-       "0"
+       "1"
       ],
       "id": "19",
       "color": "#0070b9",
@@ -3469,7 +3469,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.5947222222222223,
+     "progress": 0.6483333333333333,
      "venue_indoor": true,
      "venue": "Enterprise Center",
      "venue_id": "1839",
@@ -3483,8 +3483,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "7:21 - 1st",
-     "detail": "7:21",
+     "status_short": "5:36 - 1st",
+     "detail": "5:36",
      "period": 1,
      "start_utc": "2026-12-05T02:00Z",
      "network": "MSGB",
@@ -3526,7 +3526,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.21083333333333334,
+     "progress": 0.24,
      "venue_indoor": true,
      "venue": "Rogers Arena",
      "venue_id": "1833",
