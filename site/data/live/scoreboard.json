@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T04:25:25Z",
+ "fetched_at": "2026-12-05T04:30:25Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2042,8 +2042,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "7:25 - 4th",
-     "detail": "7:25",
+     "status_short": "6:06 - 4th",
+     "detail": "6:06",
      "period": 4,
      "start_utc": "2026-12-05T01:00Z",
      "network": "ABC",
@@ -2089,7 +2089,7 @@
       {
        "cat": "PASS",
        "name": "D. Dampier",
-       "line": "16/28, 325 YDS, 3 TD, 1 INT",
+       "line": "18/31, 353 YDS, 3 TD, 1 INT",
        "team": "254"
       },
       {
@@ -2105,12 +2105,12 @@
        "team": "254"
       }
      ],
-     "situation": "4th & 10 at TTU 24",
-     "possession": "2641",
+     "situation": "3rd & 4 at TTU 37",
+     "possession": "254",
      "red_zone": false,
      "to_home": 0,
      "to_away": 2,
-     "progress": 0.8763888888888889,
+     "progress": 0.8983333333333333,
      "venue_indoor": true,
      "venue": "AT&T Stadium",
      "venue_id": "3687",
@@ -2352,89 +2352,6 @@
       "total": 38.5,
       "favorite": "home"
      }
-    },
-    {
-     "id": "401869542",
-     "league": "CFB",
-     "state": "post",
-     "completed": true,
-     "status_short": "Final",
-     "detail": "0:00",
-     "period": 4,
-     "start_utc": "2026-12-05T01:00Z",
-     "network": "CBS",
-     "home": {
-      "abbr": "BOIS",
-      "full": "Boise State Broncos",
-      "name": "Boise St",
-      "school": "Boise State",
-      "mascot": "Broncos",
-      "rank": null,
-      "score": "28",
-      "record": "11-2",
-      "periods": [
-       "8",
-       "13",
-       "0",
-       "7"
-      ],
-      "id": "68",
-      "color": "#0033a0",
-      "alt_color": "#d64309"
-     },
-     "away": {
-      "abbr": "SDSU",
-      "full": "San Diego State Aztecs",
-      "name": "San Diego St",
-      "school": "San Diego State",
-      "mascot": "Aztecs",
-      "rank": null,
-      "score": "17",
-      "record": "6-7",
-      "periods": [
-       "0",
-       "3",
-       "0",
-       "14"
-      ],
-      "id": "21",
-      "color": "#a6192e",
-      "alt_color": "#000000"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "M. Madsen",
-       "line": "15/29, 183 YDS, 1 INT",
-       "team": "68"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Kinnard",
-       "line": "13 CAR, 117 YDS, 1 TD",
-       "team": "21"
-      },
-      {
-       "cat": "REC",
-       "name": "R. Jones",
-       "line": "5 REC, 74 YDS",
-       "team": "68"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Albertsons Stadium",
-     "venue_id": "3653",
-     "venue_city": "Boise",
-     "venue_state": "ID",
-     "venue_country": "USA",
-     "line": null,
-     "final_seen_utc": "2026-12-05T04:25:25Z"
     },
     {
      "id": "401874049",
@@ -2679,6 +2596,89 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-05T03:35:25Z"
+    },
+    {
+     "id": "401869542",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-05T01:00Z",
+     "network": "CBS",
+     "home": {
+      "abbr": "BOIS",
+      "full": "Boise State Broncos",
+      "name": "Boise St",
+      "school": "Boise State",
+      "mascot": "Broncos",
+      "rank": null,
+      "score": "28",
+      "record": "11-2",
+      "periods": [
+       "8",
+       "13",
+       "0",
+       "7"
+      ],
+      "id": "68",
+      "color": "#0033a0",
+      "alt_color": "#d64309"
+     },
+     "away": {
+      "abbr": "SDSU",
+      "full": "San Diego State Aztecs",
+      "name": "San Diego St",
+      "school": "San Diego State",
+      "mascot": "Aztecs",
+      "rank": null,
+      "score": "17",
+      "record": "6-7",
+      "periods": [
+       "0",
+       "3",
+       "0",
+       "14"
+      ],
+      "id": "21",
+      "color": "#a6192e",
+      "alt_color": "#000000"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Madsen",
+       "line": "15/29, 183 YDS, 1 INT",
+       "team": "68"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Kinnard",
+       "line": "13 CAR, 117 YDS, 1 TD",
+       "team": "21"
+      },
+      {
+       "cat": "REC",
+       "name": "R. Jones",
+       "line": "5 REC, 74 YDS",
+       "team": "68"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Albertsons Stadium",
+     "venue_id": "3653",
+     "venue_city": "Boise",
+     "venue_state": "ID",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-05T04:25:25Z"
     },
     {
      "id": "401869536",
@@ -3314,8 +3314,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "7:01 - 3rd",
-     "detail": "7:01",
+     "status_short": "5:02 - 3rd",
+     "detail": "5:02",
      "period": 3,
      "start_utc": "2026-12-05T02:30Z",
      "network": "Prime Video",
@@ -3326,12 +3326,12 @@
       "school": "Dallas",
       "mascot": "Mavericks",
       "rank": null,
-      "score": "64",
+      "score": "70",
       "record": "12-9",
       "periods": [
        "33",
        "15",
-       "17"
+       "22"
       ],
       "id": "6",
       "color": "#0064b1",
@@ -3344,12 +3344,12 @@
       "school": "San Antonio",
       "mascot": "Spurs",
       "rank": null,
-      "score": "76",
+      "score": "82",
       "record": "18-5",
       "periods": [
        "34",
        "29",
-       "13"
+       "19"
       ],
       "id": "24",
       "color": "#000000",
@@ -3361,7 +3361,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6330555555555555,
+     "progress": 0.6661111111111111,
      "venue_indoor": true,
      "venue": "American Airlines Center",
      "venue_id": "516",
@@ -3504,8 +3504,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "7:40 - 3rd",
-     "detail": "7:40",
+     "status_short": "4:55 - 3rd",
+     "detail": "4:55",
      "period": 3,
      "start_utc": "2026-12-05T02:00Z",
      "network": "MSGB",
@@ -3551,7 +3551,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8722222222222222,
+     "progress": 0.9180555555555555,
      "venue_indoor": true,
      "venue": "Rogers Arena",
      "venue_id": "1833",
@@ -3565,8 +3565,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "10:00 - 2nd",
-     "detail": "10:00",
+     "status_short": "8:12 - 2nd",
+     "detail": "8:12",
      "period": 2,
      "start_utc": "2026-12-05T03:00Z",
      "network": "KONG",
@@ -3577,11 +3577,11 @@
       "school": "Anaheim",
       "mascot": "Ducks",
       "rank": null,
-      "score": "4",
+      "score": "5",
       "record": "12-15-2",
       "periods": [
        "3",
-       "1"
+       "2"
       ],
       "id": "25",
       "color": "#fc4c02",
@@ -3610,7 +3610,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.5,
+     "progress": 0.53,
      "venue_indoor": true,
      "venue": "Honda Center",
      "venue_id": "1842",
