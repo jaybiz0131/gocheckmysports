@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T20:11:00Z",
+ "fetched_at": "2026-12-05T20:16:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2040,10 +2040,10 @@
     {
      "id": "401858318",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:54 - 4th",
-     "detail": "0:54",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-05T17:00Z",
      "network": "ABC",
@@ -2055,7 +2055,7 @@
       "mascot": "Hurricanes",
       "rank": 6,
       "score": "31",
-      "record": "11-1",
+      "record": "11-2",
       "periods": [
        "7",
        "17",
@@ -2074,7 +2074,7 @@
       "mascot": "Demon Deacons",
       "rank": 7,
       "score": "34",
-      "record": "11-1",
+      "record": "12-1",
       "periods": [
        "7",
        "10",
@@ -2089,7 +2089,7 @@
       {
        "cat": "PASS",
        "name": "D. Mensah",
-       "line": "26/29, 210 YDS, 2 TD",
+       "line": "28/32, 222 YDS, 2 TD",
        "team": "2390"
       },
       {
@@ -2101,23 +2101,24 @@
       {
        "cat": "REC",
        "name": "M. Toney",
-       "line": "15 REC, 139 YDS",
+       "line": "16 REC, 152 YDS",
        "team": "2390"
       }
      ],
      "situation": "",
-     "possession": "2390",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 1,
-     "progress": 0.985,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Bank of America Stadium",
      "venue_id": "3628",
      "venue_city": "Charlotte",
      "venue_state": "NC",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-05T20:16:01Z"
     },
     {
      "id": "401869545",
@@ -2695,8 +2696,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "9:56 - 4th",
-     "detail": "9:56",
+     "status_short": "7:38 - 4th",
+     "detail": "7:38",
      "period": 4,
      "start_utc": "2026-12-05T17:00Z",
      "network": "ESPN",
@@ -2742,7 +2743,7 @@
       {
        "cat": "PASS",
        "name": "J. Richter",
-       "line": "21/28, 194 YDS, 1 INT",
+       "line": "23/31, 212 YDS, 1 INT",
        "team": "2649"
       },
       {
@@ -2754,16 +2755,16 @@
       {
        "cat": "REC",
        "name": "A. Dabbs",
-       "line": "8 REC, 85 YDS",
+       "line": "9 REC, 97 YDS",
        "team": "2649"
       }
      ],
-     "situation": "",
+     "situation": "1st & 10 at BUF 48",
      "possession": "2649",
      "red_zone": false,
      "to_home": 0,
      "to_away": 2,
-     "progress": 0.8344444444444444,
+     "progress": 0.8727777777777778,
      "venue_indoor": true,
      "venue": "Ford Field",
      "venue_id": "3727",
@@ -3184,8 +3185,8 @@
      "league": "Soccer",
      "state": "in",
      "completed": false,
-     "status_short": "11'",
-     "detail": "11'",
+     "status_short": "16'",
+     "detail": "16'",
      "period": 1,
      "start_utc": "2026-12-05T20:00Z",
      "network": "Peacock",
@@ -3296,7 +3297,7 @@
       "provider": "Draft Kings",
       "detail": "BOS -5.5",
       "spread": 5.5,
-      "total": 205.5,
+      "total": 206.5,
       "favorite": "away"
      }
     },
@@ -3369,8 +3370,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "17:35 - 3rd",
-     "detail": "17:35",
+     "status_short": "14:17 - 3rd",
+     "detail": "14:17",
      "period": 3,
      "start_utc": "2026-12-05T18:00Z",
      "network": "DSN",
@@ -3416,7 +3417,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.7069444444444445,
+     "progress": 0.7619444444444445,
      "venue_indoor": true,
      "venue": "TD Garden",
      "venue_id": "1824",
@@ -3430,8 +3431,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "16:06 - 3rd",
-     "detail": "16:06",
+     "status_short": "12:55 - 3rd",
+     "detail": "12:55",
      "period": 3,
      "start_utc": "2026-12-05T18:00Z",
      "network": "ESPN+",
@@ -3477,7 +3478,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.7316666666666666,
+     "progress": 0.7847222222222222,
      "venue_indoor": true,
      "venue": "Bell Centre",
      "venue_id": "1831",
@@ -3491,8 +3492,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "13:09 - 2nd",
-     "detail": "13:09",
+     "status_short": "10:45 - 2nd",
+     "detail": "10:45",
      "period": 2,
      "start_utc": "2026-12-05T19:00Z",
      "network": "CBJNHL",
@@ -3536,7 +3537,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.4475,
+     "progress": 0.4875,
      "venue_indoor": true,
      "venue": "Bridgestone Arena",
      "venue_id": "1834",
@@ -3550,8 +3551,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "18:44 - 1st",
-     "detail": "18:44",
+     "status_short": "15:33 - 1st",
+     "detail": "15:33",
      "period": 1,
      "start_utc": "2026-12-05T20:00Z",
      "network": "MSGSN",
@@ -3578,10 +3579,10 @@
       "school": "New Jersey",
       "mascot": "Devils",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "21-8-0",
       "periods": [
-       "0"
+       "1"
       ],
       "id": "11",
       "color": "#e30b2b",
@@ -3593,7 +3594,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.02111111111111112,
+     "progress": 0.07416666666666667,
      "venue_indoor": true,
      "venue": "PPG Paints Arena",
      "venue_id": "1837",
