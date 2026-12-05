@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T21:16:00Z",
+ "fetched_at": "2026-12-05T21:21:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1175,7 +1175,7 @@
       "provider": "Draft Kings",
       "detail": "MIN -6",
       "spread": 6.0,
-      "total": 38.5,
+      "total": 39.5,
       "favorite": "away"
      }
     }
@@ -2123,11 +2123,11 @@
     {
      "id": "401869545",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/5 - 4:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "12:48 - 1st",
+     "detail": "12:48",
+     "period": 1,
      "start_utc": "2026-12-05T21:00Z",
      "network": "ABC",
      "home": {
@@ -2139,7 +2139,9 @@
       "rank": 1,
       "score": "0",
       "record": "11-1",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "61",
       "color": "#ba0c2f",
       "alt_color": "#2c2a29"
@@ -2153,7 +2155,9 @@
       "rank": 3,
       "score": "0",
       "record": "10-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "251",
       "color": "#af5c37",
       "alt_color": "#ffffff"
@@ -2161,42 +2165,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "A. Manning",
-       "line": "2628 YDS, 22 TD, 11 INT",
-       "team": "251"
+       "name": "G. Stockton",
+       "line": "1/1, 4 YDS",
+       "team": "61"
       },
       {
        "cat": "RUSH",
        "name": "D. Phillips Jr.",
-       "line": "86 CAR, 634 YDS, 2 TD",
+       "line": "1 CAR, 12 YDS",
        "team": "61"
       },
       {
        "cat": "REC",
-       "name": "R. Wingo",
-       "line": "59 REC, 696 YDS, 4 TD",
-       "team": "251"
+       "name": "Team",
+       "line": "1 REC, 0 YDS",
+       "team": "61"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 6 at UGA 46",
+     "possession": "61",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.03666666666666665,
      "venue_indoor": true,
      "venue": "Mercedes-Benz Stadium",
      "venue_id": "5348",
      "venue_city": "Atlanta",
      "venue_state": "GA",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "UGA -7.5",
-      "spread": -7.5,
-      "total": 43.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401869534",
@@ -3186,8 +3184,8 @@
      "league": "Soccer",
      "state": "in",
      "completed": false,
-     "status_short": "58'",
-     "detail": "58'",
+     "status_short": "63'",
+     "detail": "63'",
      "period": 2,
      "start_utc": "2026-12-05T20:00Z",
      "network": "Peacock",
@@ -3495,8 +3493,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "8:33 - 3rd",
-     "detail": "8:33",
+     "status_short": "4:58 - 3rd",
+     "detail": "4:58",
      "period": 3,
      "start_utc": "2026-12-05T19:00Z",
      "network": "CBJNHL",
@@ -3542,7 +3540,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8574999999999999,
+     "progress": 0.9172222222222223,
      "venue_indoor": true,
      "venue": "Bridgestone Arena",
      "venue_id": "1834",
@@ -3556,8 +3554,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "14:17 - 2nd",
-     "detail": "14:17",
+     "status_short": "12:25 - 2nd",
+     "detail": "12:25",
      "period": 2,
      "start_utc": "2026-12-05T20:00Z",
      "network": "MSGSN",
@@ -3601,7 +3599,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.4286111111111111,
+     "progress": 0.4597222222222222,
      "venue_indoor": true,
      "venue": "PPG Paints Arena",
      "venue_id": "1837",
@@ -3615,8 +3613,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "0:25 - 1st",
-     "detail": "0:25",
+     "status_short": "End of 1st",
+     "detail": "0:00",
      "period": 1,
      "start_utc": "2026-12-05T20:30Z",
      "network": "MNMT",
@@ -3658,7 +3656,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3263888888888889,
+     "progress": 0.3333333333333333,
      "venue_indoor": true,
      "venue": "Scotiabank Saddledome",
      "venue_id": "1843",
