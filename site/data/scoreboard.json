@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T21:21:01Z",
+ "fetched_at": "2026-12-05T21:51:28Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2038,6 +2038,82 @@
    "league": "CFB",
    "games": [
     {
+     "id": "401869545",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "2:04 - 1st",
+     "detail": "2:04",
+     "period": 1,
+     "start_utc": "2026-12-05T21:00Z",
+     "network": "ABC",
+     "home": {
+      "abbr": "UGA",
+      "full": "Georgia Bulldogs",
+      "name": "Georgia",
+      "school": "Georgia",
+      "mascot": "Bulldogs",
+      "rank": 1,
+      "score": "10",
+      "record": "11-1",
+      "periods": [
+       "10"
+      ],
+      "id": "61",
+      "color": "#ba0c2f",
+      "alt_color": "#2c2a29"
+     },
+     "away": {
+      "abbr": "TEX",
+      "full": "Texas Longhorns",
+      "name": "Texas",
+      "school": "Texas",
+      "mascot": "Longhorns",
+      "rank": 3,
+      "score": "0",
+      "record": "10-2",
+      "periods": [
+       "0"
+      ],
+      "id": "251",
+      "color": "#af5c37",
+      "alt_color": "#ffffff"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "A. Manning",
+       "line": "2/8, 43 YDS, 1 INT",
+       "team": "251"
+      },
+      {
+       "cat": "RUSH",
+       "name": "D. Phillips Jr.",
+       "line": "3 CAR, 15 YDS",
+       "team": "61"
+      },
+      {
+       "cat": "REC",
+       "name": "R. Wingo",
+       "line": "1 REC, 35 YDS",
+       "team": "251"
+      }
+     ],
+     "situation": "3rd & 10 at UGA 22",
+     "possession": "251",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.21555555555555556,
+     "venue_indoor": true,
+     "venue": "Mercedes-Benz Stadium",
+     "venue_id": "5348",
+     "venue_city": "Atlanta",
+     "venue_state": "GA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401858318",
      "league": "CFB",
      "state": "post",
@@ -2121,82 +2197,6 @@
      "final_seen_utc": "2026-12-05T20:16:01Z"
     },
     {
-     "id": "401869545",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "12:48 - 1st",
-     "detail": "12:48",
-     "period": 1,
-     "start_utc": "2026-12-05T21:00Z",
-     "network": "ABC",
-     "home": {
-      "abbr": "UGA",
-      "full": "Georgia Bulldogs",
-      "name": "Georgia",
-      "school": "Georgia",
-      "mascot": "Bulldogs",
-      "rank": 1,
-      "score": "0",
-      "record": "11-1",
-      "periods": [
-       "0"
-      ],
-      "id": "61",
-      "color": "#ba0c2f",
-      "alt_color": "#2c2a29"
-     },
-     "away": {
-      "abbr": "TEX",
-      "full": "Texas Longhorns",
-      "name": "Texas",
-      "school": "Texas",
-      "mascot": "Longhorns",
-      "rank": 3,
-      "score": "0",
-      "record": "10-2",
-      "periods": [
-       "0"
-      ],
-      "id": "251",
-      "color": "#af5c37",
-      "alt_color": "#ffffff"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "G. Stockton",
-       "line": "1/1, 4 YDS",
-       "team": "61"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Phillips Jr.",
-       "line": "1 CAR, 12 YDS",
-       "team": "61"
-      },
-      {
-       "cat": "REC",
-       "name": "Team",
-       "line": "1 REC, 0 YDS",
-       "team": "61"
-      }
-     ],
-     "situation": "2nd & 6 at UGA 46",
-     "possession": "61",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.03666666666666665,
-     "venue_indoor": true,
-     "venue": "Mercedes-Benz Stadium",
-     "venue_id": "5348",
-     "venue_city": "Atlanta",
-     "venue_state": "GA",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
      "id": "401869534",
      "league": "CFB",
      "state": "pre",
@@ -2270,7 +2270,7 @@
       "provider": "Draft Kings",
       "detail": "IU -14",
       "spread": -14.0,
-      "total": 39.5,
+      "total": 40.5,
       "favorite": "home"
      }
     },
@@ -2846,7 +2846,7 @@
       "provider": "Draft Kings",
       "detail": "UTSA -4.5",
       "spread": -4.5,
-      "total": 57.5,
+      "total": 58.5,
       "favorite": "home"
      }
     }
@@ -3184,8 +3184,8 @@
      "league": "Soccer",
      "state": "in",
      "completed": false,
-     "status_short": "63'",
-     "detail": "63'",
+     "status_short": "90'+4'",
+     "detail": "90'+4'",
      "period": 2,
      "start_utc": "2026-12-05T20:00Z",
      "network": "Peacock",
@@ -3196,7 +3196,7 @@
       "school": "Brentford",
       "mascot": "Brentford",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "5-6-2",
       "periods": [],
       "id": "337",
@@ -3353,8 +3353,8 @@
      "venue_country": "",
      "line": {
       "provider": "Draft Kings",
-      "detail": "POR -4.5",
-      "spread": -4.5,
+      "detail": "POR -3.5",
+      "spread": -3.5,
       "total": 223.5,
       "favorite": "home"
      }
@@ -3491,10 +3491,10 @@
     {
      "id": "401892861",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "4:58 - 3rd",
-     "detail": "4:58",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 3,
      "start_utc": "2026-12-05T19:00Z",
      "network": "CBJNHL",
@@ -3506,7 +3506,7 @@
       "mascot": "Predators",
       "rank": null,
       "score": "1",
-      "record": "15-7-6",
+      "record": "",
       "periods": [
        "1",
        "0",
@@ -3523,12 +3523,12 @@
       "school": "Columbus",
       "mascot": "Blue Jackets",
       "rank": null,
-      "score": "1",
-      "record": "11-14-1",
+      "score": "2",
+      "record": "",
       "periods": [
        "0",
        "1",
-       "0"
+       "1"
       ],
       "id": "29",
       "color": "#002d62",
@@ -3540,22 +3540,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9172222222222223,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Bridgestone Arena",
      "venue_id": "1834",
      "venue_city": "Nashville",
      "venue_state": "TN",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-05T21:31:28Z"
     },
     {
      "id": "401892862",
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "12:25 - 2nd",
-     "detail": "12:25",
+     "status_short": "End of 2nd",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2026-12-05T20:00Z",
      "network": "MSGSN",
@@ -3566,11 +3567,11 @@
       "school": "Pittsburgh",
       "mascot": "Penguins",
       "rank": null,
-      "score": "0",
+      "score": "2",
       "record": "10-16-2",
       "periods": [
        "0",
-       "0"
+       "2"
       ],
       "id": "16",
       "color": "#000000",
@@ -3599,7 +3600,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.4597222222222222,
+     "progress": 0.6666666666666666,
      "venue_indoor": true,
      "venue": "PPG Paints Arena",
      "venue_id": "1837",
@@ -3613,9 +3614,9 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "End of 1st",
-     "detail": "0:00",
-     "period": 1,
+     "status_short": "11:37 - 2nd",
+     "detail": "11:37",
+     "period": 2,
      "start_utc": "2026-12-05T20:30Z",
      "network": "MNMT",
      "home": {
@@ -3628,7 +3629,8 @@
       "score": "2",
       "record": "12-16-2",
       "periods": [
-       "2"
+       "2",
+       "0"
       ],
       "id": "3",
       "color": "#dd1a32",
@@ -3641,10 +3643,11 @@
       "school": "Washington",
       "mascot": "Capitals",
       "rank": null,
-      "score": "5",
+      "score": "7",
       "record": "13-13-0",
       "periods": [
-       "5"
+       "5",
+       "2"
       ],
       "id": "23",
       "color": "#d71830",
@@ -3656,7 +3659,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3333333333333333,
+     "progress": 0.47305555555555556,
      "venue_indoor": true,
      "venue": "Scotiabank Saddledome",
      "venue_id": "1843",
@@ -3836,7 +3839,7 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "CAR -285",
+      "detail": "CAR -270",
       "spread": -1.5,
       "total": 6.5,
       "favorite": "home"
