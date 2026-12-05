@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T01:15:03Z",
+ "fetched_at": "2026-12-05T01:20:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2040,11 +2040,11 @@
     {
      "id": "401869533",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/4 - 8:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "13:21 - 1st",
+     "detail": "13:21",
+     "period": 1,
      "start_utc": "2026-12-05T01:00Z",
      "network": "ABC",
      "home": {
@@ -2056,7 +2056,9 @@
       "rank": 2,
       "score": "0",
       "record": "12-0",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "254",
       "color": "#be0000",
       "alt_color": "#ffffff"
@@ -2070,7 +2072,9 @@
       "rank": 9,
       "score": "0",
       "record": "11-1",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2641",
       "color": "#da291c",
       "alt_color": "#000000"
@@ -2078,42 +2082,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "D. Dampier",
-       "line": "2928 YDS, 29 TD, 8 INT",
-       "team": "254"
+       "name": "T. Castellanos",
+       "line": "1/4, 14 YDS",
+       "team": "2641"
       },
       {
        "cat": "RUSH",
-       "name": "J. Williams",
-       "line": "164 CAR, 1207 YDS, 9 TD",
+       "name": "T. Castellanos",
+       "line": "1 CAR, 5 YDS",
        "team": "2641"
       },
       {
        "cat": "REC",
-       "name": "B. Pegan",
-       "line": "54 REC, 852 YDS, 11 TD",
-       "team": "254"
+       "name": "K. Johnson",
+       "line": "1 REC, 14 YDS",
+       "team": "2641"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "4th & 5 at TTU 49",
+     "possession": "2641",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.027499999999999997,
      "venue_indoor": true,
      "venue": "AT&T Stadium",
      "venue_id": "3687",
      "venue_city": "Arlington",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "UTAH -1.5",
-      "spread": -1.5,
-      "total": 62.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401858318",
@@ -2354,8 +2352,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "6:58 - 3rd",
-     "detail": "6:58",
+     "status_short": "3:38 - 3rd",
+     "detail": "3:38",
      "period": 3,
      "start_utc": "2026-12-04T23:00Z",
      "network": "CBSSN",
@@ -2384,12 +2382,12 @@
       "school": "Jacksonville State",
       "mascot": "Gamecocks",
       "rank": null,
-      "score": "3",
+      "score": "10",
       "record": "9-3",
       "periods": [
        "0",
        "3",
-       "0"
+       "7"
       ],
       "id": "55",
       "color": "#cc0000",
@@ -2398,9 +2396,9 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "D. Purdie",
-       "line": "9/16, 112 YDS",
-       "team": "2335"
+       "name": "C. Creel",
+       "line": "16/24, 140 YDS",
+       "team": "55"
       },
       {
        "cat": "RUSH",
@@ -2415,12 +2413,12 @@
        "team": "2335"
       }
      ],
-     "situation": "1st & 10 at LIB 46",
-     "possession": "55",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
      "to_home": 1,
      "to_away": 0,
-     "progress": 0.633888888888889,
+     "progress": 0.6894444444444444,
      "venue_indoor": false,
      "venue": "Williams Stadium (VA)",
      "venue_id": "3992",
@@ -2434,8 +2432,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "5:05 - 2nd",
-     "detail": "5:05",
+     "status_short": "4:19 - 2nd",
+     "detail": "4:19",
      "period": 2,
      "start_utc": "2026-12-05T00:00Z",
      "network": "ESPN",
@@ -2446,11 +2444,11 @@
       "school": "Georgia Southern",
       "mascot": "Eagles",
       "rank": null,
-      "score": "14",
+      "score": "21",
       "record": "8-4",
       "periods": [
        "14",
-       "0"
+       "7"
       ],
       "id": "290",
       "color": "#041e42",
@@ -2477,7 +2475,7 @@
       {
        "cat": "PASS",
        "name": "M. Johnson",
-       "line": "12/20, 207 YDS, 2 TD, 1 INT",
+       "line": "12/21, 207 YDS, 2 TD, 1 INT",
        "team": "290"
       },
       {
@@ -2489,16 +2487,16 @@
       {
        "cat": "REC",
        "name": "A. Taylor",
-       "line": "3 REC, 80 YDS, 1 TD",
+       "line": "4 REC, 85 YDS, 2 TD",
        "team": "290"
       }
      ],
-     "situation": "2nd & 4 at LT 5",
-     "possession": "290",
-     "red_zone": true,
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.41527777777777775,
+     "progress": 0.4280555555555555,
      "venue_indoor": false,
      "venue": "Allen E. Paulson Stadium",
      "venue_id": "3608",
@@ -2512,8 +2510,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "12:16 - 1st",
-     "detail": "12:16",
+     "status_short": "9:55 - 1st",
+     "detail": "9:55",
      "period": 1,
      "start_utc": "2026-12-05T01:00Z",
      "network": "CBS",
@@ -2553,13 +2551,13 @@
       {
        "cat": "PASS",
        "name": "M. Madsen",
-       "line": "1/2, 10 YDS",
+       "line": "2/4, 16 YDS",
        "team": "68"
       },
       {
        "cat": "RUSH",
-       "name": "M. Madsen",
-       "line": "1 CAR, 18 YDS",
+       "name": "D. Riley",
+       "line": "4 CAR, 24 YDS",
        "team": "68"
       },
       {
@@ -2569,12 +2567,12 @@
        "team": "68"
       }
      ],
-     "situation": "1st & 10 at SDSU 34",
+     "situation": "1st & 10 at SDSU 11",
      "possession": "68",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.045555555555555544,
+     "progress": 0.08472222222222223,
      "venue_indoor": false,
      "venue": "Albertsons Stadium",
      "venue_id": "3653",
@@ -3354,8 +3352,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "14:21 - 2nd",
-     "detail": "14:21",
+     "status_short": "12:32 - 2nd",
+     "detail": "12:32",
      "period": 2,
      "start_utc": "2026-12-05T00:00Z",
      "network": "NBC Sports BA",
@@ -3399,7 +3397,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.4275,
+     "progress": 0.4577777777777778,
      "venue_indoor": true,
      "venue": "UBS Arena",
      "venue_id": "7226",
@@ -3413,8 +3411,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "15:40 - 1st",
-     "detail": "15:40",
+     "status_short": "13:33 - 1st",
+     "detail": "13:33",
      "period": 1,
      "start_utc": "2026-12-05T01:00Z",
      "network": "CHSN",
@@ -3456,7 +3454,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.07222222222222223,
+     "progress": 0.1075,
      "venue_indoor": true,
      "venue": "Enterprise Center",
      "venue_id": "1839",
