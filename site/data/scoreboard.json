@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T22:51:28Z",
+ "fetched_at": "2026-12-05T23:21:28Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2042,9 +2042,9 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "0:08 - 2nd",
-     "detail": "0:08",
-     "period": 2,
+     "status_short": "13:41 - 3rd",
+     "detail": "13:41",
+     "period": 3,
      "start_utc": "2026-12-05T21:00Z",
      "network": "ABC",
      "home": {
@@ -2058,7 +2058,8 @@
       "record": "11-1",
       "periods": [
        "10",
-       "14"
+       "14",
+       "0"
       ],
       "id": "61",
       "color": "#ba0c2f",
@@ -2071,11 +2072,12 @@
       "school": "Texas",
       "mascot": "Longhorns",
       "rank": 3,
-      "score": "9",
+      "score": "10",
       "record": "10-2",
       "periods": [
        "3",
-       "6"
+       "7",
+       "0"
       ],
       "id": "251",
       "color": "#af5c37",
@@ -2085,7 +2087,7 @@
       {
        "cat": "PASS",
        "name": "G. Stockton",
-       "line": "12/16, 142 YDS, 1 TD",
+       "line": "14/18, 176 YDS, 1 TD",
        "team": "61"
       },
       {
@@ -2101,12 +2103,12 @@
        "team": "61"
       }
      ],
-     "situation": "",
-     "possession": "",
-     "red_zone": true,
+     "situation": "3rd & 4 at TEX 40",
+     "possession": "61",
+     "red_zone": false,
      "to_home": 2,
      "to_away": 1,
-     "progress": 0.49777777777777776,
+     "progress": 0.5219444444444444,
      "venue_indoor": true,
      "venue": "Mercedes-Benz Stadium",
      "venue_id": "5348",
@@ -2848,7 +2850,7 @@
       "provider": "Draft Kings",
       "detail": "UTSA -4.5",
       "spread": -4.5,
-      "total": 57.5,
+      "total": 58.5,
       "favorite": "home"
      }
     }
@@ -3614,10 +3616,10 @@
     {
      "id": "401892863",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "10:41 - 3rd",
-     "detail": "10:41",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 3,
      "start_utc": "2026-12-05T20:30Z",
      "network": "MNMT",
@@ -3628,12 +3630,12 @@
       "school": "Calgary",
       "mascot": "Flames",
       "rank": null,
-      "score": "2",
-      "record": "12-16-2",
+      "score": "3",
+      "record": "",
       "periods": [
        "2",
        "0",
-       "0"
+       "1"
       ],
       "id": "3",
       "color": "#dd1a32",
@@ -3647,7 +3649,7 @@
       "mascot": "Capitals",
       "rank": null,
       "score": "10",
-      "record": "13-13-0",
+      "record": "",
       "periods": [
        "5",
        "4",
@@ -3663,14 +3665,15 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8219444444444445,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Scotiabank Saddledome",
      "venue_id": "1843",
      "venue_city": "Calgary",
      "venue_state": "AB",
      "venue_country": "Canada",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-05T23:11:28Z"
     },
     {
      "id": "401892864",
@@ -4020,7 +4023,7 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "LA -115",
+      "detail": "LA -110",
       "spread": -1.5,
       "total": 6.5,
       "favorite": "home"
@@ -4079,7 +4082,7 @@
      "venue_country": "Canada",
      "line": {
       "provider": "Draft Kings",
-      "detail": "DAL -360",
+      "detail": "DAL -395",
       "spread": 1.5,
       "total": 6.5,
       "favorite": "away"
