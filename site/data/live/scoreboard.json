@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T00:05:09Z",
+ "fetched_at": "2026-12-05T00:10:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -549,9 +549,9 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "SF -7",
-      "spread": 7.0,
-      "total": 46.5,
+      "detail": "SF -6.5",
+      "spread": 6.5,
+      "total": 45.5,
       "favorite": "away"
      }
     },
@@ -783,8 +783,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "PHI -4.5",
-      "spread": 4.5,
+      "detail": "PHI -3.5",
+      "spread": 3.5,
       "total": 37.5,
       "favorite": "away"
      }
@@ -2354,8 +2354,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "5:48 - 2nd",
-     "detail": "5:48",
+     "status_short": "4:15 - 2nd",
+     "detail": "4:15",
      "period": 2,
      "start_utc": "2026-12-04T23:00Z",
      "network": "CBSSN",
@@ -2403,7 +2403,7 @@
       {
        "cat": "RUSH",
        "name": "K. Davis",
-       "line": "5 CAR, 29 YDS",
+       "line": "8 CAR, 58 YDS",
        "team": "2335"
       },
       {
@@ -2413,12 +2413,12 @@
        "team": "2335"
       }
      ],
-     "situation": "",
-     "possession": "55",
+     "situation": "1st & 10 at JXST 46",
+     "possession": "2335",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.4033333333333333,
+     "progress": 0.4291666666666667,
      "venue_indoor": false,
      "venue": "Williams Stadium (VA)",
      "venue_id": "3992",
@@ -2430,11 +2430,11 @@
     {
      "id": "401869546",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/4 - 7:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "12:46 - 1st",
+     "detail": "12:46",
+     "period": 1,
      "start_utc": "2026-12-05T00:00Z",
      "network": "ESPN",
      "home": {
@@ -2444,9 +2444,11 @@
       "school": "Georgia Southern",
       "mascot": "Eagles",
       "rank": null,
-      "score": "0",
+      "score": "6",
       "record": "8-4",
-      "periods": [],
+      "periods": [
+       "6"
+      ],
       "id": "290",
       "color": "#041e42",
       "alt_color": "#a3aaae"
@@ -2460,7 +2462,9 @@
       "rank": null,
       "score": "0",
       "record": "9-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2348",
       "color": "#003087",
       "alt_color": "#cb333b"
@@ -2469,41 +2473,35 @@
       {
        "cat": "PASS",
        "name": "M. Johnson",
-       "line": "2801 YDS, 20 TD, 3 INT",
+       "line": "3/4, 57 YDS, 1 TD",
        "team": "290"
       },
       {
        "cat": "RUSH",
-       "name": "A. Burnette",
-       "line": "108 CAR, 439 YDS, 4 TD",
-       "team": "2348"
+       "name": "A. Smith",
+       "line": "1 CAR, 18 YDS",
+       "team": "290"
       },
       {
        "cat": "REC",
-       "name": "J. Mickens",
-       "line": "64 REC, 828 YDS, 5 TD",
-       "team": "2348"
+       "name": "R. Helms",
+       "line": "1 REC, 48 YDS, 1 TD",
+       "team": "290"
       }
      ],
      "situation": "",
      "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "red_zone": true,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.03722222222222221,
      "venue_indoor": false,
      "venue": "Allen E. Paulson Stadium",
      "venue_id": "3608",
      "venue_city": "Statesboro",
      "venue_state": "GA",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "GASO -3.5",
-      "spread": -3.5,
-      "total": 50.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401869542",
@@ -3352,11 +3350,11 @@
     {
      "id": "401892855",
      "league": "NHL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/4 - 7:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "20:00 - 1st",
+     "detail": "20:00",
+     "period": 1,
      "start_utc": "2026-12-05T00:00Z",
      "network": "NBC Sports BA",
      "home": {
@@ -3368,7 +3366,9 @@
       "rank": null,
       "score": "0",
       "record": "14-9-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "12",
       "color": "#00529b",
       "alt_color": "#f47d31"
@@ -3382,7 +3382,9 @@
       "rank": null,
       "score": "0",
       "record": "12-17-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "18",
       "color": "#00788a",
       "alt_color": "#070707"
@@ -3393,20 +3395,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.02,
      "venue_indoor": true,
      "venue": "UBS Arena",
      "venue_id": "7226",
      "venue_city": "Elmont",
      "venue_state": "NY",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "NYI -155",
-      "spread": -1.5,
-      "total": 6.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401892856",
