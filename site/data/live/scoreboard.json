@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T05:00:25Z",
+ "fetched_at": "2026-12-05T05:05:25Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2040,10 +2040,10 @@
     {
      "id": "401869533",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:03 - 4th",
-     "detail": "0:03",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-05T01:00Z",
      "network": "ABC",
@@ -2055,7 +2055,7 @@
       "mascot": "Utes",
       "rank": 2,
       "score": "34",
-      "record": "12-0",
+      "record": "13-0",
       "periods": [
        "0",
        "14",
@@ -2074,7 +2074,7 @@
       "mascot": "Red Raiders",
       "rank": 9,
       "score": "33",
-      "record": "11-1",
+      "record": "11-2",
       "periods": [
        "10",
        "10",
@@ -2107,17 +2107,18 @@
      ],
      "situation": "",
      "possession": "",
-     "red_zone": true,
-     "to_home": 0,
-     "to_away": 2,
-     "progress": 0.9991666666666666,
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": true,
      "venue": "AT&T Stadium",
      "venue_id": "3687",
      "venue_city": "Arlington",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-05T05:05:25Z"
     },
     {
      "id": "401858318",
@@ -2358,8 +2359,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "5:31 - 3rd",
-     "detail": "5:31",
+     "status_short": "4:42 - 3rd",
+     "detail": "4:42",
      "period": 3,
      "start_utc": "2026-12-05T02:00Z",
      "network": "Fox",
@@ -2403,13 +2404,13 @@
       {
        "cat": "PASS",
        "name": "L. Moga",
-       "line": "20/35, 201 YDS, 1 TD, 1 INT",
+       "line": "21/36, 200 YDS, 1 TD, 1 INT",
        "team": "167"
       },
       {
        "cat": "RUSH",
        "name": "M. Mitchell",
-       "line": "7 CAR, 59 YDS",
+       "line": "8 CAR, 59 YDS",
        "team": "2449"
       },
       {
@@ -2419,12 +2420,12 @@
        "team": "2449"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at NDSU 24",
+     "possession": "167",
      "red_zone": false,
      "to_home": 1,
      "to_away": 0,
-     "progress": 0.6580555555555556,
+     "progress": 0.6716666666666666,
      "venue_indoor": false,
      "venue": "University Stadium (NM)",
      "venue_id": "3971",
@@ -3316,8 +3317,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "4:34 - 4th",
-     "detail": "4:34",
+     "status_short": "3:13 - 4th",
+     "detail": "3:13",
      "period": 4,
      "start_utc": "2026-12-05T02:30Z",
      "network": "Prime Video",
@@ -3328,13 +3329,13 @@
       "school": "Dallas",
       "mascot": "Mavericks",
       "rank": null,
-      "score": "108",
+      "score": "110",
       "record": "12-9",
       "periods": [
        "33",
        "15",
        "38",
-       "22"
+       "24"
       ],
       "id": "6",
       "color": "#0064b1",
@@ -3347,13 +3348,13 @@
       "school": "San Antonio",
       "mascot": "Spurs",
       "rank": null,
-      "score": "108",
+      "score": "117",
       "record": "18-5",
       "periods": [
        "34",
        "29",
        "37",
-       "8"
+       "17"
       ],
       "id": "24",
       "color": "#000000",
@@ -3365,7 +3366,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9238888888888889,
+     "progress": 0.946388888888889,
      "venue_indoor": true,
      "venue": "American Airlines Center",
      "venue_id": "516",
@@ -3570,9 +3571,9 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "End of 2nd",
-     "detail": "0:00",
-     "period": 2,
+     "status_short": "18:38 - 3rd",
+     "detail": "18:38",
+     "period": 3,
      "start_utc": "2026-12-05T03:00Z",
      "network": "KONG",
      "home": {
@@ -3586,7 +3587,8 @@
       "record": "12-15-2",
       "periods": [
        "3",
-       "2"
+       "2",
+       "0"
       ],
       "id": "25",
       "color": "#fc4c02",
@@ -3603,7 +3605,8 @@
       "record": "13-11-2",
       "periods": [
        "2",
-       "1"
+       "1",
+       "0"
       ],
       "id": "124292",
       "color": "#000d33",
@@ -3615,7 +3618,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6666666666666666,
+     "progress": 0.6894444444444444,
      "venue_indoor": true,
      "venue": "Honda Center",
      "venue_id": "1842",
