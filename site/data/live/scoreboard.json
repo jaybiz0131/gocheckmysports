@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T21:26:29Z",
+ "fetched_at": "2026-12-05T21:31:28Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2038,6 +2038,82 @@
    "league": "CFB",
    "games": [
     {
+     "id": "401869545",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "8:52 - 1st",
+     "detail": "8:52",
+     "period": 1,
+     "start_utc": "2026-12-05T21:00Z",
+     "network": "ABC",
+     "home": {
+      "abbr": "UGA",
+      "full": "Georgia Bulldogs",
+      "name": "Georgia",
+      "school": "Georgia",
+      "mascot": "Bulldogs",
+      "rank": 1,
+      "score": "6",
+      "record": "11-1",
+      "periods": [
+       "6"
+      ],
+      "id": "61",
+      "color": "#ba0c2f",
+      "alt_color": "#2c2a29"
+     },
+     "away": {
+      "abbr": "TEX",
+      "full": "Texas Longhorns",
+      "name": "Texas",
+      "school": "Texas",
+      "mascot": "Longhorns",
+      "rank": 3,
+      "score": "0",
+      "record": "10-2",
+      "periods": [
+       "0"
+      ],
+      "id": "251",
+      "color": "#af5c37",
+      "alt_color": "#ffffff"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "G. Stockton",
+       "line": "3/4, 9 YDS",
+       "team": "61"
+      },
+      {
+       "cat": "RUSH",
+       "name": "D. Phillips Jr.",
+       "line": "1 CAR, 12 YDS",
+       "team": "61"
+      },
+      {
+       "cat": "REC",
+       "name": "L. Luckie",
+       "line": "1 REC, 4 YDS",
+       "team": "61"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.10222222222222221,
+     "venue_indoor": true,
+     "venue": "Mercedes-Benz Stadium",
+     "venue_id": "5348",
+     "venue_city": "Atlanta",
+     "venue_state": "GA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401858318",
      "league": "CFB",
      "state": "post",
@@ -2119,82 +2195,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-05T20:16:01Z"
-    },
-    {
-     "id": "401869545",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "9:41 - 1st",
-     "detail": "9:41",
-     "period": 1,
-     "start_utc": "2026-12-05T21:00Z",
-     "network": "ABC",
-     "home": {
-      "abbr": "UGA",
-      "full": "Georgia Bulldogs",
-      "name": "Georgia",
-      "school": "Georgia",
-      "mascot": "Bulldogs",
-      "rank": 1,
-      "score": "0",
-      "record": "11-1",
-      "periods": [
-       "0"
-      ],
-      "id": "61",
-      "color": "#ba0c2f",
-      "alt_color": "#2c2a29"
-     },
-     "away": {
-      "abbr": "TEX",
-      "full": "Texas Longhorns",
-      "name": "Texas",
-      "school": "Texas",
-      "mascot": "Longhorns",
-      "rank": 3,
-      "score": "0",
-      "record": "10-2",
-      "periods": [
-       "0"
-      ],
-      "id": "251",
-      "color": "#af5c37",
-      "alt_color": "#ffffff"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "G. Stockton",
-       "line": "3/4, 9 YDS",
-       "team": "61"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Phillips Jr.",
-       "line": "1 CAR, 12 YDS",
-       "team": "61"
-      },
-      {
-       "cat": "REC",
-       "name": "L. Luckie",
-       "line": "1 REC, 4 YDS",
-       "team": "61"
-      }
-     ],
-     "situation": "1st & 10 at TEX 13",
-     "possession": "251",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.08861111111111111,
-     "venue_indoor": true,
-     "venue": "Mercedes-Benz Stadium",
-     "venue_id": "5348",
-     "venue_city": "Atlanta",
-     "venue_state": "GA",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401869534",
@@ -3184,8 +3184,8 @@
      "league": "Soccer",
      "state": "in",
      "completed": false,
-     "status_short": "68'",
-     "detail": "68'",
+     "status_short": "73'",
+     "detail": "73'",
      "period": 2,
      "start_utc": "2026-12-05T20:00Z",
      "network": "Peacock",
@@ -3491,10 +3491,10 @@
     {
      "id": "401892861",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:49 - 3rd",
-     "detail": "1:49",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 3,
      "start_utc": "2026-12-05T19:00Z",
      "network": "CBJNHL",
@@ -3506,7 +3506,7 @@
       "mascot": "Predators",
       "rank": null,
       "score": "1",
-      "record": "15-7-6",
+      "record": "",
       "periods": [
        "1",
        "0",
@@ -3524,7 +3524,7 @@
       "mascot": "Blue Jackets",
       "rank": null,
       "score": "2",
-      "record": "11-14-1",
+      "record": "",
       "periods": [
        "0",
        "1",
@@ -3540,22 +3540,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9697222222222223,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Bridgestone Arena",
      "venue_id": "1834",
      "venue_city": "Nashville",
      "venue_state": "TN",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-05T21:31:28Z"
     },
     {
      "id": "401892862",
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "9:45 - 2nd",
-     "detail": "9:45",
+     "status_short": "7:55 - 2nd",
+     "detail": "7:55",
      "period": 2,
      "start_utc": "2026-12-05T20:00Z",
      "network": "MSGSN",
@@ -3599,7 +3600,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.5041666666666667,
+     "progress": 0.5347222222222222,
      "venue_indoor": true,
      "venue": "PPG Paints Arena",
      "venue_id": "1837",
