@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T00:01:28Z",
+ "fetched_at": "2026-12-06T00:06:28Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2042,8 +2042,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "12:15 - 4th",
-     "detail": "12:15",
+     "status_short": "12:06 - 4th",
+     "detail": "12:06",
      "period": 4,
      "start_utc": "2026-12-05T21:00Z",
      "network": "ABC",
@@ -2089,7 +2089,7 @@
       {
        "cat": "PASS",
        "name": "G. Stockton",
-       "line": "15/19, 178 YDS, 1 TD",
+       "line": "16/20, 189 YDS, 1 TD",
        "team": "61"
       },
       {
@@ -2105,12 +2105,12 @@
        "team": "251"
       }
      ],
-     "situation": "1st & 10 at UGA 13",
-     "possession": "61",
+     "situation": "1st & 10 at UGA 22",
+     "possession": "251",
      "red_zone": false,
      "to_home": 1,
      "to_away": 1,
-     "progress": 0.7958333333333334,
+     "progress": 0.7983333333333333,
      "venue_indoor": true,
      "venue": "Mercedes-Benz Stadium",
      "venue_id": "5348",
@@ -2850,8 +2850,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "UTSA -4.5",
-      "spread": -4.5,
+      "detail": "UTSA -4",
+      "spread": -4.0,
       "total": 58.5,
       "favorite": "home"
      }
@@ -3739,11 +3739,11 @@
     {
      "id": "401892865",
      "league": "NHL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/5 - 7:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "20:00 - 1st",
+     "detail": "20:00",
+     "period": 1,
      "start_utc": "2026-12-06T00:00Z",
      "network": "MSG",
      "home": {
@@ -3755,7 +3755,9 @@
       "rank": null,
       "score": "0",
       "record": "15-12-1",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "13",
       "color": "#0056ae",
       "alt_color": "#e51937"
@@ -3769,7 +3771,9 @@
       "rank": null,
       "score": "0",
       "record": "18-7-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "17",
       "color": "#860038",
       "alt_color": "#005ea3"
@@ -3780,20 +3784,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.02,
      "venue_indoor": true,
      "venue": "Madison Square Garden",
      "venue_id": "1830",
      "venue_city": "New York",
      "venue_state": "NY",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "COL -162",
-      "spread": 1.5,
-      "total": 6.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401892866",
