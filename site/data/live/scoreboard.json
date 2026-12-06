@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T03:11:52Z",
+ "fetched_at": "2026-12-06T03:16:53Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2042,8 +2042,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "12:29 - 3rd",
-     "detail": "12:29",
+     "status_short": "10:35 - 3rd",
+     "detail": "10:35",
      "period": 3,
      "start_utc": "2026-12-06T01:00Z",
      "network": "Fox",
@@ -2103,12 +2103,12 @@
        "team": "84"
       }
      ],
-     "situation": "1st & 10 at IU 16",
+     "situation": "",
      "possession": "84",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 2,
      "to_away": 1,
-     "progress": 0.5419444444444445,
+     "progress": 0.5736111111111111,
      "venue_indoor": true,
      "venue": "Lucas Oil Stadium",
      "venue_id": "3812",
@@ -2703,8 +2703,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "11:30 - 3rd",
-     "detail": "11:30",
+     "status_short": "11:23 - 3rd",
+     "detail": "11:23",
      "period": 3,
      "start_utc": "2026-12-06T01:00Z",
      "network": "ABC",
@@ -2764,12 +2764,12 @@
        "team": "249"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 10 at UNT 44",
+     "possession": "2636",
      "red_zone": false,
      "to_home": 2,
      "to_away": 0,
-     "progress": 0.5583333333333333,
+     "progress": 0.5602777777777778,
      "venue_indoor": true,
      "venue": "Alamodome",
      "venue_id": "3604",
@@ -3316,11 +3316,11 @@
     {
      "id": "401909453",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/5 - 10:00 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "8:54 - 1st",
+     "detail": "8:54",
+     "period": 1,
      "start_utc": "2026-12-06T03:00Z",
      "network": "Prime Video",
      "home": {
@@ -3330,9 +3330,11 @@
       "school": "Portland",
       "mascot": "Trail Blazers",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "15-7",
-      "periods": [],
+      "periods": [
+       "7"
+      ],
       "id": "22",
       "color": "#e03a3e",
       "alt_color": "#000000"
@@ -3344,9 +3346,11 @@
       "school": "Memphis",
       "mascot": "Grizzlies",
       "rank": null,
-      "score": "0",
+      "score": "6",
       "record": "15-8",
-      "periods": [],
+      "periods": [
+       "6"
+      ],
       "id": "29",
       "color": "#5d76a9",
       "alt_color": "#12173f"
@@ -3357,20 +3361,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.10166666666666666,
      "venue_indoor": true,
      "venue": "Moda Center",
      "venue_id": "3423",
      "venue_city": "Portland",
      "venue_state": "OR",
      "venue_country": "",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "POR -3.5",
-      "spread": -3.5,
-      "total": 222.5,
-      "favorite": "home"
-     }
+     "line": null
     }
    ]
   },
@@ -3944,8 +3942,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "13:47 - 3rd",
-     "detail": "13:47",
+     "status_short": "11:33 - 3rd",
+     "detail": "11:33",
      "period": 3,
      "start_utc": "2026-12-06T01:00Z",
      "network": "NBC Sports Phil",
@@ -3956,10 +3954,11 @@
       "school": "Minnesota",
       "mascot": "Wild",
       "rank": null,
-      "score": "1",
+      "score": "2",
       "record": "20-5-6",
       "periods": [
        "0",
+       "1",
        "1"
       ],
       "id": "30",
@@ -3977,7 +3976,8 @@
       "record": "10-15-6",
       "periods": [
        "0",
-       "1"
+       "1",
+       "0"
       ],
       "id": "15",
       "color": "#fe5823",
@@ -3989,7 +3989,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.7702777777777777,
+     "progress": 0.8075,
      "venue_indoor": true,
      "venue": "Grand Casino Arena",
      "venue_id": "1835",
@@ -4003,8 +4003,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "18:46 - 1st",
-     "detail": "18:46",
+     "status_short": "15:39 - 1st",
+     "detail": "15:39",
      "period": 1,
      "start_utc": "2026-12-06T03:00Z",
      "network": "Utah 16",
@@ -4015,10 +4015,10 @@
       "school": "Los Angeles",
       "mascot": "Kings",
       "rank": null,
-      "score": "1",
+      "score": "2",
       "record": "11-13-2",
       "periods": [
-       "1"
+       "2"
       ],
       "id": "8",
       "color": "#121212",
@@ -4046,7 +4046,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.02055555555555555,
+     "progress": 0.07250000000000001,
      "venue_indoor": true,
      "venue": "crypto.com Arena",
      "venue_id": "1841",
@@ -4060,8 +4060,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "18:31 - 1st",
-     "detail": "18:31",
+     "status_short": "14:58 - 1st",
+     "detail": "14:58",
      "period": 1,
      "start_utc": "2026-12-06T03:00Z",
      "network": "ESPN+",
@@ -4103,7 +4103,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.02472222222222224,
+     "progress": 0.0838888888888889,
      "venue_indoor": true,
      "venue": "Rogers Arena",
      "venue_id": "1833",
