@@ -1,8 +1,8 @@
 {
  "day": "2026-12-06",
  "first_poll": "2026-12-06T00:00:53Z",
- "last_change": "2026-12-06T20:00:49Z",
- "last_poll": "2026-12-06T20:00:54Z",
+ "last_change": "2026-12-06T20:05:42Z",
+ "last_poll": "2026-12-06T20:05:49Z",
  "source": "ESPN NFL injuries feed",
  "teams": {
   "1": {
@@ -1007,7 +1007,7 @@
     },
     "4368113": {
      "changed_at": null,
-     "detail": "Ankle",
+     "detail": "",
      "feed_date": "2026-12-04T20:04Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Charles Woods",
@@ -1034,7 +1034,7 @@
     },
     "4599198": {
      "changed_at": null,
-     "detail": "Elbow",
+     "detail": "",
      "feed_date": "2026-12-03T22:16Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Jared Wilson",
@@ -1052,7 +1052,17 @@
     }
    },
    "id": "17",
-   "players": {},
+   "players": {
+    "4431452": {
+     "feed_date": "2026-11-30T16:30Z",
+     "first_seen": "2026-12-06T20:05:42Z",
+     "jersey": "",
+     "name": "Drake Maye",
+     "pos": "QB",
+     "reason": "Lower Leg",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": "2026-12-06T17:46:03Z",
    "rows_returned": 25,
@@ -1358,6 +1368,15 @@
   "2": {
    "capped": true,
    "designations": {
+    "3915487": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-06T19:59Z",
+     "first_seen": "2026-12-06T20:05:42Z",
+     "name": "Mike Danna",
+     "pos": "DE",
+     "status": "Out"
+    },
     "4379778": {
      "changed_at": null,
      "detail": "Groin",
@@ -1367,18 +1386,91 @@
      "pos": "CB",
      "status": "Questionable"
     },
-    "4684527": {
+    "4635008": {
      "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-06T19:58Z",
+     "first_seen": "2026-12-06T20:05:42Z",
+     "name": "Keon Coleman",
+     "pos": "WR",
+     "status": "Out"
+    },
+    "4684527": {
+     "changed_at": "2026-12-06T20:05:42Z",
      "detail": "Shoulder",
-     "feed_date": "2026-12-04T23:17Z",
+     "feed_date": "2026-12-06T19:59Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "T.J. Sanders",
      "pos": "DT",
-     "status": "Questionable"
+     "status": "Out"
+    },
+    "4869533": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-06T19:59Z",
+     "first_seen": "2026-12-06T20:05:42Z",
+     "name": "Jude Bowry",
+     "pos": "OT",
+     "status": "Out"
+    },
+    "5076951": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-06T19:59Z",
+     "first_seen": "2026-12-06T20:05:42Z",
+     "name": "Jalon Kilgore",
+     "pos": "S",
+     "status": "Out"
     }
    },
    "id": "2",
-   "players": {},
+   "players": {
+    "3915487": {
+     "feed_date": "2026-12-06T19:59Z",
+     "first_seen": "2026-12-06T20:05:42Z",
+     "jersey": "",
+     "name": "Mike Danna",
+     "pos": "DE",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4635008": {
+     "feed_date": "2026-12-06T19:58Z",
+     "first_seen": "2026-12-06T20:05:42Z",
+     "jersey": "",
+     "name": "Keon Coleman",
+     "pos": "WR",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4684527": {
+     "feed_date": "2026-12-06T19:59Z",
+     "first_seen": "2026-12-06T20:05:42Z",
+     "jersey": "",
+     "name": "T.J. Sanders",
+     "pos": "DT",
+     "reason": "Shoulder",
+     "via": "poll"
+    },
+    "4869533": {
+     "feed_date": "2026-12-06T19:59Z",
+     "first_seen": "2026-12-06T20:05:42Z",
+     "jersey": "",
+     "name": "Jude Bowry",
+     "pos": "OT",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "5076951": {
+     "feed_date": "2026-12-06T19:59Z",
+     "first_seen": "2026-12-06T20:05:42Z",
+     "jersey": "",
+     "name": "Jalon Kilgore",
+     "pos": "S",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": "2026-12-06T17:46:18Z",
    "rows_returned": 25,
