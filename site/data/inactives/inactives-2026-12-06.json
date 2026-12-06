@@ -1,8 +1,8 @@
 {
  "day": "2026-12-06",
  "first_poll": "2026-12-06T00:00:53Z",
- "last_change": "2026-12-06T16:35:51Z",
- "last_poll": "2026-12-06T16:36:14Z",
+ "last_change": "2026-12-06T16:40:53Z",
+ "last_poll": "2026-12-06T16:41:04Z",
  "source": "ESPN NFL injuries feed",
  "teams": {
   "1": {
@@ -28,7 +28,7 @@
     },
     "4361510": {
      "changed_at": null,
-     "detail": "Groin",
+     "detail": "",
      "feed_date": "2026-12-03T20:34Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Cameron Thomas",
@@ -83,45 +83,54 @@
    "capped": true,
    "designations": {
     "3120464": {
-     "changed_at": null,
+     "changed_at": "2026-12-06T16:40:53Z",
      "detail": "Back",
-     "feed_date": "2026-12-05T00:40Z",
+     "feed_date": "2026-12-06T16:34Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "John Franklin-Myers",
      "pos": "DE",
-     "status": "Questionable"
+     "status": "Out"
     },
     "4035663": {
-     "changed_at": null,
+     "changed_at": "2026-12-06T16:40:53Z",
      "detail": "Knee",
-     "feed_date": "2026-12-01T12:33Z",
+     "feed_date": "2026-12-06T16:34Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Terrell Burgess",
      "pos": "S",
-     "status": "Questionable"
+     "status": "Out"
     },
     "4240920": {
      "changed_at": null,
      "detail": "Biceps",
-     "feed_date": "2026-12-05T01:57Z",
+     "feed_date": "2026-12-06T16:34Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Dan Moore Jr.",
      "pos": "OT",
      "status": "Out"
     },
     "4369835": {
-     "changed_at": null,
+     "changed_at": "2026-12-06T16:40:53Z",
      "detail": "Neck",
-     "feed_date": "2026-12-05T00:40Z",
+     "feed_date": "2026-12-06T16:34Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Alontae Taylor",
      "pos": "CB",
-     "status": "Questionable"
+     "status": "Out"
+    },
+    "4685145": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-06T16:34Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "name": "Jaylon Jones",
+     "pos": "CB",
+     "status": "Out"
     },
     "4710661": {
      "changed_at": null,
      "detail": "Hamstring",
-     "feed_date": "2026-12-05T01:53Z",
+     "feed_date": "2026-12-06T16:34Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Chandler Zavala",
      "pos": "G",
@@ -139,6 +148,15 @@
    },
    "id": "10",
    "players": {
+    "3120464": {
+     "feed_date": "2026-12-06T16:34Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "jersey": "",
+     "name": "John Franklin-Myers",
+     "pos": "DE",
+     "reason": "Back",
+     "via": "poll"
+    },
     "4035663": {
      "feed_date": "2026-12-01T12:33Z",
      "first_seen": "2026-12-06T16:35:51Z",
@@ -146,6 +164,42 @@
      "name": "Terrell Burgess",
      "pos": "S",
      "reason": "Knee",
+     "via": "poll"
+    },
+    "4240920": {
+     "feed_date": "2026-12-06T16:34Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "jersey": "",
+     "name": "Dan Moore Jr.",
+     "pos": "OT",
+     "reason": "Biceps",
+     "via": "poll"
+    },
+    "4369835": {
+     "feed_date": "2026-12-06T16:34Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "jersey": "",
+     "name": "Alontae Taylor",
+     "pos": "CB",
+     "reason": "Neck",
+     "via": "poll"
+    },
+    "4685145": {
+     "feed_date": "2026-12-06T16:34Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "jersey": "",
+     "name": "Jaylon Jones",
+     "pos": "CB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4710661": {
+     "feed_date": "2026-12-06T16:34Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "jersey": "",
+     "name": "Chandler Zavala",
+     "pos": "G",
+     "reason": "Hamstring",
      "via": "poll"
     }
    },
@@ -1124,13 +1178,13 @@
    "capped": true,
    "designations": {
     "2576702": {
-     "changed_at": "2026-12-06T16:35:51Z",
+     "changed_at": "2026-12-06T16:40:53Z",
      "detail": "Illness",
-     "feed_date": "2026-12-06T16:34Z",
+     "feed_date": "2026-12-02T23:59Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Bud Dupree",
      "pos": "LB",
-     "status": "Out"
+     "status": "Questionable"
     },
     "3123076": {
      "changed_at": null,
@@ -1162,7 +1216,7 @@
     "4241597": {
      "changed_at": null,
      "detail": "Knee",
-     "feed_date": "2026-12-06T16:34Z",
+     "feed_date": "2026-12-05T00:18Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Daiyan Henley",
      "pos": "LB",
@@ -1171,7 +1225,7 @@
     "4362477": {
      "changed_at": null,
      "detail": "Concussion",
-     "feed_date": "2026-12-06T16:34Z",
+     "feed_date": "2026-12-05T00:15Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Derius Davis",
      "pos": "WR",
@@ -1180,7 +1234,7 @@
     "4430968": {
      "changed_at": null,
      "detail": "Knee - MCL",
-     "feed_date": "2026-12-06T16:34Z",
+     "feed_date": "2026-12-04T21:48Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Kimani Vidal",
      "pos": "RB",
@@ -1198,7 +1252,7 @@
     "4682789": {
      "changed_at": null,
      "detail": "Concussion",
-     "feed_date": "2026-12-06T16:34Z",
+     "feed_date": "2026-12-05T01:59Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Logan Taylor",
      "pos": "G",
@@ -1585,7 +1639,17 @@
     }
    },
    "id": "28",
-   "players": {},
+   "players": {
+    "5081432": {
+     "feed_date": "2026-12-02T17:42Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "jersey": "",
+     "name": "Antonio Williams",
+     "pos": "WR",
+     "reason": "Knee - Meniscus",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": null,
    "rows_returned": 25,
@@ -1856,6 +1920,15 @@
   "4": {
    "capped": true,
    "designations": {
+    "3125356": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-06T16:35Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "name": "Jalen Davis",
+     "pos": "CB",
+     "status": "Out"
+    },
     "3915511": {
      "changed_at": null,
      "detail": "Ankle",
@@ -1866,13 +1939,13 @@
      "status": "Questionable"
     },
     "4239993": {
-     "changed_at": null,
+     "changed_at": "2026-12-06T16:40:53Z",
      "detail": "Hamstring",
      "feed_date": "2026-12-06T13:02Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Tee Higgins",
      "pos": "WR",
-     "status": "Questionable"
+     "status": "Out"
     },
     "4427729": {
      "changed_at": null,
@@ -1882,10 +1955,83 @@
      "name": "Demetrius Knight Jr.",
      "pos": "LB",
      "status": "Out"
+    },
+    "4689117": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-06T16:35Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "name": "Brian Parker II",
+     "pos": "OT",
+     "status": "Out"
+    },
+    "4870866": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-06T16:35Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "name": "Connor Lew",
+     "pos": "C",
+     "status": "Out"
+    },
+    "5081542": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-06T16:35Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "name": "Landon Robinson",
+     "pos": "DT",
+     "status": "Out"
     }
    },
    "id": "4",
-   "players": {},
+   "players": {
+    "3125356": {
+     "feed_date": "2026-12-06T16:35Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "jersey": "",
+     "name": "Jalen Davis",
+     "pos": "CB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4239993": {
+     "feed_date": "2026-12-06T13:02Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "jersey": "",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "reason": "Hamstring",
+     "via": "poll"
+    },
+    "4689117": {
+     "feed_date": "2026-12-06T16:35Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "jersey": "",
+     "name": "Brian Parker II",
+     "pos": "OT",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4870866": {
+     "feed_date": "2026-12-06T16:35Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "jersey": "",
+     "name": "Connor Lew",
+     "pos": "C",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "5081542": {
+     "feed_date": "2026-12-06T16:35Z",
+     "first_seen": "2026-12-06T16:40:53Z",
+     "jersey": "",
+     "name": "Landon Robinson",
+     "pos": "DT",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": null,
    "rows_returned": 25,
@@ -1897,7 +2043,7 @@
     "3115336": {
      "changed_at": null,
      "detail": "Hamstring",
-     "feed_date": "2026-12-06T16:33Z",
+     "feed_date": "2026-12-04T23:35Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Derek Barnett",
      "pos": "DE",
@@ -1924,7 +2070,7 @@
     "4613104": {
      "changed_at": null,
      "detail": "Quadriceps",
-     "feed_date": "2026-12-06T16:33Z",
+     "feed_date": "2026-12-05T00:33Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Malachi Corley",
      "pos": "WR",
@@ -1950,8 +2096,8 @@
     },
     "4832800": {
      "changed_at": null,
-     "detail": "Quadriceps",
-     "feed_date": "2026-12-04T17:17Z",
+     "detail": "",
+     "feed_date": "2026-12-06T15:02Z",
      "first_seen": "2026-12-06T00:00:53Z",
      "name": "Denzel Boston",
      "pos": "WR",
