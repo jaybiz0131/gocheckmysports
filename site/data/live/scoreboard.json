@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T01:11:28Z",
+ "fetched_at": "2026-12-06T01:16:28Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2038,6 +2038,82 @@
    "league": "CFB",
    "games": [
     {
+     "id": "401869534",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "12:00 - 1st",
+     "detail": "12:00",
+     "period": 1,
+     "start_utc": "2026-12-06T01:00Z",
+     "network": "Fox",
+     "home": {
+      "abbr": "IU",
+      "full": "Indiana Hoosiers",
+      "name": "Indiana",
+      "school": "Indiana",
+      "mascot": "Hoosiers",
+      "rank": 11,
+      "score": "0",
+      "record": "10-2",
+      "periods": [
+       "0"
+      ],
+      "id": "84",
+      "color": "#970310",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "UCLA",
+      "full": "UCLA Bruins",
+      "name": "UCLA",
+      "school": "UCLA",
+      "mascot": "Bruins",
+      "rank": 14,
+      "score": "0",
+      "record": "10-2",
+      "periods": [
+       "0"
+      ],
+      "id": "26",
+      "color": "#2774ae",
+      "alt_color": "#f2a900"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "T. Dieffenbach",
+       "line": "4/4, 17 YDS",
+       "team": "26"
+      },
+      {
+       "cat": "RUSH",
+       "name": "W. Knight",
+       "line": "2 CAR, 3 YDS",
+       "team": "26"
+      },
+      {
+       "cat": "REC",
+       "name": "B. Loftin",
+       "line": "1 REC, 8 YDS",
+       "team": "26"
+      }
+     ],
+     "situation": "2nd & 10 at UCLA 45",
+     "possession": "84",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.04999999999999999,
+     "venue_indoor": true,
+     "venue": "Lucas Oil Stadium",
+     "venue_id": "3812",
+     "venue_city": "Indianapolis",
+     "venue_state": "IN",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401869545",
      "league": "CFB",
      "state": "post",
@@ -2202,84 +2278,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-05T20:16:01Z"
-    },
-    {
-     "id": "401869534",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/5 - 8:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-06T01:00Z",
-     "network": "Fox",
-     "home": {
-      "abbr": "IU",
-      "full": "Indiana Hoosiers",
-      "name": "Indiana",
-      "school": "Indiana",
-      "mascot": "Hoosiers",
-      "rank": 11,
-      "score": "0",
-      "record": "10-2",
-      "periods": [],
-      "id": "84",
-      "color": "#970310",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "UCLA",
-      "full": "UCLA Bruins",
-      "name": "UCLA",
-      "school": "UCLA",
-      "mascot": "Bruins",
-      "rank": 14,
-      "score": "0",
-      "record": "10-2",
-      "periods": [],
-      "id": "26",
-      "color": "#2774ae",
-      "alt_color": "#f2a900"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Hoover",
-       "line": "2265 YDS, 23 TD, 2 INT",
-       "team": "84"
-      },
-      {
-       "cat": "RUSH",
-       "name": "L. Beebe Jr.",
-       "line": "176 CAR, 924 YDS, 4 TD",
-       "team": "84"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Becker",
-       "line": "64 REC, 1246 YDS, 13 TD",
-       "team": "84"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": true,
-     "venue": "Lucas Oil Stadium",
-     "venue_id": "3812",
-     "venue_city": "Indianapolis",
-     "venue_state": "IN",
-     "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "IU -14",
-      "spread": -14.0,
-      "total": 40.5,
-      "favorite": "home"
-     }
     },
     {
      "id": "401869533",
@@ -2782,11 +2780,11 @@
     {
      "id": "401869532",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/5 - 8:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "15:00 - 1st",
+     "detail": "15:00",
+     "period": 1,
      "start_utc": "2026-12-06T01:00Z",
      "network": "ABC",
      "home": {
@@ -2798,7 +2796,9 @@
       "rank": null,
       "score": "0",
       "record": "10-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2636",
       "color": "#0c2340",
       "alt_color": "#f15a22"
@@ -2812,50 +2812,27 @@
       "rank": null,
       "score": "0",
       "record": "8-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "249",
       "color": "#068f33",
       "alt_color": "#ffffff"
      },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "T. Jackson",
-       "line": "3005 YDS, 23 TD, 6 INT",
-       "team": "249"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. White",
-       "line": "212 CAR, 1419 YDS, 16 TD",
-       "team": "249"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Stevenson",
-       "line": "62 REC, 1030 YDS, 8 TD",
-       "team": "249"
-      }
-     ],
-     "situation": "",
+     "leaders": [],
+     "situation": "1st & 10 at UNT 25",
      "possession": "",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": true,
      "venue": "Alamodome",
      "venue_id": "3604",
      "venue_city": "San Antonio",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "UTSA -4.5",
-      "spread": -4.5,
-      "total": 57.5,
-      "favorite": "home"
-     }
+     "line": null
     }
    ]
   },
@@ -3250,9 +3227,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "End of 1st",
-     "detail": "0.1",
-     "period": 1,
+     "status_short": "9:54 - 2nd",
+     "detail": "9:54",
+     "period": 2,
      "start_utc": "2026-12-06T00:30Z",
      "network": "Prime Video",
      "home": {
@@ -3262,10 +3239,11 @@
       "school": "Detroit",
       "mascot": "Pistons",
       "rank": null,
-      "score": "28",
+      "score": "33",
       "record": "14-7",
       "periods": [
-       "28"
+       "28",
+       "5"
       ],
       "id": "8",
       "color": "#1d428a",
@@ -3278,10 +3256,11 @@
       "school": "Boston",
       "mascot": "Celtics",
       "rank": null,
-      "score": "25",
+      "score": "27",
       "record": "14-8",
       "periods": [
-       "25"
+       "25",
+       "2"
       ],
       "id": "2",
       "color": "#008348",
@@ -3293,7 +3272,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.125,
+     "progress": 0.33499999999999996,
      "venue_indoor": true,
      "venue": "Little Caesars Arena",
      "venue_id": "5404",
@@ -3681,8 +3660,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "20:00 - 2nd",
-     "detail": "20:00",
+     "status_short": "18:32 - 2nd",
+     "detail": "18:32",
      "period": 2,
      "start_utc": "2026-12-06T00:00Z",
      "network": "The Spot - MTN",
@@ -3693,9 +3672,10 @@
       "school": "Ottawa",
       "mascot": "Senators",
       "rank": null,
-      "score": "1",
+      "score": "2",
       "record": "18-9-3",
       "periods": [
+       "1",
        "1"
       ],
       "id": "14",
@@ -3712,6 +3692,7 @@
       "score": "0",
       "record": "17-8-2",
       "periods": [
+       "0",
        "0"
       ],
       "id": "20",
@@ -3724,7 +3705,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3333333333333333,
+     "progress": 0.35777777777777775,
      "venue_indoor": true,
      "venue": "Canadian Tire Centre",
      "venue_id": "1832",
@@ -3738,8 +3719,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "13:58 - 2nd",
-     "detail": "13:58",
+     "status_short": "11:38 - 2nd",
+     "detail": "11:38",
      "period": 2,
      "start_utc": "2026-12-06T00:00Z",
      "network": "MSG",
@@ -3783,7 +3764,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.43388888888888894,
+     "progress": 0.4727777777777778,
      "venue_indoor": true,
      "venue": "Madison Square Garden",
      "venue_id": "1830",
@@ -3797,8 +3778,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "19:47 - 2nd",
-     "detail": "19:47",
+     "status_short": "16:19 - 2nd",
+     "detail": "16:19",
      "period": 2,
      "start_utc": "2026-12-06T00:00Z",
      "network": "CARNHL",
@@ -3842,7 +3823,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.33694444444444444,
+     "progress": 0.3947222222222222,
      "venue_indoor": true,
      "venue": "Lenovo Center",
      "venue_id": "999",
@@ -3856,8 +3837,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "19:01 - 2nd",
-     "detail": "19:01",
+     "status_short": "15:50 - 2nd",
+     "detail": "15:50",
      "period": 2,
      "start_utc": "2026-12-06T00:00Z",
      "network": "NHL Net",
@@ -3885,11 +3866,11 @@
       "school": "Winnipeg",
       "mascot": "Jets",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "14-11-5",
       "periods": [
        "0",
-       "0"
+       "1"
       ],
       "id": "28",
       "color": "#002d62",
@@ -3901,7 +3882,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.34972222222222227,
+     "progress": 0.40277777777777785,
      "venue_indoor": true,
      "venue": "T-Mobile Arena",
      "venue_id": "5060",
@@ -3915,8 +3896,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "19:02 - 1st",
-     "detail": "19:02",
+     "status_short": "15:37 - 1st",
+     "detail": "15:37",
      "period": 1,
      "start_utc": "2026-12-06T01:00Z",
      "network": "NBC Sports Phil",
@@ -3958,7 +3939,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.02,
+     "progress": 0.07305555555555554,
      "venue_indoor": true,
      "venue": "Grand Casino Arena",
      "venue_id": "1835",
