@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T05:06:52Z",
+ "fetched_at": "2026-12-06T05:11:52Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2704,9 +2704,9 @@
     {
      "id": "401869532",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "OT",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final/OT",
      "detail": "0:00",
      "period": 5,
      "start_utc": "2026-12-06T01:00Z",
@@ -2718,8 +2718,8 @@
       "school": "UTSA",
       "mascot": "Roadrunners",
       "rank": null,
-      "score": "37",
-      "record": "10-2",
+      "score": "39",
+      "record": "11-2",
       "periods": [
        "7",
        "7",
@@ -2739,7 +2739,7 @@
       "mascot": "Mean Green",
       "rank": null,
       "score": "38",
-      "record": "8-4",
+      "record": "8-5",
       "periods": [
        "7",
        "3",
@@ -2772,18 +2772,19 @@
       }
      ],
      "situation": "",
-     "possession": "2636",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 0,
-     "progress": 1.0,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Alamodome",
      "venue_id": "3604",
      "venue_city": "San Antonio",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-06T05:11:52Z"
     },
     {
      "id": "401869536",
@@ -3325,8 +3326,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "7:46 - 4th",
-     "detail": "7:46",
+     "status_short": "4:54 - 4th",
+     "detail": "4:54",
      "period": 4,
      "start_utc": "2026-12-06T03:00Z",
      "network": "Prime Video",
@@ -3337,13 +3338,13 @@
       "school": "Portland",
       "mascot": "Trail Blazers",
       "rank": null,
-      "score": "70",
+      "score": "78",
       "record": "15-7",
       "periods": [
        "23",
        "19",
        "18",
-       "10"
+       "18"
       ],
       "id": "22",
       "color": "#e03a3e",
@@ -3356,13 +3357,13 @@
       "school": "Memphis",
       "mascot": "Grizzlies",
       "rank": null,
-      "score": "83",
+      "score": "92",
       "record": "15-8",
       "periods": [
        "19",
        "32",
        "23",
-       "9"
+       "18"
       ],
       "id": "29",
       "color": "#5d76a9",
@@ -3374,7 +3375,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8705555555555555,
+     "progress": 0.9183333333333333,
      "venue_indoor": true,
      "venue": "Moda Center",
      "venue_id": "3423",
@@ -4017,8 +4018,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "20:00 - 3rd",
-     "detail": "20:00",
+     "status_short": "17:05 - 3rd",
+     "detail": "17:05",
      "period": 3,
      "start_utc": "2026-12-06T03:00Z",
      "network": "Utah 16",
@@ -4064,7 +4065,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6666666666666666,
+     "progress": 0.7152777777777778,
      "venue_indoor": true,
      "venue": "crypto.com Arena",
      "venue_id": "1841",
@@ -4078,8 +4079,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "15:40 - 3rd",
-     "detail": "15:40",
+     "status_short": "13:47 - 3rd",
+     "detail": "13:47",
      "period": 3,
      "start_utc": "2026-12-06T03:00Z",
      "network": "ESPN+",
@@ -4090,12 +4091,12 @@
       "school": "Vancouver",
       "mascot": "Canucks",
       "rank": null,
-      "score": "1",
+      "score": "2",
       "record": "6-23-2",
       "periods": [
        "0",
        "1",
-       "0"
+       "1"
       ],
       "id": "22",
       "color": "#003e7e",
@@ -4108,12 +4109,12 @@
       "school": "Dallas",
       "mascot": "Stars",
       "rank": null,
-      "score": "4",
+      "score": "5",
       "record": "17-9-2",
       "periods": [
        "2",
        "2",
-       "0"
+       "1"
       ],
       "id": "9",
       "color": "#20864c",
@@ -4125,7 +4126,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.7388888888888889,
+     "progress": 0.7702777777777777,
      "venue_indoor": true,
      "venue": "Rogers Arena",
      "venue_id": "1833",
