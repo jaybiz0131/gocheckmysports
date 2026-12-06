@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T04:26:53Z",
+ "fetched_at": "2026-12-06T04:56:52Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2038,88 +2038,6 @@
    "league": "CFB",
    "games": [
     {
-     "id": "401869534",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:56 - 4th",
-     "detail": "1:56",
-     "period": 4,
-     "start_utc": "2026-12-06T01:00Z",
-     "network": "Fox",
-     "home": {
-      "abbr": "IU",
-      "full": "Indiana Hoosiers",
-      "name": "Indiana",
-      "school": "Indiana",
-      "mascot": "Hoosiers",
-      "rank": 11,
-      "score": "31",
-      "record": "10-2",
-      "periods": [
-       "3",
-       "14",
-       "7",
-       "7"
-      ],
-      "id": "84",
-      "color": "#970310",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "UCLA",
-      "full": "UCLA Bruins",
-      "name": "UCLA",
-      "school": "UCLA",
-      "mascot": "Bruins",
-      "rank": 14,
-      "score": "21",
-      "record": "10-2",
-      "periods": [
-       "7",
-       "7",
-       "0",
-       "7"
-      ],
-      "id": "26",
-      "color": "#2774ae",
-      "alt_color": "#f2a900"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "T. Dieffenbach",
-       "line": "23/41, 169 YDS, 1 TD",
-       "team": "26"
-      },
-      {
-       "cat": "RUSH",
-       "name": "W. Knight",
-       "line": "15 CAR, 116 YDS, 1 TD",
-       "team": "26"
-      },
-      {
-       "cat": "REC",
-       "name": "S. Morgan",
-       "line": "8 REC, 57 YDS",
-       "team": "26"
-      }
-     ],
-     "situation": "",
-     "possession": "26",
-     "red_zone": false,
-     "to_home": 1,
-     "to_away": 0,
-     "progress": 0.9677777777777778,
-     "venue_indoor": true,
-     "venue": "Lucas Oil Stadium",
-     "venue_id": "3812",
-     "venue_city": "Indianapolis",
-     "venue_state": "IN",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
      "id": "401869545",
      "league": "CFB",
      "state": "post",
@@ -2284,6 +2202,89 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-05T20:16:01Z"
+    },
+    {
+     "id": "401869534",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-06T01:00Z",
+     "network": "Fox",
+     "home": {
+      "abbr": "IU",
+      "full": "Indiana Hoosiers",
+      "name": "Indiana",
+      "school": "Indiana",
+      "mascot": "Hoosiers",
+      "rank": 11,
+      "score": "31",
+      "record": "11-2",
+      "periods": [
+       "3",
+       "14",
+       "7",
+       "7"
+      ],
+      "id": "84",
+      "color": "#970310",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "UCLA",
+      "full": "UCLA Bruins",
+      "name": "UCLA",
+      "school": "UCLA",
+      "mascot": "Bruins",
+      "rank": 14,
+      "score": "21",
+      "record": "10-3",
+      "periods": [
+       "7",
+       "7",
+       "0",
+       "7"
+      ],
+      "id": "26",
+      "color": "#2774ae",
+      "alt_color": "#f2a900"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "T. Dieffenbach",
+       "line": "23/44, 169 YDS, 1 TD, 1 INT",
+       "team": "26"
+      },
+      {
+       "cat": "RUSH",
+       "name": "W. Knight",
+       "line": "15 CAR, 116 YDS, 1 TD",
+       "team": "26"
+      },
+      {
+       "cat": "REC",
+       "name": "S. Morgan",
+       "line": "8 REC, 57 YDS",
+       "team": "26"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": true,
+     "venue": "Lucas Oil Stadium",
+     "venue_id": "3812",
+     "venue_city": "Indianapolis",
+     "venue_state": "IN",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-06T04:36:52Z"
     },
     {
      "id": "401869533",
@@ -2705,9 +2706,9 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "5:37 - 4th",
-     "detail": "5:37",
-     "period": 4,
+     "status_short": "OT",
+     "detail": "0:00",
+     "period": 5,
      "start_utc": "2026-12-06T01:00Z",
      "network": "ABC",
      "home": {
@@ -2717,13 +2718,14 @@
       "school": "UTSA",
       "mascot": "Roadrunners",
       "rank": null,
-      "score": "28",
+      "score": "31",
       "record": "10-2",
       "periods": [
        "7",
        "7",
        "7",
-       "7"
+       "10",
+       "0"
       ],
       "id": "2636",
       "color": "#0c2340",
@@ -2736,12 +2738,13 @@
       "school": "North Texas",
       "mascot": "Mean Green",
       "rank": null,
-      "score": "28",
+      "score": "31",
       "record": "8-4",
       "periods": [
        "7",
        "3",
        "18",
+       "3",
        "0"
       ],
       "id": "249",
@@ -2752,13 +2755,13 @@
       {
        "cat": "PASS",
        "name": "O. McCown",
-       "line": "15/21, 132 YDS, 2 TD",
+       "line": "19/30, 154 YDS, 2 TD, 1 INT",
        "team": "2636"
       },
       {
        "cat": "RUSH",
        "name": "J. Tyre",
-       "line": "17 CAR, 113 YDS",
+       "line": "18 CAR, 109 YDS",
        "team": "249"
       },
       {
@@ -2768,12 +2771,12 @@
        "team": "249"
       }
      ],
-     "situation": "3rd & 1 at UNT 49",
-     "possession": "249",
-     "red_zone": false,
-     "to_home": 1,
+     "situation": "",
+     "possession": "",
+     "red_zone": true,
+     "to_home": 0,
      "to_away": 0,
-     "progress": 0.9063888888888889,
+     "progress": 1.0,
      "venue_indoor": true,
      "venue": "Alamodome",
      "venue_id": "3604",
@@ -3322,9 +3325,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "10:36 - 3rd",
-     "detail": "10:36",
-     "period": 3,
+     "status_short": "9:44 - 4th",
+     "detail": "9:44",
+     "period": 4,
      "start_utc": "2026-12-06T03:00Z",
      "network": "Prime Video",
      "home": {
@@ -3334,12 +3337,13 @@
       "school": "Portland",
       "mascot": "Trail Blazers",
       "rank": null,
-      "score": "45",
+      "score": "66",
       "record": "15-7",
       "periods": [
        "23",
        "19",
-       "3"
+       "18",
+       "6"
       ],
       "id": "22",
       "color": "#e03a3e",
@@ -3352,12 +3356,13 @@
       "school": "Memphis",
       "mascot": "Grizzlies",
       "rank": null,
-      "score": "53",
+      "score": "80",
       "record": "15-8",
       "periods": [
        "19",
        "32",
-       "2"
+       "23",
+       "6"
       ],
       "id": "29",
       "color": "#5d76a9",
@@ -3369,7 +3374,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.5733333333333334,
+     "progress": 0.8377777777777777,
      "venue_indoor": true,
      "venue": "Moda Center",
      "venue_id": "3423",
@@ -4012,8 +4017,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "10:55 - 2nd",
-     "detail": "10:55",
+     "status_short": "End of 2nd",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2026-12-06T03:00Z",
      "network": "Utah 16",
@@ -4024,11 +4029,11 @@
       "school": "Los Angeles",
       "mascot": "Kings",
       "rank": null,
-      "score": "3",
+      "score": "4",
       "record": "11-13-2",
       "periods": [
        "3",
-       "0"
+       "1"
       ],
       "id": "8",
       "color": "#121212",
@@ -4041,11 +4046,11 @@
       "school": "Utah",
       "mascot": "Mammoth",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "16-12-3",
       "periods": [
        "0",
-       "0"
+       "1"
       ],
       "id": "129764",
       "color": "",
@@ -4057,7 +4062,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.4847222222222222,
+     "progress": 0.6666666666666666,
      "venue_indoor": true,
      "venue": "crypto.com Arena",
      "venue_id": "1841",
@@ -4071,8 +4076,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "8:04 - 2nd",
-     "detail": "8:04",
+     "status_short": "End of 2nd",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2026-12-06T03:00Z",
      "network": "ESPN+",
@@ -4100,11 +4105,11 @@
       "school": "Dallas",
       "mascot": "Stars",
       "rank": null,
-      "score": "3",
+      "score": "4",
       "record": "17-9-2",
       "periods": [
        "2",
-       "1"
+       "2"
       ],
       "id": "9",
       "color": "#20864c",
@@ -4116,7 +4121,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.5322222222222223,
+     "progress": 0.6666666666666666,
      "venue_indoor": true,
      "venue": "Rogers Arena",
      "venue_id": "1833",
