@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T03:45:58Z",
+ "fetched_at": "2026-12-08T03:50:57Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "6:51 - 4th",
-     "detail": "6:51",
+     "status_short": "6:22 - 4th",
+     "detail": "6:22",
      "period": 4,
      "start_utc": "2026-12-08T01:15Z",
      "network": "ESPN",
@@ -56,7 +56,7 @@
       {
        "cat": "PASS",
        "name": "D. Prescott",
-       "line": "15/22, 182 YDS, 1 TD, 1 INT",
+       "line": "16/24, 193 YDS, 1 TD, 2 INT",
        "team": "6"
       },
       {
@@ -72,12 +72,12 @@
        "team": "6"
       }
      ],
-     "situation": "4th & 2 at 50",
-     "possession": "6",
+     "situation": "3rd & 5 at DAL 25",
+     "possession": "26",
      "red_zone": false,
      "to_home": 1,
      "to_away": 3,
-     "progress": 0.8858333333333334,
+     "progress": 0.893888888888889,
      "venue_indoor": false,
      "venue": "Lumen Field",
      "venue_id": "3673",
@@ -4392,10 +4392,10 @@
     {
      "id": "401937106",
      "league": "NBA",
-     "state": "in",
-     "completed": false,
-     "status_short": "0.1 - 4th",
-     "detail": "0.1",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0.0",
      "period": 4,
      "start_utc": "2026-12-08T01:00Z",
      "network": "GCSEN",
@@ -4407,7 +4407,7 @@
       "mascot": "Pelicans",
       "rank": null,
       "score": "119",
-      "record": "7-16",
+      "record": "7-17",
       "periods": [
        "20",
        "34",
@@ -4426,7 +4426,7 @@
       "mascot": "Warriors",
       "rank": null,
       "score": "120",
-      "record": "11-10",
+      "record": "12-10",
       "periods": [
        "23",
        "33",
@@ -4443,14 +4443,15 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.875,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Smoothie King Center",
      "venue_id": "985",
      "venue_city": "New Orleans",
      "venue_state": "LA",
      "venue_country": "",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-08T03:50:57Z"
     }
    ]
   },
