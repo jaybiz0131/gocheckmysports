@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T04:20:01Z",
+ "fetched_at": "2026-12-11T04:25:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,10 +7,10 @@
     {
      "id": "401873109",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:37 - 4th",
-     "detail": "0:37",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-11T01:15Z",
      "network": "Prime Video",
@@ -22,7 +22,7 @@
       "mascot": "Patriots",
       "rank": null,
       "score": "9",
-      "record": "7-5",
+      "record": "7-6",
       "periods": [
        "0",
        "3",
@@ -41,7 +41,7 @@
       "mascot": "Vikings",
       "rank": null,
       "score": "10",
-      "record": "9-3",
+      "record": "10-3",
       "periods": [
        "0",
        "0",
@@ -72,19 +72,20 @@
        "team": "16"
       }
      ],
-     "situation": "2nd & 11 at NE 46",
-     "possession": "16",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 1,
-     "to_away": 0,
-     "progress": 0.9897222222222222,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Gillette Stadium",
      "venue_id": "3738",
      "venue_city": "Foxborough",
      "venue_state": "MA",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-11T04:25:01Z"
     },
     {
      "id": "401873119",
@@ -2871,8 +2872,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "4:42 - 4th",
-     "detail": "4:42",
+     "status_short": "1:52 - 4th",
+     "detail": "1:52",
      "period": 4,
      "start_utc": "2026-12-11T02:00Z",
      "network": "Arizona's Family 3TV",
@@ -2883,13 +2884,13 @@
       "school": "Phoenix",
       "mascot": "Suns",
       "rank": null,
-      "score": "94",
+      "score": "104",
       "record": "10-12",
       "periods": [
        "29",
        "28",
        "21",
-       "16"
+       "26"
       ],
       "id": "21",
       "color": "#29127a",
@@ -2902,13 +2903,13 @@
       "school": "Oklahoma City",
       "mascot": "Thunder",
       "rank": null,
-      "score": "113",
+      "score": "117",
       "record": "11-12",
       "periods": [
        "33",
        "26",
        "31",
-       "20"
+       "27"
       ],
       "id": "25",
       "color": "#007ac1",
@@ -2920,7 +2921,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9216666666666666,
+     "progress": 0.9688888888888889,
      "venue_indoor": true,
      "venue": "Mortgage Matchup Center",
      "venue_id": "1949",
@@ -3052,9 +3053,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "Halftime",
-     "detail": "0.0",
-     "period": 2,
+     "status_short": "10:28 - 3rd",
+     "detail": "10:28",
+     "period": 3,
      "start_utc": "2026-12-11T03:00Z",
      "network": "DAZN MIN",
      "home": {
@@ -3064,11 +3065,12 @@
       "school": "Sacramento",
       "mascot": "Kings",
       "rank": null,
-      "score": "50",
+      "score": "52",
       "record": "2-20",
       "periods": [
        "24",
-       "26"
+       "26",
+       "2"
       ],
       "id": "23",
       "color": "#5a2d81",
@@ -3085,7 +3087,8 @@
       "record": "18-6",
       "periods": [
        "22",
-       "30"
+       "30",
+       "0"
       ],
       "id": "16",
       "color": "#266092",
@@ -3097,7 +3100,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.375,
+     "progress": 0.5755555555555556,
      "venue_indoor": true,
      "venue": "Golden 1 Center",
      "venue_id": "5310",
@@ -3111,8 +3114,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "7:31 - 2nd",
-     "detail": "7:31",
+     "status_short": "6:44 - 2nd",
+     "detail": "6:44",
      "period": 2,
      "start_utc": "2026-12-11T03:30Z",
      "network": "ClipperVision",
@@ -3123,11 +3126,11 @@
       "school": "LA",
       "mascot": "Clippers",
       "rank": null,
-      "score": "35",
+      "score": "38",
       "record": "5-17",
       "periods": [
        "28",
-       "9"
+       "10"
       ],
       "id": "12",
       "color": "#12173f",
@@ -3156,7 +3159,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.37472222222222223,
+     "progress": 0.3877777777777778,
      "venue_indoor": true,
      "venue": "Intuit Dome",
      "venue_id": "10642",
@@ -3673,8 +3676,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "12:03 - 3rd",
-     "detail": "12:03",
+     "status_short": "8:44 - 3rd",
+     "detail": "8:44",
      "period": 3,
      "start_utc": "2026-12-11T02:00Z",
      "network": "Utah 16",
@@ -3720,7 +3723,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.7991666666666667,
+     "progress": 0.8544444444444445,
      "venue_indoor": true,
      "venue": "Delta Center",
      "venue_id": "3093",
@@ -3734,8 +3737,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "6:22 - 3rd",
-     "detail": "6:22",
+     "status_short": "4:22 - 3rd",
+     "detail": "4:22",
      "period": 3,
      "start_utc": "2026-12-11T02:00Z",
      "network": "ESPN+",
@@ -3746,12 +3749,12 @@
       "school": "Vancouver",
       "mascot": "Canucks",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "6-25-2",
       "periods": [
        "0",
        "0",
-       "0"
+       "1"
       ],
       "id": "22",
       "color": "#003e7e",
@@ -3781,7 +3784,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8938888888888888,
+     "progress": 0.9272222222222223,
      "venue_indoor": true,
      "venue": "Rogers Arena",
      "venue_id": "1833",
@@ -3795,8 +3798,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "3:19 - 2nd",
-     "detail": "3:19",
+     "status_short": "1:19 - 2nd",
+     "detail": "1:19",
      "period": 2,
      "start_utc": "2026-12-11T02:50Z",
      "network": "ESPN",
@@ -3824,11 +3827,11 @@
       "school": "Washington",
       "mascot": "Capitals",
       "rank": null,
-      "score": "4",
+      "score": "5",
       "record": "15-13-0",
       "periods": [
        "1",
-       "3"
+       "4"
       ],
       "id": "23",
       "color": "#d71830",
@@ -3840,7 +3843,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6113888888888889,
+     "progress": 0.6447222222222222,
      "venue_indoor": true,
      "venue": "Climate Pledge Arena",
      "venue_id": "7224",
