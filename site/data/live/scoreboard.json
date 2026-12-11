@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T03:10:02Z",
+ "fetched_at": "2026-12-11T03:15:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "6:09 - 3rd",
-     "detail": "6:09",
+     "status_short": "5:10 - 3rd",
+     "detail": "5:10",
      "period": 3,
      "start_utc": "2026-12-11T01:15Z",
      "network": "Prime Video",
@@ -70,12 +70,12 @@
        "team": "16"
       }
      ],
-     "situation": "",
+     "situation": "1st & 10 at MIN 35",
      "possession": "16",
-     "red_zone": true,
+     "red_zone": false,
      "to_home": 3,
      "to_away": 2,
-     "progress": 0.6475,
+     "progress": 0.6638888888888889,
      "venue_indoor": false,
      "venue": "Gillette Stadium",
      "venue_id": "3738",
@@ -2356,7 +2356,7 @@
      "state": "post",
      "completed": true,
      "status_short": "Final",
-     "detail": "0.0",
+     "detail": "12:00",
      "period": 4,
      "start_utc": "2026-12-11T00:00Z",
      "network": "",
@@ -2609,10 +2609,10 @@
     {
      "id": "401937110",
      "league": "NBA",
-     "state": "in",
-     "completed": false,
-     "status_short": "12.0 - OT",
-     "detail": "12.0",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final/OT",
+     "detail": "0.0",
      "period": 5,
      "start_utc": "2026-12-11T00:30Z",
      "network": "DAZN (YES)",
@@ -2623,14 +2623,14 @@
       "school": "Brooklyn",
       "mascot": "Nets",
       "rank": null,
-      "score": "120",
-      "record": "7-15",
+      "score": "121",
+      "record": "8-15",
       "periods": [
        "25",
        "28",
        "25",
        "30",
-       "12"
+       "13"
       ],
       "id": "17",
       "color": "#000000",
@@ -2643,14 +2643,14 @@
       "school": "New Orleans",
       "mascot": "Pelicans",
       "rank": null,
-      "score": "113",
-      "record": "7-17",
+      "score": "116",
+      "record": "7-18",
       "periods": [
        "29",
        "24",
        "26",
        "29",
-       "5"
+       "8"
       ],
       "id": "3",
       "color": "#0a2240",
@@ -2662,14 +2662,15 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 1.0,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Barclays Center",
      "venue_id": "3559",
      "venue_city": "Brooklyn",
      "venue_state": "NY",
      "venue_country": "",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-11T03:15:01Z"
     },
     {
      "id": "401937111",
@@ -2740,8 +2741,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "7:05 - 4th",
-     "detail": "7:05",
+     "status_short": "4:19 - 4th",
+     "detail": "4:19",
      "period": 4,
      "start_utc": "2026-12-11T01:00Z",
      "network": "MyMi",
@@ -2752,13 +2753,13 @@
       "school": "Milwaukee",
       "mascot": "Bucks",
       "rank": null,
-      "score": "103",
+      "score": "108",
       "record": "5-19",
       "periods": [
        "24",
        "29",
        "37",
-       "13"
+       "18"
       ],
       "id": "15",
       "color": "#00471b",
@@ -2771,13 +2772,13 @@
       "school": "Toronto",
       "mascot": "Raptors",
       "rank": null,
-      "score": "113",
+      "score": "118",
       "record": "9-13",
       "periods": [
        "31",
        "28",
        "40",
-       "14"
+       "19"
       ],
       "id": "28",
       "color": "#d91244",
@@ -2789,7 +2790,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8819444444444444,
+     "progress": 0.9280555555555555,
      "venue_indoor": true,
      "venue": "Fiserv Forum",
      "venue_id": "5777",
@@ -2803,8 +2804,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "11:38 - 4th",
-     "detail": "11:38",
+     "status_short": "9:47 - 4th",
+     "detail": "9:47",
      "period": 4,
      "start_utc": "2026-12-11T01:00Z",
      "network": "KFAA-TV",
@@ -2815,13 +2816,13 @@
       "school": "Dallas",
       "mascot": "Mavericks",
       "rank": null,
-      "score": "101",
+      "score": "103",
       "record": "12-10",
       "periods": [
        "41",
        "28",
        "32",
-       "0"
+       "2"
       ],
       "id": "6",
       "color": "#0064b1",
@@ -2834,13 +2835,13 @@
       "school": "Portland",
       "mascot": "Trail Blazers",
       "rank": null,
-      "score": "77",
+      "score": "87",
       "record": "15-8",
       "periods": [
        "39",
        "16",
        "22",
-       "0"
+       "10"
       ],
       "id": "22",
       "color": "#e03a3e",
@@ -2852,7 +2853,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8061111111111111,
+     "progress": 0.8369444444444445,
      "venue_indoor": true,
      "venue": "American Airlines Center",
      "venue_id": "516",
@@ -2866,8 +2867,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "1:54 - 2nd",
-     "detail": "1:54",
+     "status_short": "Halftime",
+     "detail": "0.0",
      "period": 2,
      "start_utc": "2026-12-11T02:00Z",
      "network": "Arizona's Family 3TV",
@@ -2878,11 +2879,11 @@
       "school": "Phoenix",
       "mascot": "Suns",
       "rank": null,
-      "score": "50",
+      "score": "57",
       "record": "10-12",
       "periods": [
        "29",
-       "21"
+       "28"
       ],
       "id": "21",
       "color": "#29127a",
@@ -2895,11 +2896,11 @@
       "school": "Oklahoma City",
       "mascot": "Thunder",
       "rank": null,
-      "score": "54",
+      "score": "59",
       "record": "11-12",
       "periods": [
        "33",
-       "21"
+       "26"
       ],
       "id": "25",
       "color": "#007ac1",
@@ -2911,7 +2912,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.4683333333333333,
+     "progress": 0.375,
      "venue_indoor": true,
      "venue": "Mortgage Matchup Center",
      "venue_id": "1949",
@@ -2923,11 +2924,11 @@
     {
      "id": "401937114",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/10 - 10:00 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "9:09 - 1st",
+     "detail": "9:09",
+     "period": 1,
      "start_utc": "2026-12-11T03:00Z",
      "network": "",
      "home": {
@@ -2937,9 +2938,11 @@
       "school": "Golden State",
       "mascot": "Warriors",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "12-10",
-      "periods": [],
+      "periods": [
+       "7"
+      ],
       "id": "9",
       "color": "#fdb927",
       "alt_color": "#1d428a"
@@ -2951,9 +2954,11 @@
       "school": "Denver",
       "mascot": "Nuggets",
       "rank": null,
-      "score": "0",
+      "score": "9",
       "record": "12-9",
-      "periods": [],
+      "periods": [
+       "9"
+      ],
       "id": "7",
       "color": "#0e2240",
       "alt_color": "#fec524"
@@ -2964,29 +2969,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.0975,
      "venue_indoor": true,
      "venue": "Chase Center",
      "venue_id": "6270",
      "venue_city": "San Francisco",
      "venue_state": "CA",
      "venue_country": "",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "DEN -1.5",
-      "spread": 1.5,
-      "total": 234.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401937115",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/10 - 10:00 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "10:15 - 1st",
+     "detail": "10:15",
+     "period": 1,
      "start_utc": "2026-12-11T03:00Z",
      "network": "Spectrum Sports Net",
      "home": {
@@ -2996,9 +2995,11 @@
       "school": "Los Angeles",
       "mascot": "Lakers",
       "rank": null,
-      "score": "0",
+      "score": "5",
       "record": "18-5",
-      "periods": [],
+      "periods": [
+       "5"
+      ],
       "id": "13",
       "color": "#552583",
       "alt_color": "#fdb927"
@@ -3010,9 +3011,11 @@
       "school": "Utah",
       "mascot": "Jazz",
       "rank": null,
-      "score": "0",
+      "score": "2",
       "record": "6-18",
-      "periods": [],
+      "periods": [
+       "2"
+      ],
       "id": "26",
       "color": "#4e008e",
       "alt_color": "#79a3dc"
@@ -3023,29 +3026,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.07916666666666666,
      "venue_indoor": true,
      "venue": "crypto.com Arena",
      "venue_id": "1841",
      "venue_city": "Los Angeles",
      "venue_state": "CA",
      "venue_country": "",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "LAL -6.5",
-      "spread": -6.5,
-      "total": 224.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401937116",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/10 - 10:00 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "8:18 - 1st",
+     "detail": "8:18",
+     "period": 1,
      "start_utc": "2026-12-11T03:00Z",
      "network": "DAZN MIN",
      "home": {
@@ -3055,9 +3052,11 @@
       "school": "Sacramento",
       "mascot": "Kings",
       "rank": null,
-      "score": "0",
+      "score": "4",
       "record": "2-20",
-      "periods": [],
+      "periods": [
+       "4"
+      ],
       "id": "23",
       "color": "#5a2d81",
       "alt_color": "#6a7a82"
@@ -3069,9 +3068,11 @@
       "school": "Minnesota",
       "mascot": "Timberwolves",
       "rank": null,
-      "score": "0",
+      "score": "8",
       "record": "18-6",
-      "periods": [],
+      "periods": [
+       "8"
+      ],
       "id": "16",
       "color": "#266092",
       "alt_color": "#79bc43"
@@ -3082,20 +3083,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.11166666666666666,
      "venue_indoor": true,
      "venue": "Golden 1 Center",
      "venue_id": "5310",
      "venue_city": "Sacramento",
      "venue_state": "CA",
      "venue_country": "",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "MIN -10.5",
-      "spread": 10.5,
-      "total": 217.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401937117",
@@ -3664,8 +3659,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "20:00 - 2nd",
-     "detail": "20:00",
+     "status_short": "17:11 - 2nd",
+     "detail": "17:11",
      "period": 2,
      "start_utc": "2026-12-11T02:00Z",
      "network": "Utah 16",
@@ -3709,7 +3704,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3333333333333333,
+     "progress": 0.38027777777777777,
      "venue_indoor": true,
      "venue": "Delta Center",
      "venue_id": "3093",
@@ -3723,8 +3718,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "16:06 - 2nd",
-     "detail": "16:06",
+     "status_short": "12:14 - 2nd",
+     "detail": "12:14",
      "period": 2,
      "start_utc": "2026-12-11T02:00Z",
      "network": "ESPN+",
@@ -3768,7 +3763,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.39833333333333326,
+     "progress": 0.46277777777777773,
      "venue_indoor": true,
      "venue": "Rogers Arena",
      "venue_id": "1833",
@@ -3782,8 +3777,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "9:10 - 1st",
-     "detail": "9:10",
+     "status_short": "7:03 - 1st",
+     "detail": "7:03",
      "period": 1,
      "start_utc": "2026-12-11T02:50Z",
      "network": "ESPN",
@@ -3825,7 +3820,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.18055555555555558,
+     "progress": 0.21583333333333332,
      "venue_indoor": true,
      "venue": "Climate Pledge Arena",
      "venue_id": "7224",
