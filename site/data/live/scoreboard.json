@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T20:36:32Z",
+ "fetched_at": "2026-12-12T20:41:31Z",
  "leagues": [
   {
    "league": "NFL",
@@ -473,7 +473,7 @@
       "provider": "DraftKings",
       "detail": "DEN -3",
       "spread": 3.0,
-      "total": 43.5,
+      "total": 42.5,
       "favorite": "away"
      }
     },
@@ -2120,8 +2120,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "2:53 - 1st",
-     "detail": "2:53",
+     "status_short": "2:09 - 1st",
+     "detail": "2:09",
      "period": 1,
      "start_utc": "2026-12-12T20:00Z",
      "network": "CBS",
@@ -2177,12 +2177,12 @@
        "team": "2426"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at ARMY 35",
+     "possession": "349",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.20194444444444445,
+     "progress": 0.21416666666666667,
      "venue_indoor": false,
      "venue": "MetLife Stadium",
      "venue_id": "3839",
@@ -2899,8 +2899,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "6:06 - 3rd",
-     "detail": "6:06",
+     "status_short": "1:22 - 3rd",
+     "detail": "1:22",
      "period": 3,
      "start_utc": "2026-12-12T18:00Z",
      "network": "MSGSN",
@@ -2946,7 +2946,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8983333333333334,
+     "progress": 0.9772222222222222,
      "venue_indoor": true,
      "venue": "TD Garden",
      "venue_id": "1824",
@@ -3020,11 +3020,11 @@
     {
      "id": "401892911",
      "league": "NHL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/12 - 3:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "18:20 - 1st",
+     "detail": "18:20",
+     "period": 1,
      "start_utc": "2026-12-12T20:30Z",
      "network": "The Spot - MTN",
      "home": {
@@ -3036,7 +3036,9 @@
       "rank": null,
       "score": "0",
       "record": "17-10-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "20",
       "color": "#003e7e",
       "alt_color": "#ffffff"
@@ -3050,7 +3052,9 @@
       "rank": null,
       "score": "0",
       "record": "12-18-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "16",
       "color": "#000000",
       "alt_color": "#fdb71a"
@@ -3061,20 +3065,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.02777777777777779,
      "venue_indoor": true,
      "venue": "Benchmark International Arena",
      "venue_id": "1396",
      "venue_city": "Tampa",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "TB -148",
-      "spread": -1.5,
-      "total": 6.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401892912",
@@ -3660,7 +3658,7 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "NSH -162",
+      "detail": "NSH -180",
       "spread": 1.5,
       "total": 6.5,
       "favorite": "away"
