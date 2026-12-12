@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T23:16:31Z",
+ "fetched_at": "2026-12-12T23:21:32Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2118,10 +2118,10 @@
     {
      "id": "401862844",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:15 - 4th",
-     "detail": "1:15",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-12T20:00Z",
      "network": "CBS",
@@ -2133,7 +2133,7 @@
       "mascot": "Black Knights",
       "rank": null,
       "score": "27",
-      "record": "6-5",
+      "record": "7-5",
       "periods": [
        "7",
        "10",
@@ -2152,7 +2152,7 @@
       "mascot": "Midshipmen",
       "rank": null,
       "score": "24",
-      "record": "5-6",
+      "record": "5-7",
       "periods": [
        "7",
        "10",
@@ -2173,7 +2173,7 @@
       {
        "cat": "RUSH",
        "name": "B. Luter",
-       "line": "18 CAR, 186 YDS, 1 TD",
+       "line": "19 CAR, 188 YDS, 1 TD",
        "team": "349"
       },
       {
@@ -2184,18 +2184,19 @@
       }
      ],
      "situation": "",
-     "possession": "349",
+     "possession": "",
      "red_zone": false,
-     "to_home": 3,
-     "to_away": 0,
-     "progress": 0.9791666666666666,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "MetLife Stadium",
      "venue_id": "3839",
      "venue_city": "East Rutherford",
      "venue_state": "NJ",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-12T23:21:32Z"
     }
    ]
   },
@@ -2428,9 +2429,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "Halftime",
-     "detail": "0.0",
-     "period": 2,
+     "status_short": "10:48 - 3rd",
+     "detail": "10:48",
+     "period": 3,
      "start_utc": "2026-12-12T22:00Z",
      "network": "NBA TV",
      "home": {
@@ -2440,11 +2441,12 @@
       "school": "Memphis",
       "mascot": "Grizzlies",
       "rank": null,
-      "score": "67",
+      "score": "71",
       "record": "16-9",
       "periods": [
        "28",
-       "39"
+       "39",
+       "4"
       ],
       "id": "29",
       "color": "#5d76a9",
@@ -2457,11 +2459,12 @@
       "school": "Milwaukee",
       "mascot": "Bucks",
       "rank": null,
-      "score": "43",
+      "score": "45",
       "record": "5-20",
       "periods": [
        "21",
-       "22"
+       "22",
+       "2"
       ],
       "id": "15",
       "color": "#00471b",
@@ -2473,7 +2476,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.375,
+     "progress": 0.5700000000000001,
      "venue_indoor": true,
      "venue": "FedExForum",
      "venue_id": "1392",
@@ -3029,9 +3032,9 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "End of OT",
+     "status_short": "In SO",
      "detail": "0:00",
-     "period": 4,
+     "period": 5,
      "start_utc": "2026-12-12T20:30Z",
      "network": "The Spot - MTN",
      "home": {
@@ -3047,6 +3050,7 @@
        "0",
        "0",
        "1",
+       "0",
        "0"
       ],
       "id": "20",
@@ -3065,6 +3069,7 @@
       "periods": [
        "0",
        "1",
+       "0",
        "0",
        "0"
       ],
@@ -3090,9 +3095,9 @@
     {
      "id": "401892912",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "End of 3rd",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
      "detail": "0:00",
      "period": 3,
      "start_utc": "2026-12-12T20:30Z",
@@ -3105,7 +3110,7 @@
       "mascot": "Wild",
       "rank": null,
       "score": "3",
-      "record": "21-7-6",
+      "record": "",
       "periods": [
        "2",
        "0",
@@ -3123,7 +3128,7 @@
       "mascot": "Jets",
       "rank": null,
       "score": "1",
-      "record": "16-13-5",
+      "record": "",
       "periods": [
        "1",
        "0",
@@ -3139,14 +3144,15 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 1.0,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Grand Casino Arena",
      "venue_id": "1835",
      "venue_city": "Saint Paul",
      "venue_state": "MN",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-12T23:21:32Z"
     },
     {
      "id": "401892913",
