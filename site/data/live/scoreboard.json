@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T20:11:00Z",
+ "fetched_at": "2026-12-12T20:16:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2118,11 +2118,11 @@
     {
      "id": "401862844",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/12 - 3:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "14:14 - 1st",
+     "detail": "14:14",
+     "period": 1,
      "start_utc": "2026-12-12T20:00Z",
      "network": "CBS",
      "home": {
@@ -2134,7 +2134,9 @@
       "rank": null,
       "score": "0",
       "record": "6-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "349",
       "color": "#000000",
       "alt_color": "#d3bc8d"
@@ -2148,50 +2150,34 @@
       "rank": null,
       "score": "0",
       "record": "5-6",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2426",
       "color": "#00225b",
       "alt_color": "#b5a67c"
      },
      "leaders": [
       {
-       "cat": "PASS",
-       "name": "J. Gutierrez",
-       "line": "1095 YDS, 10 TD, 2 INT",
-       "team": "2426"
-      },
-      {
        "cat": "RUSH",
-       "name": "J. Gutierrez",
-       "line": "276 CAR, 1571 YDS, 23 TD",
-       "team": "2426"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Collins",
-       "line": "9 REC, 331 YDS, 4 TD",
-       "team": "2426"
+       "name": "G. Nwawuihe",
+       "line": "1 CAR, 4 YDS",
+       "team": "349"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "3rd & 6 at ARMY 29",
+     "possession": "349",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": false,
      "venue": "MetLife Stadium",
      "venue_id": "3839",
      "venue_city": "East Rutherford",
      "venue_state": "NJ",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "NAVY -3",
-      "spread": 3.0,
-      "total": 40.5,
-      "favorite": "away"
-     }
+     "line": null
     }
    ]
   },
@@ -2901,8 +2887,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "20:00 - 3rd",
-     "detail": "20:00",
+     "status_short": "17:10 - 3rd",
+     "detail": "17:10",
      "period": 3,
      "start_utc": "2026-12-12T18:00Z",
      "network": "MSGSN",
@@ -2948,7 +2934,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6666666666666666,
+     "progress": 0.7138888888888889,
      "venue_indoor": true,
      "venue": "TD Garden",
      "venue_id": "1824",
@@ -2962,8 +2948,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "9:32 - 3rd",
-     "detail": "9:32",
+     "status_short": "7:07 - 3rd",
+     "detail": "7:07",
      "period": 3,
      "start_utc": "2026-12-12T18:00Z",
      "network": "CBJNHL",
@@ -3009,7 +2995,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8411111111111111,
+     "progress": 0.8813888888888889,
      "venue_indoor": true,
      "venue": "Nationwide Arena",
      "venue_id": "1828",
