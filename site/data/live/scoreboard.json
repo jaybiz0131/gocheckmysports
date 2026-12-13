@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T21:20:32Z",
+ "fetched_at": "2026-12-13T21:25:30Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,10 +7,10 @@
     {
      "id": "401873112",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:28 - 4th",
-     "detail": "0:28",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-13T18:00Z",
      "network": "CBS",
@@ -22,7 +22,7 @@
       "mascot": "Jets",
       "rank": null,
       "score": "22",
-      "record": "4-8",
+      "record": "4-9",
       "periods": [
        "3",
        "6",
@@ -40,13 +40,13 @@
       "school": "Denver",
       "mascot": "Broncos",
       "rank": null,
-      "score": "21",
-      "record": "9-3",
+      "score": "24",
+      "record": "10-3",
       "periods": [
        "7",
        "3",
        "0",
-       "11"
+       "14"
       ],
       "id": "7",
       "color": "#0a2343",
@@ -56,7 +56,7 @@
       {
        "cat": "PASS",
        "name": "B. Nix",
-       "line": "23/36, 277 YDS, 1 TD, 1 INT",
+       "line": "24/37, 314 YDS, 1 TD, 1 INT",
        "team": "7"
       },
       {
@@ -72,27 +72,28 @@
        "team": "7"
       }
      ],
-     "situation": "2nd & 10 at DEN 43",
-     "possession": "7",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 1,
-     "to_away": 2,
-     "progress": 0.9922222222222222,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "MetLife Stadium",
      "venue_id": "3839",
      "venue_city": "East Rutherford",
      "venue_state": "NJ",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-13T21:25:30Z"
     },
     {
      "id": "401873116",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:13 - 4th",
-     "detail": "0:13",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-13T18:00Z",
      "network": "Fox",
@@ -104,7 +105,7 @@
       "mascot": "Ravens",
       "rank": null,
       "score": "32",
-      "record": "4-8",
+      "record": "4-9",
       "periods": [
        "9",
        "7",
@@ -122,13 +123,13 @@
       "school": "Tampa Bay",
       "mascot": "Buccaneers",
       "rank": null,
-      "score": "27",
-      "record": "4-8",
+      "score": "33",
+      "record": "5-8",
       "periods": [
        "0",
        "14",
        "7",
-       "6"
+       "12"
       ],
       "id": "27",
       "color": "#bd1c36",
@@ -137,9 +138,9 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "J. Brissett",
-       "line": "19/28, 303 YDS, 3 TD, 1 INT",
-       "team": "33"
+       "name": "B. Mayfield",
+       "line": "35/47, 306 YDS, 4 TD",
+       "team": "27"
       },
       {
        "cat": "RUSH",
@@ -154,27 +155,28 @@
        "team": "33"
       }
      ],
-     "situation": "4th & Goal at BAL 10",
-     "possession": "27",
-     "red_zone": true,
-     "to_home": 1,
-     "to_away": 0,
-     "progress": 0.9963888888888889,
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "M&T Bank Stadium",
      "venue_id": "3814",
      "venue_city": "Baltimore",
      "venue_state": "MD",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-13T21:25:30Z"
     },
     {
      "id": "401873118",
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "8:06 - 1st",
-     "detail": "8:06",
+     "status_short": "4:12 - 1st",
+     "detail": "4:12",
      "period": 1,
      "start_utc": "2026-12-13T21:05Z",
      "network": "CBS",
@@ -230,12 +232,12 @@
        "team": "24"
       }
      ],
-     "situation": "2nd & 1 at LV 48",
+     "situation": "3rd & 16 at LAC 27",
      "possession": "13",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.11499999999999999,
+     "progress": 0.18,
      "venue_indoor": true,
      "venue": "Allegiant Stadium",
      "venue_id": "6501",
@@ -6393,9 +6395,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "Halftime",
-     "detail": "0.0",
-     "period": 2,
+     "status_short": "11:18 - 3rd",
+     "detail": "11:18",
+     "period": 3,
      "start_utc": "2026-12-13T20:00Z",
      "network": "DAZN (YES)",
      "home": {
@@ -6409,7 +6411,8 @@
       "record": "8-15",
       "periods": [
        "29",
-       "26"
+       "26",
+       "0"
       ],
       "id": "17",
       "color": "#000000",
@@ -6422,11 +6425,12 @@
       "school": "Boston",
       "mascot": "Celtics",
       "rank": null,
-      "score": "47",
+      "score": "53",
       "record": "16-8",
       "periods": [
        "23",
-       "24"
+       "24",
+       "3"
       ],
       "id": "2",
       "color": "#008348",
@@ -6438,7 +6442,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.375,
+     "progress": 0.5616666666666666,
      "venue_indoor": true,
      "venue": "Barclays Center",
      "venue_id": "3559",
@@ -6452,8 +6456,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "7:29 - 2nd",
-     "detail": "7:29",
+     "status_short": "5:53 - 2nd",
+     "detail": "5:53",
      "period": 2,
      "start_utc": "2026-12-13T20:30Z",
      "network": "KSBI",
@@ -6464,11 +6468,11 @@
       "school": "Oklahoma City",
       "mascot": "Thunder",
       "rank": null,
-      "score": "40",
+      "score": "47",
       "record": "12-12",
       "periods": [
        "27",
-       "13"
+       "20"
       ],
       "id": "25",
       "color": "#007ac1",
@@ -6497,7 +6501,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.37527777777777777,
+     "progress": 0.40194444444444444,
      "venue_indoor": true,
      "venue": "Paycom Center",
      "venue_id": "2559",
@@ -6738,7 +6742,7 @@
       "provider": "DraftKings",
       "detail": "NO -4.5",
       "spread": 4.5,
-      "total": 230.5,
+      "total": 229.5,
       "favorite": "away"
      }
     }
