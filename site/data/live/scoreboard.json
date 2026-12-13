@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T21:05:32Z",
+ "fetched_at": "2026-12-13T21:10:39Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "1:52 - 4th",
-     "detail": "1:52",
+     "status_short": "0:02 - 4th",
+     "detail": "0:02",
      "period": 4,
      "start_utc": "2026-12-13T18:00Z",
      "network": "Fox",
@@ -21,13 +21,13 @@
       "school": "Cincinnati",
       "mascot": "Bengals",
       "rank": null,
-      "score": "23",
+      "score": "30",
       "record": "8-4",
       "periods": [
        "3",
        "10",
        "7",
-       "3"
+       "10"
       ],
       "id": "4",
       "color": "#fb4f14",
@@ -72,12 +72,12 @@
        "team": "12"
       }
      ],
-     "situation": "3rd & 6 at CIN 49",
+     "situation": "",
      "possession": "4",
      "red_zone": false,
      "to_home": 0,
      "to_away": 0,
-     "progress": 0.9688888888888889,
+     "progress": 0.9994444444444445,
      "venue_indoor": false,
      "venue": "Paycor Stadium",
      "venue_id": "3874",
@@ -257,8 +257,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "1:56 - 4th",
-     "detail": "1:56",
+     "status_short": "1:13 - 4th",
+     "detail": "1:13",
      "period": 4,
      "start_utc": "2026-12-13T18:00Z",
      "network": "CBS",
@@ -269,13 +269,13 @@
       "school": "Miami",
       "mascot": "Dolphins",
       "rank": null,
-      "score": "20",
+      "score": "23",
       "record": "1-11",
       "periods": [
        "3",
        "10",
        "7",
-       "0"
+       "3"
       ],
       "id": "15",
       "color": "#008e97",
@@ -304,7 +304,7 @@
       {
        "cat": "PASS",
        "name": "K. McCord",
-       "line": "22/39, 293 YDS, 1 TD",
+       "line": "24/44, 315 YDS, 1 TD",
        "team": "15"
       },
       {
@@ -315,17 +315,17 @@
       },
       {
        "cat": "REC",
-       "name": "J. Tolbert",
-       "line": "3 REC, 66 YDS",
+       "name": "K. Coleman Jr.",
+       "line": "3 REC, 70 YDS",
        "team": "15"
       }
      ],
-     "situation": "1st & 10 at CHI 30",
-     "possession": "15",
-     "red_zone": false,
+     "situation": "",
+     "possession": "",
+     "red_zone": true,
      "to_home": 1,
-     "to_away": 3,
-     "progress": 0.9677777777777778,
+     "to_away": 2,
+     "progress": 0.9797222222222222,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
@@ -339,8 +339,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "2:00 - 4th",
-     "detail": "2:00",
+     "status_short": "1:45 - 4th",
+     "detail": "1:45",
      "period": 4,
      "start_utc": "2026-12-13T18:00Z",
      "network": "CBS",
@@ -370,13 +370,13 @@
       "school": "Denver",
       "mascot": "Broncos",
       "rank": null,
-      "score": "13",
+      "score": "21",
       "record": "9-3",
       "periods": [
        "7",
        "3",
        "0",
-       "3"
+       "11"
       ],
       "id": "7",
       "color": "#0a2343",
@@ -402,12 +402,12 @@
        "team": "7"
       }
      ],
-     "situation": "1st & Goal at NYJ 4",
-     "possession": "7",
-     "red_zone": true,
+     "situation": "2nd & 10 at NYJ 36",
+     "possession": "20",
+     "red_zone": false,
      "to_home": 1,
-     "to_away": 3,
-     "progress": 0.9666666666666667,
+     "to_away": 2,
+     "progress": 0.9708333333333333,
      "venue_indoor": false,
      "venue": "MetLife Stadium",
      "venue_id": "3839",
@@ -419,10 +419,10 @@
     {
      "id": "401873113",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "6:26 - OT",
-     "detail": "6:26",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final/OT",
+     "detail": "0:00",
      "period": 5,
      "start_utc": "2026-12-13T18:00Z",
      "network": "CBS",
@@ -433,14 +433,14 @@
       "school": "Washington",
       "mascot": "Commanders",
       "rank": null,
-      "score": "19",
-      "record": "5-6-1",
+      "score": "22",
+      "record": "6-6-1",
       "periods": [
        "3",
        "3",
        "7",
        "6",
-       "0"
+       "3"
       ],
       "id": "28",
       "color": "#5a1414",
@@ -454,7 +454,7 @@
       "mascot": "Texans",
       "rank": null,
       "score": "19",
-      "record": "5-7",
+      "record": "5-8",
       "periods": [
        "7",
        "6",
@@ -476,7 +476,7 @@
       {
        "cat": "RUSH",
        "name": "J. Croskey-Merritt",
-       "line": "16 CAR, 119 YDS",
+       "line": "17 CAR, 130 YDS",
        "team": "28"
       },
       {
@@ -486,27 +486,28 @@
        "team": "34"
       }
      ],
-     "situation": "3rd & 2 at WSH 38",
-     "possession": "28",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 2,
-     "to_away": 2,
-     "progress": 1.0,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Northwest Stadium",
      "venue_id": "3719",
      "venue_city": "Landover",
      "venue_state": "MD",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-13T21:10:39Z"
     },
     {
      "id": "401873115",
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "3:06 - 4th",
-     "detail": "3:06",
+     "status_short": "2:00 - 4th",
+     "detail": "2:00",
      "period": 4,
      "start_utc": "2026-12-13T18:00Z",
      "network": "CBS",
@@ -552,7 +553,7 @@
       {
        "cat": "PASS",
        "name": "S. Rattler",
-       "line": "24/34, 327 YDS, 2 TD, 1 INT",
+       "line": "24/35, 327 YDS, 2 TD, 2 INT",
        "team": "18"
       },
       {
@@ -568,12 +569,12 @@
        "team": "18"
       }
      ],
-     "situation": "2nd & 10 at NO 39",
-     "possession": "18",
+     "situation": "3rd & 5 at NO 30",
+     "possession": "29",
      "red_zone": false,
      "to_home": 2,
-     "to_away": 1,
-     "progress": 0.9483333333333334,
+     "to_away": 0,
+     "progress": 0.9666666666666667,
      "venue_indoor": false,
      "venue": "Bank of America Stadium",
      "venue_id": "3628",
@@ -587,8 +588,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "3:51 - 4th",
-     "detail": "3:51",
+     "status_short": "1:59 - 4th",
+     "detail": "1:59",
      "period": 4,
      "start_utc": "2026-12-13T18:00Z",
      "network": "Fox",
@@ -634,7 +635,7 @@
       {
        "cat": "PASS",
        "name": "J. Brissett",
-       "line": "17/25, 284 YDS, 3 TD",
+       "line": "19/28, 303 YDS, 3 TD, 1 INT",
        "team": "33"
       },
       {
@@ -650,12 +651,12 @@
        "team": "33"
       }
      ],
-     "situation": "1st & 10 at BAL 41",
-     "possession": "33",
+     "situation": "1st & 10 at TB 46",
+     "possession": "27",
      "red_zone": false,
      "to_home": 1,
-     "to_away": 3,
-     "progress": 0.9358333333333333,
+     "to_away": 1,
+     "progress": 0.9669444444444444,
      "venue_indoor": false,
      "venue": "M&T Bank Stadium",
      "venue_id": "3814",
@@ -750,11 +751,11 @@
     {
      "id": "401873118",
      "league": "NFL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/13 - 4:05 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "13:55 - 1st",
+     "detail": "13:55",
+     "period": 1,
      "start_utc": "2026-12-13T21:05Z",
      "network": "CBS",
      "home": {
@@ -766,7 +767,9 @@
       "rank": null,
       "score": "0",
       "record": "5-7",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "13",
       "color": "#000000",
       "alt_color": "#a5acaf"
@@ -780,7 +783,9 @@
       "rank": null,
       "score": "0",
       "record": "1-11",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "24",
       "color": "#0080c6",
       "alt_color": "#ffc20e"
@@ -789,41 +794,35 @@
       {
        "cat": "PASS",
        "name": "J. Herbert",
-       "line": "2040 YDS, 8 TD, 13 INT",
+       "line": "1/2, 14 YDS",
        "team": "24"
       },
       {
        "cat": "RUSH",
        "name": "O. Hampton",
-       "line": "176 CAR, 712 YDS, 5 TD",
+       "line": "1 CAR, 5 YDS",
        "team": "24"
       },
       {
        "cat": "REC",
-       "name": "B. Bowers",
-       "line": "50 REC, 676 YDS, 6 TD",
-       "team": "13"
+       "name": "D. Davis",
+       "line": "1 REC, 14 YDS",
+       "team": "24"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 7 at LAC 37",
+     "possession": "24",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": true,
      "venue": "Allegiant Stadium",
      "venue_id": "6501",
      "venue_city": "Las Vegas",
      "venue_state": "NV",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "LV -3",
-      "spread": -3.0,
-      "total": 43.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401873120",
@@ -6391,8 +6390,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "1:37 - 2nd",
-     "detail": "1:37",
+     "status_short": "Halftime",
+     "detail": "0.0",
      "period": 2,
      "start_utc": "2026-12-13T20:00Z",
      "network": "DAZN (YES)",
@@ -6403,11 +6402,11 @@
       "school": "Brooklyn",
       "mascot": "Nets",
       "rank": null,
-      "score": "52",
+      "score": "55",
       "record": "8-15",
       "periods": [
        "29",
-       "23"
+       "26"
       ],
       "id": "17",
       "color": "#000000",
@@ -6420,11 +6419,11 @@
       "school": "Boston",
       "mascot": "Celtics",
       "rank": null,
-      "score": "46",
+      "score": "47",
       "record": "16-8",
       "periods": [
        "23",
-       "23"
+       "24"
       ],
       "id": "2",
       "color": "#008348",
@@ -6436,7 +6435,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.47305555555555556,
+     "progress": 0.375,
      "venue_indoor": true,
      "venue": "Barclays Center",
      "venue_id": "3559",
@@ -6450,9 +6449,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "34.4 - 1st",
-     "detail": "34.4",
-     "period": 1,
+     "status_short": "10:43 - 2nd",
+     "detail": "10:43",
+     "period": 2,
      "start_utc": "2026-12-13T20:30Z",
      "network": "KSBI",
      "home": {
@@ -6462,10 +6461,11 @@
       "school": "Oklahoma City",
       "mascot": "Thunder",
       "rank": null,
-      "score": "27",
+      "score": "32",
       "record": "12-12",
       "periods": [
-       "27"
+       "27",
+       "5"
       ],
       "id": "25",
       "color": "#007ac1",
@@ -6478,10 +6478,11 @@
       "school": "Toronto",
       "mascot": "Raptors",
       "rank": null,
-      "score": "26",
+      "score": "29",
       "record": "10-13",
       "periods": [
-       "26"
+       "26",
+       "3"
       ],
       "id": "28",
       "color": "#d91244",
@@ -6493,7 +6494,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.125,
+     "progress": 0.3213888888888889,
      "venue_indoor": true,
      "venue": "Paycom Center",
      "venue_id": "2559",
