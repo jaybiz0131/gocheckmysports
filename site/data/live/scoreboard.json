@@ -1,16 +1,92 @@
 {
- "fetched_at": "2026-12-13T18:15:03Z",
+ "fetched_at": "2026-12-13T18:20:03Z",
  "leagues": [
   {
    "league": "NFL",
    "games": [
     {
+     "id": "401873119",
+     "league": "NFL",
+     "state": "in",
+     "completed": false,
+     "status_short": "6:19 - 1st",
+     "detail": "6:19",
+     "period": 1,
+     "start_utc": "2026-12-13T18:00Z",
+     "network": "Fox",
+     "home": {
+      "abbr": "CIN",
+      "full": "Cincinnati Bengals",
+      "name": "Bengals",
+      "school": "Cincinnati",
+      "mascot": "Bengals",
+      "rank": null,
+      "score": "3",
+      "record": "8-4",
+      "periods": [
+       "3"
+      ],
+      "id": "4",
+      "color": "#fb4f14",
+      "alt_color": "#000000"
+     },
+     "away": {
+      "abbr": "KC",
+      "full": "Kansas City Chiefs",
+      "name": "Chiefs",
+      "school": "Kansas City",
+      "mascot": "Chiefs",
+      "rank": null,
+      "score": "3",
+      "record": "9-3",
+      "periods": [
+       "3"
+      ],
+      "id": "12",
+      "color": "#e31837",
+      "alt_color": "#ffb612"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "J. Burrow",
+       "line": "2/3, 24 YDS",
+       "team": "4"
+      },
+      {
+       "cat": "RUSH",
+       "name": "K. Walker III",
+       "line": "3 CAR, 18 YDS",
+       "team": "12"
+      },
+      {
+       "cat": "REC",
+       "name": "T. Higgins",
+       "line": "1 REC, 20 YDS",
+       "team": "4"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": true,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.14472222222222222,
+     "venue_indoor": false,
+     "venue": "Paycor Stadium",
+     "venue_id": "3874",
+     "venue_city": "Cincinnati",
+     "venue_state": "OH",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401873110",
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "8:41 - 1st",
-     "detail": "8:41",
+     "status_short": "7:41 - 1st",
+     "detail": "7:41",
      "period": 1,
      "start_utc": "2026-12-13T18:00Z",
      "network": "CBS",
@@ -66,12 +142,12 @@
        "team": "5"
       }
      ],
-     "situation": "",
+     "situation": "1st & 10 at CLE 20",
      "possession": "5",
-     "red_zone": true,
+     "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.10527777777777778,
+     "progress": 0.12194444444444444,
      "venue_indoor": false,
      "venue": "Huntington Bank Field",
      "venue_id": "3679",
@@ -85,8 +161,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "12:11 - 1st",
-     "detail": "12:11",
+     "status_short": "9:15 - 1st",
+     "detail": "9:15",
      "period": 1,
      "start_utc": "2026-12-13T18:00Z",
      "network": "Fox",
@@ -142,12 +218,12 @@
        "team": "8"
       }
      ],
-     "situation": "1st & 10 at TEN 9",
+     "situation": "2nd & 7 at TEN 35",
      "possession": "10",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.046944444444444455,
+     "progress": 0.09583333333333333,
      "venue_indoor": true,
      "venue": "Ford Field",
      "venue_id": "3727",
@@ -157,12 +233,88 @@
      "line": null
     },
     {
+     "id": "401873111",
+     "league": "NFL",
+     "state": "in",
+     "completed": false,
+     "status_short": "8:06 - 1st",
+     "detail": "8:06",
+     "period": 1,
+     "start_utc": "2026-12-13T18:00Z",
+     "network": "CBS",
+     "home": {
+      "abbr": "MIA",
+      "full": "Miami Dolphins",
+      "name": "Dolphins",
+      "school": "Miami",
+      "mascot": "Dolphins",
+      "rank": null,
+      "score": "0",
+      "record": "1-11",
+      "periods": [
+       "0"
+      ],
+      "id": "15",
+      "color": "#008e97",
+      "alt_color": "#fc4c02"
+     },
+     "away": {
+      "abbr": "CHI",
+      "full": "Chicago Bears",
+      "name": "Bears",
+      "school": "Chicago",
+      "mascot": "Bears",
+      "rank": null,
+      "score": "3",
+      "record": "10-2",
+      "periods": [
+       "3"
+      ],
+      "id": "3",
+      "color": "#0b1c3a",
+      "alt_color": "#e64100"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "K. McCord",
+       "line": "4/6, 70 YDS",
+       "team": "15"
+      },
+      {
+       "cat": "RUSH",
+       "name": "K. Monangai",
+       "line": "3 CAR, 13 YDS",
+       "team": "3"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Tolbert",
+       "line": "1 REC, 38 YDS",
+       "team": "15"
+      }
+     ],
+     "situation": "3rd & 7 at CHI 8",
+     "possession": "15",
+     "red_zone": true,
+     "to_home": 1,
+     "to_away": 3,
+     "progress": 0.11499999999999999,
+     "venue_indoor": false,
+     "venue": "Hard Rock Stadium",
+     "venue_id": "3948",
+     "venue_city": "Miami Gardens",
+     "venue_state": "FL",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401873112",
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "11:33 - 1st",
-     "detail": "11:33",
+     "status_short": "10:04 - 1st",
+     "detail": "10:04",
      "period": 1,
      "start_utc": "2026-12-13T18:00Z",
      "network": "CBS",
@@ -202,7 +354,7 @@
       {
        "cat": "PASS",
        "name": "B. Nix",
-       "line": "2/2, 11 YDS",
+       "line": "2/3, 11 YDS",
        "team": "7"
       },
       {
@@ -218,12 +370,12 @@
        "team": "7"
       }
      ],
-     "situation": "3rd & 9 at DEN 48",
-     "possession": "20",
+     "situation": "3rd & 7 at DEN 15",
+     "possession": "7",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.057499999999999996,
+     "progress": 0.08222222222222222,
      "venue_indoor": false,
      "venue": "MetLife Stadium",
      "venue_id": "3839",
@@ -237,8 +389,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "10:06 - 1st",
-     "detail": "10:06",
+     "status_short": "9:13 - 1st",
+     "detail": "9:13",
      "period": 1,
      "start_utc": "2026-12-13T18:00Z",
      "network": "Fox",
@@ -278,7 +430,7 @@
       {
        "cat": "PASS",
        "name": "A. Richardson Sr.",
-       "line": "1/3, 7 YDS",
+       "line": "2/4, 18 YDS",
        "team": "11"
       },
       {
@@ -289,17 +441,17 @@
       },
       {
        "cat": "REC",
-       "name": "A. Gould",
-       "line": "1 REC, 7 YDS",
+       "name": "T. Warren",
+       "line": "1 REC, 11 YDS",
        "team": "11"
       }
      ],
-     "situation": "3rd & 16 at PHI 16",
-     "possession": "21",
+     "situation": "1st & 10 at PHI 47",
+     "possession": "11",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.08166666666666667,
+     "progress": 0.09638888888888889,
      "venue_indoor": false,
      "venue": "Lincoln Financial Field",
      "venue_id": "3806",
@@ -313,8 +465,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "8:40 - 1st",
-     "detail": "8:40",
+     "status_short": "6:19 - 1st",
+     "detail": "6:19",
      "period": 1,
      "start_utc": "2026-12-13T18:00Z",
      "network": "CBS",
@@ -359,9 +511,9 @@
       },
       {
        "cat": "RUSH",
-       "name": "J. Jordan",
-       "line": "2 CAR, 6 YDS",
-       "team": "34"
+       "name": "J. Croskey-Merritt",
+       "line": "3 CAR, 11 YDS",
+       "team": "28"
       },
       {
        "cat": "REC",
@@ -370,12 +522,12 @@
        "team": "34"
       }
      ],
-     "situation": "2nd & 7 at WSH 43",
+     "situation": "2nd & 5 at HOU 44",
      "possession": "28",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.10555555555555557,
+     "progress": 0.14472222222222222,
      "venue_indoor": false,
      "venue": "Northwest Stadium",
      "venue_id": "3719",
@@ -389,8 +541,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "10:54 - 1st",
-     "detail": "10:54",
+     "status_short": "8:15 - 1st",
+     "detail": "8:15",
      "period": 1,
      "start_utc": "2026-12-13T18:00Z",
      "network": "CBS",
@@ -436,7 +588,7 @@
       {
        "cat": "RUSH",
        "name": "C. Hubbard",
-       "line": "2 CAR, 11 YDS",
+       "line": "5 CAR, 23 YDS",
        "team": "29"
       },
       {
@@ -446,12 +598,12 @@
        "team": "29"
       }
      ],
-     "situation": "1st & 10 at NO 26",
-     "possession": "",
-     "red_zone": false,
+     "situation": "2nd & Goal at NO 2",
+     "possession": "29",
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.06833333333333333,
+     "progress": 0.11249999999999999,
      "venue_indoor": false,
      "venue": "Bank of America Stadium",
      "venue_id": "3628",
@@ -461,164 +613,12 @@
      "line": null
     },
     {
-     "id": "401873119",
-     "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "9:07 - 1st",
-     "detail": "9:07",
-     "period": 1,
-     "start_utc": "2026-12-13T18:00Z",
-     "network": "Fox",
-     "home": {
-      "abbr": "CIN",
-      "full": "Cincinnati Bengals",
-      "name": "Bengals",
-      "school": "Cincinnati",
-      "mascot": "Bengals",
-      "rank": null,
-      "score": "3",
-      "record": "8-4",
-      "periods": [
-       "3"
-      ],
-      "id": "4",
-      "color": "#fb4f14",
-      "alt_color": "#000000"
-     },
-     "away": {
-      "abbr": "KC",
-      "full": "Kansas City Chiefs",
-      "name": "Chiefs",
-      "school": "Kansas City",
-      "mascot": "Chiefs",
-      "rank": null,
-      "score": "0",
-      "record": "9-3",
-      "periods": [
-       "0"
-      ],
-      "id": "12",
-      "color": "#e31837",
-      "alt_color": "#ffb612"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Burrow",
-       "line": "2/3, 24 YDS",
-       "team": "4"
-      },
-      {
-       "cat": "RUSH",
-       "name": "K. Walker III",
-       "line": "2 CAR, 16 YDS",
-       "team": "12"
-      },
-      {
-       "cat": "REC",
-       "name": "T. Higgins",
-       "line": "1 REC, 20 YDS",
-       "team": "4"
-      }
-     ],
-     "situation": "2nd & 8 at CIN 45",
-     "possession": "12",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.09805555555555556,
-     "venue_indoor": false,
-     "venue": "Paycor Stadium",
-     "venue_id": "3874",
-     "venue_city": "Cincinnati",
-     "venue_state": "OH",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401873111",
-     "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "10:28 - 1st",
-     "detail": "10:28",
-     "period": 1,
-     "start_utc": "2026-12-13T18:00Z",
-     "network": "CBS",
-     "home": {
-      "abbr": "MIA",
-      "full": "Miami Dolphins",
-      "name": "Dolphins",
-      "school": "Miami",
-      "mascot": "Dolphins",
-      "rank": null,
-      "score": "0",
-      "record": "1-11",
-      "periods": [
-       "0"
-      ],
-      "id": "15",
-      "color": "#008e97",
-      "alt_color": "#fc4c02"
-     },
-     "away": {
-      "abbr": "CHI",
-      "full": "Chicago Bears",
-      "name": "Bears",
-      "school": "Chicago",
-      "mascot": "Bears",
-      "rank": null,
-      "score": "3",
-      "record": "10-2",
-      "periods": [
-       "3"
-      ],
-      "id": "3",
-      "color": "#0b1c3a",
-      "alt_color": "#e64100"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "K. McCord",
-       "line": "3/3, 32 YDS",
-       "team": "15"
-      },
-      {
-       "cat": "RUSH",
-       "name": "K. Monangai",
-       "line": "3 CAR, 13 YDS",
-       "team": "3"
-      },
-      {
-       "cat": "REC",
-       "name": "R. Odunze",
-       "line": "2 REC, 24 YDS",
-       "team": "3"
-      }
-     ],
-     "situation": "1st & 10 at CHI 48",
-     "possession": "15",
-     "red_zone": false,
-     "to_home": 2,
-     "to_away": 3,
-     "progress": 0.07555555555555554,
-     "venue_indoor": false,
-     "venue": "Hard Rock Stadium",
-     "venue_id": "3948",
-     "venue_city": "Miami Gardens",
-     "venue_state": "FL",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
      "id": "401873116",
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "11:28 - 1st",
-     "detail": "11:28",
+     "status_short": "9:29 - 1st",
+     "detail": "9:29",
      "period": 1,
      "start_utc": "2026-12-13T18:00Z",
      "network": "Fox",
@@ -658,7 +658,7 @@
       {
        "cat": "PASS",
        "name": "J. Brissett",
-       "line": "1/3, 15 YDS",
+       "line": "3/5, 70 YDS",
        "team": "33"
       },
       {
@@ -669,17 +669,17 @@
       },
       {
        "cat": "REC",
-       "name": "J. Lane",
-       "line": "1 REC, 15 YDS",
+       "name": "M. Hibner",
+       "line": "1 REC, 40 YDS",
        "team": "33"
       }
      ],
-     "situation": "4th & 18 at TB 22",
-     "possession": "27",
-     "red_zone": false,
+     "situation": "1st & Goal at TB 4",
+     "possession": "33",
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.05888888888888888,
+     "progress": 0.09194444444444444,
      "venue_indoor": false,
      "venue": "M&T Bank Stadium",
      "venue_id": "3814",
@@ -6219,8 +6219,8 @@
      "league": "Soccer",
      "state": "in",
      "completed": false,
-     "status_short": "83'",
-     "detail": "83'",
+     "status_short": "88'",
+     "detail": "88'",
      "period": 2,
      "start_utc": "2026-12-13T16:30Z",
      "network": "USA Net",
@@ -6697,8 +6697,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "16:00 - 1st",
-     "detail": "16:00",
+     "status_short": "12:15 - 1st",
+     "detail": "12:15",
      "period": 1,
      "start_utc": "2026-12-13T18:00Z",
      "network": "CARNHL",
@@ -6740,7 +6740,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.06666666666666665,
+     "progress": 0.12916666666666665,
      "venue_indoor": true,
      "venue": "Lenovo Center",
      "venue_id": "999",
