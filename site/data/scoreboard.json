@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T01:46:37Z",
+ "fetched_at": "2026-12-14T02:16:37Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,9 +9,9 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "8:05 - 1st",
-     "detail": "8:05",
-     "period": 1,
+     "status_short": "13:11 - 2nd",
+     "detail": "13:11",
+     "period": 2,
      "start_utc": "2026-12-14T01:20Z",
      "network": "NBC",
      "home": {
@@ -21,10 +21,11 @@
       "school": "Green Bay",
       "mascot": "Packers",
       "rank": null,
-      "score": "3",
+      "score": "10",
       "record": "7-5",
       "periods": [
-       "3"
+       "3",
+       "7"
       ],
       "id": "9",
       "color": "#204e32",
@@ -40,7 +41,8 @@
       "score": "7",
       "record": "10-2",
       "periods": [
-       "7"
+       "7",
+       "0"
       ],
       "id": "2",
       "color": "#00338d",
@@ -50,28 +52,28 @@
       {
        "cat": "PASS",
        "name": "J. Love",
-       "line": "4/5, 33 YDS",
+       "line": "7/9, 58 YDS",
        "team": "9"
       },
       {
        "cat": "RUSH",
-       "name": "J. Cook III",
-       "line": "3 CAR, 16 YDS",
-       "team": "2"
+       "name": "J. Jacobs",
+       "line": "7 CAR, 36 YDS, 1 TD",
+       "team": "9"
       },
       {
        "cat": "REC",
        "name": "T. Kraft",
-       "line": "2 REC, 28 YDS",
+       "line": "4 REC, 47 YDS",
        "team": "9"
       }
      ],
-     "situation": "3rd & 5 at GB 48",
-     "possession": "9",
+     "situation": "3rd & 9 at 50",
+     "possession": "2",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.11527777777777778,
+     "progress": 0.28027777777777774,
      "venue_indoor": false,
      "venue": "Lambeau Field",
      "venue_id": "3798",
@@ -6603,7 +6605,7 @@
      "state": "post",
      "completed": true,
      "status_short": "Final",
-     "detail": "12:00",
+     "detail": "0.0",
      "period": 4,
      "start_utc": "2026-12-13T23:00Z",
      "network": "",
@@ -6666,9 +6668,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "2:06 - 3rd",
-     "detail": "2:06",
-     "period": 3,
+     "status_short": "1:43 - 4th",
+     "detail": "1:43",
+     "period": 4,
      "start_utc": "2026-12-14T00:00Z",
      "network": "DAZN SAS",
      "home": {
@@ -6678,12 +6680,13 @@
       "school": "San Antonio",
       "mascot": "Spurs",
       "rank": null,
-      "score": "65",
+      "score": "94",
       "record": "20-5",
       "periods": [
        "15",
        "29",
-       "21"
+       "26",
+       "24"
       ],
       "id": "24",
       "color": "#000000",
@@ -6696,12 +6699,13 @@
       "school": "LA",
       "mascot": "Clippers",
       "rank": null,
-      "score": "75",
+      "score": "94",
       "record": "5-18",
       "periods": [
        "36",
        "26",
-       "13"
+       "15",
+       "17"
       ],
       "id": "12",
       "color": "#12173f",
@@ -6713,7 +6717,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.715,
+     "progress": 0.9713888888888889,
      "venue_indoor": true,
      "venue": "Frost Bank Center",
      "venue_id": "780",
@@ -6725,11 +6729,11 @@
     {
      "id": "401910103",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/13 - 9:00 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "9:28 - 1st",
+     "detail": "9:28",
+     "period": 1,
      "start_utc": "2026-12-14T02:00Z",
      "network": "GCSEN",
      "home": {
@@ -6739,9 +6743,11 @@
       "school": "Sacramento",
       "mascot": "Kings",
       "rank": null,
-      "score": "0",
+      "score": "10",
       "record": "3-20",
-      "periods": [],
+      "periods": [
+       "10"
+      ],
       "id": "23",
       "color": "#5a2d81",
       "alt_color": "#6a7a82"
@@ -6753,9 +6759,11 @@
       "school": "New Orleans",
       "mascot": "Pelicans",
       "rank": null,
-      "score": "0",
+      "score": "2",
       "record": "7-18",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "3",
       "color": "#0a2240",
       "alt_color": "#b4975a"
@@ -6766,20 +6774,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.09222222222222223,
      "venue_indoor": true,
      "venue": "Golden 1 Center",
      "venue_id": "5310",
      "venue_city": "Sacramento",
      "venue_state": "CA",
      "venue_country": "",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "NO -5.5",
-      "spread": 5.5,
-      "total": 230.5,
-      "favorite": "away"
-     }
+     "line": null
     }
    ]
   },
@@ -6851,10 +6853,10 @@
     {
      "id": "401892923",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:16 - 3rd",
-     "detail": "0:16",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 3,
      "start_utc": "2026-12-13T23:00Z",
      "network": "MSG",
@@ -6866,7 +6868,7 @@
       "mascot": "Rangers",
       "rank": null,
       "score": "2",
-      "record": "16-14-2",
+      "record": "",
       "periods": [
        "0",
        "1",
@@ -6884,7 +6886,7 @@
       "mascot": "Blue Jackets",
       "rank": null,
       "score": "1",
-      "record": "14-15-1",
+      "record": "",
       "periods": [
        "1",
        "0",
@@ -6900,23 +6902,24 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9955555555555556,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Madison Square Garden",
      "venue_id": "1830",
      "venue_city": "New York",
      "venue_state": "NY",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-14T01:51:40Z"
     },
     {
      "id": "401892924",
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "End of 2nd",
-     "detail": "0:00",
-     "period": 2,
+     "status_short": "12:01 - 3rd",
+     "detail": "12:01",
+     "period": 3,
      "start_utc": "2026-12-14T00:00Z",
      "network": "KCOP",
      "home": {
@@ -6930,6 +6933,7 @@
       "record": "12-16-5",
       "periods": [
        "1",
+       "0",
        "0"
       ],
       "id": "21",
@@ -6947,7 +6951,8 @@
       "record": "15-16-3",
       "periods": [
        "1",
-       "2"
+       "2",
+       "0"
       ],
       "id": "25",
       "color": "#fc4c02",
@@ -6959,7 +6964,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6666666666666666,
+     "progress": 0.7997222222222223,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
@@ -6973,9 +6978,9 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "0:10 - 1st",
-     "detail": "0:10",
-     "period": 1,
+     "status_short": "13:20 - 2nd",
+     "detail": "13:20",
+     "period": 2,
      "start_utc": "2026-12-14T01:00Z",
      "network": "The Spot - MTN",
      "home": {
@@ -6988,7 +6993,8 @@
       "score": "2",
       "record": "17-13-3",
       "periods": [
-       "2"
+       "2",
+       "0"
       ],
       "id": "19",
       "color": "#0070b9",
@@ -7001,10 +7007,11 @@
       "school": "Tampa Bay",
       "mascot": "Lightning",
       "rank": null,
-      "score": "1",
+      "score": "3",
       "record": "17-10-4",
       "periods": [
-       "1"
+       "1",
+       "2"
       ],
       "id": "20",
       "color": "#003e7e",
@@ -7016,7 +7023,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.33055555555555555,
+     "progress": 0.4444444444444445,
      "venue_indoor": true,
      "venue": "Enterprise Center",
      "venue_id": "1839",
