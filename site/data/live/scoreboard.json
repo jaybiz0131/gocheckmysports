@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T00:20:31Z",
+ "fetched_at": "2026-12-14T00:25:33Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,10 +7,10 @@
     {
      "id": "401873120",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:12 - 4th",
-     "detail": "0:12",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-13T21:25Z",
      "network": "Fox",
@@ -22,7 +22,7 @@
       "mascot": "49ers",
       "rank": null,
       "score": "27",
-      "record": "11-1",
+      "record": "12-1",
       "periods": [
        "7",
        "10",
@@ -41,7 +41,7 @@
       "mascot": "Rams",
       "rank": null,
       "score": "12",
-      "record": "7-5",
+      "record": "7-6",
       "periods": [
        "3",
        "3",
@@ -72,27 +72,28 @@
        "team": "25"
       }
      ],
-     "situation": "2nd & 11 at SF 19",
-     "possession": "25",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 2,
-     "to_away": 0,
-     "progress": 0.9966666666666667,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Levi's Stadium",
      "venue_id": "4738",
      "venue_city": "Santa Clara",
      "venue_state": "CA",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-14T00:25:33Z"
     },
     {
      "id": "401873121",
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "4:44 - 4th",
-     "detail": "4:44",
+     "status_short": "2:00 - 4th",
+     "detail": "2:00",
      "period": 4,
      "start_utc": "2026-12-13T21:25Z",
      "network": "Fox",
@@ -143,8 +144,8 @@
       },
       {
        "cat": "RUSH",
-       "name": "Z. Charbonnet",
-       "line": "18 CAR, 65 YDS",
+       "name": "E. Wilson",
+       "line": "10 CAR, 72 YDS",
        "team": "26"
       },
       {
@@ -154,12 +155,12 @@
        "team": "26"
       }
      ],
-     "situation": "1st & 10 at NYG 20",
-     "possession": "26",
-     "red_zone": true,
-     "to_home": 2,
+     "situation": "2nd & 7 at NYG 20",
+     "possession": "19",
+     "red_zone": false,
+     "to_home": 1,
      "to_away": 2,
-     "progress": 0.9211111111111111,
+     "progress": 0.9666666666666667,
      "venue_indoor": false,
      "venue": "Lumen Field",
      "venue_id": "3673",
@@ -1271,7 +1272,7 @@
       "mascot": "49ers",
       "rank": null,
       "score": "0",
-      "record": "11-1",
+      "record": "12-1",
       "periods": [],
       "id": "25",
       "color": "#aa0000",
@@ -6538,8 +6539,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "3:36 - 4th",
-     "detail": "3:36",
+     "status_short": "1:03 - 4th",
+     "detail": "1:03",
      "period": 4,
      "start_utc": "2026-12-13T22:00Z",
      "network": "DAZN IND",
@@ -6550,13 +6551,13 @@
       "school": "Indiana",
       "mascot": "Pacers",
       "rank": null,
-      "score": "112",
+      "score": "117",
       "record": "9-15",
       "periods": [
        "23",
        "41",
        "29",
-       "19"
+       "24"
       ],
       "id": "11",
       "color": "#0c2340",
@@ -6569,13 +6570,13 @@
       "school": "Detroit",
       "mascot": "Pistons",
       "rank": null,
-      "score": "99",
+      "score": "107",
       "record": "15-8",
       "periods": [
        "24",
        "29",
        "28",
-       "18"
+       "26"
       ],
       "id": "8",
       "color": "#1d428a",
@@ -6587,7 +6588,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.94,
+     "progress": 0.9824999999999999,
      "venue_indoor": true,
      "venue": "Gainbridge Fieldhouse",
      "venue_id": "2183",
@@ -6601,8 +6602,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "11:04 - 3rd",
-     "detail": "11:04",
+     "status_short": "8:05 - 3rd",
+     "detail": "8:05",
      "period": 3,
      "start_utc": "2026-12-13T23:00Z",
      "network": "",
@@ -6613,12 +6614,12 @@
       "school": "Chicago",
       "mascot": "Bulls",
       "rank": null,
-      "score": "58",
+      "score": "64",
       "record": "9-14",
       "periods": [
        "25",
        "30",
-       "3"
+       "9"
       ],
       "id": "4",
       "color": "#ce1141",
@@ -6631,12 +6632,12 @@
       "school": "Houston",
       "mascot": "Rockets",
       "rank": null,
-      "score": "53",
+      "score": "60",
       "record": "19-5",
       "periods": [
        "29",
        "24",
-       "0"
+       "7"
       ],
       "id": "10",
       "color": "#ce0e2d",
@@ -6648,7 +6649,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.5655555555555556,
+     "progress": 0.6152777777777778,
      "venue_indoor": true,
      "venue": "United Center",
      "venue_id": "1847",
@@ -6662,8 +6663,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "7:42 - 1st",
-     "detail": "7:42",
+     "status_short": "5:56 - 1st",
+     "detail": "5:56",
      "period": 1,
      "start_utc": "2026-12-14T00:00Z",
      "network": "DAZN SAS",
@@ -6674,10 +6675,10 @@
       "school": "San Antonio",
       "mascot": "Spurs",
       "rank": null,
-      "score": "2",
+      "score": "4",
       "record": "20-5",
       "periods": [
-       "2"
+       "4"
       ],
       "id": "24",
       "color": "#000000",
@@ -6690,10 +6691,10 @@
       "school": "LA",
       "mascot": "Clippers",
       "rank": null,
-      "score": "9",
+      "score": "17",
       "record": "5-18",
       "periods": [
-       "9"
+       "17"
       ],
       "id": "12",
       "color": "#12173f",
@@ -6705,7 +6706,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.12166666666666667,
+     "progress": 0.1511111111111111,
      "venue_indoor": true,
      "venue": "Frost Bank Center",
      "venue_id": "780",
@@ -6767,8 +6768,8 @@
      "venue_country": "",
      "line": {
       "provider": "DraftKings",
-      "detail": "NO -4.5",
-      "spread": 4.5,
+      "detail": "NO -5.5",
+      "spread": 5.5,
       "total": 230.5,
       "favorite": "away"
      }
@@ -6845,8 +6846,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "15:39 - 2nd",
-     "detail": "15:39",
+     "status_short": "13:20 - 2nd",
+     "detail": "13:20",
      "period": 2,
      "start_utc": "2026-12-13T23:00Z",
      "network": "MSG",
@@ -6890,7 +6891,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.4058333333333333,
+     "progress": 0.4444444444444445,
      "venue_indoor": true,
      "venue": "Madison Square Garden",
      "venue_id": "1830",
@@ -6904,8 +6905,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "10:16 - 1st",
-     "detail": "10:16",
+     "status_short": "8:55 - 1st",
+     "detail": "8:55",
      "period": 1,
      "start_utc": "2026-12-14T00:00Z",
      "network": "KCOP",
@@ -6947,7 +6948,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.16222222222222224,
+     "progress": 0.18472222222222223,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
