@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T01:21:02Z",
+ "fetched_at": "2026-12-14T01:26:02Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1005,11 +1005,11 @@
     {
      "id": "401873122",
      "league": "NFL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/13 - 8:20 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "14:37 - 1st",
+     "detail": "14:37",
+     "period": 1,
      "start_utc": "2026-12-14T01:20Z",
      "network": "NBC",
      "home": {
@@ -1021,7 +1021,9 @@
       "rank": null,
       "score": "0",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "9",
       "color": "#204e32",
       "alt_color": "#ffb612"
@@ -1035,50 +1037,34 @@
       "rank": null,
       "score": "0",
       "record": "10-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2",
       "color": "#00338d",
       "alt_color": "#d50a0a"
      },
      "leaders": [
       {
-       "cat": "PASS",
-       "name": "J. Love",
-       "line": "3380 YDS, 24 TD, 10 INT",
-       "team": "9"
-      },
-      {
        "cat": "RUSH",
-       "name": "J. Cook III",
-       "line": "256 CAR, 1230 YDS, 12 TD",
+       "name": "D. Moore",
+       "line": "1 CAR, -3 YDS",
        "team": "2"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Watson",
-       "line": "60 REC, 1084 YDS, 9 TD",
-       "team": "9"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at BUF 43",
+     "possession": "9",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": false,
      "venue": "Lambeau Field",
      "venue_id": "3798",
      "venue_city": "Green Bay",
      "venue_state": "WI",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "BUF -2.5",
-      "spread": 2.5,
-      "total": 51.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401873109",
@@ -6668,9 +6654,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "Halftime",
-     "detail": "0.0",
-     "period": 2,
+     "status_short": "10:46 - 3rd",
+     "detail": "10:46",
+     "period": 3,
      "start_utc": "2026-12-14T00:00Z",
      "network": "DAZN SAS",
      "home": {
@@ -6680,11 +6666,12 @@
       "school": "San Antonio",
       "mascot": "Spurs",
       "rank": null,
-      "score": "44",
+      "score": "48",
       "record": "20-5",
       "periods": [
        "15",
-       "29"
+       "29",
+       "4"
       ],
       "id": "24",
       "color": "#000000",
@@ -6697,11 +6684,12 @@
       "school": "LA",
       "mascot": "Clippers",
       "rank": null,
-      "score": "62",
+      "score": "64",
       "record": "5-18",
       "periods": [
        "36",
-       "26"
+       "26",
+       "2"
       ],
       "id": "12",
       "color": "#12173f",
@@ -6713,7 +6701,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.375,
+     "progress": 0.5705555555555556,
      "venue_indoor": true,
      "venue": "Frost Bank Center",
      "venue_id": "780",
@@ -6853,8 +6841,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "13:27 - 3rd",
-     "detail": "13:27",
+     "status_short": "10:33 - 3rd",
+     "detail": "10:33",
      "period": 3,
      "start_utc": "2026-12-13T23:00Z",
      "network": "MSG",
@@ -6900,7 +6888,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.7758333333333334,
+     "progress": 0.8241666666666667,
      "venue_indoor": true,
      "venue": "Madison Square Garden",
      "venue_id": "1830",
@@ -6914,8 +6902,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "9:53 - 2nd",
-     "detail": "9:53",
+     "status_short": "7:28 - 2nd",
+     "detail": "7:28",
      "period": 2,
      "start_utc": "2026-12-14T00:00Z",
      "network": "KCOP",
@@ -6959,7 +6947,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.5019444444444444,
+     "progress": 0.5422222222222223,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
@@ -6973,8 +6961,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "12:40 - 1st",
-     "detail": "12:40",
+     "status_short": "11:43 - 1st",
+     "detail": "11:43",
      "period": 1,
      "start_utc": "2026-12-14T01:00Z",
      "network": "The Spot - MTN",
@@ -7016,7 +7004,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.12222222222222223,
+     "progress": 0.13805555555555557,
      "venue_indoor": true,
      "venue": "Enterprise Center",
      "venue_id": "1839",
