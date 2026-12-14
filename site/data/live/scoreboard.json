@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T03:46:50Z",
+ "fetched_at": "2026-12-14T03:51:39Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "3:14 - 3rd",
-     "detail": "3:14",
+     "status_short": "1:25 - 3rd",
+     "detail": "1:25",
      "period": 3,
      "start_utc": "2026-12-14T01:20Z",
      "network": "NBC",
@@ -39,12 +39,12 @@
       "school": "Buffalo",
       "mascot": "Bills",
       "rank": null,
-      "score": "20",
+      "score": "27",
       "record": "10-2",
       "periods": [
        "7",
        "6",
-       "7"
+       "14"
       ],
       "id": "2",
       "color": "#00338d",
@@ -59,9 +59,9 @@
       },
       {
        "cat": "RUSH",
-       "name": "J. Jacobs",
-       "line": "14 CAR, 62 YDS, 1 TD",
-       "team": "9"
+       "name": "J. Cook III",
+       "line": "12 CAR, 90 YDS, 1 TD",
+       "team": "2"
       },
       {
        "cat": "REC",
@@ -70,12 +70,12 @@
        "team": "2"
       }
      ],
-     "situation": "2nd & 5 at GB 46",
+     "situation": "",
      "possession": "2",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 2,
      "to_away": 3,
-     "progress": 0.6961111111111111,
+     "progress": 0.7263888888888889,
      "venue_indoor": false,
      "venue": "Lambeau Field",
      "venue_id": "3798",
@@ -6736,8 +6736,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "2:00 - 3rd",
-     "detail": "2:00",
+     "status_short": "End of 3rd",
+     "detail": "0.1",
      "period": 3,
      "start_utc": "2026-12-14T02:00Z",
      "network": "GCSEN",
@@ -6748,12 +6748,12 @@
       "school": "Sacramento",
       "mascot": "Kings",
       "rank": null,
-      "score": "77",
+      "score": "78",
       "record": "3-20",
       "periods": [
        "27",
        "27",
-       "23"
+       "24"
       ],
       "id": "23",
       "color": "#5a2d81",
@@ -6766,12 +6766,12 @@
       "school": "New Orleans",
       "mascot": "Pelicans",
       "rank": null,
-      "score": "87",
+      "score": "92",
       "record": "7-18",
       "periods": [
        "27",
        "41",
-       "19"
+       "24"
       ],
       "id": "3",
       "color": "#0a2240",
@@ -6783,7 +6783,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.7166666666666667,
+     "progress": 0.625,
      "venue_indoor": true,
      "venue": "Golden 1 Center",
      "venue_id": "5310",
@@ -6986,10 +6986,10 @@
     {
      "id": "401892925",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "2:03 - 3rd",
-     "detail": "2:03",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 3,
      "start_utc": "2026-12-14T01:00Z",
      "network": "The Spot - MTN",
@@ -7001,7 +7001,7 @@
       "mascot": "Blues",
       "rank": null,
       "score": "2",
-      "record": "17-13-3",
+      "record": "",
       "periods": [
        "2",
        "0",
@@ -7019,7 +7019,7 @@
       "mascot": "Lightning",
       "rank": null,
       "score": "7",
-      "record": "17-10-4",
+      "record": "",
       "periods": [
        "1",
        "4",
@@ -7035,14 +7035,15 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9658333333333333,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Enterprise Center",
      "venue_id": "1839",
      "venue_city": "St. Louis",
      "venue_state": "MO",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-14T03:51:39Z"
     }
    ]
   },
