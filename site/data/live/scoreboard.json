@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T00:05:31Z",
+ "fetched_at": "2026-12-14T00:10:32Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "2:00 - 4th",
-     "detail": "2:00",
+     "status_short": "0:33 - 4th",
+     "detail": "0:33",
      "period": 4,
      "start_utc": "2026-12-13T21:05Z",
      "network": "CBS",
@@ -61,9 +61,9 @@
       },
       {
        "cat": "RUSH",
-       "name": "J. Herbert",
-       "line": "6 CAR, 60 YDS, 1 TD",
-       "team": "24"
+       "name": "M. Washington Jr.",
+       "line": "8 CAR, 58 YDS",
+       "team": "13"
       },
       {
        "cat": "REC",
@@ -72,12 +72,12 @@
        "team": "24"
       }
      ],
-     "situation": "3rd & 22 at LAC 48",
-     "possession": "13",
+     "situation": "4th & 13 at LAC 24",
+     "possession": "24",
      "red_zone": false,
      "to_home": 3,
      "to_away": 1,
-     "progress": 0.9666666666666667,
+     "progress": 0.9908333333333333,
      "venue_indoor": true,
      "venue": "Allegiant Stadium",
      "venue_id": "6501",
@@ -91,8 +91,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "2:14 - 4th",
-     "detail": "2:14",
+     "status_short": "2:00 - 4th",
+     "detail": "2:00",
      "period": 4,
      "start_utc": "2026-12-13T21:25Z",
      "network": "Fox",
@@ -138,7 +138,7 @@
       {
        "cat": "PASS",
        "name": "B. Purdy",
-       "line": "19/27, 211 YDS, 2 TD",
+       "line": "20/28, 217 YDS, 2 TD",
        "team": "25"
       },
       {
@@ -150,16 +150,16 @@
       {
        "cat": "REC",
        "name": "D. Samuel Sr.",
-       "line": "5 REC, 74 YDS",
+       "line": "6 REC, 80 YDS",
        "team": "25"
       }
      ],
-     "situation": "2nd & 7 at LAR 43",
+     "situation": "4th & 6 at LAR 42",
      "possession": "25",
      "red_zone": false,
      "to_home": 2,
-     "to_away": 1,
-     "progress": 0.9627777777777777,
+     "to_away": 0,
+     "progress": 0.9666666666666667,
      "venue_indoor": false,
      "venue": "Levi's Stadium",
      "venue_id": "4738",
@@ -173,8 +173,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "11:59 - 4th",
-     "detail": "11:59",
+     "status_short": "8:28 - 4th",
+     "detail": "8:28",
      "period": 4,
      "start_utc": "2026-12-13T21:25Z",
      "network": "Fox",
@@ -236,12 +236,12 @@
        "team": "26"
       }
      ],
-     "situation": "1st & 10 at NYG 38",
+     "situation": "4th & 10 at SEA 34",
      "possession": "19",
      "red_zone": false,
      "to_home": 3,
-     "to_away": 3,
-     "progress": 0.8002777777777778,
+     "to_away": 2,
+     "progress": 0.8588888888888889,
      "venue_indoor": false,
      "venue": "Lumen Field",
      "venue_id": "3673",
@@ -6537,8 +6537,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "7:11 - 4th",
-     "detail": "7:11",
+     "status_short": "6:19 - 4th",
+     "detail": "6:19",
      "period": 4,
      "start_utc": "2026-12-13T22:00Z",
      "network": "DAZN IND",
@@ -6549,13 +6549,13 @@
       "school": "Indiana",
       "mascot": "Pacers",
       "rank": null,
-      "score": "105",
+      "score": "106",
       "record": "9-15",
       "periods": [
        "23",
        "41",
        "29",
-       "12"
+       "13"
       ],
       "id": "11",
       "color": "#0c2340",
@@ -6568,13 +6568,13 @@
       "school": "Detroit",
       "mascot": "Pistons",
       "rank": null,
-      "score": "91",
+      "score": "96",
       "record": "15-8",
       "periods": [
        "24",
        "29",
        "28",
-       "10"
+       "15"
       ],
       "id": "8",
       "color": "#1d428a",
@@ -6586,7 +6586,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8802777777777777,
+     "progress": 0.8947222222222222,
      "venue_indoor": true,
      "venue": "Gainbridge Fieldhouse",
      "venue_id": "2183",
@@ -6899,11 +6899,11 @@
     {
      "id": "401892924",
      "league": "NHL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/13 - 7:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "18:08 - 1st",
+     "detail": "18:08",
+     "period": 1,
      "start_utc": "2026-12-14T00:00Z",
      "network": "KCOP",
      "home": {
@@ -6915,7 +6915,9 @@
       "rank": null,
       "score": "0",
       "record": "12-16-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "21",
       "color": "#003e7e",
       "alt_color": "#ffffff"
@@ -6929,7 +6931,9 @@
       "rank": null,
       "score": "0",
       "record": "15-16-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "25",
       "color": "#fc4c02",
       "alt_color": "#000000"
@@ -6940,20 +6944,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.031111111111111128,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
      "venue_city": "Toronto",
      "venue_state": "ON",
      "venue_country": "Canada",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "TOR -135",
-      "spread": -1.5,
-      "total": 6.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401892925",
