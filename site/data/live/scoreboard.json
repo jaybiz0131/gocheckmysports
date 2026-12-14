@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T04:26:40Z",
+ "fetched_at": "2026-12-14T04:31:39Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "4:04 - 4th",
-     "detail": "4:04",
+     "status_short": "1:54 - 4th",
+     "detail": "1:54",
      "period": 4,
      "start_utc": "2026-12-14T01:20Z",
      "network": "NBC",
@@ -62,7 +62,7 @@
       {
        "cat": "RUSH",
        "name": "J. Cook III",
-       "line": "13 CAR, 93 YDS, 1 TD",
+       "line": "14 CAR, 96 YDS, 1 TD",
        "team": "2"
       },
       {
@@ -72,12 +72,12 @@
        "team": "9"
       }
      ],
-     "situation": "2nd & 1 at GB 31",
+     "situation": "2nd & 5 at GB 8",
      "possession": "2",
-     "red_zone": false,
-     "to_home": 2,
+     "red_zone": true,
+     "to_home": 1,
      "to_away": 3,
-     "progress": 0.9322222222222223,
+     "progress": 0.9683333333333333,
      "venue_indoor": false,
      "venue": "Lambeau Field",
      "venue_id": "3798",
@@ -1395,9 +1395,9 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "SEA -9.5",
-      "spread": 9.5,
-      "total": 39.5,
+      "detail": "SEA -10",
+      "spread": 10.0,
+      "total": 38.5,
       "favorite": "away"
      }
     },
@@ -6736,10 +6736,10 @@
     {
      "id": "401910103",
      "league": "NBA",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:08 - 4th",
-     "detail": "1:08",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0.0",
      "period": 4,
      "start_utc": "2026-12-14T02:00Z",
      "network": "GCSEN",
@@ -6750,13 +6750,13 @@
       "school": "Sacramento",
       "mascot": "Kings",
       "rank": null,
-      "score": "104",
-      "record": "3-20",
+      "score": "110",
+      "record": "3-21",
       "periods": [
        "27",
        "27",
        "24",
-       "26"
+       "32"
       ],
       "id": "23",
       "color": "#5a2d81",
@@ -6769,13 +6769,13 @@
       "school": "New Orleans",
       "mascot": "Pelicans",
       "rank": null,
-      "score": "118",
-      "record": "7-18",
+      "score": "122",
+      "record": "8-18",
       "periods": [
        "27",
        "41",
        "24",
-       "26"
+       "30"
       ],
       "id": "3",
       "color": "#0a2240",
@@ -6787,14 +6787,15 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.981111111111111,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Golden 1 Center",
      "venue_id": "5310",
      "venue_city": "Sacramento",
      "venue_state": "CA",
      "venue_country": "",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-14T04:31:39Z"
     }
    ]
   },
