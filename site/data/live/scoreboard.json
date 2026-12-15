@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T22:31:02Z",
+ "fetched_at": "2026-12-15T22:36:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -3360,11 +3360,11 @@
     {
      "id": "401874403",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/15 - 5:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "13:39 - 1st",
+     "detail": "13:39",
+     "period": 1,
      "start_utc": "2026-12-15T22:30Z",
      "network": "ESPN",
      "home": {
@@ -3376,7 +3376,9 @@
       "rank": null,
       "score": "0",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "202",
       "color": "#003595",
       "alt_color": "#d0b787"
@@ -3390,7 +3392,9 @@
       "rank": null,
       "score": "0",
       "record": "6-6",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "338",
       "color": "#fdbb30",
       "alt_color": "#0b1315"
@@ -3398,42 +3402,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "B. Hayes",
-       "line": "2493 YDS, 22 TD, 4 INT",
+       "name": "D. Williams II",
+       "line": "2/2, 8 YDS",
        "team": "202"
       },
       {
        "cat": "RUSH",
-       "name": "B. Woods III",
-       "line": "140 CAR, 748 YDS, 11 TD",
-       "team": "338"
+       "name": "D. Alston",
+       "line": "2 CAR, 16 YDS",
+       "team": "202"
       },
       {
        "cat": "REC",
        "name": "O. Singleton Jr.",
-       "line": "78 REC, 949 YDS, 10 TD",
+       "line": "1 REC, 7 YDS",
        "team": "202"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 1 at KENN 36",
+     "possession": "202",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.022499999999999992,
      "venue_indoor": false,
      "venue": "Cramton Bowl",
      "venue_id": "3689",
      "venue_city": "Montgomery",
      "venue_state": "AL",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "TLSA -3.5",
-      "spread": -3.5,
-      "total": 56.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874404",
@@ -4214,8 +4212,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "MIA -8.5",
-      "spread": -8.5,
+      "detail": "MIA -7.5",
+      "spread": -7.5,
       "total": 61.5,
       "favorite": "home"
      }
