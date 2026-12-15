@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T03:41:00Z",
+ "fetched_at": "2026-12-15T03:46:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "11:40 - 4th",
-     "detail": "11:40",
+     "status_short": "8:15 - 4th",
+     "detail": "8:15",
      "period": 4,
      "start_utc": "2026-12-15T01:15Z",
      "network": "ESPN",
@@ -55,14 +55,14 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "T. Lawrence",
-       "line": "16/25, 170 YDS",
-       "team": "30"
+       "name": "M. Rudolph",
+       "line": "14/23, 196 YDS, 1 INT",
+       "team": "23"
       },
       {
        "cat": "RUSH",
        "name": "B. Tuten",
-       "line": "15 CAR, 55 YDS, 1 TD",
+       "line": "17 CAR, 57 YDS, 1 TD",
        "team": "30"
       },
       {
@@ -72,12 +72,12 @@
        "team": "30"
       }
      ],
-     "situation": "1st & 10 at PIT 4",
-     "possession": "23",
-     "red_zone": false,
+     "situation": "3rd & Goal at PIT 5",
+     "possession": "30",
+     "red_zone": true,
      "to_home": 2,
      "to_away": 3,
-     "progress": 0.8055555555555556,
+     "progress": 0.8625,
      "venue_indoor": false,
      "venue": "EverBank Stadium",
      "venue_id": "3712",
@@ -7545,7 +7545,7 @@
      "state": "post",
      "completed": true,
      "status_short": "Final",
-     "detail": "0.0",
+     "detail": "12:00",
      "period": 4,
      "start_utc": "2026-12-15T01:00Z",
      "network": "KFAA-TV",
@@ -7606,10 +7606,10 @@
     {
      "id": "401910110",
      "league": "NBA",
-     "state": "in",
-     "completed": false,
-     "status_short": "7.0 - 4th",
-     "detail": "7.0",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0.0",
      "period": 4,
      "start_utc": "2026-12-15T01:00Z",
      "network": "DAZN MEM",
@@ -7621,7 +7621,7 @@
       "mascot": "Grizzlies",
       "rank": null,
       "score": "135",
-      "record": "17-9",
+      "record": "18-9",
       "periods": [
        "43",
        "24",
@@ -7640,7 +7640,7 @@
       "mascot": "Warriors",
       "rank": null,
       "score": "129",
-      "record": "14-10",
+      "record": "14-11",
       "periods": [
        "34",
        "29",
@@ -7657,22 +7657,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.875,
+     "progress": null,
      "venue_indoor": true,
      "venue": "FedExForum",
      "venue_id": "1392",
      "venue_city": "Memphis",
      "venue_state": "TN",
      "venue_country": "",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-15T03:46:01Z"
     },
     {
      "id": "401910111",
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "9:22 - 4th",
-     "detail": "9:22",
+     "status_short": "7:11 - 4th",
+     "detail": "7:11",
      "period": 4,
      "start_utc": "2026-12-15T01:30Z",
      "network": "",
@@ -7683,13 +7684,13 @@
       "school": "Houston",
       "mascot": "Rockets",
       "rank": null,
-      "score": "87",
+      "score": "89",
       "record": "19-6",
       "periods": [
        "24",
        "32",
        "23",
-       "8"
+       "10"
       ],
       "id": "10",
       "color": "#ce0e2d",
@@ -7720,7 +7721,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8438888888888889,
+     "progress": 0.8802777777777777,
      "venue_indoor": true,
      "venue": "Toyota Center (Houston)",
      "venue_id": "1394",
@@ -7734,8 +7735,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "5:30 - 3rd",
-     "detail": "5:30",
+     "status_short": "3:19 - 3rd",
+     "detail": "3:19",
      "period": 3,
      "start_utc": "2026-12-15T02:00Z",
      "network": "Arizona's Family 3TV",
@@ -7746,12 +7747,12 @@
       "school": "Phoenix",
       "mascot": "Suns",
       "rank": null,
-      "score": "86",
+      "score": "90",
       "record": "10-14",
       "periods": [
        "29",
        "35",
-       "22"
+       "26"
       ],
       "id": "21",
       "color": "#29127a",
@@ -7764,12 +7765,12 @@
       "school": "Atlanta",
       "mascot": "Hawks",
       "rank": null,
-      "score": "72",
+      "score": "79",
       "record": "15-9",
       "periods": [
        "31",
        "27",
-       "14"
+       "21"
       ],
       "id": "1",
       "color": "#c8102e",
@@ -7781,7 +7782,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6583333333333333,
+     "progress": 0.6947222222222222,
      "venue_indoor": true,
      "venue": "Mortgage Matchup Center",
      "venue_id": "1949",
@@ -7795,8 +7796,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "3:13 - 3rd",
-     "detail": "3:13",
+     "status_short": "1:43 - 3rd",
+     "detail": "1:43",
      "period": 3,
      "start_utc": "2026-12-15T02:00Z",
      "network": "KJZZ-TV",
@@ -7807,12 +7808,12 @@
       "school": "Utah",
       "mascot": "Jazz",
       "rank": null,
-      "score": "71",
+      "score": "74",
       "record": "7-19",
       "periods": [
        "23",
        "19",
-       "29"
+       "32"
       ],
       "id": "26",
       "color": "#4e008e",
@@ -7825,12 +7826,12 @@
       "school": "Minnesota",
       "mascot": "Timberwolves",
       "rank": null,
-      "score": "77",
+      "score": "80",
       "record": "19-7",
       "periods": [
        "35",
        "26",
-       "16"
+       "21"
       ],
       "id": "16",
       "color": "#266092",
@@ -7842,7 +7843,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.696388888888889,
+     "progress": 0.7213888888888889,
      "venue_indoor": true,
      "venue": "Delta Center",
      "venue_id": "3093",
@@ -7856,8 +7857,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "9:42 - 2nd",
-     "detail": "9:42",
+     "status_short": "6:56 - 2nd",
+     "detail": "6:56",
      "period": 2,
      "start_utc": "2026-12-15T03:00Z",
      "network": "NBA TV",
@@ -7868,11 +7869,11 @@
       "school": "Los Angeles",
       "mascot": "Lakers",
       "rank": null,
-      "score": "30",
+      "score": "40",
       "record": "18-6",
       "periods": [
        "28",
-       "2"
+       "12"
       ],
       "id": "13",
       "color": "#552583",
@@ -7885,11 +7886,11 @@
       "school": "New Orleans",
       "mascot": "Pelicans",
       "rank": null,
-      "score": "30",
+      "score": "35",
       "record": "8-18",
       "periods": [
        "30",
-       "0"
+       "5"
       ],
       "id": "3",
       "color": "#0a2240",
@@ -7901,7 +7902,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3383333333333334,
+     "progress": 0.3844444444444445,
      "venue_indoor": true,
      "venue": "crypto.com Arena",
      "venue_id": "1841",
@@ -8112,8 +8113,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "2:00 - 2nd",
-     "detail": "2:00",
+     "status_short": "End of 2nd",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2026-12-15T02:00Z",
      "network": "Utah 16",
@@ -8157,7 +8158,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6333333333333333,
+     "progress": 0.6666666666666666,
      "venue_indoor": true,
      "venue": "Ball Arena",
      "venue_id": "892",
@@ -8171,8 +8172,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "3:18 - 1st",
-     "detail": "3:18",
+     "status_short": "0:33 - 1st",
+     "detail": "0:33",
      "period": 1,
      "start_utc": "2026-12-15T03:00Z",
      "network": "NBC Sports BA",
@@ -8183,10 +8184,10 @@
       "school": "San Jose",
       "mascot": "Sharks",
       "rank": null,
-      "score": "1",
+      "score": "2",
       "record": "15-18-3",
       "periods": [
-       "1"
+       "2"
       ],
       "id": "18",
       "color": "#00788a",
@@ -8214,7 +8215,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.2783333333333333,
+     "progress": 0.32416666666666666,
      "venue_indoor": true,
      "venue": "SAP Center at San Jose",
      "venue_id": "1653",
