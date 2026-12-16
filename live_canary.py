@@ -232,6 +232,23 @@ def _cases(tree):
         return {"v": 1, "asof_utc": at, "day": day or sroot["data-live-day"], "look": look or sroot["data-live-look"],
                 "parts": {"count": count(at), "states": sp["states"], "panels": emptied}}
 
+    # THE FIRST KICKOFF (December 16, 2026): the page a morning build leaves, every game of the Live panel still to come and
+    # Upcoming lit, and the re-read that finds them being played. And the night's end: the file holds finals only.
+    def panel(tab, cards, hid):
+        return (f'<div class="sc-panel" data-panel="{tab}" id="s-{tab}"' + (" hidden" if hid else "") + '><div class="tk-g3">'
+                + (cards or '<p class="sc-none">Nothing in this state on this day.</p>') + '</div></div>')
+
+    def cards_of(tab):
+        p = next(x for x in panels if x.startswith(f'<div class="sc-panel" data-panel="{tab}"'))
+        return p[p.index('<div class="tk-g3">') + 19:-12] if "tk-c" in p else ""
+    on, to_come, done = cards_of("live"), cards_of("upcoming"), cards_of("final")
+    early = sc.replace(sp["panels"], panel("live", "", True) + panel("upcoming", on + to_come, False) + panel("final", done, True)
+                       ).replace('data-default="live"', 'data-default="upcoming"')
+    over = sdoc(at=_later(asof, 2))
+    over["parts"] = dict(over["parts"], panels=panel("live", "", True) + panel("upcoming", "", True) + panel("final", on + to_come + done, False))
+    began = sdoc()
+    began["parts"] = dict(began["parts"], panels=sp["panels"])
+
     secs = re.split(r'(?=<section class="bd-mod wb-day")', hp["board"])
     secs = [s for s in secs if s]
     # S-CHECKIN: the file carries one day fewer than the page, and the day it leaves out is never the one the
@@ -256,6 +273,12 @@ def _cases(tree):
         {"name": "no newer than the page", "path": "/scores.html", "doc": sdoc(at=asof), "gone": gone, "now": fresh},
         {"name": "the chosen tab", "path": "/scores.html", "doc": sdoc(), "gone": gone, "now": _later(asof, 2, 2),
          "click": '.sc-states [data-tab="final"]', "doc2": sdoc(at=_later(asof, 2))},
+        {"name": "built before kickoff, no file", "path": "/scores.html", "html": early, "doc": None, "now": fresh},
+        {"name": "the first kickoff", "path": "/scores.html", "html": early, "doc": began, "now": fresh},
+        {"name": "a tap on an empty tab", "path": "/scores.html", "html": early, "doc": None, "now": fresh,
+         "click": '.sc-states [data-tab="live"]'},
+        {"name": "the chosen tab, emptied", "path": "/scores.html", "doc": None, "now": fresh,
+         "click": '.sc-states [data-tab="upcoming"]', "doc2": over},
         {"name": "home, no file", "path": "/index.html", "doc": None, "now": hfresh},
         {"name": "home, a newer board", "path": "/index.html", "doc": hdoc, "now": _later(_asof(hm), 1, 2)},
         # S-DONE point 2: the same pages read against a reader's clock, with no re-read to be had
@@ -332,6 +355,19 @@ def browser(tree):
             or o["tabs"]["live"]["shown"] or o["tabs"]["upcoming"]["shown"]:
         f.append(f"live in the browser: a reader on the Final tab was moved by the next re-read "
                  f"(stamp {o['stamp']!r}, tabs {o['tabs']})")
+    def open_tab(name):
+        return [t for t, v in rows[name]["tabs"].items() if v["on"] and v["shown"]]
+    if open_tab("built before kickoff, no file") != ["upcoming"]:
+        f.append(f"live in the browser: a page built before kickoff opens on {open_tab('built before kickoff, no file')}, so the "
+                 f"first-kickoff case proves nothing")
+    o = rows["the first kickoff"]
+    if open_tab("the first kickoff") != ["live"] or o["tabs"]["live"]["cards"] != base["tabs"]["live"]["cards"]:
+        f.append(f"live in the browser: games kicked off since the build and Scores stays on {open_tab('the first kickoff')} "
+                 f"({o['tabs']['live']['cards']} in Live)")
+    if open_tab("a tap on an empty tab") != ["live"]:
+        f.append(f"live in the browser: a reader tapped Live with no game on and the page shows {open_tab('a tap on an empty tab')}")
+    if open_tab("the chosen tab, emptied") != ["final"]:
+        f.append(f"live in the browser: the tab the reader chose emptied and Scores stays on {open_tab('the chosen tab, emptied')}")
     o = rows["home, a newer board"]
     if o["stamp"] != _stamp_at(_later(hm_asof, 1), _later(hm_asof, 1, 2)) or o["days"] != nsec - 1:
         f.append(f"live in the browser: the home did not take a newer board (stamp {o['stamp']!r}, {o['days']} day(s) "

@@ -4,7 +4,8 @@
 //   node scripts/live-reread.mjs TREE CASES.json
 //
 // TREE is a built site (the gate's fixture slate). CASES.json is a list of
-//   { name, path, doc, gone: GID|null, click: SELECTOR|null, doc2: DOC|null, now: ISO|null }
+//   { name, path, doc, gone: GID|null, click: SELECTOR|null, doc2: DOC|null, now: ISO|null, html: STRING|null }
+// With `html` the page at `path` is that text instead of the tree's: a page built before a kickoff.
 // With `now` the page's clock reads that time (Date is fixed; timers run), which is how a page read
 // a day after its build is proved without waiting a day.
 // For each case the page at `path` is loaded from TREE with every request to its data-live-src
@@ -92,6 +93,7 @@ try {
         }
         route.fulfill({ status: 200, contentType: "application/javascript", body: "" });
       });
+      if (c.html) await ctx.route(origin + c.path, route => route.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: c.html }));
       const pg = await ctx.newPage();
       pg.on("console", m => { if (m.type() === "error" && c.doc !== null) errors.push(m.text().slice(0, 200)); });
       pg.on("pageerror", e => errors.push("uncaught: " + String(e.message || e).slice(0, 200)));

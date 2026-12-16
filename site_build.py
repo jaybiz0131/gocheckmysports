@@ -7911,16 +7911,21 @@ LIVE_JS = _tight(LIVE_JS)
 SC_STATE_JS = """<noscript><style>.sc-panel[hidden]{display:block}</style></noscript>
 <script>(function(){
 var KEY='gcm-sc-state', root=document.querySelector('[data-default]'); if(!root) return;
-var lg='All', tab=root.getAttribute('data-default');
-try{ var v=sessionStorage.getItem(KEY); if(v&&document.querySelector('[data-panel="'+v+'"]')) tab=v; }catch(e){}
+var lg='All', pick='';
+try{ pick=sessionStorage.getItem(KEY)||''; }catch(e){}
 var h=(location.hash||'').replace('#','').toLowerCase();
 document.querySelectorAll('.sc-leagues [data-league]').forEach(function(a){
   if(h && a.getAttribute('data-league').toLowerCase()===h) lg=a.getAttribute('data-league'); });
-function apply(){
+function apply(said){
   var cards=document.querySelectorAll('.sc-panel .tk-c[data-gid]'), n={live:0,upcoming:0,final:0};
   cards.forEach(function(c){
     var on=(lg==='All'||c.getAttribute('data-league')===lg); c.hidden=!on;
     var p=c.closest('.sc-panel'); if(on&&p) n[p.getAttribute('data-panel')]++; });
+  /* THE TAB IS CHOSEN FROM THE GAMES THE PAGE HOLDS NOW (December 16, 2026), by s60.default_tab's rule: Live, else
+     Upcoming, else Final. The build lights a tab hours before a kickoff, the re-read moved the game to Live, and the page
+     stayed on Upcoming: at 12:21 AM a bowl was in its fourth quarter under "Nothing in this state on this day." The
+     reader's own choice stands while it holds a game, and always when it has just been tapped. */
+  var tab=(pick in n)&&(said===true||n[pick])?pick:n.live?'live':n.upcoming?'upcoming':'final';
   document.querySelectorAll('.sc-panel').forEach(function(p){ p.hidden=p.getAttribute('data-panel')!==tab; });
   document.querySelectorAll('.sc-states [data-tab]').forEach(function(a){
     var t=a.getAttribute('data-tab'); a.classList.toggle('on',t===tab);
@@ -7931,9 +7936,9 @@ function apply(){
 document.addEventListener('click',function(e){
   var a=e.target.closest&&e.target.closest('.sc-states [data-tab], .sc-leagues [data-league]'); if(!a) return;
   e.preventDefault();
-  if(a.hasAttribute('data-tab')){ tab=a.getAttribute('data-tab'); try{ sessionStorage.setItem(KEY,tab); }catch(x){} }
+  if(a.hasAttribute('data-tab')){ pick=a.getAttribute('data-tab'); try{ sessionStorage.setItem(KEY,pick); }catch(x){} }
   else lg=a.getAttribute('data-league');
-  apply();
+  apply(a.hasAttribute('data-tab'));
 });
 document.addEventListener('gcm:live',apply);
 apply();
@@ -7942,6 +7947,7 @@ apply();
 var on=document.querySelector('.sc-days .on');
 if(on&&on.parentNode.scrollWidth>on.parentNode.clientWidth) on.parentNode.scrollLeft=Math.max(0,on.offsetLeft-on.parentNode.offsetLeft-8);
 })();</script>"""
+SC_STATE_JS = _tight(SC_STATE_JS)
 
 SCORES_BUDGET = 240000      # the scorecard's byte line for a page (S-60: was 150000; the day is one page now)
 SCORES_SLACK = 3000         # the pager aims this far under it
@@ -11914,7 +11920,8 @@ def _render_home(items, dateline):
   <div class="cr-slot" id="conditions-report" data-slot="conditions-report">{cr_slot(cr_latest())}</div>
 </section></main>"""
     # S-DONE point 9: the day's games the home draws, as events (inside the byte budget: the page is measured with them)
-    _day = _mf()["date"]
+    # its day is the one the board opens on: until 4 AM ET that is the night before while its games are on the page
+    _day = _slate_day_iso()
     _today = [g for k, g in board_games(SB_DATA)
               if k.astimezone(_ET).date().isoformat() == _day and str(g.get("id")) not in HOME_HIDE]
     return shell(f"{WHAT} - {FAMILY}", FAMILY_DESC, "Home", body, dateline, path="/",
