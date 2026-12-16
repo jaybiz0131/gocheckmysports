@@ -12458,9 +12458,10 @@ def render_standards(dateline):
                  "Standards", body, dateline, path="/standards.html")
 
 
-PRIVACY_UPDATED = "July 19, 2026"
-PRIVACY_DESC = ("What GoCheckMySports collects and where it goes: newsletter emails via Netlify Forms, "
-                "cookieless Cloudflare analytics, and nothing else.")
+# December 16, 2026: the page still described the newsletter sign-up that closed in September
+PRIVACY_UPDATED = "December 16, 2026"
+PRIVACY_DESC = ("What GoCheckMySports collects and where it goes: cookieless Cloudflare analytics, "
+                "and nothing else.")
 # S-3b.4: in a build that carries the push key the policy moves, to the day Jack gave in WEB_PUSH_SINCE,
 # and says what the relay keeps. In a build without the key none of these differ from the text above,
 # byte for byte.
@@ -12468,7 +12469,7 @@ def privacy_updated():
     d = push_since()
     return f"{d.strftime('%B')} {d.day}, {d.year}" if (d and push_key()) else PRIVACY_UPDATED
 
-PRIVACY_DESC_PUSH = ("What GoCheckMySports collects and where it goes: newsletter emails via Netlify Forms, "
+PRIVACY_DESC_PUSH = ("What GoCheckMySports collects and where it goes: "
                      "cookieless Cloudflare analytics, and, only if you turn them on, the record that "
                      "sends a team's game-eve notification.")
 
@@ -12513,11 +12514,10 @@ def render_privacy(dateline):
 
   <p class="operator">This website is operated by Go Check My Brands LLC, a South Carolina limited liability company. Contact: hello@gocheckmysports.com.</p>
 
-  <h2>The newsletter</h2>
-  <p>If you sign up for the daily brief, the email address you submit is stored by Netlify Forms,
-     the form service of our hosting provider. We use it only to send the newsletter. We do not
-     sell your email address, and we do not share it with anyone else. Every issue includes an
-     unsubscribe option, and unsubscribing removes you from the list.</p>
+  <h2>Email addresses</h2>
+  <p>This site has no sign-up form for email and sends no newsletter. An earlier form closed in
+     September 2026, before any newsletter was sent; if you used it and want your address deleted,
+     write to the address at the end of this page.</p>
 
   <h2>Analytics</h2>
   <p>We measure traffic with Cloudflare Web Analytics. It is a cookieless beacon: it counts page
@@ -12538,10 +12538,10 @@ def render_privacy(dateline):
      under its own privacy policy.</p>
 {_push}
   <h2>Contact and data requests</h2>
-  <p>Questions about this policy, your data, or the newsletter, including unsubscribe requests:
+  <p>Questions about this policy or your data:
      <a href="mailto:desk@gocheckmysports.com">desk@gocheckmysports.com</a>. A human reads it.
-     If you want to know what we hold about you (for subscribers, that is your email address)
-     or want it deleted, email the same address and we will handle it promptly.</p>
+     If you want to know what we hold about you or want it deleted, email the same address and we
+     will handle it promptly.</p>
 
   <h2>Changes</h2>
   <p>This policy changes only when the site's behavior changes, and the date below moves when it
