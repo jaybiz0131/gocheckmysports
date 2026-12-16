@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T04:46:34Z",
+ "fetched_at": "2026-12-16T04:51:33Z",
  "leagues": [
   {
    "league": "NFL",
@@ -3362,9 +3362,9 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "0:17 - 3rd",
-     "detail": "0:17",
-     "period": 3,
+     "status_short": "14:21 - 4th",
+     "detail": "14:21",
+     "period": 4,
      "start_utc": "2026-12-16T02:00Z",
      "network": "ESPN",
      "home": {
@@ -3379,6 +3379,7 @@
       "periods": [
        "14",
        "14",
+       "0",
        "0"
       ],
       "id": "249",
@@ -3397,7 +3398,8 @@
       "periods": [
        "3",
        "17",
-       "9"
+       "9",
+       "0"
       ],
       "id": "2084",
       "color": "",
@@ -3407,7 +3409,7 @@
       {
        "cat": "PASS",
        "name": "T. Jackson",
-       "line": "15/28, 216 YDS, 1 TD, 3 INT",
+       "line": "17/30, 229 YDS, 1 TD, 3 INT",
        "team": "249"
       },
       {
@@ -3423,12 +3425,12 @@
        "team": "249"
       }
      ],
-     "situation": "1st & 10 at UNT 25",
-     "possession": "",
+     "situation": "1st & 10 at UNT 38",
+     "possession": "249",
      "red_zone": false,
      "to_home": 0,
      "to_away": 1,
-     "progress": 0.7452777777777778,
+     "progress": 0.7608333333333334,
      "venue_indoor": true,
      "venue": "Ford Center At The Star",
      "venue_id": "5455",
@@ -7303,8 +7305,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "11:30 - 2nd",
-     "detail": "11:30",
+     "status_short": "8:13 - 2nd",
+     "detail": "8:13",
      "period": 2,
      "start_utc": "2026-12-16T04:00Z",
      "network": "NBC",
@@ -7315,11 +7317,11 @@
       "school": "Portland",
       "mascot": "Trail Blazers",
       "rank": null,
-      "score": "26",
+      "score": "31",
       "record": "15-10",
       "periods": [
        "26",
-       "0"
+       "5"
       ],
       "id": "22",
       "color": "#e03a3e",
@@ -7332,11 +7334,11 @@
       "school": "Denver",
       "mascot": "Nuggets",
       "rank": null,
-      "score": "26",
+      "score": "39",
       "record": "13-10",
       "periods": [
        "24",
-       "2"
+       "15"
       ],
       "id": "7",
       "color": "#0e2240",
@@ -7348,7 +7350,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.30833333333333335,
+     "progress": 0.3630555555555556,
      "venue_indoor": true,
      "venue": "Moda Center",
      "venue_id": "3423",
@@ -7933,10 +7935,10 @@
     {
      "id": "401892940",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:55 - OT",
-     "detail": "1:55",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final/OT",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-16T02:00Z",
      "network": "MSGSN",
@@ -7948,7 +7950,7 @@
       "mascot": "Mammoth",
       "rank": null,
       "score": "2",
-      "record": "19-13-3",
+      "record": "",
       "periods": [
        "0",
        "2",
@@ -7966,13 +7968,13 @@
       "school": "New York",
       "mascot": "Islanders",
       "rank": null,
-      "score": "2",
-      "record": "14-11-7",
+      "score": "3",
+      "record": "",
       "periods": [
        "1",
        "0",
        "1",
-       "0"
+       "1"
       ],
       "id": "12",
       "color": "#00529b",
@@ -7984,22 +7986,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 1.0,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Delta Center",
      "venue_id": "3093",
      "venue_city": "Salt Lake City",
      "venue_state": "UT",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-16T04:51:33Z"
     },
     {
      "id": "401892941",
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "18:10 - 3rd",
-     "detail": "18:10",
+     "status_short": "15:46 - 3rd",
+     "detail": "15:46",
      "period": 3,
      "start_utc": "2026-12-16T02:30Z",
      "network": "TNT",
@@ -8045,7 +8048,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6972222222222223,
+     "progress": 0.7372222222222223,
      "venue_indoor": true,
      "venue": "American Airlines Center",
      "venue_id": "516",
