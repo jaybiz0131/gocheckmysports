@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T02:01:01Z",
+ "fetched_at": "2026-12-16T02:06:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -3443,11 +3443,11 @@
     {
      "id": "401874404",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/15 - 9:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "14:53 - 1st",
+     "detail": "14:53",
+     "period": 1,
      "start_utc": "2026-12-16T02:00Z",
      "network": "ESPN",
      "home": {
@@ -3459,7 +3459,9 @@
       "rank": null,
       "score": "0",
       "record": "8-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "249",
       "color": "#068f33",
       "alt_color": "#ffffff"
@@ -3473,50 +3475,27 @@
       "rank": null,
       "score": "0",
       "record": "9-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2084",
       "color": "",
       "alt_color": "#ffffff"
      },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "T. Jackson",
-       "line": "3005 YDS, 23 TD, 6 INT",
-       "team": "249"
-      },
-      {
-       "cat": "RUSH",
-       "name": "M. Burch",
-       "line": "255 CAR, 1460 YDS, 11 TD",
-       "team": "2084"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Stevenson",
-       "line": "66 REC, 1105 YDS, 8 TD",
-       "team": "249"
-      }
-     ],
+     "leaders": [],
      "situation": "",
      "possession": "",
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.02,
      "venue_indoor": true,
      "venue": "Ford Center At The Star",
      "venue_id": "5455",
      "venue_city": "Frisco",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "UNT -13.5",
-      "spread": -13.5,
-      "total": 56.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874421",
@@ -7237,8 +7216,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "5:41 - 2nd",
-     "detail": "5:41",
+     "status_short": "4:16 - 2nd",
+     "detail": "4:16",
      "period": 2,
      "start_utc": "2026-12-16T01:00Z",
      "network": "NBC",
@@ -7249,11 +7228,11 @@
       "school": "Cleveland",
       "mascot": "Cavaliers",
       "rank": null,
-      "score": "48",
+      "score": "50",
       "record": "10-15",
       "periods": [
        "34",
-       "14"
+       "16"
       ],
       "id": "5",
       "color": "#860038",
@@ -7266,11 +7245,11 @@
       "school": "San Antonio",
       "mascot": "Spurs",
       "rank": null,
-      "score": "46",
+      "score": "53",
       "record": "21-5",
       "periods": [
        "34",
-       "12"
+       "19"
       ],
       "id": "24",
       "color": "#000000",
@@ -7282,7 +7261,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.4052777777777778,
+     "progress": 0.4288888888888889,
      "venue_indoor": true,
      "venue": "Rocket Arena",
      "venue_id": "3417",
@@ -7360,8 +7339,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "20:00 - 3rd",
-     "detail": "20:00",
+     "status_short": "16:17 - 3rd",
+     "detail": "16:17",
      "period": 3,
      "start_utc": "2026-12-16T00:00Z",
      "network": "TNT",
@@ -7390,12 +7369,12 @@
       "school": "Florida",
       "mascot": "Panthers",
       "rank": null,
-      "score": "2",
+      "score": "3",
       "record": "20-10-4",
       "periods": [
        "2",
        "0",
-       "0"
+       "1"
       ],
       "id": "26",
       "color": "#e51937",
@@ -7407,7 +7386,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6666666666666666,
+     "progress": 0.728611111111111,
      "venue_indoor": true,
      "venue": "TD Garden",
      "venue_id": "1824",
@@ -7421,8 +7400,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "20:00 - 3rd",
-     "detail": "20:00",
+     "status_short": "17:34 - 3rd",
+     "detail": "17:34",
      "period": 3,
      "start_utc": "2026-12-16T00:00Z",
      "network": "MSGB",
@@ -7468,7 +7447,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6666666666666666,
+     "progress": 0.7072222222222222,
      "venue_indoor": true,
      "venue": "KeyBank Center",
      "venue_id": "1848",
@@ -7482,8 +7461,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "14:18 - 3rd",
-     "detail": "14:18",
+     "status_short": "11:57 - 3rd",
+     "detail": "11:57",
      "period": 3,
      "start_utc": "2026-12-16T00:00Z",
      "network": "MSG",
@@ -7529,7 +7508,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.7616666666666667,
+     "progress": 0.8008333333333333,
      "venue_indoor": true,
      "venue": "Prudential Center",
      "venue_id": "1826",
@@ -7602,8 +7581,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "20:00 - 3rd",
-     "detail": "20:00",
+     "status_short": "17:51 - 3rd",
+     "detail": "17:51",
      "period": 3,
      "start_utc": "2026-12-16T00:00Z",
      "network": "CARNHL",
@@ -7632,12 +7611,12 @@
       "school": "Carolina",
       "mascot": "Hurricanes",
       "rank": null,
-      "score": "6",
+      "score": "7",
       "record": "25-4-3",
       "periods": [
        "4",
        "2",
-       "0"
+       "1"
       ],
       "id": "7",
       "color": "#e30426",
@@ -7649,7 +7628,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6666666666666666,
+     "progress": 0.7025,
      "venue_indoor": true,
      "venue": "Nationwide Arena",
      "venue_id": "1828",
@@ -7663,8 +7642,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "8:35 - 2nd",
-     "detail": "8:35",
+     "status_short": "6:32 - 2nd",
+     "detail": "6:32",
      "period": 2,
      "start_utc": "2026-12-16T00:30Z",
      "network": "Disney+",
@@ -7675,11 +7654,11 @@
       "school": "Detroit",
       "mascot": "Red Wings",
       "rank": null,
-      "score": "2",
+      "score": "3",
       "record": "10-17-5",
       "periods": [
        "0",
-       "2"
+       "3"
       ],
       "id": "5",
       "color": "#e30526",
@@ -7708,7 +7687,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.5236111111111111,
+     "progress": 0.5577777777777778,
      "venue_indoor": true,
      "venue": "Little Caesars Arena",
      "venue_id": "5404",
@@ -7722,8 +7701,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "19:31 - 2nd",
-     "detail": "19:31",
+     "status_short": "17:09 - 2nd",
+     "detail": "17:09",
      "period": 2,
      "start_utc": "2026-12-16T01:00Z",
      "network": "ESPN+",
@@ -7767,7 +7746,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3413888888888889,
+     "progress": 0.38083333333333336,
      "venue_indoor": true,
      "venue": "Enterprise Center",
      "venue_id": "1839",
@@ -7781,8 +7760,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "20:00 - 2nd",
-     "detail": "20:00",
+     "status_short": "17:41 - 2nd",
+     "detail": "17:41",
      "period": 2,
      "start_utc": "2026-12-16T01:00Z",
      "network": "KONG",
@@ -7810,11 +7789,11 @@
       "school": "Seattle",
       "mascot": "Kraken",
       "rank": null,
-      "score": "2",
+      "score": "3",
       "record": "14-13-4",
       "periods": [
        "2",
-       "0"
+       "1"
       ],
       "id": "124292",
       "color": "#000d33",
@@ -7826,7 +7805,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3333333333333333,
+     "progress": 0.3719444444444444,
      "venue_indoor": true,
      "venue": "Bridgestone Arena",
      "venue_id": "1834",
@@ -7840,9 +7819,9 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "End of 1st",
-     "detail": "0:00",
-     "period": 1,
+     "status_short": "19:08 - 2nd",
+     "detail": "19:08",
+     "period": 2,
      "start_utc": "2026-12-16T01:00Z",
      "network": "MINNHL",
      "home": {
@@ -7855,7 +7834,8 @@
       "score": "1",
       "record": "22-7-6",
       "periods": [
-       "1"
+       "1",
+       "0"
       ],
       "id": "30",
       "color": "#124734",
@@ -7871,7 +7851,8 @@
       "score": "2",
       "record": "12-17-5",
       "periods": [
-       "2"
+       "2",
+       "0"
       ],
       "id": "21",
       "color": "#003e7e",
@@ -7883,7 +7864,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3333333333333333,
+     "progress": 0.3477777777777778,
      "venue_indoor": true,
      "venue": "Grand Casino Arena",
      "venue_id": "1835",
@@ -7945,7 +7926,7 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "UTAH -115",
+      "detail": "UTAH -108",
       "spread": -1.5,
       "total": 6.5,
       "favorite": "home"
