@@ -11368,11 +11368,24 @@ def _wb_open_day(by_day, today, cut_unplayed=frozenset()):
     today's; else 'all'. A game is unplayed when its card is pre or in. S-5.7 decides it in the
     build so the answer is in the HTML before the first paint, not found by script after it. A game
     the home's byte budget cut (`cut_unplayed`, the days holding one) is still a game not yet played."""
+    d = _wb_open_date(by_day, today, cut_unplayed)
+    return d.strftime("%a").lower() if d else "all"
+
+
+def _wb_open_date(by_day, today, cut_unplayed=frozenset()):
+    """_wb_open_day's answer as a date; None for 'all'."""
     for d in sorted(by_day):
         if d >= today and (d in cut_unplayed or any(
                 str(g.get("state") or "") in ("pre", "in") for _k, g in by_day[d])):
-            return d.strftime("%a").lower()
-    return today.strftime("%a").lower() if today in by_day else "all"
+            return d
+    return today if today in by_day else None
+
+
+def _wb_held(all_games):
+    """The day the board counts from: today, or the day before while one of its games is still live after
+    midnight (held_day)."""
+    return datetime.date.fromisoformat(held_day(
+        _mf()["date"], lambda d: [g for k, g in all_games if k.astimezone(_ET).date().isoformat() == d]))
 
 
 def board_day(rows, d):
@@ -11435,8 +11448,7 @@ def week_board(sb):
     cut_unplayed = {k.astimezone(_ET).date() for k, g in all_games
                     if str(g.get("id")) in HOME_HIDE and str(g.get("state") or "") in ("pre", "in")}
     # S-CHECKIN item 4: after midnight, the day before while one of its games is still live
-    _held = held_day(m["date"], lambda d: [g for k, g in all_games if k.astimezone(_ET).date().isoformat() == d])
-    open_lab = _wb_open_day(by_day, datetime.date.fromisoformat(_held), cut_unplayed)
+    open_lab = _wb_open_day(by_day, _wb_held(all_games), cut_unplayed)
     for d in sorted(by_day):
         rows = by_day[d]
         lab = d.strftime("%a").lower()
@@ -11542,9 +11554,14 @@ def big_tile(g):
             f'<span class="bg-w">{esc(" · ".join(x for x in (when, tail) if x))}</span></a>')
 
 
+def _big_rows(sb):
+    """The games the strip names. The byte budget reads the same list (_home_keep)."""
+    return _big.pick([g for _k, g in board_games(sb)], _slate_day_iso())
+
+
 def big_strip(sb):
     """The strip's inner html, '' when the week holds fewer than two games to name."""
-    rows = _big.pick([g for _k, g in board_games(sb)], _slate_day_iso())
+    rows = _big_rows(sb)
     if not rows:
         return ""
     return (f'<section class="bg" aria-labelledby="bg-h"><h2 class="bg-h" id="bg-h">Biggest games this week <span>Kickoffs ET</span></h2>'
@@ -11808,6 +11825,35 @@ def _home_rank(g):
     return min(r(g.get("away")), r(g.get("home")))
 
 
+def _home_keep(sb):
+    """Which college games stay on the home when it is over its budget, as a sort key (best first):
+
+      1. the games the strip over the page names. It never names one the board under it leaves out.
+      2. the day the board opens on. S-DONE point 10 kept the calendar day, and after midnight the board
+         opens on the night before while a game of it is on: at 12:30 AM on a Saturday the budget went to
+         Saturday's games, and Friday opened as a heading with no card (December 16, 2026, the gate's own
+         fixture: "24 more college games" and nothing else). On that held night the games being played
+         come first of all: they are the reason the page is still on it.
+      3. ranked first, the ruling of October 19, 2026. Among games of one rank, and so among all the
+         unranked, the board's reading order: being played, then to come, then finished; then kickoff."""
+    games = board_games(sb)
+    by_day = {}
+    for k, g in games:
+        by_day.setdefault(k.astimezone(_ET).date(), []).append((k, g))
+    held = _wb_held(games)
+    opens = _wb_open_date(by_day, held)
+    late = held.isoformat() != _mf()["date"]
+    named = {str(g.get("id")) for g in _big_rows(sb)}
+
+    def key(kg):
+        k, g = kg
+        on_day = k.astimezone(_ET).date() == opens
+        return (0 if str(g.get("id")) in named else 1, 0 if on_day else 1,
+                0 if late and on_day and g.get("state") == "in" else 1,
+                _home_rank(g), _big.state_order(g), k, str(g.get("id")))
+    return key
+
+
 def render_home(items, dateline):
     """The home, drawn within HOME_BUDGET: the full board when it fits, else every NFL game and
     the best FBS games that fit (the largest count, found by search, since the size only grows
@@ -11818,13 +11864,11 @@ def render_home(items, dateline):
         html = _render_home(items, dateline)
         if len(html.encode("utf-8")) <= HOME_BUDGET:
             return html
-        # S-DONE point 10: today's games first, then by rank. By rank alone, a Tuesday's two unranked
+        # S-DONE point 10: the open day's games first, then by rank. By rank alone, a Tuesday's two unranked
         # games were the first cut, and the day the home opens on drew no card: "2 more college
         # games. All scores" and nothing else (production, November 24).
-        _today = _mf()["date"]
         fbs = sorted(((k, g) for k, g in board_games(SB_DATA) if g.get("league") == "CFB"),
-                     key=lambda kg: (0 if kg[0].astimezone(_ET).date().isoformat() == _today else 1,
-                                     _home_rank(kg[1]), kg[0], str(kg[1].get("id"))))
+                     key=_home_keep(SB_DATA))
         ids = [str(g.get("id")) for _k, g in fbs]
         lo, hi, best = 0, len(ids), None
         while lo <= hi:

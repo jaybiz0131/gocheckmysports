@@ -172,7 +172,8 @@ def _day(g):
 BUCKET = {"in": 0, "pre": 1, "post": 2}
 
 
-def _bucket(g):
+def state_order(g):
+    """Being played 0, to come 1, finished 2, off the board 3."""
     return 3 if _off(g) else BUCKET.get(g.get("state"), 1)
 
 
@@ -187,7 +188,7 @@ def pick(games, day, most=MOST):
         big = can[:FILL]
     if len(big) < LEAST:
         return []
-    return sorted(big, key=lambda g: (_bucket(g), g.get("start_utc") or "", -weight(g)))
+    return sorted(big, key=lambda g: (state_order(g), g.get("start_utc") or "", -weight(g)))
 
 
 def day_order(rows, urgency=None):
@@ -198,7 +199,7 @@ def day_order(rows, urgency=None):
 
     def key(kg):
         k, g = kg
-        b = _bucket(g)
+        b = state_order(g)
         if b == 0:
             return (0, tuple(live(g)), -weight(g), str(g.get("id")))
         if b == 1:
@@ -211,4 +212,4 @@ def window_order(groups, order):
     """A Sunday's kickoff windows: one with a game being played first, then those still to come,
     then the finished. Inside each, the clock's own order. `groups` is {window: [(kickoff, game)]}."""
     return sorted((w for w in order if groups.get(w)),
-                  key=lambda w: (min(_bucket(g) for _k, g in groups[w]), order.index(w)))
+                  key=lambda w: (min(state_order(g) for _k, g in groups[w]), order.index(w)))
