@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T05:11:33Z",
+ "fetched_at": "2026-12-16T05:16:33Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2115,8 +2115,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "6:27 - 4th",
-     "detail": "6:27",
+     "status_short": "5:50 - 4th",
+     "detail": "5:50",
      "period": 4,
      "start_utc": "2026-12-16T02:00Z",
      "network": "ESPN",
@@ -2127,13 +2127,13 @@
       "school": "North Texas",
       "mascot": "Mean Green",
       "rank": null,
-      "score": "34",
+      "score": "37",
       "record": "8-5",
       "periods": [
        "14",
        "14",
        "0",
-       "6"
+       "9"
       ],
       "id": "249",
       "color": "#068f33",
@@ -2178,12 +2178,12 @@
        "team": "249"
       }
      ],
-     "situation": "4th & 8 at BUF 10",
-     "possession": "249",
-     "red_zone": true,
+     "situation": "2nd & 11 at BUF 24",
+     "possession": "2084",
+     "red_zone": false,
      "to_home": 0,
      "to_away": 1,
-     "progress": 0.8925000000000001,
+     "progress": 0.9027777777777778,
      "venue_indoor": true,
      "venue": "Ford Center At The Star",
      "venue_id": "5455",
@@ -2193,71 +2193,61 @@
      "line": null
     },
     {
-     "id": "401874403",
+     "id": "401932016",
      "league": "CFB",
-     "state": "post",
-     "completed": true,
-     "status_short": "Final",
+     "state": "pre",
+     "completed": false,
+     "status_short": "12/16 - 7:30 PM EST",
      "detail": "0:00",
-     "period": 4,
-     "start_utc": "2026-12-15T22:30Z",
-     "network": "ESPN",
+     "period": 0,
+     "start_utc": "2026-12-17T00:30Z",
+     "network": "CBSSN",
      "home": {
-      "abbr": "TLSA",
-      "full": "Tulsa Golden Hurricane",
-      "name": "Tulsa",
-      "school": "Tulsa",
-      "mascot": "Golden Hurricane",
+      "abbr": "FRES",
+      "full": "Fresno State Bulldogs",
+      "name": "Fresno St",
+      "school": "Fresno State",
+      "mascot": "Bulldogs",
       "rank": null,
-      "score": "29",
-      "record": "8-5",
-      "periods": [
-       "7",
-       "7",
-       "7",
-       "8"
-      ],
-      "id": "202",
-      "color": "#003595",
-      "alt_color": "#d0b787"
+      "score": "0",
+      "record": "6-6",
+      "periods": [],
+      "id": "278",
+      "color": "#b1102b",
+      "alt_color": "#13284c"
      },
      "away": {
-      "abbr": "KENN",
-      "full": "Kennesaw State Owls",
-      "name": "Kennesaw St",
-      "school": "Kennesaw State",
-      "mascot": "Owls",
+      "abbr": "USA",
+      "full": "South Alabama Jaguars",
+      "name": "South Alabama",
+      "school": "South Alabama",
+      "mascot": "Jaguars",
       "rank": null,
-      "score": "23",
-      "record": "6-7",
-      "periods": [
-       "10",
-       "7",
-       "3",
-       "3"
-      ],
-      "id": "338",
-      "color": "#fdbb30",
-      "alt_color": "#0b1315"
+      "score": "0",
+      "record": "7-5",
+      "periods": [],
+      "id": "6",
+      "color": "#00205b",
+      "alt_color": "#bf0d3e"
      },
      "leaders": [
       {
        "cat": "PASS",
-       "name": "L. Varnes",
-       "line": "38/47, 383 YDS, 2 TD",
-       "team": "338"
+       "name": "J. Mandal",
+       "line": "2485 YDS, 16 TD, 3 INT",
+       "team": "278"
       },
       {
        "cat": "RUSH",
-       "name": "D. Alston",
-       "line": "14 CAR, 78 YDS, 2 TD",
-       "team": "202"
+       "name": "P. Martin",
+       "line": "169 CAR, 797 YDS, 9 TD",
+       "team": "6"
       },
       {
        "cat": "REC",
-       "name": "D. Gary",
-       "line": "11 REC, 121 YDS, 1 TD",
-       "team": "338"
+       "name": "J. Freeman",
+       "line": "63 REC, 893 YDS, 6 TD",
+       "team": "278"
       }
      ],
      "situation": "",
@@ -2267,13 +2257,18 @@
      "to_away": null,
      "progress": null,
      "venue_indoor": false,
-     "venue": "Cramton Bowl",
-     "venue_id": "3689",
-     "venue_city": "Montgomery",
-     "venue_state": "AL",
-     "venue_country": "USA",
-     "line": null,
-     "final_seen_utc": "2026-12-16T02:01:01Z"
+     "venue": "Hiram Bithorn Stadium",
+     "venue_id": "4882",
+     "venue_city": "San Juan",
+     "venue_state": "",
+     "venue_country": "Puerto Rico",
+     "line": {
+      "provider": "DraftKings",
+      "detail": "FRES -4",
+      "spread": -4.0,
+      "total": 55.5,
+      "favorite": "home"
+     }
     },
     {
      "id": "401874421",
@@ -2359,61 +2354,71 @@
      "final_seen_utc": "2026-12-13T11:15:44Z"
     },
     {
-     "id": "401932016",
+     "id": "401874403",
      "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/16 - 7:30 PM EST",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
      "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-17T00:30Z",
-     "network": "CBSSN",
+     "period": 4,
+     "start_utc": "2026-12-15T22:30Z",
+     "network": "ESPN",
      "home": {
-      "abbr": "FRES",
-      "full": "Fresno State Bulldogs",
-      "name": "Fresno St",
-      "school": "Fresno State",
-      "mascot": "Bulldogs",
+      "abbr": "TLSA",
+      "full": "Tulsa Golden Hurricane",
+      "name": "Tulsa",
+      "school": "Tulsa",
+      "mascot": "Golden Hurricane",
       "rank": null,
-      "score": "0",
-      "record": "6-6",
-      "periods": [],
-      "id": "278",
-      "color": "#b1102b",
-      "alt_color": "#13284c"
+      "score": "29",
+      "record": "8-5",
+      "periods": [
+       "7",
+       "7",
+       "7",
+       "8"
+      ],
+      "id": "202",
+      "color": "#003595",
+      "alt_color": "#d0b787"
      },
      "away": {
-      "abbr": "USA",
-      "full": "South Alabama Jaguars",
-      "name": "South Alabama",
-      "school": "South Alabama",
-      "mascot": "Jaguars",
+      "abbr": "KENN",
+      "full": "Kennesaw State Owls",
+      "name": "Kennesaw St",
+      "school": "Kennesaw State",
+      "mascot": "Owls",
       "rank": null,
-      "score": "0",
-      "record": "7-5",
-      "periods": [],
-      "id": "6",
-      "color": "#00205b",
-      "alt_color": "#bf0d3e"
+      "score": "23",
+      "record": "6-7",
+      "periods": [
+       "10",
+       "7",
+       "3",
+       "3"
+      ],
+      "id": "338",
+      "color": "#fdbb30",
+      "alt_color": "#0b1315"
      },
      "leaders": [
       {
        "cat": "PASS",
-       "name": "J. Mandal",
-       "line": "2485 YDS, 16 TD, 3 INT",
-       "team": "278"
+       "name": "L. Varnes",
+       "line": "38/47, 383 YDS, 2 TD",
+       "team": "338"
       },
       {
        "cat": "RUSH",
-       "name": "P. Martin",
-       "line": "169 CAR, 797 YDS, 9 TD",
-       "team": "6"
+       "name": "D. Alston",
+       "line": "14 CAR, 78 YDS, 2 TD",
+       "team": "202"
       },
       {
        "cat": "REC",
-       "name": "J. Freeman",
-       "line": "63 REC, 893 YDS, 6 TD",
-       "team": "278"
+       "name": "D. Gary",
+       "line": "11 REC, 121 YDS, 1 TD",
+       "team": "338"
       }
      ],
      "situation": "",
@@ -2423,18 +2428,13 @@
      "to_away": null,
      "progress": null,
      "venue_indoor": false,
-     "venue": "Hiram Bithorn Stadium",
-     "venue_id": "4882",
-     "venue_city": "San Juan",
-     "venue_state": "",
-     "venue_country": "Puerto Rico",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "FRES -4",
-      "spread": -4.0,
-      "total": 55.5,
-      "favorite": "home"
-     }
+     "venue": "Cramton Bowl",
+     "venue_id": "3689",
+     "venue_city": "Montgomery",
+     "venue_state": "AL",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-16T02:01:01Z"
     },
     {
      "id": "401874405",
@@ -6985,8 +6985,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "5:24 - 3rd",
-     "detail": "5:24",
+     "status_short": "2:45 - 3rd",
+     "detail": "2:45",
      "period": 3,
      "start_utc": "2026-12-16T02:30Z",
      "network": "TNT",
@@ -7032,7 +7032,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.91,
+     "progress": 0.9541666666666666,
      "venue_indoor": true,
      "venue": "American Airlines Center",
      "venue_id": "516",
