@@ -268,6 +268,15 @@ def _events(name, path):
     return out
 
 
+def _occasion(comp):
+    """The name the feed gives the occasion: the first of the game's notes typed "event", "" when
+    there is none. Other note types are the feed's own housekeeping and are not read."""
+    for n in comp.get("notes") or []:
+        if n.get("type") == "event" and (n.get("headline") or "").strip():
+            return n["headline"].strip()
+    return ""
+
+
 def _league(name, path, colorkey, cmap):
     games = []
     for ev in _events(name, path):
@@ -340,6 +349,11 @@ def _league(name, path, colorkey, cmap):
             "period": st.get("period"),
             "start_utc": ev.get("date") or "",
             "network": _net(comp),
+            # 15 December 2026: THE OCCASION. The feed names every bowl and every playoff round here
+            # ("College Football Playoff First Round Game", "AFC Wild Card Playoffs"); the desk read
+            # past it, so in the week of the playoff's first round no card said which games those
+            # were. big_games.label is the only reader of it. An ordinary game has none.
+            "note": _occasion(comp),
             "home": sides.get("home") or {}, "away": sides.get("away") or {},
             "leaders": _leaders(comp),
             "situation": (sit.get("downDistanceText") or "") if sit else "",

@@ -3425,3 +3425,56 @@ body.sbp .sb-hero :is(.sb-count,.sb-stamp){text-shadow:none}
   main > .page > .wb-board:first-child .wb-day{padding-top:8px}
   main > .page > .wb-board:first-child .wb-day .tk-lg{margin:8px 0 10px}
 }
+
+/* ---- December 15, 2026: THE WEEK'S BIGGEST GAMES -------------------------------------------------
+   The strip over the wall and the band, at every width: up to six tiles in the wall's plates. A phone
+   draws two across, a wide screen all of them in one row. The occasion in yellow mono, the teams in
+   Oswald with their poll ranks small before them, the kickoff and the network under them; once the
+   game starts the score stands between the teams. Green in both themes, like every board. */
+.bg-wrap:empty{display:none}
+.bg-wrap{max-width:1328px;padding-top:16px;padding-bottom:16px}
+.bg{border-radius:12px;background:var(--sbc-panel);border:5px solid var(--sbc-frame);color:var(--sbc-cream);padding:12px;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 22px 40px -20px rgba(0,0,0,.9)}
+.bg h2.bg-h{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap;margin:0 0 9px;
+  font:700 12px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--sbc-cream)}
+.bg h2.bg-h span{font-size:10.5px;font-weight:500;letter-spacing:.06em;color:#D9D3B4}
+.bg-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.bg-t{display:flex;flex-direction:column;gap:5px;min-width:0;min-height:44px;padding:9px 10px;border-radius:4px;
+  background:var(--sbc-plate);box-shadow:inset 0 2px 5px rgba(0,0,0,.75);color:var(--sbc-cream);text-decoration:none}
+.bg-t:hover{text-decoration:none;box-shadow:inset 0 2px 5px rgba(0,0,0,.75),0 0 0 1px rgba(244,241,230,.5)}
+.bg-t:focus-visible{outline:2px solid var(--sbc-yellow);outline-offset:2px}
+.bg-k{font:700 10.5px/1.25 var(--mono);letter-spacing:.03em;text-transform:uppercase;color:var(--sbc-yellow)}
+.bg-m{font-family:var(--sbc-display);font-size:21px;line-height:1.15;font-weight:600;text-transform:uppercase;white-space:nowrap}
+.bg-m small{font:500 11px/1 var(--mono);color:#D9D3B4;vertical-align:.28em;margin-right:3px}
+.bg-m i{font:700 11px/1 var(--mono);font-style:normal;color:#D9D3B4;margin:0 2px}
+.bg-m b{font-weight:700;color:var(--sbc-yellow);margin:0 3px}
+.bg-w{font:500 11px/1.3 var(--mono);text-transform:uppercase;color:#D9D3B4}
+@media (min-width:700px){.bg-g{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1100px){
+  .bg-wrap{padding-top:28px;padding-bottom:0}
+  .bg{border-width:8px;border-radius:14px;padding:18px 22px}
+  .bg-g{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:12px}
+  .bg-m{font-size:25px}
+}
+@media (max-width:719px){.bg-t:last-child:nth-child(odd){grid-column:1 / -1}}
+@media (max-width:480px){.bg-m{font-size:18px}.bg-m small{font-size:10px;margin-right:2px}.bg-m i{margin:0}}
+@media (max-width:360px){.bg{padding:10px 8px}.bg-g{gap:6px}.bg-t{padding:8px 7px}.bg-m{font-size:16px}.bg-k,.bg-w{font-size:10px;letter-spacing:0}}
+
+/* the bowl or the playoff round, by the feed's own name, on a card */
+.tk-c p.tk-occ{margin:0;font:700 11px/1.35 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--sbc-cream)}
+.tk-stub p.tk-occ{text-align:center;margin:6px 0 0}
+
+/* A delayed card's line on a green board: it took the page's paragraph size and the paper's amber, which
+   on the panel was dark on dark. It is one mono line in the board's yellow. */
+.tk-c.sbc p.tk-stale,.tk-c.sbc .tk-stale.tk-aged{margin:0;font:700 11px/1.35 var(--mono);letter-spacing:.04em;text-align:left;
+  text-transform:uppercase;font-style:normal;opacity:1;color:var(--sbc-yellow)}
+
+/* The band on a phone, under the strip: the heading, the count and the tabs come in, so the day's
+   first game is no further down than it was before the strip stood over it. */
+@media (max-width:720px){
+  .bg-wrap{padding-top:12px;padding-bottom:12px}
+  .bg-wrap:not(:empty) + .wl-wrap + .sb-hero-inner .sb-promise{padding:14px 0 4px;gap:4px 14px;align-items:baseline}
+  .bg-wrap:not(:empty) + .wl-wrap + .sb-hero-inner .sb-claim{font-size:24px}
+  .bg-wrap:not(:empty) + .wl-wrap + .sb-hero-inner .sb-countwrap{padding-top:0;align-items:flex-start;gap:0}
+  .bg-wrap:not(:empty) + .wl-wrap + .sb-hero-inner .sb-inner{gap:8px;padding-bottom:12px}
+}
