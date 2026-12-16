@@ -3457,6 +3457,14 @@ def render_news_hub(items, dateline, pulse=None):
             f'<a class="bd-more" href="/archive.html">Full archive</a></div>'
             f'<div class="nh-months">{marc}</div></section>') if marc else ""
 
+    # Nothing is drawn over nothing: sixty days after the desk's last story every storyline is a past one, and the page kept
+    # this heading and an empty jump bar (the weekly gate went red on it, December 15, 2026).
+    now_html = ""
+    if current:
+        now_html = ('<div class="bd-sec" style="margin-top:26px"><div class="bd-sec-l">'
+                    '<h2 class="bd-h2">Storylines</h2></div></div>'
+                    f'<nav class="nh-jump" aria-label="Jump to a storyline">{jump}</nav>'
+                    + "".join(_news_section(L) for L in current))
     past_html = ""
     if past:
         past_html = (f'<section class="bd-mod"><div class="bd-sec"><div class="bd-sec-l">'
@@ -3469,10 +3477,7 @@ def render_news_hub(items, dateline, pulse=None):
   <h1 class="lx-h1" style="margin-bottom:6px">The news desk</h1>
   {lane_quiet_p("storylines")}
   {rec}
-  <div class="bd-sec" style="margin-top:26px"><div class="bd-sec-l">
-    <h2 class="bd-h2">Storylines</h2></div></div>
-  <nav class="nh-jump" aria-label="Jump to a storyline">{jump}</nav>
-  {"".join(_news_section(L) for L in current)}
+  {now_html}
   {past_html}
   {arch}
 </section></main>"""
