@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T19:36:40Z",
+ "fetched_at": "2026-12-18T19:41:39Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2194,6 +2194,82 @@
    "league": "CFB",
    "games": [
     {
+     "id": "401874406",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "9:59 - 1st",
+     "detail": "9:59",
+     "period": 1,
+     "start_utc": "2026-12-18T19:30Z",
+     "network": "ESPN",
+     "home": {
+      "abbr": "ALA",
+      "full": "Alabama Crimson Tide",
+      "name": "Alabama",
+      "school": "Alabama",
+      "mascot": "Crimson Tide",
+      "rank": 13,
+      "score": "0",
+      "record": "9-3",
+      "periods": [
+       "0"
+      ],
+      "id": "333",
+      "color": "#9e1b32",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "CIN",
+      "full": "Cincinnati Bearcats",
+      "name": "Cincinnati",
+      "school": "Cincinnati",
+      "mascot": "Bearcats",
+      "rank": null,
+      "score": "0",
+      "record": "6-6",
+      "periods": [
+       "0"
+      ],
+      "id": "2132",
+      "color": "#000000",
+      "alt_color": "#e00122"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "J. French IV",
+       "line": "5/5, 39 YDS",
+       "team": "2132"
+      },
+      {
+       "cat": "RUSH",
+       "name": "C. Tabb",
+       "line": "1 CAR, 14 YDS",
+       "team": "2132"
+      },
+      {
+       "cat": "REC",
+       "name": "L. Fenner",
+       "line": "2 REC, 18 YDS",
+       "team": "2132"
+      }
+     ],
+     "situation": "2nd & Goal at ALA 8",
+     "possession": "2132",
+     "red_zone": true,
+     "to_home": 2,
+     "to_away": 3,
+     "progress": 0.08361111111111111,
+     "venue_indoor": false,
+     "venue": "Raymond James Stadium",
+     "venue_id": "3886",
+     "venue_city": "Tampa",
+     "venue_state": "FL",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401874405",
      "league": "CFB",
      "state": "post",
@@ -2202,7 +2278,7 @@
      "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-18T16:00Z",
-     "network": "ESPN",
+     "network": "ESPNU",
      "home": {
       "abbr": "FAU",
       "full": "Florida Atlantic Owls",
@@ -2275,70 +2351,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-18T19:36:40Z"
-    },
-    {
-     "id": "401874406",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "13:48 - 1st",
-     "detail": "13:48",
-     "period": 1,
-     "start_utc": "2026-12-18T19:30Z",
-     "network": "ESPN",
-     "home": {
-      "abbr": "ALA",
-      "full": "Alabama Crimson Tide",
-      "name": "Alabama",
-      "school": "Alabama",
-      "mascot": "Crimson Tide",
-      "rank": 13,
-      "score": "0",
-      "record": "9-3",
-      "periods": [
-       "0"
-      ],
-      "id": "333",
-      "color": "#9e1b32",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "CIN",
-      "full": "Cincinnati Bearcats",
-      "name": "Cincinnati",
-      "school": "Cincinnati",
-      "mascot": "Bearcats",
-      "rank": null,
-      "score": "0",
-      "record": "6-6",
-      "periods": [
-       "0"
-      ],
-      "id": "2132",
-      "color": "#000000",
-      "alt_color": "#e00122"
-     },
-     "leaders": [
-      {
-       "cat": "RUSH",
-       "name": "T. Brown",
-       "line": "2 CAR, 3 YDS",
-       "team": "333"
-      }
-     ],
-     "situation": "",
-     "possession": "333",
-     "red_zone": false,
-     "to_home": 2,
-     "to_away": 3,
-     "progress": 0.02,
-     "venue_indoor": false,
-     "venue": "Raymond James Stadium",
-     "venue_id": "3886",
-     "venue_city": "Tampa",
-     "venue_state": "FL",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401874295",
@@ -6532,7 +6544,7 @@
       "provider": "Draft Kings",
       "detail": "BOS -12.5",
       "spread": -12.5,
-      "total": 222.5,
+      "total": 223.5,
       "favorite": "home"
      }
     },
@@ -6709,7 +6721,7 @@
       "provider": "Draft Kings",
       "detail": "MIA -10.5",
       "spread": -10.5,
-      "total": 229.5,
+      "total": 230.5,
       "favorite": "home"
      }
     },
@@ -7018,8 +7030,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "8:47 - 2nd",
-     "detail": "8:47",
+     "status_short": "6:34 - 2nd",
+     "detail": "6:34",
      "period": 2,
      "start_utc": "2026-12-18T18:00Z",
      "network": "CHSN",
@@ -7063,7 +7075,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.5202777777777777,
+     "progress": 0.5572222222222222,
      "venue_indoor": true,
      "venue": "PSD Bank Dome",
      "venue_id": "12008",
