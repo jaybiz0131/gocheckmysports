@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T03:41:23Z",
+ "fetched_at": "2026-12-19T03:46:23Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2198,8 +2198,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "13:29 - 4th",
-     "detail": "13:29",
+     "status_short": "11:49 - 4th",
+     "detail": "11:49",
      "period": 4,
      "start_utc": "2026-12-19T01:00Z",
      "network": "ESPN",
@@ -2245,13 +2245,13 @@
       {
        "cat": "PASS",
        "name": "J. Hoover",
-       "line": "13/17, 153 YDS, 2 TD, 1 INT",
+       "line": "15/20, 175 YDS, 2 TD, 1 INT",
        "team": "84"
       },
       {
        "cat": "RUSH",
        "name": "L. Beebe Jr.",
-       "line": "16 CAR, 73 YDS, 1 TD",
+       "line": "17 CAR, 81 YDS, 1 TD",
        "team": "84"
       },
       {
@@ -2261,12 +2261,12 @@
        "team": "84"
       }
      ],
-     "situation": "",
-     "possession": "252",
-     "red_zone": true,
+     "situation": "2nd & 10 at BYU 45",
+     "possession": "84",
+     "red_zone": false,
      "to_home": 0,
      "to_away": 2,
-     "progress": 0.7752777777777777,
+     "progress": 0.8030555555555555,
      "venue_indoor": false,
      "venue": "LaVell Edwards Stadium",
      "venue_id": "3801",
@@ -6777,7 +6777,7 @@
      "state": "post",
      "completed": true,
      "status_short": "Final",
-     "detail": "12:00",
+     "detail": "0.0",
      "period": 4,
      "start_utc": "2026-12-19T01:00Z",
      "network": "DAZN MEM",
@@ -7413,10 +7413,10 @@
     {
      "id": "401892958",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:38 - 3rd",
-     "detail": "0:38",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 3,
      "start_utc": "2026-12-19T01:00Z",
      "network": "KCOP",
@@ -7428,7 +7428,7 @@
       "mascot": "Wild",
       "rank": null,
       "score": "3",
-      "record": "23-7-6",
+      "record": "",
       "periods": [
        "1",
        "1",
@@ -7446,7 +7446,7 @@
       "mascot": "Ducks",
       "rank": null,
       "score": "2",
-      "record": "17-16-3",
+      "record": "",
       "periods": [
        "2",
        "0",
@@ -7462,22 +7462,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9894444444444445,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Grand Casino Arena",
      "venue_id": "1835",
      "venue_city": "Saint Paul",
      "venue_state": "MN",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-19T03:46:23Z"
     },
     {
      "id": "401892959",
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "4:54 - 2nd",
-     "detail": "4:54",
+     "status_short": "2:55 - 2nd",
+     "detail": "2:55",
      "period": 2,
      "start_utc": "2026-12-19T02:00Z",
      "network": "CARNHL",
@@ -7488,11 +7489,11 @@
       "school": "Colorado",
       "mascot": "Avalanche",
       "rank": null,
-      "score": "1",
+      "score": "2",
       "record": "21-9-4",
       "periods": [
        "0",
-       "1"
+       "2"
       ],
       "id": "17",
       "color": "#860038",
@@ -7521,7 +7522,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.585,
+     "progress": 0.6180555555555555,
      "venue_indoor": true,
      "venue": "Ball Arena",
      "venue_id": "892",
@@ -7535,8 +7536,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "0:08 - 1st",
-     "detail": "0:08",
+     "status_short": "End of 1st",
+     "detail": "0:00",
      "period": 1,
      "start_utc": "2026-12-19T03:00Z",
      "network": "MSGSN",
@@ -7578,7 +7579,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3311111111111111,
+     "progress": 0.3333333333333333,
      "venue_indoor": true,
      "venue": "T-Mobile Arena",
      "venue_id": "5060",
