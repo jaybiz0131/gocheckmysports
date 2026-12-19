@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T21:51:19Z",
+ "fetched_at": "2026-12-19T22:26:20Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,11 +7,11 @@
     {
      "id": "401873125",
      "league": "NFL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/19 - 5:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "1:03 - 1st",
+     "detail": "1:03",
+     "period": 1,
      "start_utc": "2026-12-19T22:00Z",
      "network": "Fox",
      "home": {
@@ -21,9 +21,11 @@
       "school": "Philadelphia",
       "mascot": "Eagles",
       "rank": null,
-      "score": "0",
+      "score": "3",
       "record": "4-9",
-      "periods": [],
+      "periods": [
+       "3"
+      ],
       "id": "21",
       "color": "#06424d",
       "alt_color": "#000000"
@@ -35,9 +37,11 @@
       "school": "Seattle",
       "mascot": "Seahawks",
       "rank": null,
-      "score": "0",
+      "score": "3",
       "record": "8-5",
-      "periods": [],
+      "periods": [
+       "3"
+      ],
       "id": "26",
       "color": "#002a5c",
       "alt_color": "#69be28"
@@ -45,42 +49,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "S. Darnold",
-       "line": "2060 YDS, 17 TD, 11 INT",
-       "team": "26"
+       "name": "J. Milton III",
+       "line": "5/6, 55 YDS",
+       "team": "21"
       },
       {
        "cat": "RUSH",
-       "name": "E. Wilson",
-       "line": "135 CAR, 562 YDS, 3 TD",
-       "team": "26"
+       "name": "J. Milton III",
+       "line": "1 CAR, 19 YDS",
+       "team": "21"
       },
       {
        "cat": "REC",
-       "name": "J. Smith-Njigba",
-       "line": "95 REC, 1548 YDS, 14 TD",
-       "team": "26"
+       "name": "M. Lemon",
+       "line": "2 REC, 29 YDS",
+       "team": "21"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at SEA 42",
+     "possession": "21",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.23249999999999998,
      "venue_indoor": false,
      "venue": "Lincoln Financial Field",
      "venue_id": "3806",
      "venue_city": "Philadelphia",
      "venue_state": "PA",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "SEA -11.5",
-      "spread": 11.5,
-      "total": 40.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401873126",
@@ -2432,8 +2430,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "5:00 - 2nd",
-     "detail": "5:00",
+     "status_short": "Halftime",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2026-12-19T20:30Z",
      "network": "TNT",
@@ -2444,11 +2442,11 @@
       "school": "Texas",
       "mascot": "Longhorns",
       "rank": 5,
-      "score": "14",
+      "score": "24",
       "record": "10-3",
       "periods": [
        "7",
-       "7"
+       "17"
       ],
       "id": "251",
       "color": "#af5c37",
@@ -2475,28 +2473,28 @@
       {
        "cat": "PASS",
        "name": "A. Manning",
-       "line": "10/14, 160 YDS, 2 TD",
+       "line": "14/20, 204 YDS, 2 TD",
        "team": "251"
       },
       {
        "cat": "RUSH",
        "name": "D. Cooper",
-       "line": "5 CAR, 23 YDS",
+       "line": "9 CAR, 35 YDS",
        "team": "251"
       },
       {
        "cat": "REC",
        "name": "R. Wingo",
-       "line": "3 REC, 87 YDS, 2 TD",
+       "line": "4 REC, 96 YDS, 2 TD",
        "team": "251"
       }
      ],
-     "situation": "1st & 10 at TEX 17",
-     "possession": "251",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.4166666666666667,
+     "to_home": 0,
+     "to_away": 0,
+     "progress": 0.5,
      "venue_indoor": false,
      "venue": "DKR-Texas Memorial Stadium",
      "venue_id": "3910",
@@ -2510,8 +2508,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "11:07 - 2nd",
-     "detail": "11:07",
+     "status_short": "0:22 - 2nd",
+     "detail": "0:22",
      "period": 2,
      "start_utc": "2026-12-19T21:00Z",
      "network": "ABC",
@@ -2522,11 +2520,11 @@
       "school": "South Dakota State",
       "mascot": "Jackrabbits",
       "rank": null,
-      "score": "21",
+      "score": "28",
       "record": "12-2",
       "periods": [
        "14",
-       "7"
+       "14"
       ],
       "id": "2571",
       "color": "#0033a0",
@@ -2539,11 +2537,11 @@
       "school": "South Dakota",
       "mascot": "Coyotes",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "11-3",
       "periods": [
        "0",
-       "0"
+       "7"
       ],
       "id": "233",
       "color": "#CD1241",
@@ -2553,28 +2551,28 @@
       {
        "cat": "PASS",
        "name": "C. Mason",
-       "line": "5/9, 85 YDS, 1 TD",
+       "line": "7/16, 103 YDS, 1 TD",
        "team": "2571"
       },
       {
        "cat": "RUSH",
-       "name": "J. Basinger",
-       "line": "6 CAR, 26 YDS, 1 TD",
+       "name": "J. Johnson",
+       "line": "13 CAR, 54 YDS",
        "team": "2571"
       },
       {
        "cat": "REC",
-       "name": "S. Dresie",
-       "line": "1 REC, 39 YDS, 1 TD",
+       "name": "B. Delahoyde",
+       "line": "4 REC, 41 YDS",
        "team": "2571"
       }
      ],
-     "situation": "1st & 10 at SDAK 23",
-     "possession": "2571",
+     "situation": "",
+     "possession": "233",
      "red_zone": false,
-     "to_home": 2,
-     "to_away": 3,
-     "progress": 0.31472222222222224,
+     "to_home": 1,
+     "to_away": 1,
+     "progress": 0.4938888888888889,
      "venue_indoor": false,
      "venue": "Dana J. Dykhouse Stadium",
      "venue_id": "5237",
@@ -4723,8 +4721,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "VT -1.5",
-      "spread": -1.5,
+      "detail": "VT -2.5",
+      "spread": -2.5,
       "total": 49.5,
       "favorite": "home"
      }
@@ -6930,8 +6928,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "13:46 - 2nd",
-     "detail": "13:46",
+     "status_short": "End of 2nd",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2026-12-19T20:30Z",
      "network": "Utah 16",
@@ -6942,11 +6940,11 @@
       "school": "Edmonton",
       "mascot": "Oilers",
       "rank": null,
-      "score": "1",
+      "score": "2",
       "record": "25-8-4",
       "periods": [
        "1",
-       "0"
+       "1"
       ],
       "id": "6",
       "color": "#00205b",
@@ -6975,7 +6973,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.4372222222222222,
+     "progress": 0.6666666666666666,
      "venue_indoor": true,
      "venue": "Rogers Place",
      "venue_id": "5282",
