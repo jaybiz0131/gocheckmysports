@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T20:46:00Z",
+ "fetched_at": "2026-12-19T20:50:59Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2428,6 +2428,82 @@
    "league": "CFB",
    "games": [
     {
+     "id": "401874297",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "9:55 - 1st",
+     "detail": "9:55",
+     "period": 1,
+     "start_utc": "2026-12-19T20:30Z",
+     "network": "TNT",
+     "home": {
+      "abbr": "TEX",
+      "full": "Texas Longhorns",
+      "name": "Texas",
+      "school": "Texas",
+      "mascot": "Longhorns",
+      "rank": 5,
+      "score": "0",
+      "record": "10-3",
+      "periods": [
+       "0"
+      ],
+      "id": "251",
+      "color": "#af5c37",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "BOIS",
+      "full": "Boise State Broncos",
+      "name": "Boise St",
+      "school": "Boise State",
+      "mascot": "Broncos",
+      "rank": 12,
+      "score": "0",
+      "record": "11-2",
+      "periods": [
+       "0"
+      ],
+      "id": "68",
+      "color": "#0033a0",
+      "alt_color": "#d64309"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Madsen",
+       "line": "4/6, 42 YDS",
+       "team": "68"
+      },
+      {
+       "cat": "RUSH",
+       "name": "S. Gaines",
+       "line": "1 CAR, 1 YDS",
+       "team": "68"
+      },
+      {
+       "cat": "REC",
+       "name": "M. Wagner",
+       "line": "2 REC, 26 YDS",
+       "team": "68"
+      }
+     ],
+     "situation": "1st & 10 at TEX 33",
+     "possession": "251",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.08472222222222223,
+     "venue_indoor": false,
+     "venue": "DKR-Texas Memorial Stadium",
+     "venue_id": "3910",
+     "venue_city": "Austin",
+     "venue_state": "TX",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401874296",
      "league": "CFB",
      "state": "post",
@@ -2509,82 +2585,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-19T20:46:00Z"
-    },
-    {
-     "id": "401874297",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "11:23 - 1st",
-     "detail": "11:23",
-     "period": 1,
-     "start_utc": "2026-12-19T20:30Z",
-     "network": "TNT",
-     "home": {
-      "abbr": "TEX",
-      "full": "Texas Longhorns",
-      "name": "Texas",
-      "school": "Texas",
-      "mascot": "Longhorns",
-      "rank": 5,
-      "score": "0",
-      "record": "10-3",
-      "periods": [
-       "0"
-      ],
-      "id": "251",
-      "color": "#af5c37",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "BOIS",
-      "full": "Boise State Broncos",
-      "name": "Boise St",
-      "school": "Boise State",
-      "mascot": "Broncos",
-      "rank": 12,
-      "score": "0",
-      "record": "11-2",
-      "periods": [
-       "0"
-      ],
-      "id": "68",
-      "color": "#0033a0",
-      "alt_color": "#d64309"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "M. Madsen",
-       "line": "3/5, 37 YDS",
-       "team": "68"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Riley",
-       "line": "1 CAR, 4 YDS",
-       "team": "68"
-      },
-      {
-       "cat": "REC",
-       "name": "M. Wagner",
-       "line": "2 REC, 26 YDS",
-       "team": "68"
-      }
-     ],
-     "situation": "2nd & 10 at TEX 33",
-     "possession": "68",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.06027777777777779,
-     "venue_indoor": false,
-     "venue": "DKR-Texas Memorial Stadium",
-     "venue_id": "3910",
-     "venue_city": "Austin",
-     "venue_state": "TX",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401935634",
@@ -5604,18 +5604,18 @@
       "alt_color": "#c99700"
      },
      "away": {
-      "abbr": "TBD",
-      "full": "TBD",
-      "name": "TBD",
-      "school": "TBD",
-      "mascot": "TBD",
-      "rank": null,
+      "abbr": "IOWA",
+      "full": "Iowa Hawkeyes",
+      "name": "Iowa",
+      "school": "Iowa",
+      "mascot": "Hawkeyes",
+      "rank": 11,
       "score": "0",
-      "record": "",
+      "record": "11-2",
       "periods": [],
-      "id": "-2",
-      "color": "",
-      "alt_color": ""
+      "id": "2294",
+      "color": "#231f20",
+      "alt_color": "#fcd116"
      },
      "leaders": [
       {
@@ -5649,7 +5649,13 @@
      "venue_city": "Arlington",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": null
+     "line": {
+      "provider": "DraftKings",
+      "detail": "ND -10",
+      "spread": -10.0,
+      "total": 44.5,
+      "favorite": "home"
+     }
     },
     {
      "id": "401874342",
@@ -6922,8 +6928,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "19:36 - 1st",
-     "detail": "19:36",
+     "status_short": "16:57 - 1st",
+     "detail": "16:57",
      "period": 1,
      "start_utc": "2026-12-19T20:30Z",
      "network": "Utah 16",
@@ -6965,7 +6971,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.02,
+     "progress": 0.05083333333333332,
      "venue_indoor": true,
      "venue": "Rogers Place",
      "venue_id": "5282",
