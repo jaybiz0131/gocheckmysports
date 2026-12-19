@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T21:16:00Z",
+ "fetched_at": "2026-12-19T21:21:04Z",
  "leagues": [
   {
    "league": "NFL",
@@ -317,7 +317,7 @@
       "provider": "DraftKings",
       "detail": "GB -13.5",
       "spread": -13.5,
-      "total": 42.5,
+      "total": 43.5,
       "favorite": "home"
      }
     },
@@ -2432,8 +2432,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "0:39 - 1st",
-     "detail": "0:39",
+     "status_short": "End of 1st",
+     "detail": "0:00",
      "period": 1,
      "start_utc": "2026-12-19T20:30Z",
      "network": "TNT",
@@ -2472,9 +2472,9 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "A. Manning",
-       "line": "5/9, 82 YDS, 1 TD",
-       "team": "251"
+       "name": "M. Madsen",
+       "line": "7/12, 99 YDS",
+       "team": "68"
       },
       {
        "cat": "RUSH",
@@ -2489,17 +2489,93 @@
        "team": "251"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at TEX 41",
+     "possession": "68",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.23916666666666667,
+     "progress": 0.25,
      "venue_indoor": false,
      "venue": "DKR-Texas Memorial Stadium",
      "venue_id": "3910",
      "venue_city": "Austin",
      "venue_state": "TX",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401935634",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "7:29 - 1st",
+     "detail": "7:29",
+     "period": 1,
+     "start_utc": "2026-12-19T21:00Z",
+     "network": "ABC",
+     "home": {
+      "abbr": "SDST",
+      "full": "South Dakota State Jackrabbits",
+      "name": "S Dakota St",
+      "school": "South Dakota State",
+      "mascot": "Jackrabbits",
+      "rank": null,
+      "score": "7",
+      "record": "12-2",
+      "periods": [
+       "7"
+      ],
+      "id": "2571",
+      "color": "#0033a0",
+      "alt_color": "#ffd100"
+     },
+     "away": {
+      "abbr": "SDAK",
+      "full": "South Dakota Coyotes",
+      "name": "South Dakota",
+      "school": "South Dakota",
+      "mascot": "Coyotes",
+      "rank": null,
+      "score": "0",
+      "record": "11-3",
+      "periods": [
+       "0"
+      ],
+      "id": "233",
+      "color": "#CD1241",
+      "alt_color": "#f0f0f0"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "A. Modrzewski",
+       "line": "2/2, 15 YDS",
+       "team": "233"
+      },
+      {
+       "cat": "RUSH",
+       "name": "C. Rivers",
+       "line": "5 CAR, 20 YDS",
+       "team": "233"
+      },
+      {
+       "cat": "REC",
+       "name": "B. Cohoon",
+       "line": "1 REC, 13 YDS",
+       "team": "233"
+      }
+     ],
+     "situation": "",
+     "possession": "2571",
+     "red_zone": false,
+     "to_home": 2,
+     "to_away": 3,
+     "progress": 0.12527777777777777,
+     "venue_indoor": false,
+     "venue": "Dana J. Dykhouse Stadium",
+     "venue_id": "5237",
+     "venue_city": "Brookings",
+     "venue_state": "SD",
      "venue_country": "USA",
      "line": null
     },
@@ -2585,82 +2661,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-19T20:46:00Z"
-    },
-    {
-     "id": "401935634",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "10:43 - 1st",
-     "detail": "10:43",
-     "period": 1,
-     "start_utc": "2026-12-19T21:00Z",
-     "network": "ABC",
-     "home": {
-      "abbr": "SDST",
-      "full": "South Dakota State Jackrabbits",
-      "name": "S Dakota St",
-      "school": "South Dakota State",
-      "mascot": "Jackrabbits",
-      "rank": null,
-      "score": "7",
-      "record": "12-2",
-      "periods": [
-       "7"
-      ],
-      "id": "2571",
-      "color": "#0033a0",
-      "alt_color": "#ffd100"
-     },
-     "away": {
-      "abbr": "SDAK",
-      "full": "South Dakota Coyotes",
-      "name": "South Dakota",
-      "school": "South Dakota",
-      "mascot": "Coyotes",
-      "rank": null,
-      "score": "0",
-      "record": "11-3",
-      "periods": [
-       "0"
-      ],
-      "id": "233",
-      "color": "#CD1241",
-      "alt_color": "#f0f0f0"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "A. Modrzewski",
-       "line": "2/2, 15 YDS",
-       "team": "233"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Johnson",
-       "line": "1 CAR, 4 YDS",
-       "team": "2571"
-      },
-      {
-       "cat": "REC",
-       "name": "B. Cohoon",
-       "line": "1 REC, 13 YDS",
-       "team": "233"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.07138888888888889,
-     "venue_indoor": false,
-     "venue": "Dana J. Dykhouse Stadium",
-     "venue_id": "5237",
-     "venue_city": "Brookings",
-     "venue_state": "SD",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401874298",
@@ -6670,7 +6670,7 @@
       "provider": "DraftKings",
       "detail": "ATL -4.5",
       "spread": -4.5,
-      "total": 217.5,
+      "total": 216.5,
       "favorite": "home"
      }
     },
@@ -6926,8 +6926,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "2:31 - 1st",
-     "detail": "2:31",
+     "status_short": "0:46 - 1st",
+     "detail": "0:46",
      "period": 1,
      "start_utc": "2026-12-19T20:30Z",
      "network": "Utah 16",
@@ -6969,7 +6969,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.29138888888888886,
+     "progress": 0.32055555555555554,
      "venue_indoor": true,
      "venue": "Rogers Place",
      "venue_id": "5282",
@@ -7210,7 +7210,7 @@
       "provider": "DraftKings",
       "detail": "MIN -166",
       "spread": -1.5,
-      "total": 5.5,
+      "total": 6.5,
       "favorite": "home"
      }
     },

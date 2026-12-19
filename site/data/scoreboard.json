@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T20:30:59Z",
+ "fetched_at": "2026-12-19T21:21:04Z",
  "leagues": [
   {
    "league": "NFL",
@@ -78,7 +78,7 @@
       "provider": "DraftKings",
       "detail": "SEA -11.5",
       "spread": 11.5,
-      "total": 39.5,
+      "total": 40.5,
       "favorite": "away"
      }
     },
@@ -317,7 +317,7 @@
       "provider": "DraftKings",
       "detail": "GB -13.5",
       "spread": -13.5,
-      "total": 42.5,
+      "total": 43.5,
       "favorite": "home"
      }
     },
@@ -551,7 +551,7 @@
       "provider": "DraftKings",
       "detail": "PIT -2.5",
       "spread": -2.5,
-      "total": 39.5,
+      "total": 40.5,
       "favorite": "home"
      }
     },
@@ -1565,7 +1565,7 @@
       "provider": "DraftKings",
       "detail": "SEA -4.5",
       "spread": -4.5,
-      "total": 40.5,
+      "total": 41.5,
       "favorite": "home"
      }
     }
@@ -2428,12 +2428,164 @@
    "league": "CFB",
    "games": [
     {
-     "id": "401874296",
+     "id": "401874297",
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "2:00 - 4th",
-     "detail": "2:00",
+     "status_short": "End of 1st",
+     "detail": "0:00",
+     "period": 1,
+     "start_utc": "2026-12-19T20:30Z",
+     "network": "TNT",
+     "home": {
+      "abbr": "TEX",
+      "full": "Texas Longhorns",
+      "name": "Texas",
+      "school": "Texas",
+      "mascot": "Longhorns",
+      "rank": 5,
+      "score": "7",
+      "record": "10-3",
+      "periods": [
+       "7"
+      ],
+      "id": "251",
+      "color": "#af5c37",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "BOIS",
+      "full": "Boise State Broncos",
+      "name": "Boise St",
+      "school": "Boise State",
+      "mascot": "Broncos",
+      "rank": 12,
+      "score": "0",
+      "record": "11-2",
+      "periods": [
+       "0"
+      ],
+      "id": "68",
+      "color": "#0033a0",
+      "alt_color": "#d64309"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Madsen",
+       "line": "7/12, 99 YDS",
+       "team": "68"
+      },
+      {
+       "cat": "RUSH",
+       "name": "A. Manning",
+       "line": "1 CAR, 12 YDS",
+       "team": "251"
+      },
+      {
+       "cat": "REC",
+       "name": "R. Wingo",
+       "line": "2 REC, 61 YDS, 1 TD",
+       "team": "251"
+      }
+     ],
+     "situation": "1st & 10 at TEX 41",
+     "possession": "68",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.25,
+     "venue_indoor": false,
+     "venue": "DKR-Texas Memorial Stadium",
+     "venue_id": "3910",
+     "venue_city": "Austin",
+     "venue_state": "TX",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401935634",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "7:29 - 1st",
+     "detail": "7:29",
+     "period": 1,
+     "start_utc": "2026-12-19T21:00Z",
+     "network": "ABC",
+     "home": {
+      "abbr": "SDST",
+      "full": "South Dakota State Jackrabbits",
+      "name": "S Dakota St",
+      "school": "South Dakota State",
+      "mascot": "Jackrabbits",
+      "rank": null,
+      "score": "7",
+      "record": "12-2",
+      "periods": [
+       "7"
+      ],
+      "id": "2571",
+      "color": "#0033a0",
+      "alt_color": "#ffd100"
+     },
+     "away": {
+      "abbr": "SDAK",
+      "full": "South Dakota Coyotes",
+      "name": "South Dakota",
+      "school": "South Dakota",
+      "mascot": "Coyotes",
+      "rank": null,
+      "score": "0",
+      "record": "11-3",
+      "periods": [
+       "0"
+      ],
+      "id": "233",
+      "color": "#CD1241",
+      "alt_color": "#f0f0f0"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "A. Modrzewski",
+       "line": "2/2, 15 YDS",
+       "team": "233"
+      },
+      {
+       "cat": "RUSH",
+       "name": "C. Rivers",
+       "line": "5 CAR, 20 YDS",
+       "team": "233"
+      },
+      {
+       "cat": "REC",
+       "name": "B. Cohoon",
+       "line": "1 REC, 13 YDS",
+       "team": "233"
+      }
+     ],
+     "situation": "",
+     "possession": "2571",
+     "red_zone": false,
+     "to_home": 2,
+     "to_away": 3,
+     "progress": 0.12527777777777777,
+     "venue_indoor": false,
+     "venue": "Dana J. Dykhouse Stadium",
+     "venue_id": "5237",
+     "venue_city": "Brookings",
+     "venue_state": "SD",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401874296",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-19T17:00Z",
      "network": "ABC",
@@ -2445,7 +2597,7 @@
       "mascot": "Volunteers",
       "rank": 6,
       "score": "24",
-      "record": "10-2",
+      "record": "10-3",
       "periods": [
        "0",
        "7",
@@ -2464,7 +2616,7 @@
       "mascot": "Hawkeyes",
       "rank": 11,
       "score": "25",
-      "record": "10-2",
+      "record": "11-2",
       "periods": [
        "9",
        "7",
@@ -2479,191 +2631,36 @@
       {
        "cat": "PASS",
        "name": "G. MacIntyre",
-       "line": "24/41, 223 YDS, 2 TD, 1 INT",
+       "line": "27/46, 245 YDS, 2 TD, 1 INT",
        "team": "2633"
       },
       {
        "cat": "RUSH",
        "name": "J. Gordon",
-       "line": "22 CAR, 111 YDS, 1 TD",
+       "line": "23 CAR, 114 YDS, 1 TD",
        "team": "2633"
       },
       {
        "cat": "REC",
-       "name": "B. Staley",
-       "line": "9 REC, 79 YDS, 1 TD",
+       "name": "R. Jackson",
+       "line": "5 REC, 84 YDS",
        "team": "2633"
       }
      ],
      "situation": "",
-     "possession": "2633",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 2,
-     "progress": 0.9666666666666667,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Neyland Stadium",
      "venue_id": "3853",
      "venue_city": "Knoxville",
      "venue_state": "TN",
      "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401874297",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/19 - 3:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-19T20:30Z",
-     "network": "TNT",
-     "home": {
-      "abbr": "TEX",
-      "full": "Texas Longhorns",
-      "name": "Texas",
-      "school": "Texas",
-      "mascot": "Longhorns",
-      "rank": 5,
-      "score": "0",
-      "record": "10-3",
-      "periods": [],
-      "id": "251",
-      "color": "#af5c37",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "BOIS",
-      "full": "Boise State Broncos",
-      "name": "Boise St",
-      "school": "Boise State",
-      "mascot": "Broncos",
-      "rank": 12,
-      "score": "0",
-      "record": "11-2",
-      "periods": [],
-      "id": "68",
-      "color": "#0033a0",
-      "alt_color": "#d64309"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "M. Madsen",
-       "line": "2847 YDS, 21 TD, 5 INT",
-       "team": "68"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Riley",
-       "line": "242 CAR, 1511 YDS, 14 TD",
-       "team": "68"
-      },
-      {
-       "cat": "REC",
-       "name": "R. Jones",
-       "line": "72 REC, 1150 YDS, 8 TD",
-       "team": "68"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "DKR-Texas Memorial Stadium",
-     "venue_id": "3910",
-     "venue_city": "Austin",
-     "venue_state": "TX",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "TEX -18.5",
-      "spread": -18.5,
-      "total": 51.5,
-      "favorite": "home"
-     }
-    },
-    {
-     "id": "401935634",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/19 - 4:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-19T21:00Z",
-     "network": "ABC",
-     "home": {
-      "abbr": "SDST",
-      "full": "South Dakota State Jackrabbits",
-      "name": "S Dakota St",
-      "school": "South Dakota State",
-      "mascot": "Jackrabbits",
-      "rank": null,
-      "score": "0",
-      "record": "12-2",
-      "periods": [],
-      "id": "2571",
-      "color": "#0033a0",
-      "alt_color": "#ffd100"
-     },
-     "away": {
-      "abbr": "SDAK",
-      "full": "South Dakota Coyotes",
-      "name": "South Dakota",
-      "school": "South Dakota",
-      "mascot": "Coyotes",
-      "rank": null,
-      "score": "0",
-      "record": "11-3",
-      "periods": [],
-      "id": "233",
-      "color": "#CD1241",
-      "alt_color": "#f0f0f0"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "A. Modrzewski",
-       "line": "3089 YDS, 37 TD, 9 INT",
-       "team": "233"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Johnson",
-       "line": "230 CAR, 1485 YDS, 19 TD",
-       "team": "2571"
-      },
-      {
-       "cat": "REC",
-       "name": "B. White",
-       "line": "58 REC, 756 YDS, 10 TD",
-       "team": "233"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Dana J. Dykhouse Stadium",
-     "venue_id": "5237",
-     "venue_city": "Brookings",
-     "venue_state": "SD",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "SDST -11.5",
-      "spread": -11.5,
-      "total": 56.5,
-      "favorite": "home"
-     }
+     "line": null,
+     "final_seen_utc": "2026-12-19T20:46:00Z"
     },
     {
      "id": "401874298",
@@ -5605,18 +5602,18 @@
       "alt_color": "#c99700"
      },
      "away": {
-      "abbr": "TBD",
-      "full": "TBD",
-      "name": "TBD",
-      "school": "TBD",
-      "mascot": "TBD",
-      "rank": null,
+      "abbr": "IOWA",
+      "full": "Iowa Hawkeyes",
+      "name": "Iowa",
+      "school": "Iowa",
+      "mascot": "Hawkeyes",
+      "rank": 11,
       "score": "0",
-      "record": "",
+      "record": "11-2",
       "periods": [],
-      "id": "-2",
-      "color": "",
-      "alt_color": ""
+      "id": "2294",
+      "color": "#231f20",
+      "alt_color": "#fcd116"
      },
      "leaders": [
       {
@@ -5650,7 +5647,13 @@
      "venue_city": "Arlington",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": null
+     "line": {
+      "provider": "DraftKings",
+      "detail": "ND -10.5",
+      "spread": -10.5,
+      "total": 43.5,
+      "favorite": "home"
+     }
     },
     {
      "id": "401874342",
@@ -6859,10 +6862,10 @@
     {
      "id": "401892962",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "4:43 - 3rd",
-     "detail": "4:43",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 3,
      "start_utc": "2026-12-19T18:00Z",
      "network": "NHL Net",
@@ -6874,7 +6877,7 @@
       "mascot": "Panthers",
       "rank": null,
       "score": "4",
-      "record": "20-10-5",
+      "record": "",
       "periods": [
        "3",
        "1",
@@ -6892,7 +6895,7 @@
       "mascot": "Flames",
       "rank": null,
       "score": "1",
-      "record": "14-18-4",
+      "record": "",
       "periods": [
        "0",
        "1",
@@ -6908,23 +6911,24 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9213888888888889,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Amerant Bank Arena",
      "venue_id": "1840",
      "venue_city": "Sunrise",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-19T20:41:00Z"
     },
     {
      "id": "401892963",
      "league": "NHL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/19 - 3:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "0:46 - 1st",
+     "detail": "0:46",
+     "period": 1,
      "start_utc": "2026-12-19T20:30Z",
      "network": "Utah 16",
      "home": {
@@ -6934,9 +6938,11 @@
       "school": "Edmonton",
       "mascot": "Oilers",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "25-8-4",
-      "periods": [],
+      "periods": [
+       "1"
+      ],
       "id": "6",
       "color": "#00205b",
       "alt_color": "#ff4c00"
@@ -6950,7 +6956,9 @@
       "rank": null,
       "score": "0",
       "record": "20-13-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "129764",
       "color": "",
       "alt_color": "#7ab2e1"
@@ -6961,20 +6969,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.32055555555555554,
      "venue_indoor": true,
      "venue": "Rogers Place",
      "venue_id": "5282",
      "venue_city": "Edmonton",
      "venue_state": "AB",
      "venue_country": "Canada",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "EDM -130",
-      "spread": -1.5,
-      "total": 5.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401892964",
@@ -7208,7 +7210,7 @@
       "provider": "DraftKings",
       "detail": "MIN -166",
       "spread": -1.5,
-      "total": 5.5,
+      "total": 6.5,
       "favorite": "home"
      }
     },
