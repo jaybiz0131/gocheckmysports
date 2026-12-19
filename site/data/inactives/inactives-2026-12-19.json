@@ -1,8 +1,8 @@
 {
  "day": "2026-12-19",
  "first_poll": "2026-12-19T00:00:43Z",
- "last_change": "2026-12-19T20:35:42Z",
- "last_poll": "2026-12-19T20:36:02Z",
+ "last_change": "2026-12-19T20:40:42Z",
+ "last_poll": "2026-12-19T20:41:03Z",
  "source": "ESPN NFL injuries feed",
  "teams": {
   "1": {
@@ -387,7 +387,7 @@
     "4427095": {
      "changed_at": null,
      "detail": "Ankle",
-     "feed_date": "2026-12-18T21:41Z",
+     "feed_date": "2026-12-19T20:29Z",
      "first_seen": "2026-12-19T00:00:43Z",
      "name": "DeMario Douglas",
      "pos": "WR",
@@ -622,7 +622,7 @@
     "3121023": {
      "changed_at": null,
      "detail": "Shoulder",
-     "feed_date": "2026-12-17T20:58Z",
+     "feed_date": "2026-12-19T20:32Z",
      "first_seen": "2026-12-19T00:00:43Z",
      "name": "Dallas Goedert",
      "pos": "TE",
@@ -631,7 +631,7 @@
     "4245185": {
      "changed_at": null,
      "detail": "Quadriceps",
-     "feed_date": "2026-12-17T21:34Z",
+     "feed_date": "2026-12-19T20:32Z",
      "first_seen": "2026-12-19T00:00:43Z",
      "name": "Riq Woolen",
      "pos": "CB",
@@ -640,7 +640,7 @@
     "4428992": {
      "changed_at": null,
      "detail": "Hamstring",
-     "feed_date": "2026-12-18T01:30Z",
+     "feed_date": "2026-12-19T20:32Z",
      "first_seen": "2026-12-19T00:00:43Z",
      "name": "Kelee Ringo",
      "pos": "CB",
@@ -664,13 +664,31 @@
      "pos": "CB",
      "status": "Questionable"
     },
+    "4696203": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-19T20:32Z",
+     "first_seen": "2026-12-19T20:40:42Z",
+     "name": "Ajani Cornelius",
+     "pos": "OT",
+     "status": "Out"
+    },
     "4715355": {
      "changed_at": null,
      "detail": "Knee",
-     "feed_date": "2026-12-17T21:12Z",
+     "feed_date": "2026-12-19T20:32Z",
      "first_seen": "2026-12-19T00:00:43Z",
      "name": "Darius Cooper",
      "pos": "WR",
+     "status": "Out"
+    },
+    "4879250": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-19T20:35Z",
+     "first_seen": "2026-12-19T20:40:42Z",
+     "name": "Cole Payton",
+     "pos": "QB",
      "status": "Out"
     }
    },
@@ -685,6 +703,15 @@
      "reason": "Shoulder",
      "via": "poll"
     },
+    "4245185": {
+     "feed_date": "2026-12-19T20:32Z",
+     "first_seen": "2026-12-19T20:40:42Z",
+     "jersey": "",
+     "name": "Riq Woolen",
+     "pos": "CB",
+     "reason": "Quadriceps",
+     "via": "poll"
+    },
     "4428992": {
      "feed_date": "2026-12-18T01:30Z",
      "first_seen": "2026-12-19T20:35:42Z",
@@ -694,6 +721,15 @@
      "reason": "Hamstring",
      "via": "poll"
     },
+    "4696203": {
+     "feed_date": "2026-12-19T20:32Z",
+     "first_seen": "2026-12-19T20:40:42Z",
+     "jersey": "",
+     "name": "Ajani Cornelius",
+     "pos": "OT",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
     "4715355": {
      "feed_date": "2026-12-17T21:12Z",
      "first_seen": "2026-12-19T20:35:42Z",
@@ -701,6 +737,15 @@
      "name": "Darius Cooper",
      "pos": "WR",
      "reason": "Knee",
+     "via": "poll"
+    },
+    "4879250": {
+     "feed_date": "2026-12-19T20:35Z",
+     "first_seen": "2026-12-19T20:40:42Z",
+     "jersey": "",
+     "name": "Cole Payton",
+     "pos": "QB",
+     "reason": "Coach's Decision",
      "via": "poll"
     }
    },
@@ -1138,7 +1183,17 @@
     }
    },
    "id": "26",
-   "players": {},
+   "players": {
+    "4567222": {
+     "feed_date": "2026-12-18T02:04Z",
+     "first_seen": "2026-12-19T20:40:42Z",
+     "jersey": "",
+     "name": "Nehemiah Pritchett",
+     "pos": "CB",
+     "reason": "Hamstring",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": null,
    "rows_returned": 25,
