@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T17:11:00Z",
+ "fetched_at": "2026-12-19T17:15:59Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2430,11 +2430,11 @@
     {
      "id": "401874296",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/19 - 12:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "11:47 - 1st",
+     "detail": "11:47",
+     "period": 1,
      "start_utc": "2026-12-19T17:00Z",
      "network": "ABC",
      "home": {
@@ -2446,7 +2446,9 @@
       "rank": 6,
       "score": "0",
       "record": "10-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2633",
       "color": "#ff8200",
       "alt_color": "#ffffff"
@@ -2460,7 +2462,9 @@
       "rank": 11,
       "score": "0",
       "record": "10-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2294",
       "color": "#231f20",
       "alt_color": "#fcd116"
@@ -2469,41 +2473,35 @@
       {
        "cat": "PASS",
        "name": "H. Brown",
-       "line": "1815 YDS, 11 TD, 4 INT",
+       "line": "2/3, 12 YDS",
        "team": "2294"
       },
       {
        "cat": "RUSH",
-       "name": "D. Bishop",
-       "line": "248 CAR, 1215 YDS, 13 TD",
-       "team": "2633"
+       "name": "L.J. Phillips Jr.",
+       "line": "2 CAR, 50 YDS",
+       "team": "2294"
       },
       {
        "cat": "REC",
-       "name": "T. Diaz",
-       "line": "47 REC, 649 YDS, 3 TD",
+       "name": "D. Vonnahme",
+       "line": "2 REC, 12 YDS",
        "team": "2294"
       }
      ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "situation": "4th & 9 at TENN 12",
+     "possession": "2294",
+     "red_zone": true,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.05361111111111111,
      "venue_indoor": false,
      "venue": "Neyland Stadium",
      "venue_id": "3853",
      "venue_city": "Knoxville",
      "venue_state": "TN",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "TENN -3.5",
-      "spread": -3.5,
-      "total": 37.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874297",
@@ -6798,8 +6796,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "18:46 - 1st",
-     "detail": "18:46",
+     "status_short": "15:36 - 1st",
+     "detail": "15:36",
      "period": 1,
      "start_utc": "2026-12-19T17:00Z",
      "network": "MSGSN",
@@ -6841,7 +6839,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.02055555555555555,
+     "progress": 0.07333333333333332,
      "venue_indoor": true,
      "venue": "Prudential Center",
      "venue_id": "1826",
