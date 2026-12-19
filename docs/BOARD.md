@@ -30,7 +30,7 @@ S-4, the live board and the seasons (unchanged)
 S-4.0, status jack until the Worker route exists. The Worker's /live route lives in the Weather repository and is deployed by Jack (J-4); this board builds nothing on it until docs/RULINGS.md carries the route's URL.
 S-4.1, branch s4-1-live-board, todo, blocked by S-4.0, merge: reviewer. The board's in-place score updates from the Worker's /live, the word "live" returned only to the pages the route feeds, the Sunday 1:30 PM glance retired. Tests red first: the update from a fixture; "live" only where the route feeds it.
 S-4.2, branch s4-2-bowls, todo, not before the first week of December, merge: reviewer. The playoff and bowl pages for December, from the feed, in the S-2d look; sitemap and IndexNow. Built in the first week of December by the project manager's clock, not before; a run that reaches it earlier leaves it todo with the date and stops.
-S-4.3, the MLB rainout desk before April: not on this board; the strategist writes it in March.
+S-4.3, the MLB rainout desk: dropped, December 16, 2026 (docs/RULINGS.md: football all year, no basketball and no baseball).
 After the board
 When S-5.6 is merged, the shift writes docs/REPORTS/<date>-board-complete.md (S-4 being blocked or dated); the strategist takes Review 2 against the scorecard with every line measured and writes the next board or declares nine. The Week 12 Search Console read (November 24) is the kill test as Program 7 states it.
 Jack-only, always

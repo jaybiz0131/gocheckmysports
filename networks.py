@@ -59,3 +59,17 @@ def label(raw):
             print(f"networks: unmapped network code {s!r}; the card prints {BARE!r}")
         return BARE, True
     return s, False
+
+
+def names(carriers):
+    """The names to print for a game's carriers, in the feed's order, each once. December 15, 2026:
+    a code no table knows stands for "Check local listings" only when it is all the reader would get.
+    The playoff's first round came as ESPN and ERADM, and the Watch page told a reader to check local
+    listings beside the name of the network the game is on."""
+    out, bare = [], False
+    for c in carriers or []:
+        text, b = label(c.get("name") if isinstance(c, dict) else c)
+        bare = bare or b
+        if text and not b and text not in out:
+            out.append(text)
+    return out or ([BARE] if bare else [])

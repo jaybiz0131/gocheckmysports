@@ -34,6 +34,7 @@ from urllib.parse import quote
 
 import boundary
 import s60 as _s60
+import big_games as _big
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "site")
@@ -3124,12 +3125,10 @@ def render_where_to_watch(week, weeks, dateline, current=False):
                 chips = _carriage.streams_for(g, k, doc, today)
                 _nn = {_carriage.norm(c.get("name")) for c in (g.get("carriers") or [])}
                 chips = [c for c in chips if _carriage.norm(c["label"]) not in _nn]
-                nets = "".join(
-                    f'<span class="w2w-car">{esc(network_name(c.get("name") or ""))}</span>'
-                    for c in (g.get("carriers") or []) if c.get("market") in (None, "", "National")
-                ) or "".join(
-                    f'<span class="w2w-car">{esc(network_name(c.get("name") or ""))}</span>'
-                    for c in (g.get("carriers") or [])[:2])
+                _car = g.get("carriers") or []
+                nets = "".join(f'<span class="w2w-car">{esc(n)}</span>' for n in (
+                    _carrier_names([c for c in _car if c.get("market") in (None, "", "National")])
+                    or _carrier_names(_car[:2])))
                 if not nets:
                     nets = '<span class="w2w-car">TBA</span>'
                 if _w2w_final(g):
@@ -3458,6 +3457,14 @@ def render_news_hub(items, dateline, pulse=None):
             f'<a class="bd-more" href="/archive.html">Full archive</a></div>'
             f'<div class="nh-months">{marc}</div></section>') if marc else ""
 
+    # Nothing is drawn over nothing: sixty days after the desk's last story every storyline is a past one, and the page kept
+    # this heading and an empty jump bar (the weekly gate went red on it, December 15, 2026).
+    now_html = ""
+    if current:
+        now_html = ('<div class="bd-sec" style="margin-top:26px"><div class="bd-sec-l">'
+                    '<h2 class="bd-h2">Storylines</h2></div></div>'
+                    f'<nav class="nh-jump" aria-label="Jump to a storyline">{jump}</nav>'
+                    + "".join(_news_section(L) for L in current))
     past_html = ""
     if past:
         past_html = (f'<section class="bd-mod"><div class="bd-sec"><div class="bd-sec-l">'
@@ -3470,10 +3477,7 @@ def render_news_hub(items, dateline, pulse=None):
   <h1 class="lx-h1" style="margin-bottom:6px">The news desk</h1>
   {lane_quiet_p("storylines")}
   {rec}
-  <div class="bd-sec" style="margin-top:26px"><div class="bd-sec-l">
-    <h2 class="bd-h2">Storylines</h2></div></div>
-  <nav class="nh-jump" aria-label="Jump to a storyline">{jump}</nav>
-  {"".join(_news_section(L) for L in current)}
+  {now_html}
   {past_html}
   {arch}
 </section></main>"""
@@ -4207,6 +4211,12 @@ def network_name(raw):
     return _nw.label(raw)[0]
 
 
+def _carrier_names(carriers):
+    """A game's carriers as a reader knows them (networks.names)."""
+    import networks as _nw
+    return _nw.names(carriers)
+
+
 def card_network(g):
     """The chip a card prints for its carrier: the network's name; "Check local listings" (S-60's
     wording for a carrier the desk cannot name) on a game to come or in play that the feed gives
@@ -4664,6 +4674,13 @@ def _tk_day(g):
     "Sat Oct 10" cannot. Month-first US order, from the game's own kickoff in ET."""
     dt = _utc_dt(g.get("start_utc") or "")
     return dt.astimezone(_ET).strftime("%a %b %-d") if dt else ""
+
+
+def _occasion_line(g):
+    """December 15, 2026: the bowl or the playoff round, in the feed's own name, on every card that
+    has one. '' for an ordinary game."""
+    o = _big.label(g)
+    return f'<p class="tk-occ">{esc(o)}</p>' if o else ""
 
 
 def _tk_stale(g):
@@ -5574,7 +5591,7 @@ def sbc_card(g, ia_index, ticket=False, desig=None, stream=""):
             f'data-home="{esc((g.get("home") or {}).get("abbr") or "")}" style="--a:{a_col};--b:{b_col}">'
             f'<div class="sbc-top"><span class="sbc-kick" data-role="kicker">{esc(sbc_kicker(g, e))}</span>'
             f'<span class="sbc-chips" data-lens-only="watch">{roof}{net}{stream}</span></div>'
-            f'{_tk_stale(g)}{sbc_linescore(g, full=ticket)}{_tk_line(g)}{wx}{fact}{link}</article>')
+            f'{_occasion_line(g)}{_tk_stale(g)}{sbc_linescore(g, full=ticket)}{_tk_line(g)}{wx}{fact}{link}</article>')
 
 
 def _tk_facts(g, ia_index, wx=None, desig=None, place=False):
@@ -5687,7 +5704,7 @@ def _tk_card(g, ia_index, wx=None, desig=None, items=None, buttons=True, stream=
             f'<div class="tk-stub" style="--a:{a_col};--b:{b_col}">'
             f'<div class="tk-stub-top"><span data-role="kicker">{_tk_kicker(g)}</span>'
             f'{net}{stream}</div>'
-            f'{_tk_stale(g)}'
+            f'{_occasion_line(g)}{_tk_stale(g)}'
             f'<div class="tk-mu" data-role="mu">{_tk_matchup(g)}</div>'
             f'{_tk_rec_html(g)}'
             f'{_tk_countdown(g)}'
@@ -7494,23 +7511,26 @@ def _wire_rows(items, now=None):
             if g.get("state") != "post":
                 continue
             k = _utc_dt(g.get("start_utc") or "")
-            if not k or k < cut:
+            seen_t = _s60.final_seen(g)
+            if not k or (seen_t or k) < cut:
                 continue
             a, h = g.get("away") or {}, g.get("home") or {}
             sa, sh = _tk_score(a, g), _tk_score(h, g)
             if sa is None or sh is None:
                 continue
-            # The FINAL is the event, and the desk does not know the minute it ended.
-            # The kickoff is what is on file, so that is what is stamped, and the line
-            # says "Final" rather than pretending to a time nobody recorded.
+            # The FINAL is the event. Since S-60 the desk keeps the time it first read each game as
+            # final, so that is the line's time. It was the kickoff until December 15, 2026, under a
+            # sentence that said every line is stamped when it happened: "8:15 PM ET Final" for a
+            # game that ended past eleven. A final the desk never saw turn keeps its kickoff, and
+            # the line says that is what it is.
             rows.append({
-                "t": k, "kind": "Final",
+                "t": seen_t or k, "kind": "Final",
                 # N-1: the name, not the initials. "IND 30, KC 33" is a scoreboard
                 # shorthand on a page whose whole job is to be read in order.
                 "text": (f'{_team_label(g, a)} {sa}, {_team_label(g, h)} {sh}'),
                 "href": esc(_game_href(g)),
                 "note": g.get("league") or "",
-                "final_t": _s60.final_seen(g),
+                "final_t": seen_t,
             })
 
     seen, out = set(), []
@@ -7616,7 +7636,7 @@ def render_wire(items, dateline, now=None):
         note = (f'<span class="wr-n">{esc(r["note"])}</span>' if r["note"] else "")
         body.append(
             f'<li class="wr-r" data-kind="{esc(r["kind"].lower())}">'
-            f'<span class="wr-t">{esc(_et_clock(r["t"]))}</span>'
+            f'<span class="wr-t">{esc(("Began " if r["kind"] == "Final" and not r.get("final_t") else "") + _et_clock(r["t"]))}</span>'
             f'<span class="wr-k wr-k-{esc(r["kind"].lower())}">{esc(r["kind"])}</span>'
             f'<a class="wr-x" href="{r["href"]}">{esc(r["text"])}</a>{note}</li>')
     body.append("</ol>")
@@ -7628,8 +7648,8 @@ def render_wire(items, dateline, now=None):
         '<section class="page wrap wr-page">'
         '<div class="wr-head"><h1>The Wire</h1>'
         f'<span class="wr-c">{len(rows)} entries, last {WIRE_HOURS} hours</span></div>'
-        '<p class="bd-src">Nothing is written for this page. Every line is something '
-        'that happened, stamped when it happened, linking to the thing itself.</p>'
+        '<p class="bd-src">Every game that finished and every story, newest first. A final carries the '
+        'time we first read it as final.</p>'
         + _wire_filter(rows) + "".join(body) + '</section>' + WIRE_JS,
         dateline, path="/wire.html")
 
@@ -7810,10 +7830,12 @@ HONEST_JS = """<script>(function(){
       if (isNaN(k) || now - k < 600000) return;
       var top = c.querySelector('[data-role="kicker"]');
       if (!top) return;
-      var n = document.createElement('span');
-      n.className = 'tk-stale tk-aged';
+      /* a card the build already drew stale carries the line; it is dated, never said twice */
+      var n = c.querySelector('.tk-stale'), had = !!n;
+      if (!had) n = document.createElement('span');
+      n.className = 'tk-stale tk-aged' + (had ? ' st-stale' : '');
       n.textContent = 'No update since ' + when(read, now);
-      (top.closest('.tk-stub-top, .sbc-top') || top).insertAdjacentElement('afterend', n);
+      if (!had) (top.closest('.tk-stub-top, .sbc-top') || top).insertAdjacentElement('afterend', n);
       var live = document.querySelector('.sc-panel[data-panel="live"] .tk-g3'), unit = c.closest('.tk-pair') || c;
       if (live && c.closest('.sc-panel') && c.closest('.sc-panel') !== live.parentNode) {
         var none = live.querySelector('.sc-none');
@@ -7889,16 +7911,21 @@ LIVE_JS = _tight(LIVE_JS)
 SC_STATE_JS = """<noscript><style>.sc-panel[hidden]{display:block}</style></noscript>
 <script>(function(){
 var KEY='gcm-sc-state', root=document.querySelector('[data-default]'); if(!root) return;
-var lg='All', tab=root.getAttribute('data-default');
-try{ var v=sessionStorage.getItem(KEY); if(v&&document.querySelector('[data-panel="'+v+'"]')) tab=v; }catch(e){}
+var lg='All', pick='';
+try{ pick=sessionStorage.getItem(KEY)||''; }catch(e){}
 var h=(location.hash||'').replace('#','').toLowerCase();
 document.querySelectorAll('.sc-leagues [data-league]').forEach(function(a){
   if(h && a.getAttribute('data-league').toLowerCase()===h) lg=a.getAttribute('data-league'); });
-function apply(){
+function apply(said){
   var cards=document.querySelectorAll('.sc-panel .tk-c[data-gid]'), n={live:0,upcoming:0,final:0};
   cards.forEach(function(c){
     var on=(lg==='All'||c.getAttribute('data-league')===lg); c.hidden=!on;
     var p=c.closest('.sc-panel'); if(on&&p) n[p.getAttribute('data-panel')]++; });
+  /* THE TAB IS CHOSEN FROM THE GAMES THE PAGE HOLDS NOW (December 16, 2026), by s60.default_tab's rule: Live, else
+     Upcoming, else Final. The build lights a tab hours before a kickoff, the re-read moved the game to Live, and the page
+     stayed on Upcoming: at 12:21 AM a bowl was in its fourth quarter under "Nothing in this state on this day." The
+     reader's own choice stands while it holds a game, and always when it has just been tapped. */
+  var tab=(pick in n)&&(said===true||n[pick])?pick:n.live?'live':n.upcoming?'upcoming':'final';
   document.querySelectorAll('.sc-panel').forEach(function(p){ p.hidden=p.getAttribute('data-panel')!==tab; });
   document.querySelectorAll('.sc-states [data-tab]').forEach(function(a){
     var t=a.getAttribute('data-tab'); a.classList.toggle('on',t===tab);
@@ -7909,9 +7936,9 @@ function apply(){
 document.addEventListener('click',function(e){
   var a=e.target.closest&&e.target.closest('.sc-states [data-tab], .sc-leagues [data-league]'); if(!a) return;
   e.preventDefault();
-  if(a.hasAttribute('data-tab')){ tab=a.getAttribute('data-tab'); try{ sessionStorage.setItem(KEY,tab); }catch(x){} }
+  if(a.hasAttribute('data-tab')){ pick=a.getAttribute('data-tab'); try{ sessionStorage.setItem(KEY,pick); }catch(x){} }
   else lg=a.getAttribute('data-league');
-  apply();
+  apply(a.hasAttribute('data-tab'));
 });
 document.addEventListener('gcm:live',apply);
 apply();
@@ -7920,6 +7947,7 @@ apply();
 var on=document.querySelector('.sc-days .on');
 if(on&&on.parentNode.scrollWidth>on.parentNode.clientWidth) on.parentNode.scrollLeft=Math.max(0,on.offsetLeft-on.parentNode.offsetLeft-8);
 })();</script>"""
+SC_STATE_JS = _tight(SC_STATE_JS)
 
 SCORES_BUDGET = 240000      # the scorecard's byte line for a page (S-60: was 150000; the day is one page now)
 SCORES_SLACK = 3000         # the pager aims this far under it
@@ -9446,8 +9474,10 @@ def sbg_kicker(g):
     bits = [g.get("league") or ""]
     if (g.get("league") or "") == "NFL":
         wk, _ = nfl_week()
-        if wk:
+        if wk and not _big.label(g):
             bits.append(f"Week {wk}")
+    if _big.label(g):
+        bits.append(_big.label(g))          # the bowl or the playoff round, by the feed's name
     if k:
         bits.append(k.astimezone(_ET).strftime("%a %b %-d"))
     if g.get("state") == "post":
@@ -9684,7 +9714,7 @@ def gp_watch_block(g):
     today = datetime.date.fromisoformat(_mf()["date"]) if MANIFEST else _build_now().astimezone(_ET).date()
     chips = _carriage.streams_for({"league": g.get("league"), "carriers": car}, k, doc, today) if k else []
     src = {r.get("id"): r.get("source") for r in (doc or {}).get("rows") or []}
-    nets = "".join(f'<span class="tk-chip">{esc(network_name(c.get("name")))}</span>' for c in car)
+    nets = "".join(f'<span class="tk-chip">{esc(n)}</span>' for n in _carrier_names(car))
     btn = []
     for c in chips:
         if c["state"] != "ok":
@@ -9881,7 +9911,8 @@ def _game_ld(g, description="", image=""):
     S-5.2: the address is the feed's city and state, the ones gp_facts prints beside the venue, and
     the description and image are the page's own meta description and og:image."""
     import structured as _sd
-    cars = [c["name"] for c in (_w2w_carriers_by_id().get(str(g.get("id"))) or []) if c.get("name")]
+    # the names the page prints, never a code ("ERADM") and never an instruction
+    cars = [n for n in _carrier_names(_w2w_carriers_by_id().get(str(g.get("id")))) if n != "Check local listings"]
     if not cars and g.get("network"):
         cars = [network_name(g["network"])]
     city, region = _venue_place(g)
@@ -11337,17 +11368,51 @@ def _wb_open_day(by_day, today, cut_unplayed=frozenset()):
     today's; else 'all'. A game is unplayed when its card is pre or in. S-5.7 decides it in the
     build so the answer is in the HTML before the first paint, not found by script after it. A game
     the home's byte budget cut (`cut_unplayed`, the days holding one) is still a game not yet played."""
+    d = _wb_open_date(by_day, today, cut_unplayed)
+    return d.strftime("%a").lower() if d else "all"
+
+
+def _wb_open_date(by_day, today, cut_unplayed=frozenset()):
+    """_wb_open_day's answer as a date; None for 'all'."""
     for d in sorted(by_day):
         if d >= today and (d in cut_unplayed or any(
                 str(g.get("state") or "") in ("pre", "in") for _k, g in by_day[d])):
-            return d.strftime("%a").lower()
-    return today.strftime("%a").lower() if today in by_day else "all"
+            return d
+    return today if today in by_day else None
+
+
+def _wb_held(all_games):
+    """The day the board counts from: today, or the day before while one of its games is still live after
+    midnight (held_day)."""
+    return datetime.date.fromisoformat(held_day(
+        _mf()["date"], lambda d: [g for k, g in all_games if k.astimezone(_ET).date().isoformat() == d]))
+
+
+def board_day(rows, d):
+    """One day of the board in the order it is read: ([(kickoff, game)], [(window, games)] on a Sunday, else []). The board's
+    cards and the wall's rows both come through here, so the two can never list a day differently."""
+    rows = _big.day_order(rows, _live_urgency)
+    if d.weekday() != 6:
+        return rows, []
+    groups = {}
+    for k, g in rows:
+        groups.setdefault(_carriage.window_key(k, g.get("league") or "NFL"), []).append((k, g))
+    wins = [(w, groups[w]) for w in _big.window_order(groups, _carriage.WINDOW_ORDER)]
+    return [kg for _w, gr in wins for kg in gr], wins
 
 
 def week_board(sb):
-    """The week's NFL and FBS games in kickoff order on the Ticket cards, under a band with
-    the day tabs and the Sunday windows. Every count is the manifest's. Returns
-    (band_html, board_html); both are '' when the feed gave no game."""
+    """The week's NFL and FBS games on the Ticket cards, under a band with the day tabs and the
+    Sunday windows. Every count is the manifest's. Returns (band_html, board_html); both are ''
+    when the feed gave no game.
+
+    THE ORDER (Jack, December 15, 2026: the most important games towards the top). A day reads:
+    the games being played, the closest and latest first; then the next to kick off, and among
+    games that start together the bigger first; then the finished. A Sunday's windows follow the
+    same rule as groups. It was kickoff order alone, so on a Monday night the finished game sat over
+    the one still being played, and at four on a Sunday the eight one o'clock finals stood over the
+    games on now. big_games.day_order and window_order hold it; the strip over the page
+    (big_strip) names the week's biggest."""
     all_games = board_games(sb)
     # S-3b.3: the home draws every NFL game and the FBS games that fit its byte budget
     # (render_home sets HOME_HIDE); the rest are counted under their day and linked to Scores.
@@ -11363,10 +11428,14 @@ def week_board(sb):
         by_day.setdefault(k.astimezone(_ET).date(), []).append((k, g))
     for _d0 in hidden_by_day:
         by_day.setdefault(_d0, [])
-
-    first_of_day = {}
-    for k, g in games:
-        first_of_day.setdefault(k.astimezone(_ET).date(), str(g.get("id")))
+    windows = {}                 # a Sunday's games by kickoff window, and the windows in reading order
+    first_of_day = {}            # the first card a day draws is its full scoreboard
+    for d0, rows in by_day.items():
+        by_day[d0], wins = board_day(rows, d0)
+        if wins:
+            windows[d0] = wins
+        if by_day[d0]:
+            first_of_day[d0] = str(by_day[d0][0][1].get("id"))
 
     def card(k, g):
         # S-2d item 0: the board's cards are scoreboards; the day's first is the Ticket
@@ -11379,21 +11448,16 @@ def week_board(sb):
     cut_unplayed = {k.astimezone(_ET).date() for k, g in all_games
                     if str(g.get("id")) in HOME_HIDE and str(g.get("state") or "") in ("pre", "in")}
     # S-CHECKIN item 4: after midnight, the day before while one of its games is still live
-    _held = held_day(m["date"], lambda d: [g for k, g in all_games if k.astimezone(_ET).date().isoformat() == d])
-    open_lab = _wb_open_day(by_day, datetime.date.fromisoformat(_held), cut_unplayed)
+    open_lab = _wb_open_day(by_day, _wb_held(all_games), cut_unplayed)
     for d in sorted(by_day):
         rows = by_day[d]
         lab = d.strftime("%a").lower()
         inner = []
-        sunday_nfl = d.weekday() == 6
-        if sunday_nfl:
-            groups = {}
-            for k, g in rows:
-                groups.setdefault(_carriage.window_key(k, g.get("league") or "NFL"), []).append((k, g))
-            for wk_ in [w for w in _carriage.WINDOW_ORDER if w in groups]:
+        if d in windows:
+            for wk_, group in windows[d]:
                 inner.append(f'<h3 class="wb-wl" id="win-{_WIN_ID[wk_]}">'
                              f'{esc(_carriage.WINDOW_LABEL[wk_])}</h3><div class="tk-g3">'
-                             + "".join(card(k, g) for k, g in groups[wk_]) + '</div>')
+                             + "".join(card(k, g) for k, g in group) + '</div>')
         elif rows:
             inner.append('<div class="tk-g3">' + "".join(card(k, g) for k, g in rows) + '</div>')
         if hidden_by_day.get(d):
@@ -11448,6 +11512,60 @@ def week_board(sb):
 </section>
 <div class="sb-fade" aria-hidden="true"></div>""" + _team_pin_index(TEAM_DATA) + SB_HERO_JS + WB_PAINT_JS + WB_TABS_JS + TEAM_PIN_JS + LENS_JS + LIVE_JS
     return band, ("".join(sections))
+
+
+# ---- December 15, 2026: THE WEEK'S BIGGEST GAMES -----------------------------------------------
+# The first thing on the home at every width (Jack: the most important games towards the top). Up to
+# six tiles in the wall's own plates: the occasion or the records that make the game big, the two
+# teams, and the kickoff with its network; once it starts, the score and the clock. big_games.pick
+# chooses them from facts the feed sent (the playoff round, the polls, the records), never a line
+# and never a pick. Each tile is the link to its game page. The strip is a live part, so a re-read
+# moves its scores with the cards'.
+
+def _big_team(t, g):
+    """A team in a tile: its poll rank while the game is ahead, then its letters."""
+    n = _team_rank(g, t) if g.get("state") == "pre" else None
+    return (f'<small>{n}</small>' if n else "") + esc(t.get("abbr") or "")
+
+
+def big_tile(g):
+    a, h = g.get("away") or {}, g.get("home") or {}
+    k = _utc_dt(g.get("start_utc") or "")
+    net = card_network(g) or ""
+    state = g.get("state")
+    sa, sh = _tk_score(a, g), _tk_score(h, g)
+    if state in ("in", "post") and sa is not None and sh is not None:
+        mid, tail = f"<b>{sa}-{sh}</b>", net if state == "in" else ""
+        if state == "post":
+            when = f'Final, {k.astimezone(_ET).strftime("%a")}' if k else "Final"
+        else:
+            # a reading past its age carries a sentence where the clock was (scoreboard.honest); a
+            # tile says only that the game is on, and its card says since when
+            when = _s60.live_label(g)
+            when = "Under way" if g.get("feed_lag") or len(when) > 14 else when
+    else:
+        mid, tail = "<i>at</i>", net
+        # the wall's own short form ("Sat 8:20P"); the heading says the times are Eastern
+        when = f'{k.astimezone(_ET).strftime("%a %-I:%M")}{k.astimezone(_ET).strftime("%p")[0]}' if k else ""
+    href = _game_href(g)
+    return (f'<a class="bg-t" href="{esc(href)}" data-big="{esc(str(g.get("id")))}" data-state="{esc(state or "")}">'
+            f'<span class="bg-k">{esc(_big.short(g))}</span>'
+            f'<span class="bg-m">{_big_team(a, g)} {mid} {_big_team(h, g)}</span>'
+            f'<span class="bg-w">{esc(" · ".join(x for x in (when, tail) if x))}</span></a>')
+
+
+def _big_rows(sb):
+    """The games the strip names. The byte budget reads the same list (_home_keep)."""
+    return _big.pick([g for _k, g in board_games(sb)], _slate_day_iso())
+
+
+def big_strip(sb):
+    """The strip's inner html, '' when the week holds fewer than two games to name."""
+    rows = _big_rows(sb)
+    if not rows:
+        return ""
+    return (f'<section class="bg" aria-labelledby="bg-h"><h2 class="bg-h" id="bg-h">Biggest games this week <span>Kickoffs ET</span></h2>'
+            f'<div class="bg-g" data-n="{len(rows)}">{"".join(big_tile(g) for g in rows)}</div></section>')
 
 
 # ---- S-2b item 3: the conditions report ----------------------------------------------------
@@ -11626,13 +11744,18 @@ def wall(sb_data):
     games = board_games(sb_data)
     if not games:
         return ""
-    nfl = [g for _k, g in games if g.get("league") == "NFL"]
-    cfb = {}
     drawn = [(k, g) for k, g in games if str(g.get("id")) not in HOME_HIDE]
     cfb_hidden = _home_more_by_day(drawn)
+    by_day = {}
     for k, g in drawn:
-        if g.get("league") == "CFB":
-            cfb.setdefault(k.astimezone(_ET).date(), []).append(g)
+        by_day.setdefault(k.astimezone(_ET).date(), []).append((k, g))
+    nfl, cfb = [], {}
+    for d0 in sorted(by_day):                      # the board's own order, day by day (board_day)
+        for _k, g in board_day(by_day[d0], d0)[0]:
+            if g.get("league") == "NFL":
+                nfl.append(g)
+            elif g.get("league") == "CFB":
+                cfb.setdefault(d0, []).append(g)
     for d0 in cfb_hidden:
         cfb.setdefault(d0, [])
     wk, _ = nfl_week()
@@ -11702,6 +11825,35 @@ def _home_rank(g):
     return min(r(g.get("away")), r(g.get("home")))
 
 
+def _home_keep(sb):
+    """Which college games stay on the home when it is over its budget, as a sort key (best first):
+
+      1. the games the strip over the page names. It never names one the board under it leaves out.
+      2. the day the board opens on. S-DONE point 10 kept the calendar day, and after midnight the board
+         opens on the night before while a game of it is on: at 12:30 AM on a Saturday the budget went to
+         Saturday's games, and Friday opened as a heading with no card (December 16, 2026, the gate's own
+         fixture: "24 more college games" and nothing else). On that held night the games being played
+         come first of all: they are the reason the page is still on it.
+      3. ranked first, the ruling of October 19, 2026. Among games of one rank, and so among all the
+         unranked, the board's reading order: being played, then to come, then finished; then kickoff."""
+    games = board_games(sb)
+    by_day = {}
+    for k, g in games:
+        by_day.setdefault(k.astimezone(_ET).date(), []).append((k, g))
+    held = _wb_held(games)
+    opens = _wb_open_date(by_day, held)
+    late = held.isoformat() != _mf()["date"]
+    named = {str(g.get("id")) for g in _big_rows(sb)}
+
+    def key(kg):
+        k, g = kg
+        on_day = k.astimezone(_ET).date() == opens
+        return (0 if str(g.get("id")) in named else 1, 0 if on_day else 1,
+                0 if late and on_day and g.get("state") == "in" else 1,
+                _home_rank(g), _big.state_order(g), k, str(g.get("id")))
+    return key
+
+
 def render_home(items, dateline):
     """The home, drawn within HOME_BUDGET: the full board when it fits, else every NFL game and
     the best FBS games that fit (the largest count, found by search, since the size only grows
@@ -11712,13 +11864,11 @@ def render_home(items, dateline):
         html = _render_home(items, dateline)
         if len(html.encode("utf-8")) <= HOME_BUDGET:
             return html
-        # S-DONE point 10: today's games first, then by rank. By rank alone, a Tuesday's two unranked
+        # S-DONE point 10: the open day's games first, then by rank. By rank alone, a Tuesday's two unranked
         # games were the first cut, and the day the home opens on drew no card: "2 more college
         # games. All scores" and nothing else (production, November 24).
-        _today = _mf()["date"]
         fbs = sorted(((k, g) for k, g in board_games(SB_DATA) if g.get("league") == "CFB"),
-                     key=lambda kg: (0 if kg[0].astimezone(_ET).date().isoformat() == _today else 1,
-                                     _home_rank(kg[1]), kg[0], str(kg[1].get("id"))))
+                     key=_home_keep(SB_DATA))
         ids = [str(g.get("id")) for _k, g in fbs]
         lo, hi, best = 0, len(ids), None
         while lo <= hi:
@@ -11751,6 +11901,17 @@ def render_home(items, dateline):
 HOME_LEAD_EDITION_HOURS = 26     # one Edition a day, plus edition_check's slack (A3, A5)
 
 
+def _final_when(r, now):
+    """"Final as of 11:11 PM ET" on the day itself; "Final, Mon 11:11 PM ET" from the next day on.
+    Without the day, Tuesday's page read as if Monday night's game had just ended."""
+    t = r.get("final_t")
+    if not t:
+        return "Final, " + r["t"].astimezone(_ET).strftime("%a")
+    if t.astimezone(_ET).date() == now.astimezone(_ET).date():
+        return "Final as of " + _et_clock(t)
+    return f'Final, {t.astimezone(_ET).strftime("%a")} {_et_clock(t)}'
+
+
 def home_lead(items, now=None):
     now = now or _build_now()
     ed = EDITION_LATEST
@@ -11769,7 +11930,7 @@ def home_lead(items, now=None):
     if finals:
         lis = "".join(
             f'<li><a href="{r["href"]}">{esc(r["text"])}</a> '
-            f'<span class="cr-when">{esc("Final as of " + _et_clock(r["final_t"]) if r.get("final_t") else "Final, " + r["t"].astimezone(_ET).strftime("%a"))}</span></li>'
+            f'<span class="cr-when">{esc(_final_when(r, now))}</span></li>'
             for r in finals)
         return (f'<section class="cr hl" data-lead="finals"><span class="bd-eyebrow">The Wire</span>'
                 f'<h2 class="cr-h">Latest finals</h2><ul class="cr-list">{lis}</ul>'
@@ -11779,8 +11940,9 @@ def home_lead(items, now=None):
 
 
 def _render_home(items, dateline):
-    """The front door is the week board and nothing else: the band with the day tabs, the
-    week's NFL and FBS games in kickoff order, and under them one empty slot named the
+    """The front door is the week's games and nothing else: the biggest of them by name
+    (big_strip), the band with the day tabs, the week's NFL and FBS games in the order week_board
+    gives them, and under them one empty slot named the
     conditions report, which renders nothing until Sprint S-2 fills it. The footer is the
     shell's. Storylines, From the desk and the Record are not on this page."""
     global HOME_LEAD_SLUG
@@ -11794,13 +11956,16 @@ def _render_home(items, dateline):
     # S-DONE 13: the board comes before the lead (Sprint A's A6 drew the lead first). On a phone the lead
     # was a screen of the latest finals between the band and the open day's first game. The order is the
     # markup's, not a stylesheet's: a block reordered by CSS moves on the screen while the page arrives.
-    body = (f'<div class="wrap wl-wrap" data-live="wall">{wall(SB_DATA)}</div>' if board else "") + band + f"""<main class="wrap"><section class="page">
+    # December 15, 2026: the week's biggest games stand over the wall and the band, at every width.
+    body = f'<div class="wrap bg-wrap" data-live="big">{big_strip(SB_DATA)}</div>' + (
+        f'<div class="wrap wl-wrap" data-live="wall">{wall(SB_DATA)}</div>' if board else "") + band + f"""<main class="wrap"><section class="page">
   <div class="scoreband scoreband-page wb-board" data-live="board" data-today="{esc(_mf()["date"])}">{board}</div>
   <div class="hl-slot" id="lead" data-live="lead">{home_lead(items)}</div>
   <div class="cr-slot" id="conditions-report" data-slot="conditions-report">{cr_slot(cr_latest())}</div>
 </section></main>"""
     # S-DONE point 9: the day's games the home draws, as events (inside the byte budget: the page is measured with them)
-    _day = _mf()["date"]
+    # its day is the one the board opens on: until 4 AM ET that is the night before while its games are on the page
+    _day = _slate_day_iso()
     _today = [g for k, g in board_games(SB_DATA)
               if k.astimezone(_ET).date().isoformat() == _day and str(g.get("id")) not in HOME_HIDE]
     return shell(f"{WHAT} - {FAMILY}", FAMILY_DESC, "Home", body, dateline, path="/",
@@ -12293,9 +12458,10 @@ def render_standards(dateline):
                  "Standards", body, dateline, path="/standards.html")
 
 
-PRIVACY_UPDATED = "July 19, 2026"
-PRIVACY_DESC = ("What GoCheckMySports collects and where it goes: newsletter emails via Netlify Forms, "
-                "cookieless Cloudflare analytics, and nothing else.")
+# December 16, 2026: the page still described the newsletter sign-up that closed in September
+PRIVACY_UPDATED = "December 16, 2026"
+PRIVACY_DESC = ("What GoCheckMySports collects and where it goes: cookieless Cloudflare analytics, "
+                "and nothing else.")
 # S-3b.4: in a build that carries the push key the policy moves, to the day Jack gave in WEB_PUSH_SINCE,
 # and says what the relay keeps. In a build without the key none of these differ from the text above,
 # byte for byte.
@@ -12303,7 +12469,7 @@ def privacy_updated():
     d = push_since()
     return f"{d.strftime('%B')} {d.day}, {d.year}" if (d and push_key()) else PRIVACY_UPDATED
 
-PRIVACY_DESC_PUSH = ("What GoCheckMySports collects and where it goes: newsletter emails via Netlify Forms, "
+PRIVACY_DESC_PUSH = ("What GoCheckMySports collects and where it goes: "
                      "cookieless Cloudflare analytics, and, only if you turn them on, the record that "
                      "sends a team's game-eve notification.")
 
@@ -12348,11 +12514,10 @@ def render_privacy(dateline):
 
   <p class="operator">This website is operated by Go Check My Brands LLC, a South Carolina limited liability company. Contact: hello@gocheckmysports.com.</p>
 
-  <h2>The newsletter</h2>
-  <p>If you sign up for the daily brief, the email address you submit is stored by Netlify Forms,
-     the form service of our hosting provider. We use it only to send the newsletter. We do not
-     sell your email address, and we do not share it with anyone else. Every issue includes an
-     unsubscribe option, and unsubscribing removes you from the list.</p>
+  <h2>Email addresses</h2>
+  <p>This site has no sign-up form for email and sends no newsletter. An earlier form closed in
+     September 2026, before any newsletter was sent; if you used it and want your address deleted,
+     write to the address at the end of this page.</p>
 
   <h2>Analytics</h2>
   <p>We measure traffic with Cloudflare Web Analytics. It is a cookieless beacon: it counts page
@@ -12373,10 +12538,10 @@ def render_privacy(dateline):
      under its own privacy policy.</p>
 {_push}
   <h2>Contact and data requests</h2>
-  <p>Questions about this policy, your data, or the newsletter, including unsubscribe requests:
+  <p>Questions about this policy or your data:
      <a href="mailto:desk@gocheckmysports.com">desk@gocheckmysports.com</a>. A human reads it.
-     If you want to know what we hold about you (for subscribers, that is your email address)
-     or want it deleted, email the same address and we will handle it promptly.</p>
+     If you want to know what we hold about you or want it deleted, email the same address and we
+     will handle it promptly.</p>
 
   <h2>Changes</h2>
   <p>This policy changes only when the site's behavior changes, and the date below moves when it

@@ -144,14 +144,21 @@ const WIDTH = ({ tol }) => {
   // S-DONE point 3 on the home, under 720px: the open day's first game is the next thing under the band. The
   // lead (the latest finals) stood between them, a screen of yesterday before today's first card, and the
   // board began 115px under its own top. The lead follows the board there; the first card begins inside
-  // 90px of the band's foot.
+  // 90px of the band's foot. On a Sunday the cards stand in kickoff windows, and the first window's own
+  // heading ("Early") is the line over them: there the heading is what is measured, so a Sunday is held to
+  // the same 90px and is not red for its heading (December 16, 2026, the slate swept across the week: the
+  // card began 126px under the band on every Sunday clock, on any commit). Anything else put between them is
+  // still a finding.
   const board = document.querySelector("main .wb-board"), lead = document.querySelector("main #lead");
   if (vw <= 720 && band && board) {
     const card = [...board.querySelectorAll("article.tk-c")].find(e => e.offsetParent);
     const bt = board.getBoundingClientRect().top, bb = band.getBoundingClientRect().bottom;
     if (lead && lead.offsetHeight > 0 && lead.getBoundingClientRect().top < bt)
       out.push({ kind: "clipped", el: "#lead", text: "the lead", why: "glance the lead is drawn over the board: " + Math.round(lead.offsetHeight) + "px of the latest finals before the day's first game", w: vw, size: "" });
-    if (card && card.getBoundingClientRect().top - bb > 90)
+    const over = card && card.parentElement.firstElementChild === card && card.parentElement.previousElementSibling;
+    const named = over && over.matches("h3.wb-wl");
+    const from = card && (named ? over.getBoundingClientRect().top - parseFloat(getComputedStyle(over).marginTop) : card.getBoundingClientRect().top);
+    if (card && from - bb > 90)
       out.push({ kind: "clipped", el: "article.tk-c", text: "the day's first game", why: "glance the day's first game begins " + Math.round(card.getBoundingClientRect().top - bb) + "px under the band", w: vw, size: "" });
   }
   return { n: 1, out, all: [] };

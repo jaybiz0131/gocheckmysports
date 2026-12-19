@@ -198,6 +198,16 @@ def count_line(m, league=None):
         return f"{n} game{'' if n == 1 else 's'} today"
     if nxt_n:
         return f"No games today \u00b7 {nxt_n} {'game' if nxt_n == 1 else 'games'} {lab}"
+    # December 15, 2026: the next day anyone plays is not always these leagues' next day. On a Tuesday
+    # with two bowl games the fantasy page, which counts the NFL alone, opened on "No games scheduled"
+    # over a list of the week's sixteen. The week's own days say when theirs is.
+    today = datetime.date.fromisoformat(m["date"])
+    for dd in ((m["slate"].get("week") or {}).get("days") or []) if lgs is not None else []:
+        d0 = datetime.date.fromisoformat(dd["date"])
+        k = sum((dd.get("by_league") or {}).get(l) or 0 for l in lgs)
+        if d0 > today and k:
+            lab = "tomorrow" if (d0 - today).days == 1 else d0.strftime("%A")
+            return f"No games today \u00b7 {k} {'game' if k == 1 else 'games'} {lab}"
     return "No games scheduled"
 
 
