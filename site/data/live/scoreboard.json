@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T20:41:00Z",
+ "fetched_at": "2026-12-19T20:46:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -551,7 +551,7 @@
       "provider": "DraftKings",
       "detail": "PIT -2.5",
       "spread": -2.5,
-      "total": 39.5,
+      "total": 40.5,
       "favorite": "home"
      }
     },
@@ -1565,7 +1565,7 @@
       "provider": "DraftKings",
       "detail": "SEA -4.5",
       "spread": -4.5,
-      "total": 40.5,
+      "total": 41.5,
       "favorite": "home"
      }
     }
@@ -2430,10 +2430,10 @@
     {
      "id": "401874296",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:31 - 4th",
-     "detail": "0:31",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-19T17:00Z",
      "network": "ABC",
@@ -2445,7 +2445,7 @@
       "mascot": "Volunteers",
       "rank": 6,
       "score": "24",
-      "record": "10-2",
+      "record": "10-3",
       "periods": [
        "0",
        "7",
@@ -2464,7 +2464,7 @@
       "mascot": "Hawkeyes",
       "rank": 11,
       "score": "25",
-      "record": "10-2",
+      "record": "11-2",
       "periods": [
        "9",
        "7",
@@ -2495,28 +2495,29 @@
        "team": "2633"
       }
      ],
-     "situation": "3rd & 13 at IOWA 43",
-     "possession": "2294",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 2,
-     "progress": 0.9913888888888889,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Neyland Stadium",
      "venue_id": "3853",
      "venue_city": "Knoxville",
      "venue_state": "TN",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-19T20:46:00Z"
     },
     {
      "id": "401874297",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/19 - 3:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "11:23 - 1st",
+     "detail": "11:23",
+     "period": 1,
      "start_utc": "2026-12-19T20:30Z",
      "network": "TNT",
      "home": {
@@ -2528,7 +2529,9 @@
       "rank": 5,
       "score": "0",
       "record": "10-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "251",
       "color": "#af5c37",
       "alt_color": "#ffffff"
@@ -2542,7 +2545,9 @@
       "rank": 12,
       "score": "0",
       "record": "11-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "68",
       "color": "#0033a0",
       "alt_color": "#d64309"
@@ -2551,41 +2556,35 @@
       {
        "cat": "PASS",
        "name": "M. Madsen",
-       "line": "2847 YDS, 21 TD, 5 INT",
+       "line": "3/5, 37 YDS",
        "team": "68"
       },
       {
        "cat": "RUSH",
        "name": "D. Riley",
-       "line": "242 CAR, 1511 YDS, 14 TD",
+       "line": "1 CAR, 4 YDS",
        "team": "68"
       },
       {
        "cat": "REC",
-       "name": "R. Jones",
-       "line": "72 REC, 1150 YDS, 8 TD",
+       "name": "M. Wagner",
+       "line": "2 REC, 26 YDS",
        "team": "68"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 10 at TEX 33",
+     "possession": "68",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.06027777777777779,
      "venue_indoor": false,
      "venue": "DKR-Texas Memorial Stadium",
      "venue_id": "3910",
      "venue_city": "Austin",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "TEX -19.5",
-      "spread": -19.5,
-      "total": 51.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401935634",
@@ -2659,8 +2658,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "SDST -11.5",
-      "spread": -11.5,
+      "detail": "SDST -10.5",
+      "spread": -10.5,
       "total": 56.5,
       "favorite": "home"
      }
@@ -6921,11 +6920,11 @@
     {
      "id": "401892963",
      "league": "NHL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/19 - 3:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "19:36 - 1st",
+     "detail": "19:36",
+     "period": 1,
      "start_utc": "2026-12-19T20:30Z",
      "network": "Utah 16",
      "home": {
@@ -6937,7 +6936,9 @@
       "rank": null,
       "score": "0",
       "record": "25-8-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "6",
       "color": "#00205b",
       "alt_color": "#ff4c00"
@@ -6951,7 +6952,9 @@
       "rank": null,
       "score": "0",
       "record": "20-13-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "129764",
       "color": "",
       "alt_color": "#7ab2e1"
@@ -6962,20 +6965,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.02,
      "venue_indoor": true,
      "venue": "Rogers Place",
      "venue_id": "5282",
      "venue_city": "Edmonton",
      "venue_state": "AB",
      "venue_country": "Canada",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "EDM -130",
-      "spread": -1.5,
-      "total": 5.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401892964",
