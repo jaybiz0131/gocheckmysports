@@ -1,91 +1,9 @@
 {
- "fetched_at": "2026-12-20T04:31:40Z",
+ "fetched_at": "2026-12-20T04:36:40Z",
  "leagues": [
   {
    "league": "NFL",
    "games": [
-    {
-     "id": "401873126",
-     "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:23 - 4th",
-     "detail": "0:23",
-     "period": 4,
-     "start_utc": "2026-12-20T01:20Z",
-     "network": "CBS",
-     "home": {
-      "abbr": "BUF",
-      "full": "Buffalo Bills",
-      "name": "Bills",
-      "school": "Buffalo",
-      "mascot": "Bills",
-      "rank": null,
-      "score": "34",
-      "record": "11-2",
-      "periods": [
-       "6",
-       "3",
-       "8",
-       "17"
-      ],
-      "id": "2",
-      "color": "#00338d",
-      "alt_color": "#d50a0a"
-     },
-     "away": {
-      "abbr": "CHI",
-      "full": "Chicago Bears",
-      "name": "Bears",
-      "school": "Chicago",
-      "mascot": "Bears",
-      "rank": null,
-      "score": "28",
-      "record": "11-2",
-      "periods": [
-       "14",
-       "0",
-       "0",
-       "14"
-      ],
-      "id": "3",
-      "color": "#0b1c3a",
-      "alt_color": "#e64100"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "C. Williams",
-       "line": "26/35, 391 YDS, 1 TD",
-       "team": "3"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Cook III",
-       "line": "20 CAR, 115 YDS",
-       "team": "2"
-      },
-      {
-       "cat": "REC",
-       "name": "K. Shakir",
-       "line": "5 REC, 130 YDS, 1 TD",
-       "team": "2"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": true,
-     "to_home": 1,
-     "to_away": 0,
-     "progress": 0.9936111111111111,
-     "venue_indoor": false,
-     "venue": "Highmark Stadium",
-     "venue_id": "11938",
-     "venue_city": "Orchard Park",
-     "venue_state": "NY",
-     "venue_country": "USA",
-     "line": null
-    },
     {
      "id": "401873125",
      "league": "NFL",
@@ -168,6 +86,89 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-20T00:56:21Z"
+    },
+    {
+     "id": "401873126",
+     "league": "NFL",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-20T01:20Z",
+     "network": "CBS",
+     "home": {
+      "abbr": "BUF",
+      "full": "Buffalo Bills",
+      "name": "Bills",
+      "school": "Buffalo",
+      "mascot": "Bills",
+      "rank": null,
+      "score": "34",
+      "record": "12-2",
+      "periods": [
+       "6",
+       "3",
+       "8",
+       "17"
+      ],
+      "id": "2",
+      "color": "#00338d",
+      "alt_color": "#d50a0a"
+     },
+     "away": {
+      "abbr": "CHI",
+      "full": "Chicago Bears",
+      "name": "Bears",
+      "school": "Chicago",
+      "mascot": "Bears",
+      "rank": null,
+      "score": "28",
+      "record": "11-3",
+      "periods": [
+       "14",
+       "0",
+       "0",
+       "14"
+      ],
+      "id": "3",
+      "color": "#0b1c3a",
+      "alt_color": "#e64100"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "C. Williams",
+       "line": "26/36, 391 YDS, 1 TD",
+       "team": "3"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Cook III",
+       "line": "20 CAR, 115 YDS",
+       "team": "2"
+      },
+      {
+       "cat": "REC",
+       "name": "K. Shakir",
+       "line": "5 REC, 130 YDS, 1 TD",
+       "team": "2"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Highmark Stadium",
+     "venue_id": "11938",
+     "venue_city": "Orchard Park",
+     "venue_state": "NY",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-20T04:36:40Z"
     },
     {
      "id": "401873124",
@@ -1362,7 +1363,7 @@
       "mascot": "Bears",
       "rank": null,
       "score": "0",
-      "record": "11-2",
+      "record": "11-3",
       "periods": [],
       "id": "3",
       "color": "#0b1c3a",
@@ -1454,7 +1455,7 @@
       "mascot": "Bills",
       "rank": null,
       "score": "0",
-      "record": "11-2",
+      "record": "12-2",
       "periods": [],
       "id": "2",
       "color": "#00338d",
@@ -2441,8 +2442,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "0:22 - 4th",
-     "detail": "0:22",
+     "status_short": "0:06 - 4th",
+     "detail": "0:06",
      "period": 4,
      "start_utc": "2026-12-20T00:30Z",
      "network": "TNT",
@@ -2488,7 +2489,7 @@
       {
        "cat": "PASS",
        "name": "D. Mensah",
-       "line": "33/42, 293 YDS",
+       "line": "34/44, 319 YDS",
        "team": "2390"
       },
       {
@@ -2504,12 +2505,12 @@
        "team": "2390"
       }
      ],
-     "situation": "2nd & 10 at TTU 42",
+     "situation": "3rd & 10 at TTU 16",
      "possession": "2390",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 0,
-     "to_away": 2,
-     "progress": 0.9938888888888888,
+     "to_away": 1,
+     "progress": 0.9983333333333333,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
@@ -6865,8 +6866,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "2:33 - 4th",
-     "detail": "2:33",
+     "status_short": "1:02 - 4th",
+     "detail": "1:02",
      "period": 4,
      "start_utc": "2026-12-20T02:00Z",
      "network": "NBA TV",
@@ -6877,13 +6878,13 @@
       "school": "Denver",
       "mascot": "Nuggets",
       "rank": null,
-      "score": "105",
+      "score": "106",
       "record": "14-11",
       "periods": [
        "34",
        "26",
        "26",
-       "19"
+       "20"
       ],
       "id": "7",
       "color": "#0e2240",
@@ -6896,13 +6897,13 @@
       "school": "Los Angeles",
       "mascot": "Lakers",
       "rank": null,
-      "score": "104",
+      "score": "109",
       "record": "21-6",
       "periods": [
        "26",
        "35",
        "23",
-       "20"
+       "23"
       ],
       "id": "13",
       "color": "#552583",
@@ -6914,7 +6915,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9575,
+     "progress": 0.9827777777777778,
      "venue_indoor": true,
      "venue": "Ball Arena",
      "venue_id": "892",
@@ -7437,8 +7438,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "8:00 - 2nd",
-     "detail": "8:00",
+     "status_short": "6:06 - 2nd",
+     "detail": "6:06",
      "period": 2,
      "start_utc": "2026-12-20T03:00Z",
      "network": "NBC Sports BA",
@@ -7482,7 +7483,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.5333333333333333,
+     "progress": 0.5650000000000001,
      "venue_indoor": true,
      "venue": "Rogers Arena",
      "venue_id": "1833",
