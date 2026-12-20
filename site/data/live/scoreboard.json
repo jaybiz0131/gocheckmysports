@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T00:01:21Z",
+ "fetched_at": "2026-12-20T00:06:21Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,9 +9,9 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "1:29 - 3rd",
-     "detail": "1:29",
-     "period": 3,
+     "status_short": "14:37 - 4th",
+     "detail": "14:37",
+     "period": 4,
      "start_utc": "2026-12-19T22:00Z",
      "network": "Fox",
      "home": {
@@ -26,7 +26,8 @@
       "periods": [
        "3",
        "7",
-       "7"
+       "7",
+       "0"
       ],
       "id": "21",
       "color": "#06424d",
@@ -44,7 +45,8 @@
       "periods": [
        "3",
        "3",
-       "9"
+       "9",
+       "0"
       ],
       "id": "26",
       "color": "#002a5c",
@@ -54,7 +56,7 @@
       {
        "cat": "PASS",
        "name": "J. Milton III",
-       "line": "13/17, 197 YDS, 1 TD",
+       "line": "14/19, 202 YDS, 1 TD",
        "team": "21"
       },
       {
@@ -70,12 +72,12 @@
        "team": "21"
       }
      ],
-     "situation": "1st & 10 at PHI 31",
-     "possession": "",
+     "situation": "1st & 20 at PHI 31",
+     "possession": "21",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.7252777777777778,
+     "progress": 0.7563888888888889,
      "venue_indoor": false,
      "venue": "Lincoln Financial Field",
      "venue_id": "3806",
@@ -2434,8 +2436,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "6:27 - 4th",
-     "detail": "6:27",
+     "status_short": "5:06 - 4th",
+     "detail": "5:06",
      "period": 4,
      "start_utc": "2026-12-19T20:30Z",
      "network": "TNT",
@@ -2497,99 +2499,17 @@
        "team": "251"
       }
      ],
-     "situation": "1st & 10 at BOIS 25",
-     "possession": "",
+     "situation": "4th & 15 at BOIS 41",
+     "possession": "68",
      "red_zone": false,
      "to_home": 0,
      "to_away": 0,
-     "progress": 0.8925000000000001,
+     "progress": 0.915,
      "venue_indoor": false,
      "venue": "DKR-Texas Memorial Stadium",
      "venue_id": "3910",
      "venue_city": "Austin",
      "venue_state": "TX",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401935634",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "5:35 - 4th",
-     "detail": "5:35",
-     "period": 4,
-     "start_utc": "2026-12-19T21:00Z",
-     "network": "ABC",
-     "home": {
-      "abbr": "SDST",
-      "full": "South Dakota State Jackrabbits",
-      "name": "S Dakota St",
-      "school": "South Dakota State",
-      "mascot": "Jackrabbits",
-      "rank": null,
-      "score": "38",
-      "record": "12-2",
-      "periods": [
-       "14",
-       "14",
-       "10",
-       "0"
-      ],
-      "id": "2571",
-      "color": "#0033a0",
-      "alt_color": "#ffd100"
-     },
-     "away": {
-      "abbr": "SDAK",
-      "full": "South Dakota Coyotes",
-      "name": "South Dakota",
-      "school": "South Dakota",
-      "mascot": "Coyotes",
-      "rank": null,
-      "score": "14",
-      "record": "11-3",
-      "periods": [
-       "0",
-       "7",
-       "0",
-       "7"
-      ],
-      "id": "233",
-      "color": "#CD1241",
-      "alt_color": "#f0f0f0"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "A. Modrzewski",
-       "line": "21/36, 210 YDS, 1 TD, 1 INT",
-       "team": "233"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Johnson",
-       "line": "21 CAR, 81 YDS",
-       "team": "2571"
-      },
-      {
-       "cat": "REC",
-       "name": "B. Delahoyde",
-       "line": "5 REC, 54 YDS",
-       "team": "2571"
-      }
-     ],
-     "situation": "4th & 1 at SDAK 37",
-     "possession": "2571",
-     "red_zone": false,
-     "to_home": 0,
-     "to_away": 0,
-     "progress": 0.9069444444444444,
-     "venue_indoor": false,
-     "venue": "Dana J. Dykhouse Stadium",
-     "venue_id": "5237",
-     "venue_city": "Brookings",
-     "venue_state": "SD",
      "venue_country": "USA",
      "line": null
     },
@@ -2675,6 +2595,89 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-19T20:46:00Z"
+    },
+    {
+     "id": "401935634",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-19T21:00Z",
+     "network": "ABC",
+     "home": {
+      "abbr": "SDST",
+      "full": "South Dakota State Jackrabbits",
+      "name": "S Dakota St",
+      "school": "South Dakota State",
+      "mascot": "Jackrabbits",
+      "rank": null,
+      "score": "38",
+      "record": "13-2",
+      "periods": [
+       "14",
+       "14",
+       "10",
+       "0"
+      ],
+      "id": "2571",
+      "color": "#0033a0",
+      "alt_color": "#ffd100"
+     },
+     "away": {
+      "abbr": "SDAK",
+      "full": "South Dakota Coyotes",
+      "name": "South Dakota",
+      "school": "South Dakota",
+      "mascot": "Coyotes",
+      "rank": null,
+      "score": "14",
+      "record": "11-4",
+      "periods": [
+       "0",
+       "7",
+       "0",
+       "7"
+      ],
+      "id": "233",
+      "color": "#CD1241",
+      "alt_color": "#f0f0f0"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "A. Modrzewski",
+       "line": "21/36, 210 YDS, 1 TD, 1 INT",
+       "team": "233"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Johnson",
+       "line": "21 CAR, 81 YDS",
+       "team": "2571"
+      },
+      {
+       "cat": "REC",
+       "name": "B. Delahoyde",
+       "line": "5 REC, 54 YDS",
+       "team": "2571"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Dana J. Dykhouse Stadium",
+     "venue_id": "5237",
+     "venue_city": "Brookings",
+     "venue_state": "SD",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-20T00:06:21Z"
     },
     {
      "id": "401874298",
@@ -2826,8 +2829,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "MTST -8.5",
-      "spread": -8.5,
+      "detail": "MTST -9.5",
+      "spread": -9.5,
       "total": 62.5,
       "favorite": "home"
      }
@@ -6575,8 +6578,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "1:52 - 2nd",
-     "detail": "1:52",
+     "status_short": "Halftime",
+     "detail": "0.0",
      "period": 2,
      "start_utc": "2026-12-19T23:00Z",
      "network": "KUNP 16",
@@ -6587,11 +6590,11 @@
       "school": "Charlotte",
       "mascot": "Hornets",
       "rank": null,
-      "score": "51",
+      "score": "56",
       "record": "9-17",
       "periods": [
        "20",
-       "31"
+       "36"
       ],
       "id": "30",
       "color": "#008ca8",
@@ -6604,11 +6607,11 @@
       "school": "Portland",
       "mascot": "Trail Blazers",
       "rank": null,
-      "score": "43",
+      "score": "49",
       "record": "16-11",
       "periods": [
        "26",
-       "17"
+       "23"
       ],
       "id": "22",
       "color": "#e03a3e",
@@ -6620,7 +6623,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.4688888888888889,
+     "progress": 0.375,
      "venue_indoor": true,
      "venue": "Spectrum Center",
      "venue_id": "1893",
