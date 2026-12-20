@@ -1,9 +1,85 @@
 {
- "fetched_at": "2026-12-20T01:06:21Z",
+ "fetched_at": "2026-12-20T01:46:21Z",
  "leagues": [
   {
    "league": "NFL",
    "games": [
+    {
+     "id": "401873126",
+     "league": "NFL",
+     "state": "in",
+     "completed": false,
+     "status_short": "4:42 - 1st",
+     "detail": "4:42",
+     "period": 1,
+     "start_utc": "2026-12-20T01:20Z",
+     "network": "CBS",
+     "home": {
+      "abbr": "BUF",
+      "full": "Buffalo Bills",
+      "name": "Bills",
+      "school": "Buffalo",
+      "mascot": "Bills",
+      "rank": null,
+      "score": "0",
+      "record": "11-2",
+      "periods": [
+       "0"
+      ],
+      "id": "2",
+      "color": "#00338d",
+      "alt_color": "#d50a0a"
+     },
+     "away": {
+      "abbr": "CHI",
+      "full": "Chicago Bears",
+      "name": "Bears",
+      "school": "Chicago",
+      "mascot": "Bears",
+      "rank": null,
+      "score": "14",
+      "record": "11-2",
+      "periods": [
+       "14"
+      ],
+      "id": "3",
+      "color": "#0b1c3a",
+      "alt_color": "#e64100"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "C. Williams",
+       "line": "5/6, 92 YDS",
+       "team": "3"
+      },
+      {
+       "cat": "RUSH",
+       "name": "C. Williams",
+       "line": "1 CAR, 24 YDS, 1 TD",
+       "team": "3"
+      },
+      {
+       "cat": "REC",
+       "name": "L. Burden III",
+       "line": "1 REC, 33 YDS",
+       "team": "3"
+      }
+     ],
+     "situation": "",
+     "possession": "3",
+     "red_zone": true,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.17166666666666666,
+     "venue_indoor": false,
+     "venue": "Highmark Stadium",
+     "venue_id": "11938",
+     "venue_city": "Orchard Park",
+     "venue_state": "NY",
+     "venue_country": "USA",
+     "line": null
+    },
     {
      "id": "401873125",
      "league": "NFL",
@@ -86,84 +162,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-20T00:56:21Z"
-    },
-    {
-     "id": "401873126",
-     "league": "NFL",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/19 - 8:20 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-20T01:20Z",
-     "network": "CBS",
-     "home": {
-      "abbr": "BUF",
-      "full": "Buffalo Bills",
-      "name": "Bills",
-      "school": "Buffalo",
-      "mascot": "Bills",
-      "rank": null,
-      "score": "0",
-      "record": "11-2",
-      "periods": [],
-      "id": "2",
-      "color": "#00338d",
-      "alt_color": "#d50a0a"
-     },
-     "away": {
-      "abbr": "CHI",
-      "full": "Chicago Bears",
-      "name": "Bears",
-      "school": "Chicago",
-      "mascot": "Bears",
-      "rank": null,
-      "score": "0",
-      "record": "11-2",
-      "periods": [],
-      "id": "3",
-      "color": "#0b1c3a",
-      "alt_color": "#e64100"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Allen",
-       "line": "3081 YDS, 20 TD, 13 INT",
-       "team": "2"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Cook III",
-       "line": "270 CAR, 1326 YDS, 13 TD",
-       "team": "2"
-      },
-      {
-       "cat": "REC",
-       "name": "R. Odunze",
-       "line": "51 REC, 852 YDS, 5 TD",
-       "team": "3"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Highmark Stadium",
-     "venue_id": "11938",
-     "venue_city": "Orchard Park",
-     "venue_state": "NY",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "BUF -3",
-      "spread": -3.0,
-      "total": 56.5,
-      "favorite": "home"
-     }
     },
     {
      "id": "401873124",
@@ -398,10 +396,10 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "IND -1.5",
-      "spread": 1.5,
+      "detail": "TEN -1.5",
+      "spread": -1.5,
       "total": 47.5,
-      "favorite": "away"
+      "favorite": "home"
      }
     },
     {
@@ -632,8 +630,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "TB -6.5",
-      "spread": -6.5,
+      "detail": "TB -7",
+      "spread": -7.0,
       "total": 42.5,
       "favorite": "home"
      }
@@ -946,7 +944,7 @@
       "provider": "DraftKings",
       "detail": "NYJ -4.5",
       "spread": 4.5,
-      "total": 42.5,
+      "total": 43.5,
       "favorite": "away"
      }
     },
@@ -1310,7 +1308,7 @@
       {
        "cat": "RUSH",
        "name": "S. Barkley",
-       "line": "114 CAR, 521 YDS, 6 TD",
+       "line": "125 CAR, 558 YDS, 6 TD",
        "team": "21"
       },
       {
@@ -1550,7 +1548,7 @@
       {
        "cat": "REC",
        "name": "J. Smith-Njigba",
-       "line": "95 REC, 1548 YDS, 14 TD",
+       "line": "100 REC, 1613 YDS, 15 TD",
        "team": "26"
       }
      ],
@@ -2437,9 +2435,9 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "6:04 - 1st",
-     "detail": "6:04",
-     "period": 1,
+     "status_short": "5:48 - 2nd",
+     "detail": "5:48",
+     "period": 2,
      "start_utc": "2026-12-20T00:30Z",
      "network": "TNT",
      "home": {
@@ -2449,10 +2447,11 @@
       "school": "Miami",
       "mascot": "Hurricanes",
       "rank": 7,
-      "score": "0",
+      "score": "7",
       "record": "11-2",
       "periods": [
-       "0"
+       "0",
+       "7"
       ],
       "id": "2390",
       "color": "#f47423",
@@ -2465,10 +2464,11 @@
       "school": "Texas Tech",
       "mascot": "Red Raiders",
       "rank": 10,
-      "score": "0",
+      "score": "3",
       "record": "11-2",
       "periods": [
-       "0"
+       "0",
+       "3"
       ],
       "id": "2641",
       "color": "#da291c",
@@ -2477,34 +2477,112 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "T. Castellanos",
-       "line": "2/8, 32 YDS",
-       "team": "2641"
+       "name": "D. Mensah",
+       "line": "11/12, 84 YDS",
+       "team": "2390"
       },
       {
        "cat": "RUSH",
-       "name": "J. Mallory",
-       "line": "1 CAR, 3 YDS",
-       "team": "2390"
+       "name": "J. Williams",
+       "line": "5 CAR, 30 YDS",
+       "team": "2641"
       },
       {
        "cat": "REC",
        "name": "K. Johnson",
-       "line": "1 REC, 25 YDS",
+       "line": "2 REC, 39 YDS",
        "team": "2641"
       }
      ],
-     "situation": "3rd & 9 at TTU 42",
+     "situation": "",
      "possession": "2641",
-     "red_zone": false,
-     "to_home": 2,
+     "red_zone": true,
+     "to_home": 1,
      "to_away": 3,
-     "progress": 0.1488888888888889,
+     "progress": 0.4033333333333333,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
      "venue_city": "Miami Gardens",
      "venue_state": "FL",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401935635",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "14:57 - 2nd",
+     "detail": "14:57",
+     "period": 2,
+     "start_utc": "2026-12-20T01:00Z",
+     "network": "ESPN2",
+     "home": {
+      "abbr": "MTST",
+      "full": "Montana State Bobcats",
+      "name": "Montana St",
+      "school": "Montana State",
+      "mascot": "Bobcats",
+      "rank": null,
+      "score": "0",
+      "record": "13-1",
+      "periods": [
+       "0",
+       "0"
+      ],
+      "id": "147",
+      "color": "#00205c",
+      "alt_color": "#bc955c"
+     },
+     "away": {
+      "abbr": "SFA",
+      "full": "Stephen F. Austin Lumberjacks",
+      "name": "SF Austin",
+      "school": "Stephen F. Austin",
+      "mascot": "Lumberjacks",
+      "rank": null,
+      "score": "0",
+      "record": "13-1",
+      "periods": [
+       "0",
+       "0"
+      ],
+      "id": "2617",
+      "color": "#393996",
+      "alt_color": "#bec0c2"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "G. Rutherford",
+       "line": "7/9, 46 YDS",
+       "team": "2617"
+      },
+      {
+       "cat": "RUSH",
+       "name": "A. Jones",
+       "line": "6 CAR, 39 YDS",
+       "team": "147"
+      },
+      {
+       "cat": "REC",
+       "name": "C. Kelley",
+       "line": "1 REC, 17 YDS",
+       "team": "2617"
+      }
+     ],
+     "situation": "1st & 10 at SFA 25",
+     "possession": "",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.25083333333333335,
+     "venue_indoor": false,
+     "venue": "Bobcat Stadium (MT)",
+     "venue_id": "3643",
+     "venue_city": "Bozeman",
+     "venue_state": "MT",
      "venue_country": "USA",
      "line": null
     },
@@ -2756,84 +2834,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-20T00:06:21Z"
-    },
-    {
-     "id": "401935635",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/19 - 8:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-20T01:00Z",
-     "network": "ESPN2",
-     "home": {
-      "abbr": "MTST",
-      "full": "Montana State Bobcats",
-      "name": "Montana St",
-      "school": "Montana State",
-      "mascot": "Bobcats",
-      "rank": null,
-      "score": "0",
-      "record": "13-1",
-      "periods": [],
-      "id": "147",
-      "color": "#00205c",
-      "alt_color": "#bc955c"
-     },
-     "away": {
-      "abbr": "SFA",
-      "full": "Stephen F. Austin Lumberjacks",
-      "name": "SF Austin",
-      "school": "Stephen F. Austin",
-      "mascot": "Lumberjacks",
-      "rank": null,
-      "score": "0",
-      "record": "13-1",
-      "periods": [],
-      "id": "2617",
-      "color": "#393996",
-      "alt_color": "#bec0c2"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "G. Rutherford",
-       "line": "2991 YDS, 32 TD, 10 INT",
-       "team": "2617"
-      },
-      {
-       "cat": "RUSH",
-       "name": "A. Jones",
-       "line": "193 CAR, 1001 YDS, 16 TD",
-       "team": "147"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Dahlke",
-       "line": "64 REC, 1011 YDS, 7 TD",
-       "team": "147"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Bobcat Stadium (MT)",
-     "venue_id": "3643",
-     "venue_city": "Bozeman",
-     "venue_state": "MT",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "MTST -9.5",
-      "spread": -9.5,
-      "total": 62.5,
-      "favorite": "home"
-     }
     },
     {
      "id": "401874421",
@@ -6582,11 +6582,11 @@
     {
      "id": "401910145",
      "league": "NBA",
-     "state": "in",
-     "completed": false,
-     "status_short": "6:07 - 4th",
-     "detail": "6:07",
-     "period": 4,
+     "state": "post",
+     "completed": true,
+     "status_short": "Final/OT",
+     "detail": "0.0",
+     "period": 5,
      "start_utc": "2026-12-19T23:00Z",
      "network": "KUNP 16",
      "home": {
@@ -6596,13 +6596,14 @@
       "school": "Charlotte",
       "mascot": "Hornets",
       "rank": null,
-      "score": "93",
-      "record": "9-17",
+      "score": "108",
+      "record": "9-18",
       "periods": [
        "20",
        "36",
        "27",
-       "10"
+       "23",
+       "2"
       ],
       "id": "30",
       "color": "#008ca8",
@@ -6615,12 +6616,13 @@
       "school": "Portland",
       "mascot": "Trail Blazers",
       "rank": null,
-      "score": "94",
-      "record": "16-11",
+      "score": "119",
+      "record": "17-11",
       "periods": [
        "26",
        "23",
        "32",
+       "25",
        "13"
       ],
       "id": "22",
@@ -6633,23 +6635,24 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8980555555555556,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Spectrum Center",
      "venue_id": "1893",
      "venue_city": "Charlotte",
      "venue_state": "NC",
      "venue_country": "",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-20T01:41:21Z"
     },
     {
      "id": "401910146",
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "12.5 - 2nd",
-     "detail": "12.5",
-     "period": 2,
+     "status_short": "1:38 - 3rd",
+     "detail": "1:38",
+     "period": 3,
      "start_utc": "2026-12-20T00:00Z",
      "network": "NBA League Pass",
      "home": {
@@ -6659,11 +6662,12 @@
       "school": "Atlanta",
       "mascot": "Hawks",
       "rank": null,
-      "score": "54",
+      "score": "74",
       "record": "16-10",
       "periods": [
        "18",
-       "36"
+       "39",
+       "17"
       ],
       "id": "1",
       "color": "#c8102e",
@@ -6676,11 +6680,12 @@
       "school": "Orlando",
       "mascot": "Magic",
       "rank": null,
-      "score": "48",
+      "score": "67",
       "record": "14-12",
       "periods": [
        "22",
-       "26"
+       "28",
+       "17"
       ],
       "id": "19",
       "color": "#0150b5",
@@ -6692,7 +6697,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.375,
+     "progress": 0.7227777777777777,
      "venue_indoor": true,
      "venue": "State Farm Arena",
      "venue_id": "1827",
@@ -6704,11 +6709,11 @@
     {
      "id": "401910147",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/19 - 8:00 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "8:13 - 2nd",
+     "detail": "8:13",
+     "period": 2,
      "start_utc": "2026-12-20T01:00Z",
      "network": "KFAA-TV",
      "home": {
@@ -6718,9 +6723,12 @@
       "school": "Dallas",
       "mascot": "Mavericks",
       "rank": null,
-      "score": "0",
+      "score": "42",
       "record": "15-11",
-      "periods": [],
+      "periods": [
+       "33",
+       "9"
+      ],
       "id": "6",
       "color": "#0064b1",
       "alt_color": "#bbc4ca"
@@ -6732,9 +6740,12 @@
       "school": "Chicago",
       "mascot": "Bulls",
       "rank": null,
-      "score": "0",
+      "score": "28",
       "record": "12-15",
-      "periods": [],
+      "periods": [
+       "19",
+       "9"
+      ],
       "id": "4",
       "color": "#ce1141",
       "alt_color": "#000000"
@@ -6745,20 +6756,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.3630555555555556,
      "venue_indoor": true,
      "venue": "American Airlines Center",
      "venue_id": "516",
      "venue_city": "Dallas",
      "venue_state": "TX",
      "venue_country": "",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "DAL -5.5",
-      "spread": -5.5,
-      "total": 227.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401910148",
@@ -6813,8 +6818,8 @@
      "venue_country": "",
      "line": {
       "provider": "DraftKings",
-      "detail": "DEN -7.5",
-      "spread": -7.5,
+      "detail": "DEN -6.5",
+      "spread": -6.5,
       "total": 232.5,
       "favorite": "home"
      }
@@ -7017,9 +7022,9 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "End of 1st",
-     "detail": "0:00",
-     "period": 1,
+     "status_short": "3:12 - 2nd",
+     "detail": "3:12",
+     "period": 2,
      "start_utc": "2026-12-20T00:00Z",
      "network": "The Spot - MTN",
      "home": {
@@ -7029,10 +7034,11 @@
       "school": "Toronto",
       "mascot": "Maple Leafs",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "12-18-6",
       "periods": [
-       "0"
+       "0",
+       "1"
       ],
       "id": "21",
       "color": "#003e7e",
@@ -7048,7 +7054,8 @@
       "score": "2",
       "record": "19-11-4",
       "periods": [
-       "2"
+       "2",
+       "0"
       ],
       "id": "20",
       "color": "#003e7e",
@@ -7060,7 +7067,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3333333333333333,
+     "progress": 0.6133333333333333,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
@@ -7074,8 +7081,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "19:53 - 2nd",
-     "detail": "19:53",
+     "status_short": "End of 2nd",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2026-12-20T00:00Z",
      "network": "MNMT",
@@ -7086,11 +7093,11 @@
       "school": "Washington",
       "mascot": "Capitals",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "18-14-0",
       "periods": [
        "0",
-       "0"
+       "1"
       ],
       "id": "23",
       "color": "#d71830",
@@ -7103,11 +7110,11 @@
       "school": "St. Louis",
       "mascot": "Blues",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "18-14-4",
       "periods": [
        "0",
-       "0"
+       "1"
       ],
       "id": "19",
       "color": "#0070b9",
@@ -7119,7 +7126,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3352777777777778,
+     "progress": 0.6666666666666666,
      "venue_indoor": true,
      "venue": "Capital One Arena",
      "venue_id": "1823",
@@ -7133,8 +7140,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "20:00 - 2nd",
-     "detail": "20:00",
+     "status_short": "1:56 - 2nd",
+     "detail": "1:56",
      "period": 2,
      "start_utc": "2026-12-20T00:00Z",
      "network": "ABTV",
@@ -7162,11 +7169,11 @@
       "school": "Los Angeles",
       "mascot": "Kings",
       "rank": null,
-      "score": "2",
+      "score": "3",
       "record": "14-16-2",
       "periods": [
        "2",
-       "0"
+       "1"
       ],
       "id": "8",
       "color": "#121212",
@@ -7178,7 +7185,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3333333333333333,
+     "progress": 0.6344444444444445,
      "venue_indoor": true,
      "venue": "Nationwide Arena",
      "venue_id": "1828",
@@ -7192,9 +7199,9 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "End of 1st",
-     "detail": "0:00",
-     "period": 1,
+     "status_short": "0:27 - 2nd",
+     "detail": "0:27",
+     "period": 2,
      "start_utc": "2026-12-20T00:00Z",
      "network": "MINNHL",
      "home": {
@@ -7204,10 +7211,11 @@
       "school": "Minnesota",
       "mascot": "Wild",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "24-7-6",
       "periods": [
-       "0"
+       "0",
+       "1"
       ],
       "id": "30",
       "color": "#124734",
@@ -7223,7 +7231,8 @@
       "score": "2",
       "record": "17-12-7",
       "periods": [
-       "2"
+       "2",
+       "0"
       ],
       "id": "10",
       "color": "#c41230",
@@ -7235,7 +7244,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3333333333333333,
+     "progress": 0.6591666666666667,
      "venue_indoor": true,
      "venue": "Grand Casino Arena",
      "venue_id": "1835",
@@ -7249,9 +7258,9 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "End of 1st",
-     "detail": "0:00",
-     "period": 1,
+     "status_short": "1:50 - 2nd",
+     "detail": "1:50",
+     "period": 2,
      "start_utc": "2026-12-20T00:00Z",
      "network": "ESPN+",
      "home": {
@@ -7261,10 +7270,11 @@
       "school": "Winnipeg",
       "mascot": "Jets",
       "rank": null,
-      "score": "1",
+      "score": "3",
       "record": "17-14-5",
       "periods": [
-       "1"
+       "1",
+       "2"
       ],
       "id": "28",
       "color": "#002d62",
@@ -7280,7 +7290,8 @@
       "score": "1",
       "record": "20-11-2",
       "periods": [
-       "1"
+       "1",
+       "0"
       ],
       "id": "9",
       "color": "#20864c",
@@ -7292,7 +7303,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3333333333333333,
+     "progress": 0.6361111111111111,
      "venue_indoor": true,
      "venue": "Canada Life Centre",
      "venue_id": "1397",
