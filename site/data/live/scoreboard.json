@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T00:51:21Z",
+ "fetched_at": "2026-12-20T00:56:21Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,10 +7,10 @@
     {
      "id": "401873125",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:43 - 4th",
-     "detail": "0:43",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-19T22:00Z",
      "network": "Fox",
@@ -22,7 +22,7 @@
       "mascot": "Eagles",
       "rank": null,
       "score": "17",
-      "record": "4-9",
+      "record": "4-10",
       "periods": [
        "3",
        "7",
@@ -41,7 +41,7 @@
       "mascot": "Seahawks",
       "rank": null,
       "score": "25",
-      "record": "8-5",
+      "record": "9-5",
       "periods": [
        "3",
        "3",
@@ -68,23 +68,24 @@
       {
        "cat": "REC",
        "name": "D. Smith",
-       "line": "3 REC, 87 YDS, 1 TD",
+       "line": "4 REC, 99 YDS, 1 TD",
        "team": "21"
       }
      ],
-     "situation": "2nd & 10 at PHI 47",
-     "possession": "21",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 1,
-     "progress": 0.9880555555555556,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Lincoln Financial Field",
      "venue_id": "3806",
      "venue_city": "Philadelphia",
      "venue_state": "PA",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-20T00:56:21Z"
     },
     {
      "id": "401873126",
@@ -1513,7 +1514,7 @@
       "mascot": "Seahawks",
       "rank": null,
       "score": "0",
-      "record": "8-5",
+      "record": "9-5",
       "periods": [],
       "id": "26",
       "color": "#002a5c",
@@ -2436,8 +2437,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "10:58 - 1st",
-     "detail": "10:58",
+     "status_short": "9:04 - 1st",
+     "detail": "9:04",
      "period": 1,
      "start_utc": "2026-12-20T00:30Z",
      "network": "TNT",
@@ -2476,9 +2477,9 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "D. Mensah",
-       "line": "2/2, 11 YDS",
-       "team": "2390"
+       "name": "T. Castellanos",
+       "line": "2/7, 32 YDS",
+       "team": "2641"
       },
       {
        "cat": "RUSH",
@@ -2488,17 +2489,17 @@
       },
       {
        "cat": "REC",
-       "name": "M. Toney",
-       "line": "1 REC, 10 YDS",
-       "team": "2390"
+       "name": "K. Johnson",
+       "line": "1 REC, 25 YDS",
+       "team": "2641"
       }
      ],
-     "situation": "",
+     "situation": "4th & 14 at MIA 48",
      "possession": "2641",
      "red_zone": false,
      "to_home": 2,
      "to_away": 3,
-     "progress": 0.06722222222222221,
+     "progress": 0.09888888888888889,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
@@ -6583,9 +6584,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "End of 3rd",
-     "detail": "0.0",
-     "period": 3,
+     "status_short": "9:30 - 4th",
+     "detail": "9:30",
+     "period": 4,
      "start_utc": "2026-12-19T23:00Z",
      "network": "KUNP 16",
      "home": {
@@ -6595,12 +6596,13 @@
       "school": "Charlotte",
       "mascot": "Hornets",
       "rank": null,
-      "score": "83",
+      "score": "88",
       "record": "9-17",
       "periods": [
        "20",
        "36",
-       "27"
+       "27",
+       "5"
       ],
       "id": "30",
       "color": "#008ca8",
@@ -6613,12 +6615,13 @@
       "school": "Portland",
       "mascot": "Trail Blazers",
       "rank": null,
-      "score": "81",
+      "score": "85",
       "record": "16-11",
       "periods": [
        "26",
        "23",
-       "32"
+       "32",
+       "4"
       ],
       "id": "22",
       "color": "#e03a3e",
@@ -6630,7 +6633,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.625,
+     "progress": 0.8416666666666667,
      "venue_indoor": true,
      "venue": "Spectrum Center",
      "venue_id": "1893",
@@ -6644,8 +6647,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "7:34 - 2nd",
-     "detail": "7:34",
+     "status_short": "4:39 - 2nd",
+     "detail": "4:39",
      "period": 2,
      "start_utc": "2026-12-20T00:00Z",
      "network": "NBA League Pass",
@@ -6656,11 +6659,11 @@
       "school": "Atlanta",
       "mascot": "Hawks",
       "rank": null,
-      "score": "35",
+      "score": "43",
       "record": "16-10",
       "periods": [
        "18",
-       "17"
+       "25"
       ],
       "id": "1",
       "color": "#c8102e",
@@ -6673,11 +6676,11 @@
       "school": "Orlando",
       "mascot": "Magic",
       "rank": null,
-      "score": "31",
+      "score": "38",
       "record": "14-12",
       "periods": [
        "22",
-       "9"
+       "16"
       ],
       "id": "19",
       "color": "#0150b5",
@@ -6689,7 +6692,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3738888888888889,
+     "progress": 0.4225,
      "venue_indoor": true,
      "venue": "State Farm Arena",
      "venue_id": "1827",
@@ -7014,8 +7017,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "1:37 - 1st",
-     "detail": "1:37",
+     "status_short": "End of 1st",
+     "detail": "0:00",
      "period": 1,
      "start_utc": "2026-12-20T00:00Z",
      "network": "The Spot - MTN",
@@ -7042,10 +7045,10 @@
       "school": "Tampa Bay",
       "mascot": "Lightning",
       "rank": null,
-      "score": "1",
+      "score": "2",
       "record": "19-11-4",
       "periods": [
-       "1"
+       "2"
       ],
       "id": "20",
       "color": "#003e7e",
@@ -7057,7 +7060,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3063888888888889,
+     "progress": 0.3333333333333333,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
@@ -7242,8 +7245,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "1:18 - 1st",
-     "detail": "1:18",
+     "status_short": "End of 1st",
+     "detail": "0:00",
      "period": 1,
      "start_utc": "2026-12-20T00:00Z",
      "network": "ESPN+",
@@ -7285,7 +7288,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3116666666666667,
+     "progress": 0.3333333333333333,
      "venue_indoor": true,
      "venue": "Canada Life Centre",
      "venue_id": "1397",
