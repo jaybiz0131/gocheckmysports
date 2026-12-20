@@ -1,8 +1,8 @@
 {
  "day": "2026-12-20",
  "first_poll": "2026-12-20T00:00:42Z",
- "last_change": "2026-12-20T19:40:49Z",
- "last_poll": "2026-12-20T19:41:06Z",
+ "last_change": "2026-12-20T20:02:11Z",
+ "last_poll": "2026-12-20T20:02:11Z",
  "source": "ESPN NFL injuries feed",
  "teams": {
   "1": {
@@ -238,13 +238,13 @@
      "status": "Out"
     },
     "4871023": {
-     "changed_at": null,
+     "changed_at": "2026-12-20T20:00:43Z",
      "detail": "Ankle",
-     "feed_date": "2026-12-20T18:42Z",
+     "feed_date": "2026-12-20T19:54Z",
      "first_seen": "2026-12-20T19:40:49Z",
      "name": "Carnell Tate",
      "pos": "WR",
-     "status": "Questionable"
+     "status": "Out"
     }
    },
    "id": "10",
@@ -573,7 +573,17 @@
     }
    },
    "id": "13",
-   "players": {},
+   "players": {
+    "4603186": {
+     "feed_date": "2026-12-18T20:38Z",
+     "first_seen": "2026-12-20T20:00:43Z",
+     "jersey": "",
+     "name": "Jack Bech",
+     "pos": "WR",
+     "reason": "Concussion",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": "2026-12-20T17:46:12Z",
    "rows_returned": 25,
@@ -684,6 +694,15 @@
      "name": "Ollie Gordon II",
      "pos": "RB",
      "status": "Out"
+    },
+    "4819257": {
+     "changed_at": null,
+     "detail": "Ankle",
+     "feed_date": "2026-12-20T19:48Z",
+     "first_seen": "2026-12-20T20:00:43Z",
+     "name": "Jonah Savaiinaea",
+     "pos": "G",
+     "status": "Questionable"
     },
     "4875079": {
      "changed_at": null,
@@ -831,7 +850,7 @@
     "3124890": {
      "changed_at": null,
      "detail": "Knee",
-     "feed_date": "2026-12-20T19:16Z",
+     "feed_date": "2026-12-20T19:53Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Kaden Elliss",
      "pos": "LB",
@@ -3166,7 +3185,7 @@
     "4244300": {
      "changed_at": null,
      "detail": "Knee",
-     "feed_date": "2026-12-20T18:44Z",
+     "feed_date": "2026-12-20T19:40Z",
      "first_seen": "2026-12-20T19:40:49Z",
      "name": "Dominique Robinson",
      "pos": "DE",
@@ -3581,17 +3600,36 @@
      "status": "Questionable"
     },
     "4242355": {
-     "changed_at": null,
+     "changed_at": "2026-12-20T20:00:43Z",
      "detail": "Knee - MCL",
-     "feed_date": "2026-12-20T13:00Z",
+     "feed_date": "2026-12-20T19:56Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Jake Ferguson",
      "pos": "TE",
-     "status": "Questionable"
+     "status": "Out"
     }
    },
    "id": "6",
-   "players": {},
+   "players": {
+    "4242355": {
+     "feed_date": "2026-12-20T19:56Z",
+     "first_seen": "2026-12-20T20:00:43Z",
+     "jersey": "",
+     "name": "Jake Ferguson",
+     "pos": "TE",
+     "reason": "Knee - MCL",
+     "via": "poll"
+    },
+    "4362066": {
+     "feed_date": "2026-12-08T12:16Z",
+     "first_seen": "2026-12-20T20:02:11Z",
+     "jersey": "",
+     "name": "Elijah Klein",
+     "pos": "G",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": "2026-12-20T17:48:32Z",
    "rows_returned": 25,
@@ -3612,7 +3650,53 @@
     }
    },
    "id": "7",
-   "players": {},
+   "players": {
+    "4039007": {
+     "feed_date": "2026-12-19T02:40Z",
+     "first_seen": "2026-12-20T20:00:43Z",
+     "jersey": "",
+     "name": "Taylor Rapp",
+     "pos": "S",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4040608": {
+     "feed_date": "2026-12-19T01:25Z",
+     "first_seen": "2026-12-20T20:02:11Z",
+     "jersey": "",
+     "name": "Jonathon Cooper",
+     "pos": "LB",
+     "reason": "Ankle",
+     "via": "poll"
+    },
+    "4241820": {
+     "feed_date": "2026-12-13T17:33Z",
+     "first_seen": "2026-12-20T20:00:43Z",
+     "jersey": "",
+     "name": "Sam Ehlinger",
+     "pos": "QB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4868598": {
+     "feed_date": "2026-12-14T16:31Z",
+     "first_seen": "2026-12-20T20:00:43Z",
+     "jersey": "",
+     "name": "Kage Casey",
+     "pos": "OT",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "5159802": {
+     "feed_date": "2026-12-14T16:31Z",
+     "first_seen": "2026-12-20T20:00:43Z",
+     "jersey": "",
+     "name": "Dallen Bentley",
+     "pos": "TE",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": "2026-12-20T17:48:40Z",
    "rows_returned": 25,
