@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T04:36:40Z",
+ "fetched_at": "2026-12-20T04:41:41Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2442,8 +2442,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "0:06 - 4th",
-     "detail": "0:06",
+     "status_short": "End of 4th",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-20T00:30Z",
      "network": "TNT",
@@ -2454,13 +2454,13 @@
       "school": "Miami",
       "mascot": "Hurricanes",
       "rank": 7,
-      "score": "17",
+      "score": "20",
       "record": "11-2",
       "periods": [
        "0",
        "14",
        "0",
-       "3"
+       "6"
       ],
       "id": "2390",
       "color": "#f47423",
@@ -2505,12 +2505,12 @@
        "team": "2390"
       }
      ],
-     "situation": "3rd & 10 at TTU 16",
-     "possession": "2390",
+     "situation": "",
+     "possession": "2641",
      "red_zone": true,
      "to_home": 0,
      "to_away": 1,
-     "progress": 0.9983333333333333,
+     "progress": 1.0,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
@@ -6864,10 +6864,10 @@
     {
      "id": "401910148",
      "league": "NBA",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:02 - 4th",
-     "detail": "1:02",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0.0",
      "period": 4,
      "start_utc": "2026-12-20T02:00Z",
      "network": "NBA TV",
@@ -6879,7 +6879,7 @@
       "mascot": "Nuggets",
       "rank": null,
       "score": "106",
-      "record": "14-11",
+      "record": "14-12",
       "periods": [
        "34",
        "26",
@@ -6897,13 +6897,13 @@
       "school": "Los Angeles",
       "mascot": "Lakers",
       "rank": null,
-      "score": "109",
-      "record": "21-6",
+      "score": "114",
+      "record": "22-6",
       "periods": [
        "26",
        "35",
        "23",
-       "23"
+       "30"
       ],
       "id": "13",
       "color": "#552583",
@@ -6915,14 +6915,15 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9827777777777778,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Ball Arena",
      "venue_id": "892",
      "venue_city": "Denver",
      "venue_state": "CO",
      "venue_country": "",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-20T04:41:41Z"
     }
    ]
   },
@@ -7438,8 +7439,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "6:06 - 2nd",
-     "detail": "6:06",
+     "status_short": "4:24 - 2nd",
+     "detail": "4:24",
      "period": 2,
      "start_utc": "2026-12-20T03:00Z",
      "network": "NBC Sports BA",
@@ -7483,7 +7484,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.5650000000000001,
+     "progress": 0.5933333333333334,
      "venue_indoor": true,
      "venue": "Rogers Arena",
      "venue_id": "1833",
