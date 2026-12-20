@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T02:46:42Z",
+ "fetched_at": "2026-12-20T02:51:42Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "0:04 - 2nd",
-     "detail": "0:04",
+     "status_short": "Halftime",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2026-12-20T01:20Z",
      "network": "CBS",
@@ -52,7 +52,7 @@
       {
        "cat": "PASS",
        "name": "C. Williams",
-       "line": "12/18, 231 YDS",
+       "line": "12/19, 231 YDS",
        "team": "3"
       },
       {
@@ -68,12 +68,12 @@
        "team": "2"
       }
      ],
-     "situation": "1st & 10 at 50",
-     "possession": "3",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 2,
-     "to_away": 2,
-     "progress": 0.4988888888888889,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.5,
      "venue_indoor": false,
      "venue": "Highmark Stadium",
      "venue_id": "11938",
@@ -2437,8 +2437,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "14:53 - 3rd",
-     "detail": "14:53",
+     "status_short": "12:05 - 3rd",
+     "detail": "12:05",
      "period": 3,
      "start_utc": "2026-12-20T00:30Z",
      "network": "TNT",
@@ -2482,7 +2482,7 @@
       {
        "cat": "PASS",
        "name": "D. Mensah",
-       "line": "18/21, 144 YDS",
+       "line": "20/23, 157 YDS",
        "team": "2390"
       },
       {
@@ -2498,12 +2498,12 @@
        "team": "2390"
       }
      ],
-     "situation": "2nd & 10 at MIA 25",
+     "situation": "2nd & 11 at TTU 47",
      "possession": "2390",
      "red_zone": false,
      "to_home": 1,
      "to_away": 2,
-     "progress": 0.5019444444444444,
+     "progress": 0.5486111111111112,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
@@ -6718,9 +6718,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "46.8 - 3rd",
-     "detail": "46.8",
-     "period": 3,
+     "status_short": "11:57 - 4th",
+     "detail": "11:57",
+     "period": 4,
      "start_utc": "2026-12-20T01:00Z",
      "network": "KFAA-TV",
      "home": {
@@ -6730,12 +6730,13 @@
       "school": "Dallas",
       "mascot": "Mavericks",
       "rank": null,
-      "score": "88",
+      "score": "90",
       "record": "15-11",
       "periods": [
        "33",
        "27",
-       "28"
+       "30",
+       "0"
       ],
       "id": "6",
       "color": "#0064b1",
@@ -6748,12 +6749,13 @@
       "school": "Chicago",
       "mascot": "Bulls",
       "rank": null,
-      "score": "74",
+      "score": "76",
       "record": "12-15",
       "periods": [
        "19",
        "26",
-       "29"
+       "31",
+       "0"
       ],
       "id": "4",
       "color": "#ce1141",
@@ -6765,7 +6767,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.625,
+     "progress": 0.8008333333333333,
      "venue_indoor": true,
      "venue": "American Airlines Center",
      "venue_id": "516",
@@ -6779,8 +6781,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "8:58 - 2nd",
-     "detail": "8:58",
+     "status_short": "6:28 - 2nd",
+     "detail": "6:28",
      "period": 2,
      "start_utc": "2026-12-20T02:00Z",
      "network": "NBA TV",
@@ -6791,11 +6793,11 @@
       "school": "Denver",
       "mascot": "Nuggets",
       "rank": null,
-      "score": "38",
+      "score": "42",
       "record": "14-11",
       "periods": [
        "34",
-       "4"
+       "8"
       ],
       "id": "7",
       "color": "#0e2240",
@@ -6808,11 +6810,11 @@
       "school": "Los Angeles",
       "mascot": "Lakers",
       "rank": null,
-      "score": "37",
+      "score": "42",
       "record": "21-6",
       "periods": [
        "26",
-       "11"
+       "16"
       ],
       "id": "13",
       "color": "#552583",
@@ -6824,7 +6826,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.35055555555555556,
+     "progress": 0.39222222222222225,
      "venue_indoor": true,
      "venue": "Ball Arena",
      "venue_id": "892",
@@ -7029,10 +7031,10 @@
     {
      "id": "401892964",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:16 - 3rd",
-     "detail": "1:16",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 3,
      "start_utc": "2026-12-20T00:00Z",
      "network": "The Spot - MTN",
@@ -7044,7 +7046,7 @@
       "mascot": "Maple Leafs",
       "rank": null,
       "score": "1",
-      "record": "12-18-6",
+      "record": "",
       "periods": [
        "0",
        "1",
@@ -7062,7 +7064,7 @@
       "mascot": "Lightning",
       "rank": null,
       "score": "5",
-      "record": "19-11-4",
+      "record": "",
       "periods": [
        "2",
        "1",
@@ -7078,14 +7080,15 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9788888888888888,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
      "venue_city": "Toronto",
      "venue_state": "ON",
      "venue_country": "Canada",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-20T02:51:42Z"
     },
     {
      "id": "401892965",
@@ -7154,8 +7157,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "3:28 - 3rd",
-     "detail": "3:28",
+     "status_short": "End of 3rd",
+     "detail": "0:00",
      "period": 3,
      "start_utc": "2026-12-20T00:00Z",
      "network": "ABTV",
@@ -7201,7 +7204,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9422222222222222,
+     "progress": 1.0,
      "venue_indoor": true,
      "venue": "Nationwide Arena",
      "venue_id": "1828",
@@ -7213,10 +7216,10 @@
     {
      "id": "401892967",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "4:24 - OT",
-     "detail": "4:24",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final/OT",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-20T00:00Z",
      "network": "MINNHL",
@@ -7228,7 +7231,7 @@
       "mascot": "Wild",
       "rank": null,
       "score": "3",
-      "record": "24-7-6",
+      "record": "",
       "periods": [
        "0",
        "1",
@@ -7246,13 +7249,13 @@
       "school": "Montreal",
       "mascot": "Canadiens",
       "rank": null,
-      "score": "3",
-      "record": "17-12-7",
+      "score": "4",
+      "record": "",
       "periods": [
        "2",
        "0",
        "1",
-       "0"
+       "1"
       ],
       "id": "10",
       "color": "#c41230",
@@ -7264,14 +7267,15 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 1.0,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Grand Casino Arena",
      "venue_id": "1835",
      "venue_city": "Saint Paul",
      "venue_state": "MN",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-20T02:51:42Z"
     },
     {
      "id": "401892968",
