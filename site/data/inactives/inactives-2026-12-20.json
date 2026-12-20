@@ -1,8 +1,8 @@
 {
  "day": "2026-12-20",
  "first_poll": "2026-12-20T00:00:42Z",
- "last_change": "2026-12-20T16:35:45Z",
- "last_poll": "2026-12-20T16:36:15Z",
+ "last_change": "2026-12-20T16:40:53Z",
+ "last_poll": "2026-12-20T16:40:53Z",
  "source": "ESPN NFL injuries feed",
  "teams": {
   "1": {
@@ -300,17 +300,45 @@
      "status": "Doubtful"
     },
     "4711533": {
-     "changed_at": null,
+     "changed_at": "2026-12-20T16:40:42Z",
      "detail": "Ankle",
      "feed_date": "2026-12-20T12:32Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Ollie Gordon II",
      "pos": "RB",
-     "status": "Questionable"
+     "status": "Out"
     }
    },
    "id": "15",
-   "players": {},
+   "players": {
+    "4362135": {
+     "feed_date": "2026-12-14T16:41Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Christian Haynes",
+     "pos": "G",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4711533": {
+     "feed_date": "2026-12-20T12:32Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Ollie Gordon II",
+     "pos": "RB",
+     "reason": "Ankle",
+     "via": "poll"
+    },
+    "4875079": {
+     "feed_date": "2026-12-14T16:41Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Marcellas Dial Jr.",
+     "pos": "CB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": null,
    "rows_returned": 25,
@@ -424,7 +452,7 @@
     },
     "4361194": {
      "changed_at": null,
-     "detail": "Illness",
+     "detail": "",
      "feed_date": "2026-12-16T23:08Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Isaiah Stalbird",
@@ -434,7 +462,7 @@
     "4429568": {
      "changed_at": null,
      "detail": "Shin",
-     "feed_date": "2026-12-20T16:35Z",
+     "feed_date": "2026-12-19T00:31Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Martin Emerson Jr.",
      "pos": "CB",
@@ -443,7 +471,7 @@
     "4698597": {
      "changed_at": null,
      "detail": "Knee",
-     "feed_date": "2026-12-20T16:35Z",
+     "feed_date": "2026-12-19T00:17Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Barion Brown",
      "pos": "WR",
@@ -1404,10 +1432,19 @@
   "28": {
    "capped": true,
    "designations": {
+    "2971586": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:40Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "name": "Fabian Moreau",
+     "pos": "CB",
+     "status": "Out"
+    },
     "3929865": {
      "changed_at": null,
      "detail": "Calf",
-     "feed_date": "2026-12-19T01:22Z",
+     "feed_date": "2026-12-20T16:40Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Charles Omenihu",
      "pos": "DE",
@@ -1422,6 +1459,24 @@
      "pos": "G",
      "status": "Questionable"
     },
+    "4432722": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:40Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "name": "Athan Kaliakmanis",
+     "pos": "QB",
+     "status": "Out"
+    },
+    "4605488": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:40Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "name": "Tanoa Togiai",
+     "pos": "G",
+     "status": "Out"
+    },
     "5081432": {
      "changed_at": null,
      "detail": "Knee - Meniscus",
@@ -1430,10 +1485,83 @@
      "name": "Antonio Williams",
      "pos": "WR",
      "status": "Questionable"
+    },
+    "5151317": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:40Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "name": "Robert Henry Jr.",
+     "pos": "RB",
+     "status": "Out"
+    },
+    "5153070": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:40Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "name": "Esa Pole",
+     "pos": "OT",
+     "status": "Out"
     }
    },
    "id": "28",
-   "players": {},
+   "players": {
+    "2971586": {
+     "feed_date": "2026-12-20T16:40Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "jersey": "",
+     "name": "Fabian Moreau",
+     "pos": "CB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "3929865": {
+     "feed_date": "2026-12-20T16:40Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "jersey": "",
+     "name": "Charles Omenihu",
+     "pos": "DE",
+     "reason": "Calf",
+     "via": "poll"
+    },
+    "4432722": {
+     "feed_date": "2026-12-20T16:40Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "jersey": "",
+     "name": "Athan Kaliakmanis",
+     "pos": "QB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4605488": {
+     "feed_date": "2026-12-20T16:40Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "jersey": "",
+     "name": "Tanoa Togiai",
+     "pos": "G",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "5151317": {
+     "feed_date": "2026-12-20T16:40Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "jersey": "",
+     "name": "Robert Henry Jr.",
+     "pos": "RB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "5153070": {
+     "feed_date": "2026-12-20T16:40Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "jersey": "",
+     "name": "Esa Pole",
+     "pos": "OT",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": null,
    "rows_returned": 25,
@@ -1675,33 +1803,133 @@
     "4360310": {
      "changed_at": null,
      "detail": "Concussion",
-     "feed_date": "2026-12-19T17:17Z",
+     "feed_date": "2026-12-20T16:39Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Trevor Lawrence",
      "pos": "QB",
      "status": "Out"
     },
     "4360502": {
-     "changed_at": null,
+     "changed_at": "2026-12-20T16:40:42Z",
      "detail": "Foot",
-     "feed_date": "2026-12-18T20:50Z",
+     "feed_date": "2026-12-20T16:39Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Kaevon Merriweather",
      "pos": "S",
-     "status": "Questionable"
+     "status": "Out"
     },
     "4576129": {
      "changed_at": null,
      "detail": "Concussion",
-     "feed_date": "2026-12-18T20:49Z",
+     "feed_date": "2026-12-20T16:39Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Jalen McLeod",
      "pos": "LB",
      "status": "Out"
+    },
+    "4612298": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:39Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "name": "Albert Regis",
+     "pos": "DT",
+     "status": "Out"
+    },
+    "4836472": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:39Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "name": "Bryan Thomas Jr.",
+     "pos": "DE",
+     "status": "Out"
+    },
+    "4912185": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:39Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "name": "Jalen Huskey",
+     "pos": "S",
+     "status": "Out"
+    },
+    "5085024": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:39Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "name": "CJ Williams",
+     "pos": "WR",
+     "status": "Out"
     }
    },
    "id": "30",
-   "players": {},
+   "players": {
+    "4360310": {
+     "feed_date": "2026-12-20T16:39Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "reason": "Concussion",
+     "via": "poll"
+    },
+    "4360502": {
+     "feed_date": "2026-12-20T16:39Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Kaevon Merriweather",
+     "pos": "S",
+     "reason": "Foot",
+     "via": "poll"
+    },
+    "4576129": {
+     "feed_date": "2026-12-20T16:39Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Jalen McLeod",
+     "pos": "LB",
+     "reason": "Concussion",
+     "via": "poll"
+    },
+    "4612298": {
+     "feed_date": "2026-12-20T16:39Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Albert Regis",
+     "pos": "DT",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4836472": {
+     "feed_date": "2026-12-20T16:39Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Bryan Thomas Jr.",
+     "pos": "DE",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4912185": {
+     "feed_date": "2026-12-20T16:39Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Jalen Huskey",
+     "pos": "S",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "5085024": {
+     "feed_date": "2026-12-20T16:39Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "CJ Williams",
+     "pos": "WR",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": null,
    "rows_returned": 25,
@@ -1749,11 +1977,47 @@
    },
    "id": "33",
    "players": {
+    "15846": {
+     "feed_date": "2026-12-14T16:27Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "John Jenkins",
+     "pos": "DT",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4565311": {
+     "feed_date": "2026-12-14T16:27Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Aeneas Peebles",
+     "pos": "DT",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
     "4601278": {
      "feed_date": "2026-12-18T22:43Z",
      "first_seen": "2026-12-20T16:35:45Z",
      "jersey": "",
      "name": "Nate Wiggins",
+     "pos": "CB",
+     "reason": "Concussion",
+     "via": "poll"
+    },
+    "4685526": {
+     "feed_date": "2026-12-14T16:27Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Adam Randall",
+     "pos": "RB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4694334": {
+     "feed_date": "2026-12-19T02:04Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "jersey": "",
+     "name": "Keyon Martin",
      "pos": "CB",
      "reason": "Concussion",
      "via": "poll"
@@ -1776,32 +2040,41 @@
      "pos": "OT",
      "status": "Questionable"
     },
-    "4033812": {
+    "3045474": {
      "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:34Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "name": "Wyatt Teller",
+     "pos": "G",
+     "status": "Out"
+    },
+    "4033812": {
+     "changed_at": "2026-12-20T16:40:42Z",
      "detail": "Back",
-     "feed_date": "2026-12-19T01:01Z",
+     "feed_date": "2026-12-20T16:34Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Jake Hansen",
      "pos": "LB",
-     "status": "Questionable"
+     "status": "Out"
     },
     "4242227": {
      "changed_at": null,
      "detail": "Ankle",
-     "feed_date": "2026-12-19T02:32Z",
+     "feed_date": "2026-12-20T16:34Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Ed Ingram",
      "pos": "G",
      "status": "Out"
     },
     "4360189": {
-     "changed_at": null,
+     "changed_at": "2026-12-20T16:40:42Z",
      "detail": "Knee",
-     "feed_date": "2026-12-16T23:10Z",
+     "feed_date": "2026-12-20T16:34Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Logan Hall",
      "pos": "DE",
-     "status": "Questionable"
+     "status": "Out"
     },
     "4372030": {
      "changed_at": null,
@@ -1821,6 +2094,15 @@
      "pos": "LB",
      "status": "Questionable"
     },
+    "4429022": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:34Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "name": "Kayshon Boutte",
+     "pos": "WR",
+     "status": "Out"
+    },
     "4429693": {
      "changed_at": null,
      "detail": "Groin",
@@ -1833,7 +2115,7 @@
     "4695705": {
      "changed_at": null,
      "detail": "Concussion",
-     "feed_date": "2026-12-19T00:48Z",
+     "feed_date": "2026-12-20T16:34Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Marlin Klein",
      "pos": "TE",
@@ -1842,6 +2124,15 @@
    },
    "id": "34",
    "players": {
+    "3045474": {
+     "feed_date": "2026-12-20T16:34Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Wyatt Teller",
+     "pos": "G",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
     "4033812": {
      "feed_date": "2026-12-19T01:01Z",
      "first_seen": "2026-12-20T16:35:45Z",
@@ -1849,6 +2140,42 @@
      "name": "Jake Hansen",
      "pos": "LB",
      "reason": "Back",
+     "via": "poll"
+    },
+    "4242227": {
+     "feed_date": "2026-12-20T16:34Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Ed Ingram",
+     "pos": "G",
+     "reason": "Ankle",
+     "via": "poll"
+    },
+    "4360189": {
+     "feed_date": "2026-12-20T16:34Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Logan Hall",
+     "pos": "DE",
+     "reason": "Knee",
+     "via": "poll"
+    },
+    "4429022": {
+     "feed_date": "2026-12-20T16:34Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Kayshon Boutte",
+     "pos": "WR",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4695705": {
+     "feed_date": "2026-12-20T16:34Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Marlin Klein",
+     "pos": "TE",
+     "reason": "Concussion",
      "via": "poll"
     }
    },
@@ -1880,10 +2207,19 @@
   "5": {
    "capped": true,
    "designations": {
+    "4431325": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:36Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "name": "Taylen Green",
+     "pos": "QB",
+     "status": "Out"
+    },
     "4600415": {
      "changed_at": null,
      "detail": "Concussion",
-     "feed_date": "2026-12-19T01:59Z",
+     "feed_date": "2026-12-20T16:36Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Mike Hall Jr.",
      "pos": "DT",
@@ -1892,24 +2228,124 @@
     "4685702": {
      "changed_at": null,
      "detail": "Concussion",
-     "feed_date": "2026-12-18T17:14Z",
+     "feed_date": "2026-12-20T16:36Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Quinshon Judkins",
      "pos": "RB",
      "status": "Out"
     },
+    "4698598": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:36Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "name": "Toriano Pride Jr.",
+     "pos": "CB",
+     "status": "Out"
+    },
+    "4808839": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:36Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "name": "Isaiah Bond",
+     "pos": "WR",
+     "status": "Out"
+    },
+    "4816090": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:36Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "name": "Parker Brailsford",
+     "pos": "C",
+     "status": "Out"
+    },
     "4832800": {
      "changed_at": null,
      "detail": "Quadriceps",
-     "feed_date": "2026-12-19T19:07Z",
+     "feed_date": "2026-12-20T12:08Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Denzel Boston",
      "pos": "WR",
      "status": "Questionable"
+    },
+    "5150249": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:36Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "name": "Justin Jefferson",
+     "pos": "LB",
+     "status": "Out"
     }
    },
    "id": "5",
-   "players": {},
+   "players": {
+    "4431325": {
+     "feed_date": "2026-12-13T17:14Z",
+     "first_seen": "2026-12-20T16:40:42Z",
+     "jersey": "",
+     "name": "Taylen Green",
+     "pos": "QB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4600415": {
+     "feed_date": "2026-12-20T16:36Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "jersey": "",
+     "name": "Mike Hall Jr.",
+     "pos": "DT",
+     "reason": "Concussion",
+     "via": "poll"
+    },
+    "4685702": {
+     "feed_date": "2026-12-20T16:36Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "jersey": "",
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "reason": "Concussion",
+     "via": "poll"
+    },
+    "4698598": {
+     "feed_date": "2026-12-20T16:36Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "jersey": "",
+     "name": "Toriano Pride Jr.",
+     "pos": "CB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4808839": {
+     "feed_date": "2026-12-20T16:36Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "jersey": "",
+     "name": "Isaiah Bond",
+     "pos": "WR",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4816090": {
+     "feed_date": "2026-12-20T16:36Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "jersey": "",
+     "name": "Parker Brailsford",
+     "pos": "C",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "5150249": {
+     "feed_date": "2026-12-20T16:36Z",
+     "first_seen": "2026-12-20T16:40:53Z",
+     "jersey": "",
+     "name": "Justin Jefferson",
+     "pos": "LB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": null,
    "rows_returned": 25,
