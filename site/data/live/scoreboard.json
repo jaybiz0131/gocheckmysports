@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T03:21:42Z",
+ "fetched_at": "2026-12-20T03:26:42Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "5:59 - 3rd",
-     "detail": "5:59",
+     "status_short": "2:04 - 3rd",
+     "detail": "2:04",
      "period": 3,
      "start_utc": "2026-12-20T01:20Z",
      "network": "CBS",
@@ -60,7 +60,7 @@
       {
        "cat": "RUSH",
        "name": "J. Cook III",
-       "line": "9 CAR, 49 YDS",
+       "line": "12 CAR, 58 YDS",
        "team": "2"
       },
       {
@@ -70,12 +70,12 @@
        "team": "2"
       }
      ],
-     "situation": "2nd & 5 at BUF 38",
+     "situation": "3rd & 9 at CHI 10",
      "possession": "2",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.6502777777777777,
+     "progress": 0.7155555555555555,
      "venue_indoor": false,
      "venue": "Highmark Stadium",
      "venue_id": "11938",
@@ -2439,8 +2439,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "2:50 - 3rd",
-     "detail": "2:50",
+     "status_short": "2:16 - 3rd",
+     "detail": "2:16",
      "period": 3,
      "start_utc": "2026-12-20T00:30Z",
      "network": "TNT",
@@ -2484,7 +2484,7 @@
       {
        "cat": "PASS",
        "name": "D. Mensah",
-       "line": "20/25, 157 YDS",
+       "line": "21/26, 157 YDS",
        "team": "2390"
       },
       {
@@ -2500,12 +2500,12 @@
        "team": "2390"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 7 at MIA 28",
+     "possession": "2390",
      "red_zone": false,
      "to_home": 1,
      "to_away": 2,
-     "progress": 0.7027777777777777,
+     "progress": 0.7122222222222222,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
@@ -2519,8 +2519,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "6:32 - 3rd",
-     "detail": "6:32",
+     "status_short": "2:36 - 3rd",
+     "detail": "2:36",
      "period": 3,
      "start_utc": "2026-12-20T01:00Z",
      "network": "ESPN2",
@@ -2531,12 +2531,12 @@
       "school": "Montana State",
       "mascot": "Bobcats",
       "rank": null,
-      "score": "12",
+      "score": "18",
       "record": "13-1",
       "periods": [
        "0",
        "12",
-       "0"
+       "6"
       ],
       "id": "147",
       "color": "#00205c",
@@ -2580,12 +2580,12 @@
        "team": "2617"
       }
      ],
-     "situation": "3rd & 5 at SFA 47",
-     "possession": "147",
-     "red_zone": false,
+     "situation": "",
+     "possession": "",
+     "red_zone": true,
      "to_home": 3,
      "to_away": 0,
-     "progress": 0.6411111111111112,
+     "progress": 0.7066666666666667,
      "venue_indoor": false,
      "venue": "Bobcat Stadium (MT)",
      "venue_id": "3643",
@@ -6720,10 +6720,10 @@
     {
      "id": "401910147",
      "league": "NBA",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:44 - 4th",
-     "detail": "1:44",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0.0",
      "period": 4,
      "start_utc": "2026-12-20T01:00Z",
      "network": "KFAA-TV",
@@ -6734,13 +6734,13 @@
       "school": "Dallas",
       "mascot": "Mavericks",
       "rank": null,
-      "score": "126",
-      "record": "15-11",
+      "score": "128",
+      "record": "16-11",
       "periods": [
        "33",
        "27",
        "30",
-       "36"
+       "38"
       ],
       "id": "6",
       "color": "#0064b1",
@@ -6753,13 +6753,13 @@
       "school": "Chicago",
       "mascot": "Bulls",
       "rank": null,
-      "score": "101",
-      "record": "12-15",
+      "score": "107",
+      "record": "12-16",
       "periods": [
        "19",
        "26",
        "31",
-       "25"
+       "31"
       ],
       "id": "4",
       "color": "#ce1141",
@@ -6771,23 +6771,24 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9711111111111111,
+     "progress": null,
      "venue_indoor": true,
      "venue": "American Airlines Center",
      "venue_id": "516",
      "venue_city": "Dallas",
      "venue_state": "TX",
      "venue_country": "",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-20T03:26:42Z"
     },
     {
      "id": "401910148",
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "Halftime",
-     "detail": "0.0",
-     "period": 2,
+     "status_short": "10:54 - 3rd",
+     "detail": "10:54",
+     "period": 3,
      "start_utc": "2026-12-20T02:00Z",
      "network": "NBA TV",
      "home": {
@@ -6797,11 +6798,12 @@
       "school": "Denver",
       "mascot": "Nuggets",
       "rank": null,
-      "score": "60",
+      "score": "63",
       "record": "14-11",
       "periods": [
        "34",
-       "26"
+       "26",
+       "3"
       ],
       "id": "7",
       "color": "#0e2240",
@@ -6814,11 +6816,12 @@
       "school": "Los Angeles",
       "mascot": "Lakers",
       "rank": null,
-      "score": "61",
+      "score": "63",
       "record": "21-6",
       "periods": [
        "26",
-       "35"
+       "35",
+       "2"
       ],
       "id": "13",
       "color": "#552583",
@@ -6830,7 +6833,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.375,
+     "progress": 0.5683333333333334,
      "venue_indoor": true,
      "venue": "Ball Arena",
      "venue_id": "892",
@@ -7353,8 +7356,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "14:16 - 1st",
-     "detail": "14:16",
+     "status_short": "12:51 - 1st",
+     "detail": "12:51",
      "period": 1,
      "start_utc": "2026-12-20T03:00Z",
      "network": "NBC Sports BA",
@@ -7396,7 +7399,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.09555555555555555,
+     "progress": 0.11916666666666668,
      "venue_indoor": true,
      "venue": "Rogers Arena",
      "venue_id": "1833",
