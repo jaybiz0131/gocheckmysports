@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T04:16:41Z",
+ "fetched_at": "2026-12-20T04:21:43Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "2:42 - 4th",
-     "detail": "2:42",
+     "status_short": "2:30 - 4th",
+     "detail": "2:30",
      "period": 4,
      "start_utc": "2026-12-20T01:20Z",
      "network": "CBS",
@@ -40,13 +40,13 @@
       "school": "Chicago",
       "mascot": "Bears",
       "rank": null,
-      "score": "27",
+      "score": "28",
       "record": "11-2",
       "periods": [
        "14",
        "0",
        "0",
-       "13"
+       "14"
       ],
       "id": "3",
       "color": "#0b1c3a",
@@ -62,7 +62,7 @@
       {
        "cat": "RUSH",
        "name": "J. Cook III",
-       "line": "17 CAR, 111 YDS",
+       "line": "18 CAR, 116 YDS",
        "team": "2"
       },
       {
@@ -72,12 +72,12 @@
        "team": "2"
       }
      ],
-     "situation": "",
-     "possession": "3",
+     "situation": "3rd & 5 at CHI 38",
+     "possession": "2",
      "red_zone": false,
      "to_home": 3,
-     "to_away": 3,
-     "progress": 0.9550000000000001,
+     "to_away": 1,
+     "progress": 0.9583333333333334,
      "venue_indoor": false,
      "venue": "Highmark Stadium",
      "venue_id": "11938",
@@ -2441,8 +2441,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "1:59 - 4th",
-     "detail": "1:59",
+     "status_short": "1:18 - 4th",
+     "detail": "1:18",
      "period": 4,
      "start_utc": "2026-12-20T00:30Z",
      "network": "TNT",
@@ -2488,7 +2488,7 @@
       {
        "cat": "PASS",
        "name": "D. Mensah",
-       "line": "28/34, 234 YDS",
+       "line": "29/37, 247 YDS",
        "team": "2390"
       },
       {
@@ -2504,12 +2504,12 @@
        "team": "2390"
       }
      ],
-     "situation": "",
+     "situation": "4th & 17 at MIA 43",
      "possession": "2390",
      "red_zone": false,
      "to_home": 1,
      "to_away": 2,
-     "progress": 0.9669444444444444,
+     "progress": 0.9783333333333333,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
@@ -2517,89 +2517,6 @@
      "venue_state": "FL",
      "venue_country": "USA",
      "line": null
-    },
-    {
-     "id": "401935635",
-     "league": "CFB",
-     "state": "post",
-     "completed": true,
-     "status_short": "Final",
-     "detail": "0:00",
-     "period": 4,
-     "start_utc": "2026-12-20T01:00Z",
-     "network": "ESPN2",
-     "home": {
-      "abbr": "MTST",
-      "full": "Montana State Bobcats",
-      "name": "Montana St",
-      "school": "Montana State",
-      "mascot": "Bobcats",
-      "rank": null,
-      "score": "32",
-      "record": "14-1",
-      "periods": [
-       "0",
-       "12",
-       "6",
-       "14"
-      ],
-      "id": "147",
-      "color": "#00205c",
-      "alt_color": "#bc955c"
-     },
-     "away": {
-      "abbr": "SFA",
-      "full": "Stephen F. Austin Lumberjacks",
-      "name": "SF Austin",
-      "school": "Stephen F. Austin",
-      "mascot": "Lumberjacks",
-      "rank": null,
-      "score": "20",
-      "record": "13-2",
-      "periods": [
-       "0",
-       "7",
-       "7",
-       "6"
-      ],
-      "id": "2617",
-      "color": "#393996",
-      "alt_color": "#bec0c2"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "G. Rutherford",
-       "line": "33/43, 247 YDS, 1 TD",
-       "team": "2617"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Jenkins",
-       "line": "18 CAR, 115 YDS, 1 TD",
-       "team": "2617"
-      },
-      {
-       "cat": "REC",
-       "name": "B. Mortimer",
-       "line": "16 REC, 96 YDS",
-       "team": "2617"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Bobcat Stadium (MT)",
-     "venue_id": "3643",
-     "venue_city": "Bozeman",
-     "venue_state": "MT",
-     "venue_country": "USA",
-     "line": null,
-     "final_seen_utc": "2026-12-20T04:16:41Z"
     },
     {
      "id": "401874297",
@@ -2849,6 +2766,89 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-20T00:06:21Z"
+    },
+    {
+     "id": "401935635",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-20T01:00Z",
+     "network": "ESPN2",
+     "home": {
+      "abbr": "MTST",
+      "full": "Montana State Bobcats",
+      "name": "Montana St",
+      "school": "Montana State",
+      "mascot": "Bobcats",
+      "rank": null,
+      "score": "32",
+      "record": "14-1",
+      "periods": [
+       "0",
+       "12",
+       "6",
+       "14"
+      ],
+      "id": "147",
+      "color": "#00205c",
+      "alt_color": "#bc955c"
+     },
+     "away": {
+      "abbr": "SFA",
+      "full": "Stephen F. Austin Lumberjacks",
+      "name": "SF Austin",
+      "school": "Stephen F. Austin",
+      "mascot": "Lumberjacks",
+      "rank": null,
+      "score": "20",
+      "record": "13-2",
+      "periods": [
+       "0",
+       "7",
+       "7",
+       "6"
+      ],
+      "id": "2617",
+      "color": "#393996",
+      "alt_color": "#bec0c2"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "G. Rutherford",
+       "line": "33/43, 247 YDS, 1 TD",
+       "team": "2617"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Jenkins",
+       "line": "18 CAR, 115 YDS, 1 TD",
+       "team": "2617"
+      },
+      {
+       "cat": "REC",
+       "name": "B. Mortimer",
+       "line": "16 REC, 96 YDS",
+       "team": "2617"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Bobcat Stadium (MT)",
+     "venue_id": "3643",
+     "venue_city": "Bozeman",
+     "venue_state": "MT",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-20T04:16:41Z"
     },
     {
      "id": "401874421",
@@ -6156,6 +6156,78 @@
      }
     },
     {
+     "id": "401934117",
+     "league": "CFB",
+     "state": "pre",
+     "completed": false,
+     "status_short": "1/11 - 7:30 PM EST",
+     "detail": "0:00",
+     "period": 0,
+     "start_utc": "2027-01-12T00:30Z",
+     "network": "ESPN",
+     "home": {
+      "abbr": "MTST",
+      "full": "Montana State Bobcats",
+      "name": "Montana St",
+      "school": "Montana State",
+      "mascot": "Bobcats",
+      "rank": null,
+      "score": "0",
+      "record": "14-1",
+      "periods": [],
+      "id": "147",
+      "color": "#00205c",
+      "alt_color": "#bc955c"
+     },
+     "away": {
+      "abbr": "SDST",
+      "full": "South Dakota State Jackrabbits",
+      "name": "S Dakota St",
+      "school": "South Dakota State",
+      "mascot": "Jackrabbits",
+      "rank": null,
+      "score": "0",
+      "record": "13-2",
+      "periods": [],
+      "id": "2571",
+      "color": "#0033a0",
+      "alt_color": "#ffd100"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "J. Lamson",
+       "line": "2692 YDS, 20 TD, 2 INT",
+       "team": "147"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Johnson",
+       "line": "230 CAR, 1485 YDS, 19 TD",
+       "team": "2571"
+      },
+      {
+       "cat": "REC",
+       "name": "C. Dahlke",
+       "line": "64 REC, 1011 YDS, 7 TD",
+       "team": "147"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "FirstBank Stadium",
+     "venue_id": "3973",
+     "venue_city": "Nashville",
+     "venue_state": "TN",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401874300",
      "league": "CFB",
      "state": "pre",
@@ -6793,8 +6865,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "5:56 - 4th",
-     "detail": "5:56",
+     "status_short": "4:30 - 4th",
+     "detail": "4:30",
      "period": 4,
      "start_utc": "2026-12-20T02:00Z",
      "network": "NBA TV",
@@ -6805,13 +6877,13 @@
       "school": "Denver",
       "mascot": "Nuggets",
       "rank": null,
-      "score": "98",
+      "score": "100",
       "record": "14-11",
       "periods": [
        "34",
        "26",
        "26",
-       "12"
+       "14"
       ],
       "id": "7",
       "color": "#0e2240",
@@ -6824,13 +6896,13 @@
       "school": "Los Angeles",
       "mascot": "Lakers",
       "rank": null,
-      "score": "96",
+      "score": "100",
       "record": "21-6",
       "periods": [
        "26",
        "35",
        "23",
-       "12"
+       "13"
       ],
       "id": "13",
       "color": "#552583",
@@ -6842,7 +6914,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9011111111111111,
+     "progress": 0.925,
      "venue_indoor": true,
      "venue": "Ball Arena",
      "venue_id": "892",
@@ -7365,8 +7437,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "15:46 - 2nd",
-     "detail": "15:46",
+     "status_short": "12:58 - 2nd",
+     "detail": "12:58",
      "period": 2,
      "start_utc": "2026-12-20T03:00Z",
      "network": "NBC Sports BA",
@@ -7377,11 +7449,11 @@
       "school": "Vancouver",
       "mascot": "Canucks",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "7-28-2",
       "periods": [
        "0",
-       "0"
+       "1"
       ],
       "id": "22",
       "color": "#003e7e",
@@ -7410,7 +7482,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.4038888888888889,
+     "progress": 0.45055555555555554,
      "venue_indoor": true,
      "venue": "Rogers Arena",
      "venue_id": "1833",
