@@ -1,8 +1,8 @@
 {
  "day": "2026-12-20",
  "first_poll": "2026-12-20T00:00:42Z",
- "last_change": "2026-12-20T00:05:40Z",
- "last_poll": "2026-12-20T00:05:47Z",
+ "last_change": "2026-12-20T16:35:45Z",
+ "last_poll": "2026-12-20T16:36:15Z",
  "source": "ESPN NFL injuries feed",
  "teams": {
   "1": {
@@ -67,7 +67,7 @@
     "4429100": {
      "changed_at": null,
      "detail": "Hamstring",
-     "feed_date": "2026-12-19T21:03Z",
+     "feed_date": "2026-12-20T01:40Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Peter Skoronski",
      "pos": "G",
@@ -134,7 +134,7 @@
     "4043041": {
      "changed_at": null,
      "detail": "Ankle",
-     "feed_date": "2026-12-18T23:57Z",
+     "feed_date": "2026-12-20T01:36Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Jaylon Moore",
      "pos": "OT",
@@ -178,6 +178,15 @@
   "13": {
    "capped": true,
    "designations": {
+    "4043169": {
+     "changed_at": null,
+     "detail": "Back",
+     "feed_date": "2026-12-20T04:14Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "name": "Jeremy Chinn",
+     "pos": "S",
+     "status": "Questionable"
+    },
     "4430896": {
      "changed_at": null,
      "detail": "Elbow",
@@ -293,7 +302,7 @@
     "4711533": {
      "changed_at": null,
      "detail": "Ankle",
-     "feed_date": "2026-12-18T21:17Z",
+     "feed_date": "2026-12-20T12:32Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Ollie Gordon II",
      "pos": "RB",
@@ -313,7 +322,7 @@
     "4036133": {
      "changed_at": null,
      "detail": "Illness",
-     "feed_date": "2026-12-18T19:16Z",
+     "feed_date": "2026-12-20T12:20Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "T.J. Hockenson",
      "pos": "TE",
@@ -369,7 +378,7 @@
     "4921438": {
      "changed_at": null,
      "detail": "Knee",
-     "feed_date": "2026-12-19T18:13Z",
+     "feed_date": "2026-12-20T01:27Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Caleb Lomu",
      "pos": "OT",
@@ -425,7 +434,7 @@
     "4429568": {
      "changed_at": null,
      "detail": "Shin",
-     "feed_date": "2026-12-19T00:31Z",
+     "feed_date": "2026-12-20T16:35Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Martin Emerson Jr.",
      "pos": "CB",
@@ -434,15 +443,52 @@
     "4698597": {
      "changed_at": null,
      "detail": "Knee",
-     "feed_date": "2026-12-19T00:17Z",
+     "feed_date": "2026-12-20T16:35Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Barion Brown",
+     "pos": "WR",
+     "status": "Out"
+    },
+    "4879276": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-20T16:35Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "name": "Bryce Lance",
      "pos": "WR",
      "status": "Out"
     }
    },
    "id": "18",
-   "players": {},
+   "players": {
+    "4429568": {
+     "feed_date": "2026-12-20T16:35Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "jersey": "",
+     "name": "Martin Emerson Jr.",
+     "pos": "CB",
+     "reason": "Shin",
+     "via": "poll"
+    },
+    "4698597": {
+     "feed_date": "2026-12-20T16:35Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "jersey": "",
+     "name": "Barion Brown",
+     "pos": "WR",
+     "reason": "Knee",
+     "via": "poll"
+    },
+    "4879276": {
+     "feed_date": "2026-12-20T16:35Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "jersey": "",
+     "name": "Bryce Lance",
+     "pos": "WR",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": null,
    "rows_returned": 25,
@@ -483,11 +529,20 @@
     "4362506": {
      "changed_at": "2026-12-20T00:03:10Z",
      "detail": "Knee",
-     "feed_date": "2026-12-19T16:09Z",
+     "feed_date": "2026-12-20T00:02Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Greg Rousseau",
      "pos": "LB",
      "status": "Out"
+    },
+    "4432715": {
+     "changed_at": null,
+     "detail": "Concussion",
+     "feed_date": "2026-12-20T02:03Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "name": "Landon Jackson",
+     "pos": "DE",
+     "status": "Questionable"
     },
     "4683153": {
      "changed_at": null,
@@ -600,10 +655,19 @@
   "20": {
    "capped": true,
    "designations": {
+    "4045299": {
+     "changed_at": null,
+     "detail": "Ankle",
+     "feed_date": "2026-12-20T01:32Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "name": "Marcelino McCrary-Ball",
+     "pos": "LB",
+     "status": "Questionable"
+    },
     "4373656": {
      "changed_at": null,
      "detail": "Concussion",
-     "feed_date": "2026-12-19T19:49Z",
+     "feed_date": "2026-12-20T01:34Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Max Mitchell",
      "pos": "OT",
@@ -639,13 +703,13 @@
      "status": "Out"
     },
     "3929630": {
-     "changed_at": null,
+     "changed_at": "2026-12-20T16:35:45Z",
      "detail": "Shoulder",
-     "feed_date": "2026-12-19T23:35Z",
+     "feed_date": "2026-12-20T00:59Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Saquon Barkley",
      "pos": "RB",
-     "status": "Out"
+     "status": "Questionable"
     },
     "4245185": {
      "changed_at": null,
@@ -655,6 +719,15 @@
      "name": "Riq Woolen",
      "pos": "CB",
      "status": "Out"
+    },
+    "4360698": {
+     "changed_at": null,
+     "detail": "Ankle",
+     "feed_date": "2026-12-20T01:32Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "name": "Joe Milton III",
+     "pos": "QB",
+     "status": "Questionable"
     },
     "4426331": {
      "changed_at": null,
@@ -673,6 +746,15 @@
      "name": "Kelee Ringo",
      "pos": "CB",
      "status": "Out"
+    },
+    "4431545": {
+     "changed_at": null,
+     "detail": "Oblique",
+     "feed_date": "2026-12-20T00:48Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "name": "Will Shipley",
+     "pos": "RB",
+     "status": "Questionable"
     },
     "4696203": {
      "changed_at": null,
@@ -779,7 +861,7 @@
     "4430841": {
      "changed_at": null,
      "detail": "Back",
-     "feed_date": "2026-12-18T21:38Z",
+     "feed_date": "2026-12-20T13:26Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Carson Beck",
      "pos": "QB",
@@ -806,13 +888,13 @@
    "capped": true,
    "designations": {
     "17372": {
-     "changed_at": null,
+     "changed_at": "2026-12-20T16:35:45Z",
      "detail": "Back",
-     "feed_date": "2026-12-18T20:22Z",
+     "feed_date": "2026-12-20T16:05Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Chris Boswell",
      "pos": "PK",
-     "status": "Questionable"
+     "status": "Out"
     },
     "3932886": {
      "changed_at": null,
@@ -1148,11 +1230,20 @@
     },
     "4372020": {
      "changed_at": null,
-     "detail": "Knee",
-     "feed_date": "2026-12-19T23:38Z",
+     "detail": "Knee - MCL",
+     "feed_date": "2026-12-20T01:30Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Josh Jobe",
      "pos": "CB",
+     "status": "Questionable"
+    },
+    "4426385": {
+     "changed_at": null,
+     "detail": "Concussion",
+     "feed_date": "2026-12-19T20:35Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "name": "Zach Charbonnet",
+     "pos": "RB",
      "status": "Questionable"
     },
     "4427843": {
@@ -1181,6 +1272,15 @@
      "name": "Deven Eastern",
      "pos": "DT",
      "status": "Out"
+    },
+    "4686540": {
+     "changed_at": null,
+     "detail": "Ankle",
+     "feed_date": "2026-12-20T00:17Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "name": "Tyrice Knight",
+     "pos": "LB",
+     "status": "Questionable"
     }
    },
    "id": "26",
@@ -1287,7 +1387,7 @@
     "4596448": {
      "changed_at": null,
      "detail": "Ankle",
-     "feed_date": "2026-12-19T23:14Z",
+     "feed_date": "2026-12-20T14:16Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Bucky Irving",
      "pos": "RB",
@@ -1325,7 +1425,7 @@
     "5081432": {
      "changed_at": null,
      "detail": "Knee - Meniscus",
-     "feed_date": "2026-12-18T21:06Z",
+     "feed_date": "2026-12-20T12:49Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Antonio Williams",
      "pos": "WR",
@@ -1381,7 +1481,7 @@
     "4427132": {
      "changed_at": null,
      "detail": "Knee",
-     "feed_date": "2026-12-19T02:07Z",
+     "feed_date": "2026-12-20T01:52Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Ikem Ekwonu",
      "pos": "OT",
@@ -1401,7 +1501,7 @@
     "15168": {
      "changed_at": null,
      "detail": "Coach's Decision",
-     "feed_date": "2026-12-19T23:52Z",
+     "feed_date": "2026-12-20T00:06Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Case Keenum",
      "pos": "QB",
@@ -1416,14 +1516,32 @@
      "pos": "CB",
      "status": "Out"
     },
+    "4242402": {
+     "changed_at": null,
+     "detail": "Toe",
+     "feed_date": "2026-12-20T03:16Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "name": "Elijah Hicks",
+     "pos": "S",
+     "status": "Questionable"
+    },
     "4243315": {
      "changed_at": null,
      "detail": "Coach's Decision",
-     "feed_date": "2026-12-19T23:52Z",
+     "feed_date": "2026-12-20T00:12Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Salvon Ahmed",
      "pos": "RB",
      "status": "Out"
+    },
+    "4361093": {
+     "changed_at": null,
+     "detail": "Hamstring",
+     "feed_date": "2026-12-20T01:25Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "name": "Kyler Gordon",
+     "pos": "CB",
+     "status": "Questionable"
     },
     "4429067": {
      "changed_at": null,
@@ -1437,7 +1555,7 @@
     "4683553": {
      "changed_at": null,
      "detail": "Oblique",
-     "feed_date": "2026-12-19T23:52Z",
+     "feed_date": "2026-12-20T00:10Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Austin Booker",
      "pos": "DE",
@@ -1460,6 +1578,15 @@
      "name": "Jordan van den Berg",
      "pos": "DT",
      "status": "Out"
+    },
+    "4954445": {
+     "changed_at": null,
+     "detail": "Concussion",
+     "feed_date": "2026-12-20T03:07Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "name": "Dillon Thieneman",
+     "pos": "S",
+     "status": "Questionable"
     },
     "5150662": {
      "changed_at": null,
@@ -1621,7 +1748,17 @@
     }
    },
    "id": "33",
-   "players": {},
+   "players": {
+    "4601278": {
+     "feed_date": "2026-12-18T22:43Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "jersey": "",
+     "name": "Nate Wiggins",
+     "pos": "CB",
+     "reason": "Concussion",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": null,
    "rows_returned": 25,
@@ -1669,7 +1806,7 @@
     "4372030": {
      "changed_at": null,
      "detail": "Knee",
-     "feed_date": "2026-12-19T01:05Z",
+     "feed_date": "2026-12-20T15:15Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Christian Barmore",
      "pos": "DT",
@@ -1678,7 +1815,7 @@
     "4426350": {
      "changed_at": null,
      "detail": "Hand",
-     "feed_date": "2026-12-19T00:56Z",
+     "feed_date": "2026-12-20T00:15Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Henry To'oTo'o",
      "pos": "LB",
@@ -1704,7 +1841,17 @@
     }
    },
    "id": "34",
-   "players": {},
+   "players": {
+    "4033812": {
+     "feed_date": "2026-12-19T01:01Z",
+     "first_seen": "2026-12-20T16:35:45Z",
+     "jersey": "",
+     "name": "Jake Hansen",
+     "pos": "LB",
+     "reason": "Back",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": null,
    "rows_returned": 25,
@@ -1716,7 +1863,7 @@
     "3116389": {
      "changed_at": null,
      "detail": "Hip",
-     "feed_date": "2026-12-19T22:20Z",
+     "feed_date": "2026-12-20T13:10Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Samaje Perine",
      "pos": "RB",
@@ -1783,7 +1930,7 @@
     "4242355": {
      "changed_at": null,
      "detail": "Knee - MCL",
-     "feed_date": "2026-12-18T21:33Z",
+     "feed_date": "2026-12-20T13:00Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Jake Ferguson",
      "pos": "TE",
@@ -1831,7 +1978,7 @@
     },
     "4035270": {
      "changed_at": null,
-     "detail": "Knee",
+     "detail": "Knee - Meniscus",
      "feed_date": "2026-12-17T01:49Z",
      "first_seen": "2026-12-20T00:00:42Z",
      "name": "Devin Cochran",
