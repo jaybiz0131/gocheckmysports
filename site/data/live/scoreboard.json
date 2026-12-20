@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T21:36:30Z",
+ "fetched_at": "2026-12-20T21:41:30Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,10 +7,10 @@
     {
      "id": "401873128",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:18 - OT",
-     "detail": "0:18",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final/OT",
+     "detail": "0:00",
      "period": 5,
      "start_utc": "2026-12-20T18:00Z",
      "network": "CBS",
@@ -22,7 +22,7 @@
       "mascot": "Steelers",
       "rank": null,
       "score": "13",
-      "record": "8-5",
+      "record": "8-5-1",
       "periods": [
        "0",
        "10",
@@ -42,7 +42,7 @@
       "mascot": "Ravens",
       "rank": null,
       "score": "13",
-      "record": "4-9",
+      "record": "4-9-1",
       "periods": [
        "0",
        "7",
@@ -58,7 +58,7 @@
       {
        "cat": "PASS",
        "name": "M. Rudolph",
-       "line": "26/41, 209 YDS",
+       "line": "26/43, 209 YDS",
        "team": "23"
       },
       {
@@ -74,28 +74,29 @@
        "team": "23"
       }
      ],
-     "situation": "3rd & 10 at 50",
-     "possession": "23",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 2,
-     "progress": 1.0,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Acrisure Stadium",
      "venue_id": "3752",
      "venue_city": "Pittsburgh",
      "venue_state": "PA",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-20T21:41:30Z"
     },
     {
      "id": "401873135",
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "3:31 - 1st",
-     "detail": "3:31",
-     "period": 1,
+     "status_short": "15:00 - 2nd",
+     "detail": "15:00",
+     "period": 2,
      "start_utc": "2026-12-20T21:05Z",
      "network": "Fox",
      "home": {
@@ -108,6 +109,7 @@
       "score": "0",
       "record": "4-9",
       "periods": [
+       "0",
        "0"
       ],
       "id": "22",
@@ -124,7 +126,8 @@
       "score": "7",
       "record": "4-9",
       "periods": [
-       "7"
+       "7",
+       "0"
       ],
       "id": "20",
       "color": "#115740",
@@ -134,7 +137,7 @@
       {
        "cat": "PASS",
        "name": "G. Smith",
-       "line": "3/4, 22 YDS, 1 TD, 1 INT",
+       "line": "5/6, 41 YDS, 1 TD, 1 INT",
        "team": "20"
       },
       {
@@ -150,12 +153,12 @@
        "team": "20"
       }
      ],
-     "situation": "3rd & 3 at ARI 21",
+     "situation": "1st & Goal at ARI 5",
      "possession": "20",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.1913888888888889,
+     "progress": 0.25,
      "venue_indoor": true,
      "venue": "State Farm Stadium",
      "venue_id": "3970",
@@ -169,8 +172,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "9:05 - 1st",
-     "detail": "9:05",
+     "status_short": "4:59 - 1st",
+     "detail": "4:59",
      "period": 1,
      "start_utc": "2026-12-20T21:25Z",
      "network": "CBS",
@@ -210,13 +213,13 @@
       {
        "cat": "PASS",
        "name": "B. Nix",
-       "line": "4/4, 53 YDS",
+       "line": "5/6, 62 YDS, 1 INT",
        "team": "7"
       },
       {
        "cat": "RUSH",
-       "name": "A. Jeanty",
-       "line": "2 CAR, 8 YDS",
+       "name": "M. Washington Jr.",
+       "line": "1 CAR, 28 YDS",
        "team": "13"
       },
       {
@@ -226,12 +229,12 @@
        "team": "7"
       }
      ],
-     "situation": "1st & 10 at DEN 41",
-     "possession": "7",
-     "red_zone": false,
+     "situation": "1st & 10 at DEN 19",
+     "possession": "13",
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.09861111111111112,
+     "progress": 0.16694444444444445,
      "venue_indoor": true,
      "venue": "Allegiant Stadium",
      "venue_id": "6501",
@@ -245,8 +248,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "8:42 - 1st",
-     "detail": "8:42",
+     "status_short": "5:38 - 1st",
+     "detail": "5:38",
      "period": 1,
      "start_utc": "2026-12-20T21:25Z",
      "network": "CBS",
@@ -286,28 +289,28 @@
       {
        "cat": "PASS",
        "name": "M. Stafford",
-       "line": "4/4, 16 YDS",
+       "line": "6/7, 33 YDS",
        "team": "14"
       },
       {
        "cat": "RUSH",
        "name": "B. Corum",
-       "line": "2 CAR, 14 YDS",
+       "line": "4 CAR, 49 YDS",
        "team": "14"
       },
       {
        "cat": "REC",
        "name": "K. Mumpfield",
-       "line": "2 REC, 12 YDS",
+       "line": "3 REC, 29 YDS",
        "team": "14"
       }
      ],
-     "situation": "1st & 10 at LAR 38",
+     "situation": "2nd & 10 at DAL 15",
      "possession": "14",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.10500000000000001,
+     "progress": 0.15611111111111112,
      "venue_indoor": false,
      "venue": "SoFi Stadium",
      "venue_id": "7065",
@@ -1356,7 +1359,7 @@
       {
        "cat": "REC",
        "name": "N. Collins",
-       "line": "56 REC, 736 YDS, 6 TD",
+       "line": "61 REC, 773 YDS, 6 TD",
        "team": "34"
       }
      ],
@@ -6826,8 +6829,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "6:40 - 3rd",
-     "detail": "6:40",
+     "status_short": "4:52 - 3rd",
+     "detail": "4:52",
      "period": 3,
      "start_utc": "2026-12-20T20:00Z",
      "network": "MNMT",
@@ -6838,12 +6841,12 @@
       "school": "Brooklyn",
       "mascot": "Nets",
       "rank": null,
-      "score": "64",
+      "score": "66",
       "record": "9-18",
       "periods": [
        "28",
        "23",
-       "13"
+       "15"
       ],
       "id": "17",
       "color": "#000000",
@@ -6856,12 +6859,12 @@
       "school": "Washington",
       "mascot": "Wizards",
       "rank": null,
-      "score": "58",
+      "score": "60",
       "record": "10-18",
       "periods": [
        "33",
        "16",
-       "9"
+       "11"
       ],
       "id": "27",
       "color": "#e31837",
@@ -6873,7 +6876,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6388888888888888,
+     "progress": 0.6688888888888889,
      "venue_indoor": true,
      "venue": "Barclays Center",
      "venue_id": "3559",
@@ -6887,8 +6890,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "1:07 - 2nd",
-     "detail": "1:07",
+     "status_short": "Halftime",
+     "detail": "0.0",
      "period": 2,
      "start_utc": "2026-12-20T20:30Z",
      "network": "NBA League Pass",
@@ -6899,11 +6902,11 @@
       "school": "Toronto",
       "mascot": "Raptors",
       "rank": null,
-      "score": "47",
+      "score": "51",
       "record": "11-16",
       "periods": [
        "29",
-       "18"
+       "22"
       ],
       "id": "28",
       "color": "#d91244",
@@ -6916,11 +6919,11 @@
       "school": "Houston",
       "mascot": "Rockets",
       "rank": null,
-      "score": "55",
+      "score": "59",
       "record": "21-7",
       "periods": [
        "32",
-       "23"
+       "27"
       ],
       "id": "10",
       "color": "#ce0e2d",
@@ -6932,7 +6935,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.48138888888888887,
+     "progress": 0.375,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
@@ -6946,9 +6949,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "1:01 - 1st",
-     "detail": "1:01",
-     "period": 1,
+     "status_short": "11:41 - 2nd",
+     "detail": "11:41",
+     "period": 2,
      "start_utc": "2026-12-20T21:00Z",
      "network": "Arizona's Family 3TV",
      "home": {
@@ -6958,10 +6961,11 @@
       "school": "Memphis",
       "mascot": "Grizzlies",
       "rank": null,
-      "score": "21",
+      "score": "26",
       "record": "19-10",
       "periods": [
-       "21"
+       "23",
+       "3"
       ],
       "id": "29",
       "color": "#5d76a9",
@@ -6977,7 +6981,8 @@
       "score": "22",
       "record": "13-14",
       "periods": [
-       "22"
+       "22",
+       "0"
       ],
       "id": "21",
       "color": "#29127a",
@@ -6989,7 +6994,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.23305555555555554,
+     "progress": 0.30527777777777776,
      "venue_indoor": true,
      "venue": "FedExForum",
      "venue_id": "1392",
@@ -7110,8 +7115,8 @@
      "venue_country": "",
      "line": {
       "provider": "DraftKings",
-      "detail": "MIA -13.5",
-      "spread": -13.5,
+      "detail": "MIA -14.5",
+      "spread": -14.5,
       "total": 233.5,
       "favorite": "home"
      }
