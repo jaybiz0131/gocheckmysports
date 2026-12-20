@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T21:11:30Z",
+ "fetched_at": "2026-12-20T21:16:30Z",
  "leagues": [
   {
    "league": "NFL",
@@ -92,8 +92,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "10:00 - OT",
-     "detail": "10:00",
+     "status_short": "7:20 - OT",
+     "detail": "7:20",
      "period": 5,
      "start_utc": "2026-12-20T18:00Z",
      "network": "CBS",
@@ -141,7 +141,7 @@
       {
        "cat": "PASS",
        "name": "M. Rudolph",
-       "line": "23/33, 180 YDS",
+       "line": "23/34, 180 YDS",
        "team": "23"
       },
       {
@@ -157,8 +157,8 @@
        "team": "33"
       }
      ],
-     "situation": "1st & 10 at BAL 20",
-     "possession": "",
+     "situation": "4th & 4 at PIT 30",
+     "possession": "23",
      "red_zone": false,
      "to_home": 2,
      "to_away": 2,
@@ -176,8 +176,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "1:46 - 4th",
-     "detail": "1:46",
+     "status_short": "0:51 - 4th",
+     "detail": "0:51",
      "period": 4,
      "start_utc": "2026-12-20T18:00Z",
      "network": "Fox",
@@ -239,12 +239,12 @@
        "team": "18"
       }
      ],
-     "situation": "1st & 10 at TB 31",
-     "possession": "",
+     "situation": "2nd & 10 at NO 32",
+     "possession": "27",
      "red_zone": false,
-     "to_home": 1,
+     "to_home": 0,
      "to_away": 3,
-     "progress": 0.9705555555555556,
+     "progress": 0.9858333333333333,
      "venue_indoor": false,
      "venue": "Raymond James Stadium",
      "venue_id": "3886",
@@ -341,8 +341,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "1:55 - 4th",
-     "detail": "1:55",
+     "status_short": "0:02 - 4th",
+     "detail": "0:02",
      "period": 4,
      "start_utc": "2026-12-20T18:00Z",
      "network": "CBS",
@@ -388,28 +388,28 @@
       {
        "cat": "PASS",
        "name": "C.J. Stroud",
-       "line": "26/42, 211 YDS, 1 TD, 1 INT",
+       "line": "27/44, 235 YDS, 1 TD, 1 INT",
        "team": "34"
       },
       {
        "cat": "RUSH",
        "name": "B. Tuten",
-       "line": "20 CAR, 65 YDS, 1 TD",
+       "line": "21 CAR, 70 YDS, 1 TD",
        "team": "30"
       },
       {
        "cat": "REC",
-       "name": "M. Harrison Jr.",
-       "line": "4 REC, 58 YDS, 1 TD",
+       "name": "T. Dell",
+       "line": "5 REC, 68 YDS",
        "team": "34"
       }
      ],
-     "situation": "3rd & 6 at JAX 49",
-     "possession": "30",
+     "situation": "2nd & 10 at HOU 44",
+     "possession": "34",
      "red_zone": false,
      "to_home": 0,
-     "to_away": 2,
-     "progress": 0.9680555555555556,
+     "to_away": 0,
+     "progress": 0.9994444444444445,
      "venue_indoor": true,
      "venue": "Reliant Stadium",
      "venue_id": "3891",
@@ -672,8 +672,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "13:14 - 1st",
-     "detail": "13:14",
+     "status_short": "10:40 - 1st",
+     "detail": "10:40",
      "period": 1,
      "start_utc": "2026-12-20T21:05Z",
      "network": "Fox",
@@ -719,16 +719,16 @@
       {
        "cat": "RUSH",
        "name": "T. Allgeier",
-       "line": "2 CAR, 7 YDS",
+       "line": "4 CAR, 23 YDS",
        "team": "22"
       }
      ],
-     "situation": "3rd & 3 at ARI 46",
+     "situation": "4th & 5 at NYJ 42",
      "possession": "22",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.02944444444444444,
+     "progress": 0.07222222222222222,
      "venue_indoor": true,
      "venue": "State Farm Stadium",
      "venue_id": "3970",
@@ -6822,8 +6822,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "0.1 - 2nd",
-     "detail": "0.1",
+     "status_short": "Halftime",
+     "detail": "0.0",
      "period": 2,
      "start_utc": "2026-12-20T20:00Z",
      "network": "MNMT",
@@ -6881,8 +6881,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "11:57 - 2nd",
-     "detail": "11:57",
+     "status_short": "9:38 - 2nd",
+     "detail": "9:38",
      "period": 2,
      "start_utc": "2026-12-20T20:30Z",
      "network": "NBA League Pass",
@@ -6893,11 +6893,11 @@
       "school": "Toronto",
       "mascot": "Raptors",
       "rank": null,
-      "score": "29",
+      "score": "32",
       "record": "11-16",
       "periods": [
        "29",
-       "0"
+       "3"
       ],
       "id": "28",
       "color": "#d91244",
@@ -6910,11 +6910,11 @@
       "school": "Houston",
       "mascot": "Rockets",
       "rank": null,
-      "score": "32",
+      "score": "36",
       "record": "21-7",
       "periods": [
        "32",
-       "0"
+       "6"
       ],
       "id": "10",
       "color": "#ce0e2d",
@@ -6926,7 +6926,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.30083333333333334,
+     "progress": 0.33944444444444444,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
@@ -6940,8 +6940,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "10:50 - 1st",
-     "detail": "10:50",
+     "status_short": "7:37 - 1st",
+     "detail": "7:37",
      "period": 1,
      "start_utc": "2026-12-20T21:00Z",
      "network": "Arizona's Family 3TV",
@@ -6952,10 +6952,10 @@
       "school": "Memphis",
       "mascot": "Grizzlies",
       "rank": null,
-      "score": "3",
+      "score": "7",
       "record": "19-10",
       "periods": [
-       "3"
+       "7"
       ],
       "id": "29",
       "color": "#5d76a9",
@@ -6968,10 +6968,10 @@
       "school": "Phoenix",
       "mascot": "Suns",
       "rank": null,
-      "score": "0",
+      "score": "6",
       "record": "13-14",
       "periods": [
-       "0"
+       "6"
       ],
       "id": "21",
       "color": "#29127a",
@@ -6983,7 +6983,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.06944444444444445,
+     "progress": 0.12305555555555556,
      "venue_indoor": true,
      "venue": "FedExForum",
      "venue_id": "1392",
