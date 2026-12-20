@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T22:51:30Z",
+ "fetched_at": "2026-12-20T22:56:30Z",
  "leagues": [
   {
    "league": "NFL",
@@ -54,7 +54,7 @@
       {
        "cat": "PASS",
        "name": "G. Smith",
-       "line": "13/15, 176 YDS, 2 TD, 1 INT",
+       "line": "13/16, 176 YDS, 2 TD, 1 INT",
        "team": "20"
       },
       {
@@ -70,11 +70,11 @@
        "team": "20"
       }
      ],
-     "situation": "1st & 10 at NYJ 44",
+     "situation": "2nd & 10 at NYJ 44",
      "possession": "20",
      "red_zone": false,
      "to_home": 3,
-     "to_away": 3,
+     "to_away": 2,
      "progress": 0.5375,
      "venue_indoor": true,
      "venue": "State Farm Stadium",
@@ -89,8 +89,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "0:29 - 2nd",
-     "detail": "0:29",
+     "status_short": "Halftime",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2026-12-20T21:25Z",
      "network": "CBS",
@@ -149,11 +149,11 @@
       }
      ],
      "situation": "",
-     "possession": "13",
-     "red_zone": true,
-     "to_home": 1,
-     "to_away": 1,
-     "progress": 0.4919444444444444,
+     "possession": "",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.5,
      "venue_indoor": true,
      "venue": "Allegiant Stadium",
      "venue_id": "6501",
@@ -167,9 +167,9 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "Halftime",
-     "detail": "0:00",
-     "period": 2,
+     "status_short": "15:00 - 3rd",
+     "detail": "15:00",
+     "period": 3,
      "start_utc": "2026-12-20T21:25Z",
      "network": "CBS",
      "home": {
@@ -183,7 +183,8 @@
       "record": "7-6",
       "periods": [
        "0",
-       "7"
+       "7",
+       "0"
       ],
       "id": "14",
       "color": "#003594",
@@ -200,7 +201,8 @@
       "record": "5-8",
       "periods": [
        "0",
-       "13"
+       "13",
+       "0"
       ],
       "id": "6",
       "color": "#002a5c",
@@ -227,7 +229,7 @@
       }
      ],
      "situation": "",
-     "possession": "",
+     "possession": "14",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
@@ -6899,8 +6901,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "1:45 - 4th",
-     "detail": "1:45",
+     "status_short": "49.6 - 4th",
+     "detail": "49.6",
      "period": 4,
      "start_utc": "2026-12-20T20:30Z",
      "network": "NBA League Pass",
@@ -6911,13 +6913,13 @@
       "school": "Toronto",
       "mascot": "Raptors",
       "rank": null,
-      "score": "100",
+      "score": "102",
       "record": "11-16",
       "periods": [
        "29",
        "22",
        "31",
-       "18"
+       "20"
       ],
       "id": "28",
       "color": "#d91244",
@@ -6930,13 +6932,13 @@
       "school": "Houston",
       "mascot": "Rockets",
       "rank": null,
-      "score": "98",
+      "score": "103",
       "record": "21-7",
       "periods": [
        "32",
        "27",
        "20",
-       "19"
+       "24"
       ],
       "id": "10",
       "color": "#ce0e2d",
@@ -6948,7 +6950,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9708333333333333,
+     "progress": 0.875,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
@@ -6962,9 +6964,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "End of 3rd",
-     "detail": "0.0",
-     "period": 3,
+     "status_short": "9:43 - 4th",
+     "detail": "9:43",
+     "period": 4,
      "start_utc": "2026-12-20T21:00Z",
      "network": "Arizona's Family 3TV",
      "home": {
@@ -6974,12 +6976,13 @@
       "school": "Memphis",
       "mascot": "Grizzlies",
       "rank": null,
-      "score": "74",
+      "score": "76",
       "record": "19-10",
       "periods": [
        "23",
        "26",
-       "25"
+       "25",
+       "2"
       ],
       "id": "29",
       "color": "#5d76a9",
@@ -6992,12 +6995,13 @@
       "school": "Phoenix",
       "mascot": "Suns",
       "rank": null,
-      "score": "82",
+      "score": "89",
       "record": "13-14",
       "periods": [
        "22",
        "26",
-       "34"
+       "34",
+       "7"
       ],
       "id": "21",
       "color": "#29127a",
@@ -7009,7 +7013,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.625,
+     "progress": 0.8380555555555556,
      "venue_indoor": true,
      "venue": "FedExForum",
      "venue_id": "1392",
@@ -7132,7 +7136,7 @@
       "provider": "DraftKings",
       "detail": "MIA -14.5",
       "spread": -14.5,
-      "total": 232.5,
+      "total": 233.5,
       "favorite": "home"
      }
     },
