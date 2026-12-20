@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T22:31:30Z",
+ "fetched_at": "2026-12-20T22:36:30Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "0:02 - 2nd",
-     "detail": "0:02",
+     "status_short": "Halftime",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2026-12-20T21:05Z",
      "network": "Fox",
@@ -68,12 +68,12 @@
        "team": "20"
       }
      ],
-     "situation": "1st & 10 at NYJ 3",
-     "possession": "20",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 1,
+     "to_home": 3,
      "to_away": 3,
-     "progress": 0.49944444444444447,
+     "progress": 0.5,
      "venue_indoor": true,
      "venue": "State Farm Stadium",
      "venue_id": "3970",
@@ -87,8 +87,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "3:53 - 2nd",
-     "detail": "3:53",
+     "status_short": "3:46 - 2nd",
+     "detail": "3:46",
      "period": 2,
      "start_utc": "2026-12-20T21:25Z",
      "network": "CBS",
@@ -116,11 +116,11 @@
       "school": "Denver",
       "mascot": "Broncos",
       "rank": null,
-      "score": "10",
+      "score": "17",
       "record": "10-3",
       "periods": [
        "3",
-       "7"
+       "14"
       ],
       "id": "7",
       "color": "#0a2343",
@@ -130,7 +130,7 @@
       {
        "cat": "PASS",
        "name": "B. Nix",
-       "line": "11/15, 136 YDS, 1 INT",
+       "line": "12/16, 160 YDS, 1 TD, 1 INT",
        "team": "7"
       },
       {
@@ -146,12 +146,12 @@
        "team": "13"
       }
      ],
-     "situation": "1st & 10 at LV 24",
+     "situation": "",
      "possession": "7",
      "red_zone": false,
      "to_home": 2,
      "to_away": 2,
-     "progress": 0.43527777777777776,
+     "progress": 0.43722222222222223,
      "venue_indoor": true,
      "venue": "Allegiant Stadium",
      "venue_id": "6501",
@@ -165,8 +165,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "1:53 - 2nd",
-     "detail": "1:53",
+     "status_short": "0:26 - 2nd",
+     "detail": "0:26",
      "period": 2,
      "start_utc": "2026-12-20T21:25Z",
      "network": "CBS",
@@ -208,7 +208,7 @@
       {
        "cat": "PASS",
        "name": "D. Prescott",
-       "line": "10/15, 103 YDS",
+       "line": "11/16, 112 YDS",
        "team": "6"
       },
       {
@@ -224,12 +224,12 @@
        "team": "14"
       }
      ],
-     "situation": "2nd & 10 at LAR 38",
+     "situation": "2nd & Goal at LAR 1",
      "possession": "6",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 0,
-     "to_away": 3,
-     "progress": 0.4686111111111111,
+     "to_away": 1,
+     "progress": 0.49277777777777776,
      "venue_indoor": false,
      "venue": "SoFi Stadium",
      "venue_id": "7065",
@@ -6831,10 +6831,10 @@
     {
      "id": "401910149",
      "league": "NBA",
-     "state": "in",
-     "completed": false,
-     "status_short": "2.4 - 4th",
-     "detail": "2.4",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0.0",
      "period": 4,
      "start_utc": "2026-12-20T20:00Z",
      "network": "MNMT",
@@ -6845,13 +6845,13 @@
       "school": "Brooklyn",
       "mascot": "Nets",
       "rank": null,
-      "score": "104",
-      "record": "9-18",
+      "score": "105",
+      "record": "10-18",
       "periods": [
        "28",
        "23",
        "28",
-       "25"
+       "26"
       ],
       "id": "17",
       "color": "#000000",
@@ -6864,13 +6864,13 @@
       "school": "Washington",
       "mascot": "Wizards",
       "rank": null,
-      "score": "100",
-      "record": "10-18",
+      "score": "102",
+      "record": "10-19",
       "periods": [
        "33",
        "16",
        "26",
-       "25"
+       "27"
       ],
       "id": "27",
       "color": "#e31837",
@@ -6882,22 +6882,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.875,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Barclays Center",
      "venue_id": "3559",
      "venue_city": "Brooklyn",
      "venue_state": "NY",
      "venue_country": "",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-20T22:36:30Z"
     },
     {
      "id": "401910150",
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "11:12 - 4th",
-     "detail": "11:12",
+     "status_short": "8:23 - 4th",
+     "detail": "8:23",
      "period": 4,
      "start_utc": "2026-12-20T20:30Z",
      "network": "NBA League Pass",
@@ -6908,13 +6909,13 @@
       "school": "Toronto",
       "mascot": "Raptors",
       "rank": null,
-      "score": "82",
+      "score": "87",
       "record": "11-16",
       "periods": [
        "29",
        "22",
        "31",
-       "0"
+       "5"
       ],
       "id": "28",
       "color": "#d91244",
@@ -6927,13 +6928,13 @@
       "school": "Houston",
       "mascot": "Rockets",
       "rank": null,
-      "score": "79",
+      "score": "83",
       "record": "21-7",
       "periods": [
        "32",
        "27",
        "20",
-       "0"
+       "4"
       ],
       "id": "10",
       "color": "#ce0e2d",
@@ -6945,7 +6946,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8133333333333334,
+     "progress": 0.8602777777777778,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
@@ -6959,8 +6960,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "7:11 - 3rd",
-     "detail": "7:11",
+     "status_short": "5:19 - 3rd",
+     "detail": "5:19",
      "period": 3,
      "start_utc": "2026-12-20T21:00Z",
      "network": "Arizona's Family 3TV",
@@ -6971,12 +6972,12 @@
       "school": "Memphis",
       "mascot": "Grizzlies",
       "rank": null,
-      "score": "67",
+      "score": "72",
       "record": "19-10",
       "periods": [
        "23",
        "26",
-       "18"
+       "23"
       ],
       "id": "29",
       "color": "#5d76a9",
@@ -6989,12 +6990,12 @@
       "school": "Phoenix",
       "mascot": "Suns",
       "rank": null,
-      "score": "59",
+      "score": "64",
       "record": "13-14",
       "periods": [
        "22",
        "26",
-       "11"
+       "14"
       ],
       "id": "21",
       "color": "#29127a",
@@ -7006,7 +7007,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6302777777777777,
+     "progress": 0.6613888888888889,
      "venue_indoor": true,
      "venue": "FedExForum",
      "venue_id": "1392",
@@ -7070,7 +7071,7 @@
       "provider": "DraftKings",
       "detail": "CLE -8.5",
       "spread": -8.5,
-      "total": 237.5,
+      "total": 236.5,
       "favorite": "home"
      }
     },
@@ -7562,8 +7563,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "7:54 - 1st",
-     "detail": "7:54",
+     "status_short": "4:55 - 1st",
+     "detail": "4:55",
      "period": 1,
      "start_utc": "2026-12-20T22:00Z",
      "network": "The Spot - MTN",
@@ -7605,7 +7606,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.20166666666666666,
+     "progress": 0.2513888888888889,
      "venue_indoor": true,
      "venue": "Little Caesars Arena",
      "venue_id": "5404",
@@ -7619,8 +7620,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "8:47 - 1st",
-     "detail": "8:47",
+     "status_short": "6:25 - 1st",
+     "detail": "6:25",
      "period": 1,
      "start_utc": "2026-12-20T22:00Z",
      "network": "ESPN+",
@@ -7662,7 +7663,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.18694444444444444,
+     "progress": 0.2263888888888889,
      "venue_indoor": true,
      "venue": "Canada Life Centre",
      "venue_id": "1397",
