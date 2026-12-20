@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T05:06:41Z",
+ "fetched_at": "2026-12-20T05:11:41Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1495,8 +1495,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "BUF -2.5",
-      "spread": 2.5,
+      "detail": "BUF -3",
+      "spread": 3.0,
       "total": 48.5,
       "favorite": "away"
      }
@@ -2596,9 +2596,9 @@
     {
      "id": "401874298",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "2OT",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final/2OT",
      "detail": "0:00",
      "period": 6,
      "start_utc": "2026-12-20T00:30Z",
@@ -2611,7 +2611,7 @@
       "mascot": "Hurricanes",
       "rank": 7,
       "score": "35",
-      "record": "11-2",
+      "record": "12-2",
       "periods": [
        "0",
        "14",
@@ -2631,15 +2631,15 @@
       "school": "Texas Tech",
       "mascot": "Red Raiders",
       "rank": 10,
-      "score": "27",
-      "record": "11-2",
+      "score": "33",
+      "record": "11-3",
       "periods": [
        "0",
        "3",
        "14",
        "3",
        "7",
-       "0"
+       "6"
       ],
       "id": "2641",
       "color": "#da291c",
@@ -2655,7 +2655,7 @@
       {
        "cat": "RUSH",
        "name": "T. Castellanos",
-       "line": "18 CAR, 69 YDS, 1 TD",
+       "line": "19 CAR, 69 YDS, 1 TD",
        "team": "2641"
       },
       {
@@ -2665,19 +2665,20 @@
        "team": "2641"
       }
      ],
-     "situation": "2nd & Goal at MIA 9",
-     "possession": "2641",
-     "red_zone": true,
-     "to_home": 0,
-     "to_away": 1,
-     "progress": 1.0,
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
      "venue_city": "Miami Gardens",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-20T05:11:41Z"
     },
     {
      "id": "401874421",
@@ -7599,8 +7600,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "19:55 - 3rd",
-     "detail": "19:55",
+     "status_short": "17:50 - 3rd",
+     "detail": "17:50",
      "period": 3,
      "start_utc": "2026-12-20T03:00Z",
      "network": "NBC Sports BA",
@@ -7646,7 +7647,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6680555555555555,
+     "progress": 0.7027777777777778,
      "venue_indoor": true,
      "venue": "Rogers Arena",
      "venue_id": "1833",
