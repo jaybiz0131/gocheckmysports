@@ -1417,10 +1417,11 @@ def _sunday_slate_canary():
         return [f"H-12 canary: the Sunday 1:30 PM slate raised {type(_e).__name__}: {_e}"]
     finally:
         _sb._NOW_CACHE, _sb.SB_DATA, _sb.W2W_DATA, _sb.MANIFEST = _was
-    # S-1 item 2: the shipped home is the week board, in kickoff order (ties by id); the
-    # Scores page keeps the urgency order, games in play first. Each game once on each.
-    _ko = ["BLOEARLY4", "CLSEARLY1", "MIDEARLY3", "TIEEARLY2", "LATEONE", "LATETWO", "NIGHT"]
+    # S-1 item 2: the shipped home is the week board. DECEMBER 15, 2026 (Jack: the most important games towards the
+    # top): the home now reads in the Scores page's order, games in play first and the closest of them first. It was
+    # kickoff order with ties by id, which put the 38-3 blowout over the tie. Each game once on each.
     _live = ["TIEEARLY2", "CLSEARLY1", "MIDEARLY3", "BLOEARLY4"]
+    _ko = _live + ["LATEONE", "LATETWO", "NIGHT"]
     _hm = _r.findall(r'<article[^>]*class="tk-c[^"]*" data-gid="([^"]*)"', _home)
     _check(_hm == _ko, fails, f"H-12 canary: the home board at Sunday 1:30 PM is {_hm}, not {_ko}")
     _pg = _r.findall(r'<article class="tk-c[^"]*" data-gid="([^"]*)"', _page or "")
@@ -1702,6 +1703,9 @@ def layer1_canary():
     fails.extend(_run(FIXTURE_TEST, "cadence", lambda: _cad.canary()))        # Sprint A, A2: when the site rebuilds for scores
     import beauty_canary as _bec
     fails.extend(_run(FIXTURE_TEST, "beauty", _bec.beauty_canary))            # S-DONE point 10: today's games first, the windows named, the wall's plate
+    import order_canary as _orc
+    fails.extend(_run(FIXTURE_TEST, "order", _orc.order_canary))              # December 15, 2026: the biggest games first, a day's order, the bowls' names
+    fails.extend(_run(FIXTURE_TEST, "words", _orc.words_canary))              # December 15, 2026: the count, the carriers, the Wire's and the lead's times
     import current_canary as _cuc
     fails.extend(_run(FIXTURE_TEST, "current", _cuc.current_canary))          # S-DONE point 7: the fantasy week by date; the stale-lane rule
     import edition_check as _edc
