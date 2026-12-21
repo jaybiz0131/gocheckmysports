@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T01:20:01Z",
+ "fetched_at": "2026-12-21T01:25:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -922,11 +922,11 @@
     {
      "id": "401873138",
      "league": "NFL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/20 - 8:20 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "14:56 - 1st",
+     "detail": "14:56",
+     "period": 1,
      "start_utc": "2026-12-21T01:20Z",
      "network": "NBC",
      "home": {
@@ -938,7 +938,9 @@
       "rank": null,
       "score": "0",
       "record": "10-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "16",
       "color": "#4f2683",
       "alt_color": "#ffc62f"
@@ -952,50 +954,34 @@
       "rank": null,
       "score": "0",
       "record": "10-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "8",
       "color": "#0076b6",
       "alt_color": "#bbbbbb"
      },
      "leaders": [
       {
-       "cat": "PASS",
-       "name": "J. Goff",
-       "line": "3573 YDS, 24 TD, 5 INT",
-       "team": "8"
-      },
-      {
        "cat": "RUSH",
        "name": "J. Gibbs",
-       "line": "260 CAR, 1337 YDS, 17 TD",
-       "team": "8"
-      },
-      {
-       "cat": "REC",
-       "name": "A. St. Brown",
-       "line": "93 REC, 1091 YDS, 9 TD",
+       "line": "1 CAR, 2 YDS",
        "team": "8"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 8 at DET 39",
+     "possession": "8",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": true,
      "venue": "U.S. Bank Stadium",
      "venue_id": "5239",
      "venue_city": "Minneapolis",
      "venue_state": "MN",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "MIN -3.5",
-      "spread": -3.5,
-      "total": 47.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401873124",
@@ -1320,7 +1306,7 @@
       "provider": "DraftKings",
       "detail": "KC -10.5",
       "spread": -10.5,
-      "total": 37.5,
+      "total": 36.5,
       "favorite": "home"
      }
     },
@@ -7040,8 +7026,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "2:54 - 4th",
-     "detail": "2:54",
+     "status_short": "45.6 - 4th",
+     "detail": "45.6",
      "period": 4,
      "start_utc": "2026-12-20T23:00Z",
      "network": "KJZZ-TV",
@@ -7052,13 +7038,13 @@
       "school": "Cleveland",
       "mascot": "Cavaliers",
       "rank": null,
-      "score": "107",
+      "score": "117",
       "record": "11-17",
       "periods": [
        "25",
        "40",
        "23",
-       "19"
+       "29"
       ],
       "id": "5",
       "color": "#860038",
@@ -7071,13 +7057,13 @@
       "school": "Utah",
       "mascot": "Jazz",
       "rank": null,
-      "score": "107",
+      "score": "111",
       "record": "7-22",
       "periods": [
        "33",
        "29",
        "28",
-       "17"
+       "21"
       ],
       "id": "26",
       "color": "#4e008e",
@@ -7089,7 +7075,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9516666666666667,
+     "progress": 0.875,
      "venue_indoor": true,
      "venue": "Rocket Arena",
      "venue_id": "3417",
@@ -7103,8 +7089,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "2:26 - 4th",
-     "detail": "2:26",
+     "status_short": "47.4 - 4th",
+     "detail": "47.4",
      "period": 4,
      "start_utc": "2026-12-20T23:00Z",
      "network": "NBA League Pass",
@@ -7115,13 +7101,13 @@
       "school": "Miami",
       "mascot": "Heat",
       "rank": null,
-      "score": "116",
+      "score": "119",
       "record": "18-9",
       "periods": [
        "36",
        "30",
        "29",
-       "21"
+       "24"
       ],
       "id": "14",
       "color": "#98002e",
@@ -7134,13 +7120,13 @@
       "school": "Sacramento",
       "mascot": "Kings",
       "rank": null,
-      "score": "106",
+      "score": "107",
       "record": "4-22",
       "periods": [
        "23",
        "34",
        "25",
-       "24"
+       "25"
       ],
       "id": "23",
       "color": "#5a2d81",
@@ -7152,7 +7138,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9594444444444444,
+     "progress": 0.875,
      "venue_indoor": true,
      "venue": "Kaseya Center",
      "venue_id": "3438",
@@ -7166,9 +7152,9 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "Halftime",
-     "detail": "0.0",
-     "period": 2,
+     "status_short": "10:13 - 3rd",
+     "detail": "10:13",
+     "period": 3,
      "start_utc": "2026-12-21T00:00Z",
      "network": "KSBI",
      "home": {
@@ -7178,11 +7164,12 @@
       "school": "Atlanta",
       "mascot": "Hawks",
       "rank": null,
-      "score": "52",
+      "score": "57",
       "record": "17-10",
       "periods": [
        "24",
-       "28"
+       "28",
+       "5"
       ],
       "id": "1",
       "color": "#c8102e",
@@ -7195,11 +7182,12 @@
       "school": "Oklahoma City",
       "mascot": "Thunder",
       "rank": null,
-      "score": "54",
+      "score": "59",
       "record": "14-13",
       "periods": [
        "29",
-       "25"
+       "25",
+       "5"
       ],
       "id": "25",
       "color": "#007ac1",
@@ -7211,7 +7199,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.375,
+     "progress": 0.5797222222222222,
      "venue_indoor": true,
      "venue": "State Farm Arena",
      "venue_id": "1827",
@@ -7284,8 +7272,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "7:15 - 1st",
-     "detail": "7:15",
+     "status_short": "5:32 - 1st",
+     "detail": "5:32",
      "period": 1,
      "start_utc": "2026-12-21T01:00Z",
      "network": "NBA League Pass",
@@ -7296,10 +7284,10 @@
       "school": "Boston",
       "mascot": "Celtics",
       "rank": null,
-      "score": "11",
+      "score": "18",
       "record": "20-8",
       "periods": [
-       "11"
+       "18"
       ],
       "id": "2",
       "color": "#008348",
@@ -7312,10 +7300,10 @@
       "school": "Detroit",
       "mascot": "Pistons",
       "rank": null,
-      "score": "12",
+      "score": "17",
       "record": "16-11",
       "periods": [
-       "12"
+       "17"
       ],
       "id": "8",
       "color": "#1d428a",
@@ -7327,7 +7315,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.12916666666666665,
+     "progress": 0.1577777777777778,
      "venue_indoor": true,
      "venue": "TD Garden",
      "venue_id": "1824",
@@ -7341,8 +7329,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "6:27 - 1st",
-     "detail": "6:27",
+     "status_short": "3:14 - 1st",
+     "detail": "3:14",
      "period": 1,
      "start_utc": "2026-12-21T01:00Z",
      "network": "MyMi",
@@ -7353,10 +7341,10 @@
       "school": "Milwaukee",
       "mascot": "Bucks",
       "rank": null,
-      "score": "16",
+      "score": "18",
       "record": "5-24",
       "periods": [
-       "16"
+       "18"
       ],
       "id": "15",
       "color": "#00471b",
@@ -7369,10 +7357,10 @@
       "school": "Golden State",
       "mascot": "Warriors",
       "rank": null,
-      "score": "12",
+      "score": "21",
       "record": "14-13",
       "periods": [
-       "12"
+       "21"
       ],
       "id": "9",
       "color": "#fdb927",
@@ -7384,7 +7372,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.14250000000000002,
+     "progress": 0.19611111111111112,
      "venue_indoor": true,
      "venue": "Fiserv Forum",
      "venue_id": "5777",
@@ -7710,8 +7698,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "9:07 - 3rd",
-     "detail": "9:07",
+     "status_short": "6:02 - 3rd",
+     "detail": "6:02",
      "period": 3,
      "start_utc": "2026-12-20T23:00Z",
      "network": "MSGB",
@@ -7757,7 +7745,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8480555555555555,
+     "progress": 0.8994444444444444,
      "venue_indoor": true,
      "venue": "KeyBank Center",
      "venue_id": "1848",
@@ -7771,8 +7759,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "11:16 - 2nd",
-     "detail": "11:16",
+     "status_short": "9:01 - 2nd",
+     "detail": "9:01",
      "period": 2,
      "start_utc": "2026-12-21T00:00Z",
      "network": "MSGSN",
@@ -7816,7 +7804,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.47888888888888886,
+     "progress": 0.5163888888888889,
      "venue_indoor": true,
      "venue": "Prudential Center",
      "venue_id": "1826",
@@ -7830,8 +7818,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "11:12 - 2nd",
-     "detail": "11:12",
+     "status_short": "8:57 - 2nd",
+     "detail": "8:57",
      "period": 2,
      "start_utc": "2026-12-21T00:00Z",
      "network": "MSG",
@@ -7842,11 +7830,11 @@
       "school": "New York",
       "mascot": "Islanders",
       "rank": null,
-      "score": "1",
+      "score": "2",
       "record": "16-12-7",
       "periods": [
        "0",
-       "1"
+       "2"
       ],
       "id": "12",
       "color": "#00529b",
@@ -7875,7 +7863,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.48,
+     "progress": 0.5175,
      "venue_indoor": true,
      "venue": "UBS Arena",
      "venue_id": "7226",
@@ -7889,8 +7877,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "11:29 - 2nd",
-     "detail": "11:29",
+     "status_short": "8:40 - 2nd",
+     "detail": "8:40",
      "period": 2,
      "start_utc": "2026-12-21T00:00Z",
      "network": "KCOP",
@@ -7901,11 +7889,11 @@
       "school": "Edmonton",
       "mascot": "Oilers",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "26-8-4",
       "periods": [
        "0",
-       "0"
+       "1"
       ],
       "id": "6",
       "color": "#00205b",
@@ -7934,7 +7922,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.47527777777777774,
+     "progress": 0.5222222222222223,
      "venue_indoor": true,
      "venue": "Rogers Place",
      "venue_id": "5282",
@@ -7948,8 +7936,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "11:53 - 1st",
-     "detail": "11:53",
+     "status_short": "9:57 - 1st",
+     "detail": "9:57",
      "period": 1,
      "start_utc": "2026-12-21T01:00Z",
      "network": "Altitude Sports",
@@ -7991,7 +7979,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.1352777777777778,
+     "progress": 0.16749999999999998,
      "venue_indoor": true,
      "venue": "Ball Arena",
      "venue_id": "892",
