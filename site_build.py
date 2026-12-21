@@ -12458,8 +12458,9 @@ def render_standards(dateline):
                  "Standards", body, dateline, path="/standards.html")
 
 
-# December 16, 2026: the page still described the newsletter sign-up that closed in September
-PRIVACY_UPDATED = "December 16, 2026"
+# December 16, 2026: the page still described the newsletter sign-up that closed in September.
+# The new text went live on December 21, 2026, so that is the date the page gives.
+PRIVACY_UPDATED = "December 21, 2026"
 PRIVACY_DESC = ("What GoCheckMySports collects and where it goes: cookieless Cloudflare analytics, "
                 "and nothing else.")
 # S-3b.4: in a build that carries the push key the policy moves, to the day Jack gave in WEB_PUSH_SINCE,
