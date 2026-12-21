@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T19:36:24Z",
+ "fetched_at": "2026-12-21T21:16:25Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2208,8 +2208,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "CAR -2.5",
-      "spread": 2.5,
+      "detail": "CAR -3",
+      "spread": 3.0,
       "total": 43.5,
       "favorite": "away"
      }
@@ -2366,8 +2366,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "LV -3",
-      "spread": -3.0,
+      "detail": "LV -2.5",
+      "spread": -2.5,
       "total": 51.5,
       "favorite": "home"
      }
@@ -3405,6 +3405,85 @@
    "league": "CFB",
    "games": [
     {
+     "id": "401874408",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "Halftime",
+     "detail": "0:00",
+     "period": 2,
+     "start_utc": "2026-12-21T19:30Z",
+     "network": "ESPN",
+     "note": "Famous Idaho Potato Bowl",
+     "home": {
+      "abbr": "TXST",
+      "full": "Texas State Bobcats",
+      "name": "Texas St",
+      "school": "Texas State",
+      "mascot": "Bobcats",
+      "rank": null,
+      "score": "37",
+      "record": "7-5",
+      "periods": [
+       "14",
+       "23"
+      ],
+      "id": "326",
+      "color": "#501214",
+      "alt_color": "#6a5638"
+     },
+     "away": {
+      "abbr": "WMU",
+      "full": "Western Michigan Broncos",
+      "name": "W Michigan",
+      "school": "Western Michigan",
+      "mascot": "Broncos",
+      "rank": null,
+      "score": "7",
+      "record": "8-4",
+      "periods": [
+       "0",
+       "7"
+      ],
+      "id": "2711",
+      "color": "#532e1f",
+      "alt_color": "#f1c500"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "B. Jackson",
+       "line": "12/16, 154 YDS, 1 TD",
+       "team": "326"
+      },
+      {
+       "cat": "RUSH",
+       "name": "B. Jackson",
+       "line": "9 CAR, 75 YDS, 1 TD",
+       "team": "326"
+      },
+      {
+       "cat": "REC",
+       "name": "T. Cusano",
+       "line": "3 REC, 56 YDS",
+       "team": "326"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": 0,
+     "to_away": 0,
+     "progress": 0.5,
+     "venue_indoor": false,
+     "venue": "Albertsons Stadium",
+     "venue_id": "3653",
+     "venue_city": "Boise",
+     "venue_state": "ID",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401874407",
      "league": "CFB",
      "state": "post",
@@ -3487,77 +3566,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-21T19:16:26Z"
-    },
-    {
-     "id": "401874408",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "13:25 - 1st",
-     "detail": "13:25",
-     "period": 1,
-     "start_utc": "2026-12-21T19:30Z",
-     "network": "ESPN",
-     "note": "Famous Idaho Potato Bowl",
-     "home": {
-      "abbr": "TXST",
-      "full": "Texas State Bobcats",
-      "name": "Texas St",
-      "school": "Texas State",
-      "mascot": "Bobcats",
-      "rank": null,
-      "score": "0",
-      "record": "7-5",
-      "periods": [
-       "0"
-      ],
-      "id": "326",
-      "color": "#501214",
-      "alt_color": "#6a5638"
-     },
-     "away": {
-      "abbr": "WMU",
-      "full": "Western Michigan Broncos",
-      "name": "W Michigan",
-      "school": "Western Michigan",
-      "mascot": "Broncos",
-      "rank": null,
-      "score": "0",
-      "record": "8-4",
-      "periods": [
-       "0"
-      ],
-      "id": "2711",
-      "color": "#532e1f",
-      "alt_color": "#f1c500"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "Team",
-       "line": "1, 0 YDS",
-       "team": "326"
-      },
-      {
-       "cat": "REC",
-       "name": "Team",
-       "line": "1 REC, 0 YDS",
-       "team": "326"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": 0.02638888888888888,
-     "venue_indoor": false,
-     "venue": "Albertsons Stadium",
-     "venue_id": "3653",
-     "venue_city": "Boise",
-     "venue_state": "ID",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401874421",
@@ -4725,7 +4733,7 @@
       "provider": "DraftKings",
       "detail": "GASO -10.5",
       "spread": -10.5,
-      "total": 53.5,
+      "total": 52.5,
       "favorite": "home"
      }
     },
@@ -5118,8 +5126,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "LIB -3",
-      "spread": 3.0,
+      "detail": "LIB -3.5",
+      "spread": 3.5,
       "total": 43.5,
       "favorite": "away"
      }
@@ -5594,7 +5602,7 @@
       "provider": "DraftKings",
       "detail": "MRSH -3.5",
       "spread": 3.5,
-      "total": 46.5,
+      "total": 45.5,
       "favorite": "away"
      }
     },
@@ -6698,8 +6706,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "ND -8.5",
-      "spread": -8.5,
+      "detail": "ND -9.5",
+      "spread": -9.5,
       "total": 43.5,
       "favorite": "home"
      }
@@ -7427,11 +7435,11 @@
     {
      "id": "401879202",
      "league": "Soccer",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "Scheduled",
-     "detail": "0'",
-     "period": null,
+     "status_short": "58'",
+     "detail": "58'",
+     "period": 2,
      "start_utc": "2026-12-21T20:00Z",
      "network": "USA Net",
      "note": "",
@@ -7456,7 +7464,7 @@
       "school": "Aston Villa",
       "mascot": "Aston Villa",
       "rank": null,
-      "score": "0",
+      "score": "2",
       "record": "5-7-3",
       "periods": [],
       "id": "362",
@@ -7479,7 +7487,7 @@
      "line": {
       "provider": "DraftKings",
       "detail": "CHE +105",
-      "total": 3.5
+      "total": 2.5
      }
     }
    ]
@@ -7543,7 +7551,7 @@
       "provider": "DraftKings",
       "detail": "PHI -1.5",
       "spread": 1.5,
-      "total": 214.5,
+      "total": 212.5,
       "favorite": "away"
      }
     },
@@ -7603,7 +7611,7 @@
       "provider": "DraftKings",
       "detail": "CLE -1.5",
       "spread": -1.5,
-      "total": 219.5,
+      "total": 218.5,
       "favorite": "home"
      }
     },
@@ -7723,7 +7731,7 @@
       "provider": "DraftKings",
       "detail": "POR -9.5",
       "spread": 9.5,
-      "total": 219.5,
+      "total": 220.5,
       "favorite": "away"
      }
     },
@@ -7783,7 +7791,7 @@
       "provider": "DraftKings",
       "detail": "MIA -7.5",
       "spread": -7.5,
-      "total": 236.5,
+      "total": 235.5,
       "favorite": "home"
      }
     },
@@ -7843,7 +7851,7 @@
       "provider": "DraftKings",
       "detail": "MIN -8.5",
       "spread": -8.5,
-      "total": 221.5,
+      "total": 220.5,
       "favorite": "home"
      }
     },
@@ -7903,7 +7911,7 @@
       "provider": "DraftKings",
       "detail": "MEM -4.5",
       "spread": 4.5,
-      "total": 225.5,
+      "total": 228.5,
       "favorite": "away"
      }
     },
@@ -7961,9 +7969,9 @@
      "venue_country": "",
      "line": {
       "provider": "DraftKings",
-      "detail": "SA -10.5",
-      "spread": -10.5,
-      "total": 224.5,
+      "detail": "SA -11.5",
+      "spread": -11.5,
+      "total": 223.5,
       "favorite": "home"
      }
     },
@@ -8081,9 +8089,9 @@
      "venue_country": "",
      "line": {
       "provider": "DraftKings",
-      "detail": "DEN -9.5",
-      "spread": 9.5,
-      "total": 234.5,
+      "detail": "DEN -11.5",
+      "spread": 11.5,
+      "total": 232.5,
       "favorite": "away"
      }
     }
@@ -8097,9 +8105,9 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "5:36 - 1st",
-     "detail": "5:36",
-     "period": 1,
+     "status_short": "8:11 - 3rd",
+     "detail": "8:11",
+     "period": 3,
      "start_utc": "2026-12-21T19:00Z",
      "network": "MNMT",
      "note": "",
@@ -8113,6 +8121,8 @@
       "score": "0",
       "record": "12-19-6",
       "periods": [
+       "0",
+       "0",
        "0"
       ],
       "id": "21",
@@ -8126,9 +8136,11 @@
       "school": "Washington",
       "mascot": "Capitals",
       "rank": null,
-      "score": "0",
+      "score": "2",
       "record": "18-15-0",
       "periods": [
+       "0",
+       "2",
        "0"
       ],
       "id": "23",
@@ -8141,7 +8153,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.24,
+     "progress": 0.8636111111111111,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
