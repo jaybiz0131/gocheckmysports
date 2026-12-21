@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T21:16:25Z",
+ "fetched_at": "2026-12-21T23:06:52Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2287,8 +2287,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "BAL -2.5",
-      "spread": -2.5,
+      "detail": "BAL -3",
+      "spread": -3.0,
       "total": 40.5,
       "favorite": "home"
      }
@@ -2445,8 +2445,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "SF -3",
-      "spread": 3.0,
+      "detail": "SF -2.5",
+      "spread": 2.5,
       "total": 47.5,
       "favorite": "away"
      }
@@ -2524,8 +2524,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "JAX -4.5",
-      "spread": 4.5,
+      "detail": "JAX -3.5",
+      "spread": 3.5,
       "total": 53.5,
       "favorite": "away"
      }
@@ -3407,11 +3407,11 @@
     {
      "id": "401874408",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "Halftime",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
      "detail": "0:00",
-     "period": 2,
+     "period": 4,
      "start_utc": "2026-12-21T19:30Z",
      "network": "ESPN",
      "note": "Famous Idaho Potato Bowl",
@@ -3422,11 +3422,13 @@
       "school": "Texas State",
       "mascot": "Bobcats",
       "rank": null,
-      "score": "37",
-      "record": "7-5",
+      "score": "65",
+      "record": "8-5",
       "periods": [
        "14",
-       "23"
+       "23",
+       "7",
+       "21"
       ],
       "id": "326",
       "color": "#501214",
@@ -3439,11 +3441,13 @@
       "school": "Western Michigan",
       "mascot": "Broncos",
       "rank": null,
-      "score": "7",
-      "record": "8-4",
+      "score": "17",
+      "record": "8-5",
       "periods": [
        "0",
-       "7"
+       "7",
+       "10",
+       "0"
       ],
       "id": "2711",
       "color": "#532e1f",
@@ -3452,36 +3456,37 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "B. Jackson",
-       "line": "12/16, 154 YDS, 1 TD",
-       "team": "326"
+       "name": "M. Reynolds",
+       "line": "16/28, 208 YDS, 2 TD, 1 INT",
+       "team": "2711"
       },
       {
        "cat": "RUSH",
-       "name": "B. Jackson",
-       "line": "9 CAR, 75 YDS, 1 TD",
+       "name": "T. Burgess Jr.",
+       "line": "21 CAR, 174 YDS, 4 TD",
        "team": "326"
       },
       {
        "cat": "REC",
-       "name": "T. Cusano",
-       "line": "3 REC, 56 YDS",
-       "team": "326"
+       "name": "N. Levicki",
+       "line": "4 REC, 90 YDS, 1 TD",
+       "team": "2711"
       }
      ],
      "situation": "",
      "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 0,
-     "progress": 0.5,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Albertsons Stadium",
      "venue_id": "3653",
      "venue_city": "Boise",
      "venue_state": "ID",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-21T23:06:52Z"
     },
     {
      "id": "401874407",
@@ -7435,10 +7440,10 @@
     {
      "id": "401879202",
      "league": "Soccer",
-     "state": "in",
-     "completed": false,
-     "status_short": "58'",
-     "detail": "58'",
+     "state": "post",
+     "completed": true,
+     "status_short": "FT",
+     "detail": "90'+10'",
      "period": 2,
      "start_utc": "2026-12-21T20:00Z",
      "network": "USA Net",
@@ -7451,7 +7456,7 @@
       "mascot": "Chelsea",
       "rank": null,
       "score": "0",
-      "record": "7-2-6",
+      "record": "7-2-7",
       "periods": [],
       "id": "363",
       "color": "",
@@ -7465,7 +7470,7 @@
       "mascot": "Aston Villa",
       "rank": null,
       "score": "2",
-      "record": "5-7-3",
+      "record": "6-7-3",
       "periods": [],
       "id": "362",
       "color": "",
@@ -7484,11 +7489,8 @@
      "venue_city": "London",
      "venue_state": "",
      "venue_country": "England",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "CHE +105",
-      "total": 2.5
-     }
+     "line": null,
+     "final_seen_utc": "2026-12-21T22:01:52Z"
     }
    ]
   },
@@ -7551,7 +7553,7 @@
       "provider": "DraftKings",
       "detail": "PHI -1.5",
       "spread": 1.5,
-      "total": 212.5,
+      "total": 213.5,
       "favorite": "away"
      }
     },
@@ -7731,7 +7733,7 @@
       "provider": "DraftKings",
       "detail": "POR -9.5",
       "spread": 9.5,
-      "total": 220.5,
+      "total": 221.5,
       "favorite": "away"
      }
     },
@@ -8029,8 +8031,8 @@
      "venue_country": "",
      "line": {
       "provider": "DraftKings",
-      "detail": "LAL -10.5",
-      "spread": -10.5,
+      "detail": "LAL -9.5",
+      "spread": -9.5,
       "total": 230.5,
       "favorite": "home"
      }
@@ -8091,7 +8093,7 @@
       "provider": "DraftKings",
       "detail": "DEN -11.5",
       "spread": 11.5,
-      "total": 232.5,
+      "total": 230.5,
       "favorite": "away"
      }
     }
@@ -8103,13 +8105,13 @@
     {
      "id": "401892978",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "8:11 - 3rd",
-     "detail": "8:11",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 3,
      "start_utc": "2026-12-21T19:00Z",
-     "network": "MNMT",
+     "network": "NHL Net",
      "note": "",
      "home": {
       "abbr": "TOR",
@@ -8119,7 +8121,7 @@
       "mascot": "Maple Leafs",
       "rank": null,
       "score": "0",
-      "record": "12-19-6",
+      "record": "",
       "periods": [
        "0",
        "0",
@@ -8136,12 +8138,12 @@
       "school": "Washington",
       "mascot": "Capitals",
       "rank": null,
-      "score": "2",
-      "record": "18-15-0",
+      "score": "3",
+      "record": "",
       "periods": [
        "0",
        "2",
-       "0"
+       "1"
       ],
       "id": "23",
       "color": "#d71830",
@@ -8153,14 +8155,15 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.8636111111111111,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
      "venue_city": "Toronto",
      "venue_state": "ON",
      "venue_country": "Canada",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-21T21:31:25Z"
     },
     {
      "id": "401892979",
@@ -8216,7 +8219,7 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "FLA -218",
+      "detail": "FLA -225",
       "spread": -1.5,
       "total": 6.5,
       "favorite": "home"
