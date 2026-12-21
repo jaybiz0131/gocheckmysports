@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T19:16:26Z",
+ "fetched_at": "2026-12-21T19:36:24Z",
  "leagues": [
   {
    "league": "NFL",
@@ -3491,11 +3491,11 @@
     {
      "id": "401874408",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/21 - 2:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "13:25 - 1st",
+     "detail": "13:25",
+     "period": 1,
      "start_utc": "2026-12-21T19:30Z",
      "network": "ESPN",
      "note": "Famous Idaho Potato Bowl",
@@ -3508,7 +3508,9 @@
       "rank": null,
       "score": "0",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "326",
       "color": "#501214",
       "alt_color": "#6a5638"
@@ -3522,7 +3524,9 @@
       "rank": null,
       "score": "0",
       "record": "8-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2711",
       "color": "#532e1f",
       "alt_color": "#f1c500"
@@ -3530,20 +3534,14 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "B. Jackson",
-       "line": "3018 YDS, 26 TD, 7 INT",
-       "team": "326"
-      },
-      {
-       "cat": "RUSH",
-       "name": "T. Burgess Jr.",
-       "line": "212 CAR, 1428 YDS, 7 TD",
+       "name": "Team",
+       "line": "1, 0 YDS",
        "team": "326"
       },
       {
        "cat": "REC",
-       "name": "B. Sparks",
-       "line": "52 REC, 714 YDS, 6 TD",
+       "name": "Team",
+       "line": "1 REC, 0 YDS",
        "team": "326"
       }
      ],
@@ -3552,20 +3550,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.02638888888888888,
      "venue_indoor": false,
      "venue": "Albertsons Stadium",
      "venue_id": "3653",
      "venue_city": "Boise",
      "venue_state": "ID",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "TXST -15.5",
-      "spread": -15.5,
-      "total": 59.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874421",
@@ -5207,7 +5199,7 @@
       "provider": "DraftKings",
       "detail": "WYO -1.5",
       "spread": 1.5,
-      "total": 45.5,
+      "total": 46.5,
       "favorite": "away"
      }
     },
@@ -7487,7 +7479,7 @@
      "line": {
       "provider": "DraftKings",
       "detail": "CHE +105",
-      "total": 2.5
+      "total": 3.5
      }
     }
    ]
@@ -7969,8 +7961,8 @@
      "venue_country": "",
      "line": {
       "provider": "DraftKings",
-      "detail": "SA -9.5",
-      "spread": -9.5,
+      "detail": "SA -10.5",
+      "spread": -10.5,
       "total": 224.5,
       "favorite": "home"
      }
@@ -8105,8 +8097,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "12:45 - 1st",
-     "detail": "12:45",
+     "status_short": "5:36 - 1st",
+     "detail": "5:36",
      "period": 1,
      "start_utc": "2026-12-21T19:00Z",
      "network": "MNMT",
@@ -8149,7 +8141,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.12083333333333335,
+     "progress": 0.24,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
