@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T02:40:23Z",
+ "fetched_at": "2026-12-21T02:45:24Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "0:25 - 2nd",
-     "detail": "0:25",
+     "status_short": "Halftime",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2026-12-21T01:20Z",
      "network": "NBC",
@@ -21,11 +21,11 @@
       "school": "Minnesota",
       "mascot": "Vikings",
       "rank": null,
-      "score": "7",
+      "score": "10",
       "record": "10-3",
       "periods": [
        "7",
-       "0"
+       "3"
       ],
       "id": "16",
       "color": "#4f2683",
@@ -51,9 +51,9 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "J. Goff",
-       "line": "14/19, 114 YDS",
-       "team": "8"
+       "name": "K. Cousins",
+       "line": "16/20, 117 YDS, 1 TD",
+       "team": "16"
       },
       {
        "cat": "RUSH",
@@ -68,12 +68,12 @@
        "team": "16"
       }
      ],
-     "situation": "3rd & 18 at MIN 47",
-     "possession": "16",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
+     "to_home": 3,
      "to_away": 3,
-     "progress": 0.4930555555555556,
+     "progress": 0.5,
      "venue_indoor": true,
      "venue": "U.S. Bank Stadium",
      "venue_id": "5239",
@@ -1552,8 +1552,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "BUF -3",
-      "spread": 3.0,
+      "detail": "BUF -3.5",
+      "spread": 3.5,
       "total": 49.5,
       "favorite": "away"
      }
@@ -7296,8 +7296,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "5:01 - 3rd",
-     "detail": "5:01",
+     "status_short": "2:27 - 3rd",
+     "detail": "2:27",
      "period": 3,
      "start_utc": "2026-12-21T01:00Z",
      "network": "NBA League Pass",
@@ -7308,12 +7308,12 @@
       "school": "Boston",
       "mascot": "Celtics",
       "rank": null,
-      "score": "88",
+      "score": "90",
       "record": "20-8",
       "periods": [
        "33",
        "32",
-       "23"
+       "25"
       ],
       "id": "2",
       "color": "#008348",
@@ -7326,12 +7326,12 @@
       "school": "Detroit",
       "mascot": "Pistons",
       "rank": null,
-      "score": "85",
+      "score": "87",
       "record": "16-11",
       "periods": [
        "37",
        "26",
-       "22"
+       "24"
       ],
       "id": "8",
       "color": "#1d428a",
@@ -7343,7 +7343,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6663888888888889,
+     "progress": 0.7091666666666667,
      "venue_indoor": true,
      "venue": "TD Garden",
      "venue_id": "1824",
@@ -7357,8 +7357,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "4:58 - 3rd",
-     "detail": "4:58",
+     "status_short": "3:01 - 3rd",
+     "detail": "3:01",
      "period": 3,
      "start_utc": "2026-12-21T01:00Z",
      "network": "MyMi",
@@ -7369,12 +7369,12 @@
       "school": "Milwaukee",
       "mascot": "Bucks",
       "rank": null,
-      "score": "63",
+      "score": "72",
       "record": "5-24",
       "periods": [
        "25",
        "28",
-       "10"
+       "19"
       ],
       "id": "15",
       "color": "#00471b",
@@ -7387,12 +7387,12 @@
       "school": "Golden State",
       "mascot": "Warriors",
       "rank": null,
-      "score": "71",
+      "score": "73",
       "record": "14-13",
       "periods": [
        "21",
        "26",
-       "24"
+       "26"
       ],
       "id": "9",
       "color": "#fdb927",
@@ -7404,7 +7404,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6672222222222222,
+     "progress": 0.6997222222222222,
      "venue_indoor": true,
      "venue": "Fiserv Forum",
      "venue_id": "5777",
@@ -7790,10 +7790,10 @@
     {
      "id": "401892974",
      "league": "NHL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:06 - 3rd",
-     "detail": "0:06",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 3,
      "start_utc": "2026-12-21T00:00Z",
      "network": "MSGSN",
@@ -7805,7 +7805,7 @@
       "mascot": "Devils",
       "rank": null,
       "score": "2",
-      "record": "27-9-0",
+      "record": "",
       "periods": [
        "1",
        "1",
@@ -7823,7 +7823,7 @@
       "mascot": "Predators",
       "rank": null,
       "score": "3",
-      "record": "18-10-7",
+      "record": "",
       "periods": [
        "0",
        "1",
@@ -7839,23 +7839,24 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9983333333333334,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Prudential Center",
      "venue_id": "1826",
      "venue_city": "Newark",
      "venue_state": "NJ",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-21T02:45:24Z"
     },
     {
      "id": "401892975",
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "1:14 - 3rd",
-     "detail": "1:14",
-     "period": 3,
+     "status_short": "4:13 - OT",
+     "detail": "4:13",
+     "period": 4,
      "start_utc": "2026-12-21T00:00Z",
      "network": "MSG",
      "home": {
@@ -7870,7 +7871,8 @@
       "periods": [
        "0",
        "2",
-       "1"
+       "1",
+       "0"
       ],
       "id": "12",
       "color": "#00529b",
@@ -7888,7 +7890,8 @@
       "periods": [
        "1",
        "1",
-       "1"
+       "1",
+       "0"
       ],
       "id": "13",
       "color": "#0056ae",
@@ -7900,7 +7903,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9794444444444445,
+     "progress": 1.0,
      "venue_indoor": true,
      "venue": "UBS Arena",
      "venue_id": "7226",
@@ -7914,8 +7917,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "1:50 - 3rd",
-     "detail": "1:50",
+     "status_short": "0:41 - 3rd",
+     "detail": "0:41",
      "period": 3,
      "start_utc": "2026-12-21T00:00Z",
      "network": "KCOP",
@@ -7961,7 +7964,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.9694444444444444,
+     "progress": 0.9886111111111111,
      "venue_indoor": true,
      "venue": "Rogers Place",
      "venue_id": "5282",
@@ -7975,8 +7978,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "0:21 - 2nd",
-     "detail": "0:21",
+     "status_short": "End of 2nd",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2026-12-21T01:00Z",
      "network": "Altitude Sports",
@@ -8020,7 +8023,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.6608333333333333,
+     "progress": 0.6666666666666666,
      "venue_indoor": true,
      "venue": "Ball Arena",
      "venue_id": "892",
