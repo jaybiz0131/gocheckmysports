@@ -1,91 +1,9 @@
 {
- "fetched_at": "2026-12-21T03:55:24Z",
+ "fetched_at": "2026-12-21T04:20:23Z",
  "leagues": [
   {
    "league": "NFL",
    "games": [
-    {
-     "id": "401873138",
-     "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "6:51 - 4th",
-     "detail": "6:51",
-     "period": 4,
-     "start_utc": "2026-12-21T01:20Z",
-     "network": "NBC",
-     "home": {
-      "abbr": "MIN",
-      "full": "Minnesota Vikings",
-      "name": "Vikings",
-      "school": "Minnesota",
-      "mascot": "Vikings",
-      "rank": null,
-      "score": "17",
-      "record": "10-3",
-      "periods": [
-       "7",
-       "3",
-       "7",
-       "0"
-      ],
-      "id": "16",
-      "color": "#4f2683",
-      "alt_color": "#ffc62f"
-     },
-     "away": {
-      "abbr": "DET",
-      "full": "Detroit Lions",
-      "name": "Lions",
-      "school": "Detroit",
-      "mascot": "Lions",
-      "rank": null,
-      "score": "27",
-      "record": "10-3",
-      "periods": [
-       "3",
-       "7",
-       "7",
-       "10"
-      ],
-      "id": "8",
-      "color": "#0076b6",
-      "alt_color": "#bbbbbb"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "K. Cousins",
-       "line": "22/29, 178 YDS, 2 TD, 1 INT",
-       "team": "16"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Gibbs",
-       "line": "23 CAR, 126 YDS, 2 TD",
-       "team": "8"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Williams",
-       "line": "6 REC, 78 YDS",
-       "team": "8"
-      }
-     ],
-     "situation": "",
-     "possession": "8",
-     "red_zone": true,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.8858333333333334,
-     "venue_indoor": true,
-     "venue": "U.S. Bank Stadium",
-     "venue_id": "5239",
-     "venue_city": "Minneapolis",
-     "venue_state": "MN",
-     "venue_country": "USA",
-     "line": null
-    },
     {
      "id": "401873133",
      "league": "NFL",
@@ -1002,6 +920,89 @@
      "final_seen_utc": "2026-12-21T00:21:30Z"
     },
     {
+     "id": "401873138",
+     "league": "NFL",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-21T01:20Z",
+     "network": "NBC",
+     "home": {
+      "abbr": "MIN",
+      "full": "Minnesota Vikings",
+      "name": "Vikings",
+      "school": "Minnesota",
+      "mascot": "Vikings",
+      "rank": null,
+      "score": "24",
+      "record": "10-4",
+      "periods": [
+       "7",
+       "3",
+       "7",
+       "7"
+      ],
+      "id": "16",
+      "color": "#4f2683",
+      "alt_color": "#ffc62f"
+     },
+     "away": {
+      "abbr": "DET",
+      "full": "Detroit Lions",
+      "name": "Lions",
+      "school": "Detroit",
+      "mascot": "Lions",
+      "rank": null,
+      "score": "27",
+      "record": "11-3",
+      "periods": [
+       "3",
+       "7",
+       "7",
+       "10"
+      ],
+      "id": "8",
+      "color": "#0076b6",
+      "alt_color": "#bbbbbb"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "K. Cousins",
+       "line": "35/44, 262 YDS, 3 TD, 2 INT",
+       "team": "16"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Gibbs",
+       "line": "26 CAR, 133 YDS, 2 TD",
+       "team": "8"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Addison",
+       "line": "7 REC, 91 YDS, 1 TD",
+       "team": "16"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": true,
+     "venue": "U.S. Bank Stadium",
+     "venue_id": "5239",
+     "venue_city": "Minneapolis",
+     "venue_state": "MN",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-21T04:20:23Z"
+    },
+    {
      "id": "401873124",
      "league": "NFL",
      "state": "post",
@@ -1400,8 +1401,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "HOU -8.5",
-      "spread": 8.5,
+      "detail": "HOU -7.5",
+      "spread": 7.5,
       "total": 37.5,
       "favorite": "away"
      }
@@ -1736,7 +1737,7 @@
       "mascot": "Vikings",
       "rank": null,
       "score": "0",
-      "record": "10-3",
+      "record": "10-4",
       "periods": [],
       "id": "16",
       "color": "#4f2683",
@@ -7428,8 +7429,8 @@
      "league": "NBA",
      "state": "in",
      "completed": false,
-     "status_short": "6:09 - 2nd",
-     "detail": "6:09",
+     "status_short": "Halftime",
+     "detail": "0.0",
      "period": 2,
      "start_utc": "2026-12-21T03:00Z",
      "network": "ClipperVision",
@@ -7440,11 +7441,11 @@
       "school": "LA",
       "mascot": "Clippers",
       "rank": null,
-      "score": "47",
+      "score": "67",
       "record": "5-21",
       "periods": [
        "35",
-       "12"
+       "32"
       ],
       "id": "12",
       "color": "#12173f",
@@ -7457,11 +7458,11 @@
       "school": "Indiana",
       "mascot": "Pacers",
       "rank": null,
-      "score": "50",
+      "score": "67",
       "record": "11-16",
       "periods": [
        "38",
-       "12"
+       "29"
       ],
       "id": "11",
       "color": "#0c2340",
@@ -7473,7 +7474,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.3975,
+     "progress": 0.375,
      "venue_indoor": true,
      "venue": "Intuit Dome",
      "venue_id": "10642",
