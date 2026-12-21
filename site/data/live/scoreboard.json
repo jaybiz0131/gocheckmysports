@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T19:36:24Z",
+ "fetched_at": "2026-12-21T19:41:25Z",
  "leagues": [
   {
    "league": "NFL",
@@ -3405,6 +3405,83 @@
    "league": "CFB",
    "games": [
     {
+     "id": "401874408",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "12:11 - 1st",
+     "detail": "12:11",
+     "period": 1,
+     "start_utc": "2026-12-21T19:30Z",
+     "network": "ESPN",
+     "note": "Famous Idaho Potato Bowl",
+     "home": {
+      "abbr": "TXST",
+      "full": "Texas State Bobcats",
+      "name": "Texas St",
+      "school": "Texas State",
+      "mascot": "Bobcats",
+      "rank": null,
+      "score": "0",
+      "record": "7-5",
+      "periods": [
+       "0"
+      ],
+      "id": "326",
+      "color": "#501214",
+      "alt_color": "#6a5638"
+     },
+     "away": {
+      "abbr": "WMU",
+      "full": "Western Michigan Broncos",
+      "name": "W Michigan",
+      "school": "Western Michigan",
+      "mascot": "Broncos",
+      "rank": null,
+      "score": "0",
+      "record": "8-4",
+      "periods": [
+       "0"
+      ],
+      "id": "2711",
+      "color": "#532e1f",
+      "alt_color": "#f1c500"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "B. Jackson",
+       "line": "1/1, 6 YDS",
+       "team": "326"
+      },
+      {
+       "cat": "RUSH",
+       "name": "M. Reynolds",
+       "line": "1 CAR, 4 YDS",
+       "team": "2711"
+      },
+      {
+       "cat": "REC",
+       "name": "D. Crowe",
+       "line": "1 REC, 6 YDS",
+       "team": "326"
+      }
+     ],
+     "situation": "",
+     "possession": "2711",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 2,
+     "progress": 0.046944444444444455,
+     "venue_indoor": false,
+     "venue": "Albertsons Stadium",
+     "venue_id": "3653",
+     "venue_city": "Boise",
+     "venue_state": "ID",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401874407",
      "league": "CFB",
      "state": "post",
@@ -3487,77 +3564,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-21T19:16:26Z"
-    },
-    {
-     "id": "401874408",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "13:25 - 1st",
-     "detail": "13:25",
-     "period": 1,
-     "start_utc": "2026-12-21T19:30Z",
-     "network": "ESPN",
-     "note": "Famous Idaho Potato Bowl",
-     "home": {
-      "abbr": "TXST",
-      "full": "Texas State Bobcats",
-      "name": "Texas St",
-      "school": "Texas State",
-      "mascot": "Bobcats",
-      "rank": null,
-      "score": "0",
-      "record": "7-5",
-      "periods": [
-       "0"
-      ],
-      "id": "326",
-      "color": "#501214",
-      "alt_color": "#6a5638"
-     },
-     "away": {
-      "abbr": "WMU",
-      "full": "Western Michigan Broncos",
-      "name": "W Michigan",
-      "school": "Western Michigan",
-      "mascot": "Broncos",
-      "rank": null,
-      "score": "0",
-      "record": "8-4",
-      "periods": [
-       "0"
-      ],
-      "id": "2711",
-      "color": "#532e1f",
-      "alt_color": "#f1c500"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "Team",
-       "line": "1, 0 YDS",
-       "team": "326"
-      },
-      {
-       "cat": "REC",
-       "name": "Team",
-       "line": "1 REC, 0 YDS",
-       "team": "326"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": 0.02638888888888888,
-     "venue_indoor": false,
-     "venue": "Albertsons Stadium",
-     "venue_id": "3653",
-     "venue_city": "Boise",
-     "venue_state": "ID",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401874421",
@@ -7479,7 +7485,7 @@
      "line": {
       "provider": "DraftKings",
       "detail": "CHE +105",
-      "total": 3.5
+      "total": 2.5
      }
     }
    ]
@@ -7903,7 +7909,7 @@
       "provider": "DraftKings",
       "detail": "MEM -4.5",
       "spread": 4.5,
-      "total": 225.5,
+      "total": 226.5,
       "favorite": "away"
      }
     },
@@ -8097,8 +8103,8 @@
      "league": "NHL",
      "state": "in",
      "completed": false,
-     "status_short": "5:36 - 1st",
-     "detail": "5:36",
+     "status_short": "1:14 - 1st",
+     "detail": "1:14",
      "period": 1,
      "start_utc": "2026-12-21T19:00Z",
      "network": "MNMT",
@@ -8141,7 +8147,7 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": 0.24,
+     "progress": 0.31277777777777777,
      "venue_indoor": true,
      "venue": "Scotiabank Arena",
      "venue_id": "1838",
