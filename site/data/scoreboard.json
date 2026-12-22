@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T23:06:52Z",
+ "fetched_at": "2026-12-22T01:26:02Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,11 +7,11 @@
     {
      "id": "401873139",
      "league": "NFL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/21 - 8:15 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "9:49 - 1st",
+     "detail": "9:49",
+     "period": 1,
      "start_utc": "2026-12-22T01:15Z",
      "network": "ESPN",
      "note": "",
@@ -24,7 +24,9 @@
       "rank": null,
       "score": "0",
       "record": "9-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "12",
       "color": "#e31837",
       "alt_color": "#ffb612"
@@ -36,9 +38,11 @@
       "school": "New England",
       "mascot": "Patriots",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "7-6",
-      "periods": [],
+      "periods": [
+       "7"
+      ],
       "id": "17",
       "color": "#002a5c",
       "alt_color": "#c60c30"
@@ -46,42 +50,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "P. Mahomes",
-       "line": "3441 YDS, 24 TD, 8 INT",
-       "team": "12"
+       "name": "T. DeVito",
+       "line": "2/3, 59 YDS, 1 TD",
+       "team": "17"
       },
       {
        "cat": "RUSH",
-       "name": "K. Walker III",
-       "line": "198 CAR, 991 YDS, 8 TD",
-       "team": "12"
+       "name": "K. Williams",
+       "line": "1 CAR, 11 YDS",
+       "team": "17"
       },
       {
        "cat": "REC",
-       "name": "T. Kelce",
-       "line": "55 REC, 771 YDS, 5 TD",
-       "team": "12"
+       "name": "E. Raridon",
+       "line": "1 REC, 49 YDS, 1 TD",
+       "team": "17"
       }
      ],
      "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "possession": "17",
+     "red_zone": true,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.08638888888888888,
      "venue_indoor": false,
      "venue": "Arrowhead Stadium",
      "venue_id": "3622",
      "venue_city": "Kansas City",
      "venue_state": "MO",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "KC -10.5",
-      "spread": -10.5,
-      "total": 36.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401873124",
@@ -2210,7 +2208,7 @@
       "provider": "DraftKings",
       "detail": "CAR -3",
       "spread": 3.0,
-      "total": 43.5,
+      "total": 42.5,
       "favorite": "away"
      }
     },
@@ -3405,90 +3403,6 @@
    "league": "CFB",
    "games": [
     {
-     "id": "401874408",
-     "league": "CFB",
-     "state": "post",
-     "completed": true,
-     "status_short": "Final",
-     "detail": "0:00",
-     "period": 4,
-     "start_utc": "2026-12-21T19:30Z",
-     "network": "ESPN",
-     "note": "Famous Idaho Potato Bowl",
-     "home": {
-      "abbr": "TXST",
-      "full": "Texas State Bobcats",
-      "name": "Texas St",
-      "school": "Texas State",
-      "mascot": "Bobcats",
-      "rank": null,
-      "score": "65",
-      "record": "8-5",
-      "periods": [
-       "14",
-       "23",
-       "7",
-       "21"
-      ],
-      "id": "326",
-      "color": "#501214",
-      "alt_color": "#6a5638"
-     },
-     "away": {
-      "abbr": "WMU",
-      "full": "Western Michigan Broncos",
-      "name": "W Michigan",
-      "school": "Western Michigan",
-      "mascot": "Broncos",
-      "rank": null,
-      "score": "17",
-      "record": "8-5",
-      "periods": [
-       "0",
-       "7",
-       "10",
-       "0"
-      ],
-      "id": "2711",
-      "color": "#532e1f",
-      "alt_color": "#f1c500"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "M. Reynolds",
-       "line": "16/28, 208 YDS, 2 TD, 1 INT",
-       "team": "2711"
-      },
-      {
-       "cat": "RUSH",
-       "name": "T. Burgess Jr.",
-       "line": "21 CAR, 174 YDS, 4 TD",
-       "team": "326"
-      },
-      {
-       "cat": "REC",
-       "name": "N. Levicki",
-       "line": "4 REC, 90 YDS, 1 TD",
-       "team": "2711"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Albertsons Stadium",
-     "venue_id": "3653",
-     "venue_city": "Boise",
-     "venue_state": "ID",
-     "venue_country": "USA",
-     "line": null,
-     "final_seen_utc": "2026-12-21T23:06:52Z"
-    },
-    {
      "id": "401874407",
      "league": "CFB",
      "state": "post",
@@ -3571,6 +3485,90 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-21T19:16:26Z"
+    },
+    {
+     "id": "401874408",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-21T19:30Z",
+     "network": "ESPN",
+     "note": "Famous Idaho Potato Bowl",
+     "home": {
+      "abbr": "TXST",
+      "full": "Texas State Bobcats",
+      "name": "Texas St",
+      "school": "Texas State",
+      "mascot": "Bobcats",
+      "rank": null,
+      "score": "65",
+      "record": "8-5",
+      "periods": [
+       "14",
+       "23",
+       "7",
+       "21"
+      ],
+      "id": "326",
+      "color": "#501214",
+      "alt_color": "#6a5638"
+     },
+     "away": {
+      "abbr": "WMU",
+      "full": "Western Michigan Broncos",
+      "name": "W Michigan",
+      "school": "Western Michigan",
+      "mascot": "Broncos",
+      "rank": null,
+      "score": "17",
+      "record": "8-5",
+      "periods": [
+       "0",
+       "7",
+       "10",
+       "0"
+      ],
+      "id": "2711",
+      "color": "#532e1f",
+      "alt_color": "#f1c500"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Reynolds",
+       "line": "16/28, 208 YDS, 2 TD, 1 INT",
+       "team": "2711"
+      },
+      {
+       "cat": "RUSH",
+       "name": "T. Burgess Jr.",
+       "line": "21 CAR, 174 YDS, 4 TD",
+       "team": "326"
+      },
+      {
+       "cat": "REC",
+       "name": "N. Levicki",
+       "line": "4 REC, 90 YDS, 1 TD",
+       "team": "2711"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Albertsons Stadium",
+     "venue_id": "3653",
+     "venue_city": "Boise",
+     "venue_state": "ID",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-21T23:06:52Z"
     },
     {
      "id": "401874421",
@@ -7500,11 +7498,11 @@
     {
      "id": "401910159",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/21 - 7:00 PM EST",
+     "status_short": "Halftime",
      "detail": "0.0",
-     "period": 0,
+     "period": 2,
      "start_utc": "2026-12-22T00:00Z",
      "network": "NBA League Pass",
      "note": "",
@@ -7515,9 +7513,12 @@
       "school": "Charlotte",
       "mascot": "Hornets",
       "rank": null,
-      "score": "0",
+      "score": "61",
       "record": "9-18",
-      "periods": [],
+      "periods": [
+       "27",
+       "34"
+      ],
       "id": "30",
       "color": "#008ca8",
       "alt_color": "#1d1060"
@@ -7529,9 +7530,12 @@
       "school": "Philadelphia",
       "mascot": "76ers",
       "rank": null,
-      "score": "0",
+      "score": "55",
       "record": "19-9",
-      "periods": [],
+      "periods": [
+       "30",
+       "25"
+      ],
       "id": "20",
       "color": "#1d428a",
       "alt_color": "#e01234"
@@ -7542,29 +7546,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.375,
      "venue_indoor": true,
      "venue": "Spectrum Center",
      "venue_id": "1893",
      "venue_city": "Charlotte",
      "venue_state": "NC",
      "venue_country": "",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "PHI -1.5",
-      "spread": 1.5,
-      "total": 213.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401910160",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/21 - 7:00 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "11:25 - 3rd",
+     "detail": "11:25",
+     "period": 3,
      "start_utc": "2026-12-22T00:00Z",
      "network": "NBCSN",
      "note": "",
@@ -7575,9 +7573,13 @@
       "school": "Cleveland",
       "mascot": "Cavaliers",
       "rank": null,
-      "score": "0",
+      "score": "53",
       "record": "12-17",
-      "periods": [],
+      "periods": [
+       "31",
+       "22",
+       "0"
+      ],
       "id": "5",
       "color": "#860038",
       "alt_color": "#bc945c"
@@ -7589,9 +7591,13 @@
       "school": "New York",
       "mascot": "Knicks",
       "rank": null,
-      "score": "0",
+      "score": "49",
       "record": "15-13",
-      "periods": [],
+      "periods": [
+       "22",
+       "25",
+       "2"
+      ],
       "id": "18",
       "color": "#1d428a",
       "alt_color": "#f58426"
@@ -7602,29 +7608,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.5597222222222222,
      "venue_indoor": true,
      "venue": "Rocket Arena",
      "venue_id": "3417",
      "venue_city": "Cleveland",
      "venue_state": "OH",
      "venue_country": "",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "CLE -1.5",
-      "spread": -1.5,
-      "total": 218.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401910161",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/21 - 7:00 PM EST",
+     "status_short": "Halftime",
      "detail": "0.0",
-     "period": 0,
+     "period": 2,
      "start_utc": "2026-12-22T00:00Z",
      "network": "NBA League Pass",
      "note": "",
@@ -7635,9 +7635,12 @@
       "school": "Orlando",
       "mascot": "Magic",
       "rank": null,
-      "score": "0",
+      "score": "70",
       "record": "14-13",
-      "periods": [],
+      "periods": [
+       "38",
+       "32"
+      ],
       "id": "19",
       "color": "#0150b5",
       "alt_color": "#9ca0a3"
@@ -7649,9 +7652,12 @@
       "school": "Sacramento",
       "mascot": "Kings",
       "rank": null,
-      "score": "0",
+      "score": "49",
       "record": "4-23",
-      "periods": [],
+      "periods": [
+       "24",
+       "25"
+      ],
       "id": "23",
       "color": "#5a2d81",
       "alt_color": "#6a7a82"
@@ -7662,29 +7668,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.375,
      "venue_indoor": true,
      "venue": "Kia Center",
      "venue_id": "3432",
      "venue_city": "Orlando",
      "venue_state": "FL",
      "venue_country": "",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "ORL -11.5",
-      "spread": -11.5,
-      "total": 216.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401910162",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/21 - 7:30 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "6:23 - 2nd",
+     "detail": "6:23",
+     "period": 2,
      "start_utc": "2026-12-22T00:30Z",
      "network": "KUNP 16",
      "note": "",
@@ -7695,9 +7695,12 @@
       "school": "Brooklyn",
       "mascot": "Nets",
       "rank": null,
-      "score": "0",
+      "score": "47",
       "record": "10-18",
-      "periods": [],
+      "periods": [
+       "32",
+       "15"
+      ],
       "id": "17",
       "color": "#000000",
       "alt_color": "#ffffff"
@@ -7709,9 +7712,12 @@
       "school": "Portland",
       "mascot": "Trail Blazers",
       "rank": null,
-      "score": "0",
+      "score": "38",
       "record": "17-11",
-      "periods": [],
+      "periods": [
+       "26",
+       "12"
+      ],
       "id": "22",
       "color": "#e03a3e",
       "alt_color": "#000000"
@@ -7722,29 +7728,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.39361111111111113,
      "venue_indoor": true,
      "venue": "Barclays Center",
      "venue_id": "3559",
      "venue_city": "Brooklyn",
      "venue_state": "NY",
      "venue_country": "",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "POR -9.5",
-      "spread": 9.5,
-      "total": 221.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401910163",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/21 - 7:30 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "5:11 - 2nd",
+     "detail": "5:11",
+     "period": 2,
      "start_utc": "2026-12-22T00:30Z",
      "network": "NBA League Pass",
      "note": "",
@@ -7755,9 +7755,12 @@
       "school": "Miami",
       "mascot": "Heat",
       "rank": null,
-      "score": "0",
+      "score": "57",
       "record": "19-9",
-      "periods": [],
+      "periods": [
+       "40",
+       "17"
+      ],
       "id": "14",
       "color": "#98002e",
       "alt_color": "#000000"
@@ -7769,9 +7772,12 @@
       "school": "Chicago",
       "mascot": "Bulls",
       "rank": null,
-      "score": "0",
+      "score": "49",
       "record": "12-16",
-      "periods": [],
+      "periods": [
+       "28",
+       "21"
+      ],
       "id": "4",
       "color": "#ce1141",
       "alt_color": "#000000"
@@ -7782,29 +7788,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.4136111111111111,
      "venue_indoor": true,
      "venue": "Kaseya Center",
      "venue_id": "3438",
      "venue_city": "Miami",
      "venue_state": "FL",
      "venue_country": "",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "MIA -7.5",
-      "spread": -7.5,
-      "total": 235.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401910164",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/21 - 8:00 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "4:05 - 1st",
+     "detail": "4:05",
+     "period": 1,
      "start_utc": "2026-12-22T01:00Z",
      "network": "Arizona's Family CBS5",
      "note": "",
@@ -7815,9 +7815,11 @@
       "school": "Minnesota",
       "mascot": "Timberwolves",
       "rank": null,
-      "score": "0",
+      "score": "14",
       "record": "20-9",
-      "periods": [],
+      "periods": [
+       "14"
+      ],
       "id": "16",
       "color": "#266092",
       "alt_color": "#79bc43"
@@ -7829,9 +7831,11 @@
       "school": "Phoenix",
       "mascot": "Suns",
       "rank": null,
-      "score": "0",
+      "score": "20",
       "record": "14-14",
-      "periods": [],
+      "periods": [
+       "20"
+      ],
       "id": "21",
       "color": "#29127a",
       "alt_color": "#e56020"
@@ -7842,29 +7846,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.18194444444444446,
      "venue_indoor": true,
      "venue": "Target Center",
      "venue_id": "2029",
      "venue_city": "Minneapolis",
      "venue_state": "MN",
      "venue_country": "",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "MIN -8.5",
-      "spread": -8.5,
-      "total": 220.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401910165",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/21 - 8:00 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "4:19 - 1st",
+     "detail": "4:19",
+     "period": 1,
      "start_utc": "2026-12-22T01:00Z",
      "network": "GCSEN",
      "note": "",
@@ -7875,9 +7873,11 @@
       "school": "New Orleans",
       "mascot": "Pelicans",
       "rank": null,
-      "score": "0",
+      "score": "21",
       "record": "8-22",
-      "periods": [],
+      "periods": [
+       "21"
+      ],
       "id": "3",
       "color": "#0a2240",
       "alt_color": "#b4975a"
@@ -7889,9 +7889,11 @@
       "school": "Memphis",
       "mascot": "Grizzlies",
       "rank": null,
-      "score": "0",
+      "score": "22",
       "record": "19-11",
-      "periods": [],
+      "periods": [
+       "22"
+      ],
       "id": "29",
       "color": "#5d76a9",
       "alt_color": "#12173f"
@@ -7902,29 +7904,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.17805555555555555,
      "venue_indoor": true,
      "venue": "Smoothie King Center",
      "venue_id": "985",
      "venue_city": "New Orleans",
      "venue_state": "LA",
      "venue_country": "",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "MEM -4.5",
-      "spread": 4.5,
-      "total": 228.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401910166",
      "league": "NBA",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/21 - 8:00 PM EST",
-     "detail": "0.0",
-     "period": 0,
+     "status_short": "3:56 - 1st",
+     "detail": "3:56",
+     "period": 1,
      "start_utc": "2026-12-22T01:00Z",
      "network": "MyMi",
      "note": "",
@@ -7935,9 +7931,11 @@
       "school": "San Antonio",
       "mascot": "Spurs",
       "rank": null,
-      "score": "0",
+      "score": "17",
       "record": "24-6",
-      "periods": [],
+      "periods": [
+       "20"
+      ],
       "id": "24",
       "color": "#000000",
       "alt_color": "#c4ced4"
@@ -7949,9 +7947,11 @@
       "school": "Milwaukee",
       "mascot": "Bucks",
       "rank": null,
-      "score": "0",
+      "score": "11",
       "record": "5-25",
-      "periods": [],
+      "periods": [
+       "11"
+      ],
       "id": "15",
       "color": "#00471b",
       "alt_color": "#eee1c6"
@@ -7962,20 +7962,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.18444444444444444,
      "venue_indoor": true,
      "venue": "Frost Bank Center",
      "venue_id": "780",
      "venue_city": "San Antonio",
      "venue_state": "TX",
      "venue_country": "",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "SA -11.5",
-      "spread": -11.5,
-      "total": 223.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401910167",
@@ -8033,7 +8027,7 @@
       "provider": "DraftKings",
       "detail": "LAL -9.5",
       "spread": -9.5,
-      "total": 230.5,
+      "total": 232.5,
       "favorite": "home"
      }
     },
@@ -8091,9 +8085,9 @@
      "venue_country": "",
      "line": {
       "provider": "DraftKings",
-      "detail": "DEN -11.5",
-      "spread": 11.5,
-      "total": 230.5,
+      "detail": "DEN -10.5",
+      "spread": 10.5,
+      "total": 229.5,
       "favorite": "away"
      }
     }
@@ -8168,11 +8162,11 @@
     {
      "id": "401892979",
      "league": "NHL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/21 - 7:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "7:11 - 2nd",
+     "detail": "7:11",
+     "period": 2,
      "start_utc": "2026-12-22T00:00Z",
      "network": "ESPN+",
      "note": "",
@@ -8183,9 +8177,12 @@
       "school": "Florida",
       "mascot": "Panthers",
       "rank": null,
-      "score": "0",
+      "score": "2",
       "record": "21-10-5",
-      "periods": [],
+      "periods": [
+       "2",
+       "0"
+      ],
       "id": "26",
       "color": "#e51937",
       "alt_color": "#002d62"
@@ -8197,9 +8194,12 @@
       "school": "St. Louis",
       "mascot": "Blues",
       "rank": null,
-      "score": "0",
+      "score": "4",
       "record": "19-14-4",
-      "periods": [],
+      "periods": [
+       "3",
+       "1"
+      ],
       "id": "19",
       "color": "#0070b9",
       "alt_color": "#fdb71a"
@@ -8210,29 +8210,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.5469444444444445,
      "venue_indoor": true,
      "venue": "Amerant Bank Arena",
      "venue_id": "1840",
      "venue_city": "Sunrise",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "FLA -225",
-      "spread": -1.5,
-      "total": 6.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401892980",
      "league": "NHL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/21 - 7:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "7:04 - 2nd",
+     "detail": "7:04",
+     "period": 2,
      "start_utc": "2026-12-22T00:00Z",
      "network": "NBC Sports Phil",
      "note": "",
@@ -8243,9 +8237,12 @@
       "school": "Philadelphia",
       "mascot": "Flyers",
       "rank": null,
-      "score": "0",
+      "score": "2",
       "record": "15-17-6",
-      "periods": [],
+      "periods": [
+       "1",
+       "1"
+      ],
       "id": "15",
       "color": "#fe5823",
       "alt_color": "#000000"
@@ -8257,9 +8254,12 @@
       "school": "Columbus",
       "mascot": "Blue Jackets",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "16-17-1",
-      "periods": [],
+      "periods": [
+       "0",
+       "1"
+      ],
       "id": "29",
       "color": "#002d62",
       "alt_color": "#e31937"
@@ -8270,20 +8270,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.5488888888888889,
      "venue_indoor": true,
      "venue": "Xfinity Mobile Arena",
      "venue_id": "1845",
      "venue_city": "Philadelphia",
      "venue_state": "PA",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "CBJ -112",
-      "spread": 1.5,
-      "total": 5.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401892981",
