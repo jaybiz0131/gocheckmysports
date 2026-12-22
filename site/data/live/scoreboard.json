@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T21:56:42Z",
+ "fetched_at": "2026-12-22T22:01:42Z",
  "leagues": [
   {
    "league": "NFL",
@@ -3491,9 +3491,9 @@
     {
      "id": "401874409",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "End of 4th",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
      "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-22T18:30Z",
@@ -3507,7 +3507,7 @@
       "mascot": "RedHawks",
       "rank": null,
       "score": "28",
-      "record": "8-4",
+      "record": "9-4",
       "periods": [
        "0",
        "7",
@@ -3526,7 +3526,7 @@
       "mascot": "Blue Hens",
       "rank": null,
       "score": "9",
-      "record": "6-6",
+      "record": "6-7",
       "periods": [
        "0",
        "3",
@@ -3558,18 +3558,19 @@
       }
      ],
      "situation": "",
-     "possession": "193",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 0,
-     "progress": 1.0,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Juan Ram\u00f3n Loubriel Stadium",
      "venue_id": "11946",
      "venue_city": "Bayamon",
      "venue_state": "",
      "venue_country": "Puerto Rico",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-22T22:01:42Z"
     },
     {
      "id": "401874410",
@@ -4984,7 +4985,7 @@
       "provider": "Draft Kings",
       "detail": "UL -3",
       "spread": 3.0,
-      "total": 48.5,
+      "total": 49.5,
       "favorite": "away"
      }
     },
