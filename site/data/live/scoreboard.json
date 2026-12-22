@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T22:01:42Z",
+ "fetched_at": "2026-12-22T22:06:42Z",
  "leagues": [
   {
    "league": "NFL",
@@ -3575,11 +3575,11 @@
     {
      "id": "401874410",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/22 - 5:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "15:00 - 1st",
+     "detail": "15:00",
+     "period": 1,
      "start_utc": "2026-12-22T22:00Z",
      "network": "ESPN",
      "note": "StaffDNA Cure Bowl",
@@ -3592,7 +3592,9 @@
       "rank": null,
       "score": "0",
       "record": "9-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "290",
       "color": "#041e42",
       "alt_color": "#a3aaae"
@@ -3606,50 +3608,27 @@
       "rank": null,
       "score": "0",
       "record": "11-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2649",
       "color": "#0b2240",
       "alt_color": "#ffcd00"
      },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Richter",
-       "line": "3153 YDS, 22 TD, 4 INT",
-       "team": "2649"
-      },
-      {
-       "cat": "RUSH",
-       "name": "C. Miller",
-       "line": "190 CAR, 1021 YDS, 10 TD",
-       "team": "2649"
-      },
-      {
-       "cat": "REC",
-       "name": "A. Dabbs",
-       "line": "62 REC, 923 YDS, 9 TD",
-       "team": "2649"
-      }
-     ],
-     "situation": "",
+     "leaders": [],
+     "situation": "1st & 10 at TOL 25",
      "possession": "",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": false,
      "venue": "Acrisure Bounce House",
      "venue_id": "3652",
      "venue_city": "Orlando",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "GASO -13.5",
-      "spread": -13.5,
-      "total": 51.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874411",
