@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T22:11:41Z",
+ "fetched_at": "2026-12-22T22:16:41Z",
  "leagues": [
   {
    "league": "NFL",
@@ -3489,6 +3489,83 @@
    "league": "CFB",
    "games": [
     {
+     "id": "401874410",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "10:14 - 1st",
+     "detail": "10:14",
+     "period": 1,
+     "start_utc": "2026-12-22T22:00Z",
+     "network": "ESPN",
+     "note": "StaffDNA Cure Bowl",
+     "home": {
+      "abbr": "GASO",
+      "full": "Georgia Southern Eagles",
+      "name": "GA Southern",
+      "school": "Georgia Southern",
+      "mascot": "Eagles",
+      "rank": null,
+      "score": "0",
+      "record": "9-4",
+      "periods": [
+       "0"
+      ],
+      "id": "290",
+      "color": "#041e42",
+      "alt_color": "#a3aaae"
+     },
+     "away": {
+      "abbr": "TOL",
+      "full": "Toledo Rockets",
+      "name": "Toledo",
+      "school": "Toledo",
+      "mascot": "Rockets",
+      "rank": null,
+      "score": "0",
+      "record": "11-2",
+      "periods": [
+       "0"
+      ],
+      "id": "2649",
+      "color": "#0b2240",
+      "alt_color": "#ffcd00"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Johnson",
+       "line": "3/4, 29 YDS",
+       "team": "290"
+      },
+      {
+       "cat": "RUSH",
+       "name": "C. Walendzak",
+       "line": "1 CAR, 6 YDS",
+       "team": "2649"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Dallas",
+       "line": "2 REC, 15 YDS",
+       "team": "290"
+      }
+     ],
+     "situation": "1st & 10 at TOL 20",
+     "possession": "2649",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.07944444444444446,
+     "venue_indoor": false,
+     "venue": "Acrisure Bounce House",
+     "venue_id": "3652",
+     "venue_city": "Orlando",
+     "venue_state": "FL",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401874409",
      "league": "CFB",
      "state": "post",
@@ -3571,83 +3648,6 @@
      "venue_country": "Puerto Rico",
      "line": null,
      "final_seen_utc": "2026-12-22T22:01:42Z"
-    },
-    {
-     "id": "401874410",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "11:30 - 1st",
-     "detail": "11:30",
-     "period": 1,
-     "start_utc": "2026-12-22T22:00Z",
-     "network": "ESPN",
-     "note": "StaffDNA Cure Bowl",
-     "home": {
-      "abbr": "GASO",
-      "full": "Georgia Southern Eagles",
-      "name": "GA Southern",
-      "school": "Georgia Southern",
-      "mascot": "Eagles",
-      "rank": null,
-      "score": "0",
-      "record": "9-4",
-      "periods": [
-       "0"
-      ],
-      "id": "290",
-      "color": "#041e42",
-      "alt_color": "#a3aaae"
-     },
-     "away": {
-      "abbr": "TOL",
-      "full": "Toledo Rockets",
-      "name": "Toledo",
-      "school": "Toledo",
-      "mascot": "Rockets",
-      "rank": null,
-      "score": "0",
-      "record": "11-2",
-      "periods": [
-       "0"
-      ],
-      "id": "2649",
-      "color": "#0b2240",
-      "alt_color": "#ffcd00"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "M. Johnson",
-       "line": "3/3, 29 YDS",
-       "team": "290"
-      },
-      {
-       "cat": "RUSH",
-       "name": "C. Walendzak",
-       "line": "1 CAR, 6 YDS",
-       "team": "2649"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Dallas",
-       "line": "2 REC, 15 YDS",
-       "team": "290"
-      }
-     ],
-     "situation": "2nd & 9 at TOL 42",
-     "possession": "290",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.05833333333333332,
-     "venue_indoor": false,
-     "venue": "Acrisure Bounce House",
-     "venue_id": "3652",
-     "venue_city": "Orlando",
-     "venue_state": "FL",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401874411",
@@ -6482,8 +6482,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "FLA -2.5",
-      "spread": 2.5,
+      "detail": "FLA -3",
+      "spread": 3.0,
       "total": 47.5,
       "favorite": "away"
      }
