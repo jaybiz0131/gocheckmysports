@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T18:31:42Z",
+ "fetched_at": "2026-12-22T18:36:42Z",
  "leagues": [
   {
    "league": "NFL",
@@ -3491,11 +3491,11 @@
     {
      "id": "401874409",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/22 - 1:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "12:52 - 1st",
+     "detail": "12:52",
+     "period": 1,
      "start_utc": "2026-12-22T18:30Z",
      "network": "ESPN",
      "note": "Sanders Grossman Law Puerto Rico Bowl",
@@ -3508,7 +3508,9 @@
       "rank": null,
       "score": "0",
       "record": "8-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "193",
       "color": "#c41230",
       "alt_color": "#ffffff"
@@ -3522,7 +3524,9 @@
       "rank": null,
       "score": "0",
       "record": "6-6",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "48",
       "color": "#00539f",
       "alt_color": "#ffd200"
@@ -3531,41 +3535,35 @@
       {
        "cat": "PASS",
        "name": "N. Minicucci",
-       "line": "2795 YDS, 23 TD, 5 INT",
+       "line": "1/1, 10 YDS",
        "team": "48"
       },
       {
        "cat": "RUSH",
-       "name": "R. Nelson",
-       "line": "123 CAR, 578 YDS, 4 TD",
-       "team": "193"
+       "name": "N. Minicucci",
+       "line": "2 CAR, -4 YDS",
+       "team": "48"
       },
       {
        "cat": "REC",
-       "name": "S. Wilson",
-       "line": "71 REC, 863 YDS, 5 TD",
+       "name": "D. Lewis",
+       "line": "1 REC, 10 YDS",
        "team": "48"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "4th & 4 at DEL 31",
+     "possession": "48",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.03555555555555556,
      "venue_indoor": false,
      "venue": "Juan Ram\u00f3n Loubriel Stadium",
      "venue_id": "11946",
      "venue_city": "Bayamon",
      "venue_state": "",
      "venue_country": "Puerto Rico",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "DEL -4",
-      "spread": 4.0,
-      "total": 58.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401874410",
