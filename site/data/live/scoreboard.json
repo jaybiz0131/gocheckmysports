@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T22:06:42Z",
+ "fetched_at": "2026-12-22T22:11:41Z",
  "leagues": [
   {
    "league": "NFL",
@@ -3577,8 +3577,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "15:00 - 1st",
-     "detail": "15:00",
+     "status_short": "11:30 - 1st",
+     "detail": "11:30",
      "period": 1,
      "start_utc": "2026-12-22T22:00Z",
      "network": "ESPN",
@@ -3615,13 +3615,32 @@
       "color": "#0b2240",
       "alt_color": "#ffcd00"
      },
-     "leaders": [],
-     "situation": "1st & 10 at TOL 25",
-     "possession": "",
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Johnson",
+       "line": "3/3, 29 YDS",
+       "team": "290"
+      },
+      {
+       "cat": "RUSH",
+       "name": "C. Walendzak",
+       "line": "1 CAR, 6 YDS",
+       "team": "2649"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Dallas",
+       "line": "2 REC, 15 YDS",
+       "team": "290"
+      }
+     ],
+     "situation": "2nd & 9 at TOL 42",
+     "possession": "290",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.02,
+     "progress": 0.05833333333333332,
      "venue_indoor": false,
      "venue": "Acrisure Bounce House",
      "venue_id": "3652",
@@ -7924,7 +7943,7 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "NJ -162",
+      "detail": "NJ -155",
       "spread": 1.5,
       "total": 6.5,
       "favorite": "away"
