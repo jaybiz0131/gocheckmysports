@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T22:31:26Z",
+ "fetched_at": "2026-12-23T22:36:26Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1360,11 +1360,11 @@
     {
      "id": "401874413",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/23 - 5:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "14:59 - 1st",
+     "detail": "14:59",
+     "period": 1,
      "start_utc": "2026-12-23T22:30Z",
      "network": "ESPN",
      "note": "Lockheed Martin Armed Forces Bowl",
@@ -1377,7 +1377,9 @@
       "rank": null,
       "score": "0",
       "record": "9-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2005",
       "color": "",
       "alt_color": "#ffffff"
@@ -1391,50 +1393,27 @@
       "rank": null,
       "score": "0",
       "record": "11-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2636",
       "color": "#0c2340",
       "alt_color": "#f15a22"
      },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "O. McCown",
-       "line": "2735 YDS, 18 TD, 8 INT",
-       "team": "2636"
-      },
-      {
-       "cat": "RUSH",
-       "name": "W. Henderson III",
-       "line": "181 CAR, 975 YDS, 5 TD",
-       "team": "2636"
-      },
-      {
-       "cat": "REC",
-       "name": "M. Anderson",
-       "line": "41 REC, 516 YDS, 5 TD",
-       "team": "2636"
-      }
-     ],
-     "situation": "",
+     "leaders": [],
+     "situation": "1st & 10 at AF 25",
      "possession": "",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": false,
      "venue": "Amon G. Carter Stadium",
      "venue_id": "3616",
      "venue_city": "Fort Worth",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "AF -8.5",
-      "spread": -8.5,
-      "total": 52.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401915245",
@@ -1511,7 +1490,7 @@
       "provider": "DraftKings",
       "detail": "ORST -1.5",
       "spread": -1.5,
-      "total": 64.5,
+      "total": 65.5,
       "favorite": "home"
      }
     },
