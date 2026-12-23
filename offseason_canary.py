@@ -86,12 +86,13 @@ def draw(now, sbd, doc=DOC, pages=("home", "scores", "watch")):
     import build_manifest as bm
     import site_build as sb
     names = ("_NOW_CACHE", "SB_DATA", "W2W_DATA", "W2W_LIVE", "MANIFEST", "CX_DATA", "GAME_PAGE_IDS", "HOME_HIDE",
-             "IA_BOARD", "BOARD_IDS", "_off_doc")
+             "IA_BOARD", "BOARD_IDS", "_off_doc", "LANE_QUIET", "EDITION_LATEST")
     keep = {n: getattr(sb, n) for n in names}
     try:
         sb._NOW_CACHE = _u(now)
         sb.SB_DATA, sb.W2W_DATA, sb.W2W_LIVE, sb.CX_DATA, sb.IA_BOARD = sbd, None, True, None, None
         sb._off_doc = lambda: copy.deepcopy(doc)
+        sb.LANE_QUIET, sb.EDITION_LATEST = {}, None
         sb.MANIFEST = bm.build(sb._build_now(), sbd, None)
         sb.BOARD_IDS = {str(g["id"]) for _k, g in sb.board_games(sbd)}
         sb.GAME_PAGE_IDS = {str(g["id"]) for g in sb._offs.games(sbd) if sb._has_game_page(g)}
@@ -102,6 +103,8 @@ def draw(now, sbd, doc=DOC, pages=("home", "scores", "watch")):
             out["scores"] = sb.render_scores_pages(sbd, {}, "").get("/scores.html") or ""
         if "watch" in pages:
             out["watch"] = sb.render_watch_next(None, [], "")
+        if "wire" in pages:
+            out["wire"] = sb.render_wire([], "", sb._NOW_CACHE) or ""
         return out
     finally:
         for n, v in keep.items():
@@ -369,6 +372,27 @@ def report_cases():
     return f
 
 
+def empty_cases():
+    """March 10: a week with no game and no final inside the Wire's window. Nothing on the home is about tonight, and
+    no tab or button stands over an empty board; the gate's count check takes the page for what it is."""
+    import honest_canary as hc
+    f = []
+    now = "2027-03-10T15:00:00Z"
+    p = draw(now, reading(now, {"NFL": FIN}, []), pages=("home", "wire"))
+    for name in ("home", "wire"):
+        if "tonight" in text(p[name]):
+            f.append(f"offseason: March 10: the {name} page says it is back after tonight's games")
+    if "Games return Friday, March 26" not in text(p["home"]) or "Games return Friday, March 26" not in text(p["wire"]):
+        f.append("offseason: March 10: the home or the Wire does not say when games return")
+    if 'class="tk-tab wb-t' in p["home"] or 'class="lens"' in p["home"]:
+        f.append("offseason: March 10: a day tab or a Show button stands over a week with no game")
+    if hc.home_page(p["home"]):
+        f.append(f"offseason: March 10: the count check fails a week with no game ({hc.home_page(p['home'])[0]})")
+    if not hc.home_page(p["home"].replace("wb-none", "wb-x")) or not hc.home_page(p["home"] + '<article class="tk-c" data-gid="1">'):
+        f.append("offseason: the count check passes a home with no tabs that does not say it has no game")
+    return f
+
+
 def fantasy_cases():
     """With no NFL week in the schedule file, the inactives page's heading names no week. It read "Week None"."""
     import site_build as sb
@@ -388,7 +412,7 @@ def fantasy_cases():
 
 def offseason_canary():
     f = []
-    for part in (super_cases, block_cases, switch_cases, morning_cases, file_cases, feed_cases, report_cases, fantasy_cases):
+    for part in (super_cases, block_cases, switch_cases, morning_cases, file_cases, feed_cases, report_cases, empty_cases, fantasy_cases):
         try:
             with contextlib.redirect_stdout(io.StringIO()):       # the reads this fails on purpose say so
                 f += part()

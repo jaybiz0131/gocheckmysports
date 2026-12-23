@@ -5848,6 +5848,7 @@ def lens_control():
     those two buttons are not drawn over it: each would answer with nothing.
     """
     wk = [g for _k, g in board_games(SB_DATA)] if SB_DATA else []
+    wk = wk or [g for L in (SB_DATA or {}).get("leagues") or [] for g in L.get("games") or []]     # else the last week played
     spring = bool(wk) and all(g.get("league") == "UFL" for g in wk)
     bs = "".join(
         f'<button type="button" class="lens-b{" on" if k == "all" else ""}" '
@@ -7669,7 +7670,7 @@ def render_wire(items, dateline, now=None):
             "with the time it happened.",
             "News",
             '<section class="page wrap wr-page"><div class="wr-head"><h1>The Wire</h1></div>'
-            f'<p class="bd-src wr-none">{esc(WIRE_EMPTY)}</p></section>',
+            f'<p class="bd-src wr-none">{esc((return_line(SB_DATA) if _offs.mode(SB_DATA, _build_now()) == "next" else "") or WIRE_EMPTY)}</p></section>',
             dateline, path="/wire.html")
     body, day = [], None
     for r in rows:
@@ -11548,6 +11549,9 @@ def week_board(sb):
             f'<a class="tk-tab" href="#win-{_WIN_ID[w]}">{esc(_carriage.WINDOW_LABEL[w])}'
             f'<small>{sw[w]}</small></a>'
             for w in _carriage.WINDOW_ORDER if w in sw) + '</div>'
+    # a week with no game has no day to choose and no card to read four ways
+    tabrow = "" if not all_games else (f'<div class="sb-tabrow"><div class="tk-tabs wb-tabs">{"".join(tab_html)}</div></div>\n'
+                                       f'    {win_html}\n    {lens_control()}')
     count_line = _mf_count_line(BOARD_LEAGUES)
     _orn = _sb_ornament([g for _k, g in all_games])
     claim = _board_claim(sb)
@@ -11564,9 +11568,7 @@ def week_board(sb):
         <span class="sb-stamp" data-mf="stamp"{_asof_attr()}>{esc(_asof_line())}</span>
       </span>
     </div>
-    <div class="sb-tabrow"><div class="tk-tabs wb-tabs">{"".join(tab_html)}</div></div>
-    {win_html}
-    {lens_control()}
+    {tabrow}
     {pins_panel()}
   </div>
   {_orn}
@@ -12119,6 +12121,8 @@ def home_lead(items, now=None):
         return (f'<section class="cr hl" data-lead="finals"><span class="bd-eyebrow">The Wire</span>'
                 f'<h2 class="cr-h">Latest finals</h2><ul class="cr-list">{lis}</ul>'
                 f'<p class="cr-src"><a href="/wire.html">All</a></p></section>')
+    if _offs.mode(SB_DATA, now) == "next":
+        return ""        # football all year: no game tonight to be back after; the board above says when games return
     return (f'<section class="cr hl" data-lead="empty"><span class="bd-eyebrow">The Wire</span>'
             f'<h2 class="cr-h">Latest finals</h2><p class="cr-lead">{esc(WIRE_EMPTY)}</p></section>')
 

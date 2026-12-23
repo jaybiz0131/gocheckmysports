@@ -112,6 +112,8 @@ def board_cases():
     p = oc.draw("2027-06-15T15:00:00Z", oc.reading("2027-06-15T15:00:00Z", {"UFL": [done]}, []))
     if not oc.is_block(p["home"]) or not _card(p["scores"], "ub"):
         f.append("ufl: June 15: the home does not open on Next in football, or Scores not on the title game")
+    if re.findall(r'class="lens-b[^"]*" data-lens="(\w+)"', p["scores"]) != ["all", "watch"]:
+        f.append("ufl: June 15: Scores offers a Lines or a Fantasy button over the title game alone")
     return f
 
 

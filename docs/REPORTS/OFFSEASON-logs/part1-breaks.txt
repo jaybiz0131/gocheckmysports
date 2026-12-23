@@ -1,5 +1,10 @@
 Each line: the break planted, one at a time; the canary's failures and the first one. python3 offseason_canary.py, December 23, 2026.
 
+RED   empty week: tonight on the home -> 1 | offseason: March 10: the home page says it is back after tonight's games
+RED   empty week: tonight on the Wire -> 2 | offseason: March 10: the wire page says it is back after tonight's games
+RED   empty week: tabs over nothing -> 1 | offseason: March 10: a day tab or a Show button stands over a week with no game
+RED   empty week: the count check fails it -> 1 | offseason: March 10: the count check fails a week with no game (honest counts: the home carries no day tabs or no day sections)
+RED   empty week: the count check passes anything -> 1 | offseason: the count check passes a home with no tabs that does not say it has no game
 RED   Week None on the inactives page -> 1 | offseason: with the week read as None the inactives page's switch reads '<span class="st-nav-a on">Week None</span><a class="st-nav-a" href="/fantasy/inactives/week-
 RED   Week None on the earlier lists -> 1 | offseason: with the week read as None the inactives earlier lists reads '\n    <a class="st-nav-a" href="/fantasy/inactives.html">This week</a>\n    <span class="st-
 RED   an empty conditions report -> 3 | offseason: with no game on the board the conditions report exits 0 and publishes 1 file(s), expected 0
