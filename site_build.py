@@ -5843,12 +5843,17 @@ def lens_control():
     No script, no lens: the control ships hidden and the hiding is done by CSS keyed on
     an attribute only the script sets, so a reader without JavaScript sees the whole
     card and no dead buttons. That is also what a crawler sees.
+
+    A week of UFL games alone has no line and nothing of fantasy's (Jack, December 16, 2026), so
+    those two buttons are not drawn over it: each would answer with nothing.
     """
+    wk = [g for _k, g in board_games(SB_DATA)] if SB_DATA else []
+    spring = bool(wk) and all(g.get("league") == "UFL" for g in wk)
     bs = "".join(
         f'<button type="button" class="lens-b{" on" if k == "all" else ""}" '
         f'data-lens="{k}" aria-pressed="{"true" if k == "all" else "false"}" '
         f'title="{esc(why)}">{esc(label)}</button>'
-        for k, label, why in LENSES)
+        for k, label, why in LENSES if not (spring and k in ("lines", "fantasy")))
     return ('<div class="lens" role="group" hidden '
             'aria-label="Choose which facts each card shows">'
             f'<span class="lens-k">Show</span>{bs}</div>')
@@ -6408,7 +6413,7 @@ LENS_JS = """<script>(function(){
   }
 
   function read(){
-    try { var v = localStorage.getItem(KEY); return OK[v] ? v : 'all'; }
+    try { var v = localStorage.getItem(KEY); return OK[v] && groups[0].querySelector('[data-lens="'+v+'"]') ? v : 'all'; }
     catch (e) { return 'all'; }
   }
 

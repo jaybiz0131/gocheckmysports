@@ -25,7 +25,7 @@ Wednesday, December 23, 2026. Jack's ruling of December 16: football all year, i
 
 **The forecast.** The conditions service this site uses for the NFL and college knows one UFL stadium of ten, so the build reads the National Weather Service directly at each stadium's coordinates (`data/ufl-stadiums.json`, from OpenStreetMap). The marks on the plates use the same limits as every other game: wind of 15 mph, a 40 percent chance of rain, a feel under 32 or over 90 degrees.
 
-**Tests.** `ufl_canary.py`, row 60o, runs in the gate. Thirty-seven breaks were planted, one at a time, and the canary went red on every one: `OFFSEASON-logs/part2-breaks.txt`. The pages were also built from the UFL's real 2026 games, moved 364 days to the 2027 dates.
+**Tests.** `ufl_canary.py`, row 60o, runs in the gate. Thirty-eight breaks were planted, one at a time, and the canary went red on every one: `OFFSEASON-logs/part2-breaks.txt`. The pages were also built from the UFL's real 2026 games, moved 364 days to the 2027 dates.
 
 **What to know.**
 

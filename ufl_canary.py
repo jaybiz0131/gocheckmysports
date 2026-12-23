@@ -70,6 +70,8 @@ def board_cases():
         if 'href="/games/u1.html"' not in p["home"]:
             f.append(f"ufl: March 26 {name}: the home does not link the opener's game page")
         for page, html in p.items():
+            if re.findall(r'class="lens-b[^"]*" data-lens="(\w+)"', html) != ["all", "watch"]:
+                f.append(f"ufl: the {page} page offers a Lines or a Fantasy button over a week that has neither")
             if "/teams/" in re.sub(r"(?s)<script.*?</script>", "", _card(html, "u1")):
                 f.append(f"ufl: the {page} card links a team page")
     # Where to Watch and the game page

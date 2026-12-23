@@ -2804,7 +2804,9 @@ def layer1_canary():
     # that belong to every lens declare nothing, because a part that wrongly declares one
     # disappears under the other three and the page still builds and still looks right on
     # the lens it was written for.
+    _sbd_lens, _sb.SB_DATA = _sb.SB_DATA, None      # the control itself, not this week's: a week of UFL games alone draws two
     _lc = _sb.lens_control()
+    _sb.SB_DATA = _sbd_lens
     _check(" hidden" in _lc, fails,
            "B-3 canary: the lens control does not ship hidden, so a reader with no "
            "JavaScript is shown four buttons that do nothing")
