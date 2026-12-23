@@ -298,9 +298,9 @@ def feed_cases():
     import scoreboard as scb
     import scores_pulse as sp
     f = []
-    want = ["NFL", "CFB"]
+    want = {"scoreboard.py": ["NFL", "CFB", "UFL"], "scores_pulse.py": ["NFL", "CFB"]}
     for name, got in (("scoreboard.py", [r[0] for r in scb.LEAGUES]), ("scores_pulse.py", [r[0] for r in sp.LEAGUES])):
-        if got != want:
+        if got != want[name]:
             f.append(f"offseason: {name} reads {got}; the ruling is football and nothing else")
     now = _u("2027-06-15T15:00:00Z")
     old = _g("jun26", "DC", "LOU", "2026-06-13T19:00:00Z", "post", "21", "20")

@@ -26,7 +26,8 @@ STALE_MIN = 10
 FAR_HOURS = 48
 TABS = ("live", "upcoming", "final")
 # (periods in regulation, minutes in one) for the leagues whose clocks the feed runs
-PERIODS = {"NFL": (4, 15), "CFB": (4, 15), "NBA": (4, 12), "WNBA": (4, 10), "NHL": (3, 20)}
+PERIODS = {"NFL": (4, 15), "CFB": (4, 15), "UFL": (4, 15), "NBA": (4, 12), "WNBA": (4, 10), "NHL": (3, 20)}
+from ufl import junior as _junior      # noqa: E402  (a UFL game under any NFL or college game, in every tab)
 _ORD = {1: "1st", 2: "2nd", 3: "3rd", 4: "4th"}
 BIG = 10 ** 6
 
@@ -168,18 +169,18 @@ def remaining(g):
 
 def order_live(games, now, rank=lambda g: 99):
     """Least time remaining first, then the better poll rank, then kickoff. Stale games trail."""
-    return sorted(games, key=lambda g: (1 if is_stale(g, now) else 0, remaining(g), rank(g),
+    return sorted(games, key=lambda g: (_junior(g), 1 if is_stale(g, now) else 0, remaining(g), rank(g),
                                         g.get("start_utc") or ""))
 
 
 def order_upcoming(games, now, rank=lambda g: 99):
-    return sorted(games, key=lambda g: (g.get("start_utc") or "", rank(g)))
+    return sorted(games, key=lambda g: (_junior(g), g.get("start_utc") or "", rank(g)))
 
 
 def order_final(games, now, rank=lambda g: 99):
     """Newest final first by the time the desk saw it final; a final with no such time sorts by
     kickoff, after those that have one."""
-    return sorted(games, key=lambda g: (g.get("final_seen_utc") or "", g.get("start_utc") or ""),
+    return sorted(games, key=lambda g: (-_junior(g), g.get("final_seen_utc") or "", g.get("start_utc") or ""),
                   reverse=True)
 
 

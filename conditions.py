@@ -49,7 +49,7 @@ PUBLISHED = "https://gocheckmysports.com/data/conditions.json"
 UA = "GoCheckMySports build (desk@gocheckmysports.com)"
 TIMEOUT = 20
 ET = ZoneInfo("America/New_York")
-LEAGUE = {"NFL": "nfl", "CFB": "cfb"}
+LEAGUE = {"NFL": "nfl", "CFB": "cfb", "UFL": "ufl"}
 US = {"USA", "US", "United States"}
 
 ROOF_WORDS = {"open": "Open air", "retractable": "Retractable roof", "fixed": "Roof", "indoor": "Indoor"}
@@ -250,7 +250,7 @@ def entry(game, row, status, ans):
     if row:
         e["stadium"] = {k: row.get(k) for k in ("slug", "espn_venue_id", "name", "city", "state",
                                                 "roof", "orientation_deg")}
-        e["stadium"]["page"] = f"https://gocheckmyweather.com/stadiums/{row.get('slug')}.html"
+        e["stadium"]["page"] = f"https://gocheckmyweather.com/stadiums/{row['slug']}.html" if row.get("slug") else ""
         e["roof"] = row.get("roof")
     ans = ans or {}
     if status == "out_of_range":
@@ -274,7 +274,7 @@ def entry(game, row, status, ans):
         e["credit"] = ans.get("credit")
         e["worker_at"] = (ans.get("worker_at") or {}).get("utc")
     if status in ("indoor", "forecast") and not e.get("credit") and row:
-        e["credit"] = {"text": "Conditions by GoCheckMyWeather, NWS",
+        e["credit"] = {"text": "Conditions by GoCheckMyWeather, NWS" if e["stadium"]["page"] else "National Weather Service",
                        "url": e["stadium"]["page"]}
     e["words"] = words(e)
     return roofed_entry(e)
@@ -299,8 +299,11 @@ def game_key(g):
     return str(g.get("id") or "")
 
 
-def refresh(games, now=None, get=fetch, published=_published, log=print):
-    """Read the Worker for every board game and write OUT. Returns the payload."""
+def refresh(games, now=None, get=fetch, published=_published, log=print, spring=None):
+    """Read the Worker for every board game and write OUT. Returns the payload. A UFL game is read by
+    ufl.forecast (the Worker's stadium table has no UFL venue); `spring` is the canary's stand-in for it."""
+    import ufl
+    spring = spring or (lambda row, kick: ufl.forecast(row, kick, now))
     now = now or datetime.datetime.now(datetime.timezone.utc)
     code, st = get("/stadiums")
     rows = (st or {}).get("rows") or [] if code == 200 else []
@@ -318,10 +321,11 @@ def refresh(games, now=None, get=fetch, published=_published, log=print):
         if country and country not in US:
             out[key] = entry(g, None, "outside_nws", None)
             continue
-        if not rows:
+        own = g.get("league") == "UFL"
+        if not rows and not own:
             out[key] = entry(g, None, "error", None)
             continue
-        row = match_row(rows, g)
+        row = ufl.match(g) if own else match_row(rows, g)
         kick = _kick_param(g.get("start_utc"))
         if not row or not kick:
             out[key] = entry(g, None, "missing", None)
@@ -342,9 +346,12 @@ def refresh(games, now=None, get=fetch, published=_published, log=print):
             else:
                 out[key] = entry(g, row, "over", None)
             continue
-        q = urllib.parse.urlencode({"venue": row["espn_venue_id"], "kickoff": kick,
-                                    "league": LEAGUE[g["league"]]})
-        code, ans = get(f"/game?{q}")
+        if own:
+            code, ans = spring(row, kick)
+        else:
+            q = urllib.parse.urlencode({"venue": row["espn_venue_id"], "kickoff": kick,
+                                        "league": LEAGUE[g["league"]]})
+            code, ans = get(f"/game?{q}")
         ans = ans or {}
         if code == 200 and ans.get("roof") == "indoor":
             out[key] = entry(g, row, "indoor", ans)

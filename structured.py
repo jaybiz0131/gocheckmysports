@@ -13,8 +13,9 @@ import re
 from zoneinfo import ZoneInfo
 
 ET = ZoneInfo("America/New_York")
-SPORT = {"NFL": "American football", "CFB": "American football"}
-LEAGUE = {"NFL": "National Football League", "CFB": "NCAA Division I FBS football"}
+SPORT = {"NFL": "American football", "CFB": "American football", "UFL": "American football"}
+LEAGUE = {"NFL": "National Football League", "CFB": "NCAA Division I FBS football",
+          "UFL": "United Football League"}
 
 
 def _clean(s):

@@ -17,7 +17,7 @@ kicked off, so the cut is 4:00 AM ET):
   every day        the morning build, the first tick at or after 6:00 AM ET
   Sat and Sun      every 30 minutes from the first kickoff to the last final, then one at the final
   Mon and Thu      at each kickoff, at each halftime and at each final
-  other days       one after the last game of the night
+  other days       one after the last game of the night; so does a day whose only games are the UFL's
 
 THE RE-READ (S-DONE, November 25 2026). A build is a deploy and a deploy costs credits, so the
 builds above stay as they are. Between them, while a game window is on, every tick re-reads the
@@ -62,7 +62,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ET = ZoneInfo("America/New_York")
 UTC = datetime.timezone.utc
 
-LEAGUES = ("NFL", "CFB")      # the board's leagues (Program 7)
+LEAGUES = ("NFL", "CFB", "UFL")      # the board's leagues (Program 7; the UFL since the December 16, 2026 ruling)
 WEEKEND = (5, 6)              # Saturday, Sunday
 NIGHTS = (0, 3)               # Monday, Thursday
 EVERY_MIN = 30
@@ -142,6 +142,11 @@ def decide(now, cur, prev, last_build):
             and now < (_utc(g.get("start_utc")) or now) <= now + datetime.timedelta(hours=3)]
 
     wd = slate_day(now).weekday()
+    # a spring weekend: every build is a deploy, and the re-read already moves the scores every five minutes,
+    # so a day with UFL games alone builds like a weekday (the morning, and after the last final)
+    major = [g for g in gc.values() if g.get("league") != "UFL" and slate_day(_utc(g.get("start_utc")) or now) == slate_day(now)]
+    if not major and any(g.get("league") == "UFL" for g in gc.values()):
+        wd = None
     if wd in WEEKEND:
         if active and since >= EVERY_MIN - EARLY_MIN:
             return True, f"every {EVERY_MIN} minutes while {len(live) + len(unread)} game(s) are on"
