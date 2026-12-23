@@ -1,0 +1,100 @@
+{
+ "schema": 1,
+ "season": 2027,
+ "about": "Hand-kept dates for the weeks with no football. One row per event, each with the page it was read on and the day it was read. A day, a time or a channel is written only when that page publishes it; null reads \"date not set\" on the site and the rest is left off. `game` marks a day games are played. `out` is the day after which a row still without a date is dropped. Times are Eastern, 24 hour.",
+ "events": [
+  {
+   "id": "nfl-combine",
+   "name": "NFL combine",
+   "day": "2027-03-01",
+   "end": "2027-03-08",
+   "time_et": null,
+   "channel": null,
+   "place": "Indianapolis",
+   "source": "https://www.nfl.com/news/nfl-important-dates",
+   "read": "2026-12-23"
+  },
+  {
+   "id": "nfl-free-agency",
+   "name": "Free agency",
+   "day": "2027-03-11",
+   "end": null,
+   "time_et": "16:00",
+   "channel": null,
+   "place": "NFL",
+   "source": "https://www.nfl.com/news/nfl-important-dates",
+   "read": "2026-12-23"
+  },
+  {
+   "id": "ufl-opening-day",
+   "name": "UFL opening day",
+   "day": "2027-03-26",
+   "end": null,
+   "time_et": "20:00",
+   "channel": "FOX",
+   "place": "Louisville",
+   "game": true,
+   "source": "https://www.theufl.com/news/2027-ufl-season-to-kick-off-with-louisville-kings-on-fox-ufl-friday",
+   "read": "2026-12-23"
+  },
+  {
+   "id": "nfl-draft",
+   "name": "NFL draft",
+   "day": "2027-04-29",
+   "end": "2027-05-01",
+   "time_et": null,
+   "channel": null,
+   "place": "Washington, D.C.",
+   "source": "https://www.nfl.com/news/nfl-announces-dates-for-2027-draft-in-washington-d-c",
+   "read": "2026-12-23"
+  },
+  {
+   "id": "college-spring-games",
+   "name": "Spring games",
+   "day": null,
+   "end": null,
+   "time_et": null,
+   "channel": null,
+   "place": "College football",
+   "out": "2027-05-15",
+   "source": "https://www.ncaa.com/sports/football/fbs",
+   "read": "2026-12-23"
+  },
+  {
+   "id": "nfl-schedule-release",
+   "name": "Schedule release",
+   "day": null,
+   "end": null,
+   "time_et": null,
+   "channel": null,
+   "place": "NFL",
+   "out": "2027-06-30",
+   "source": "https://www.nfl.com/news/nfl-important-dates",
+   "read": "2026-12-23"
+  },
+  {
+   "id": "nfl-training-camp",
+   "name": "Training camp",
+   "day": null,
+   "end": null,
+   "time_et": null,
+   "channel": null,
+   "place": "NFL",
+   "out": "2027-08-15",
+   "source": "https://www.nfl.com/news/nfl-important-dates",
+   "read": "2026-12-23"
+  },
+  {
+   "id": "college-transfer-window",
+   "name": "Transfer window",
+   "day": null,
+   "end": null,
+   "time_et": null,
+   "channel": null,
+   "place": "College football",
+   "out": "2028-01-31",
+   "source": "https://www.ncaa.com/news/football/article/2026-01-16/10-numbers-breaking-down-2026-college-football-transfer-portal",
+   "read": "2026-12-23"
+  }
+ ]
+}

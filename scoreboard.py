@@ -38,15 +38,12 @@ COLORS = os.path.join(HERE, "site", "data", "team-colors.json")
 TIMEOUT = 15
 STALE_HOURS = 6
 
-# Tab order is audience order, which is what the marquee rule leans on.
+# FOOTBALL ALL YEAR (Jack, December 16, 2026): no basketball, no baseball, no hockey. This read five
+# other leagues on every build (MLB, NBA, NHL, WNBA and soccer) for no page: the home and Scores have
+# drawn the NFL and college football alone since October 12. Their old pages keep their addresses.
 LEAGUES = [
     ("NFL", "football/nfl", "nfl"),
-    ("MLB", "baseball/mlb", "mlb"),
     ("CFB", "football/college-football", "college-football"),
-    ("Soccer", "soccer/eng.1", None),
-    ("NBA", "basketball/nba", "nba"),
-    ("NHL", "hockey/nhl", "nhl"),
-    ("WNBA", "basketball/wnba", "wnba"),
 ]
 BASE = "https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard"
 
@@ -170,15 +167,14 @@ def _progress(ev, comp, league):
     per = st.get("period")
     if not isinstance(per, (int, float)) or per <= 0:
         return None
-    regulation = {"NFL": 4, "CFB": 4, "NBA": 4, "WNBA": 4, "NHL": 3}.get(league)
+    regulation = {"NFL": 4, "CFB": 4}.get(league)
     if not regulation:
         return None
     clock = st.get("displayClock") or ""
     frac = 0.0
     try:
         mm, ss = clock.split(":")
-        length = 15 if regulation == 4 else 20
-        frac = 1.0 - ((int(mm) * 60 + int(ss)) / (length * 60))
+        frac = 1.0 - ((int(mm) * 60 + int(ss)) / (15 * 60))
     except Exception:
         frac = 0.5
     done = (per - 1) + max(0.0, min(1.0, frac))
@@ -278,8 +274,13 @@ def _occasion(comp):
 
 
 def _league(name, path, colorkey, cmap):
+    return _games(_events(name, path), name, colorkey, cmap)
+
+
+def _games(events, name, colorkey, cmap):
+    """The feed's events as this file's game records."""
     games = []
-    for ev in _events(name, path):
+    for ev in events:
         comp = (ev.get("competitions") or [{}])[0]
         st = (ev.get("status") or {})
         t = st.get("type") or {}
@@ -398,6 +399,99 @@ def last_reading(paths=None):
     return best
 
 
+# ---- football all year: the weeks with no game (Jack, December 16, 2026) ---------------------------
+# In season the reads above always hold a game inside seven days and nothing here runs. When they hold
+# none, the reading says two more things: when football is next played, and what was played last.
+MONTH_LEAGUES = ("NFL",)      # leagues whose feed answers dates=YYYYMM (read December 23, 2026; college ignores it)
+LOOK_MONTHS = 8               # this month and seven more: February reaches the preseason
+AHEAD_HOURS = 72              # an older answer stands in this long for a look that failed
+OLD_DAYS = 45                 # a final older than this is another season's, unless it is the last one played
+
+
+def _month(d, n):
+    y, m = divmod(d.year * 12 + d.month - 1 + n, 12)
+    return f"{y}{m + 1:02d}"
+
+
+def _look_ahead(now, cmap):
+    """{"read_at", "ok", "games"}: the football week that holds the next game, read past the days the
+    leagues above were asked for. `ok` is true only when every read answered, because an empty look is
+    what opens the off-season block and a failed one must not."""
+    import offseason as _off
+    from zoneinfo import ZoneInfo
+    today = now.astimezone(ZoneInfo("America/New_York")).date()
+    ok, found = True, []
+    for name, path, ck in LEAGUES:
+        got = []
+        if name in MONTH_LEAGUES:
+            asks = [f"?dates={_month(today, n)}" for n in range(LOOK_MONTHS)]
+        else:
+            asks = [f"?groups={FBS_GROUP}&limit={FBS_LIMIT}&dates={(today + datetime.timedelta(days=n)).strftime('%Y%m%d')}"
+                    for n in range(_off.DAYS + 1)]
+        for q in asks:
+            try:
+                evs = common.read_once(BASE.format(path=path) + q, _get).get("events") or []
+            except Exception as e:
+                ok = False
+                print(f"scoreboard: the look ahead at {name} {q} failed ({type(e).__name__})")
+                continue
+            got += [g for g in _games(evs, name, ck, cmap)
+                    if (_kick(g) or now) > now and g["state"] == "pre" and not _off.off(g)]
+            if got and name in MONTH_LEAGUES:
+                break
+        found += got
+    if found:
+        import build_manifest as bm
+        ws = bm.week_start(min(_kick(g) for g in found))
+        found = [g for g in found if _kick(g) < ws + datetime.timedelta(days=7)]
+        found = list({g["id"]: g for g in found}.values())
+    return {"read_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "ok": ok, "games": found}
+
+
+def settle(payload, prev, now, look):
+    """Make the reading whole for the weeks with no game, in place. `look` is _look_ahead (the canary
+    hands in its own).
+
+      ahead    set only when nothing is left to play within offseason.DAYS days. A look that failed
+               falls back to the last one that answered, for AHEAD_HOURS.
+      finals   the last week played stays in the reading after the feed has stopped returning it, from
+               the reading before; finals of an earlier week leave. In season only finals more than
+               OLD_DAYS old leave (a league's own off-season returns its last game all year)."""
+    import build_manifest as bm
+    import cadence
+    import offseason as _off
+    day = cadence.slate_day(now)
+    leagues = payload["leagues"]
+    done = [g for L in leagues + list((prev or {}).get("leagues") or [])
+            if L.get("league") in cadence.LEAGUES for g in L.get("games") or []
+            if _off.played(g) and not _off.off(g) and _kick(g)]
+    last = bm.week_start(max(_kick(g) for g in done)) if done else None
+    quiet = not any((_off.day_of(g) - day).days <= _off.DAYS for g in _off.upcoming(payload, day))
+    floor = now - datetime.timedelta(days=OLD_DAYS)
+    if last:
+        floor = last if quiet else min(floor, last)
+    if quiet:
+        got = look(now)
+        if not got["ok"]:
+            old = (prev or {}).get("ahead") or {}
+            t = bm._utc(old.get("read_at"))
+            if old.get("ok") and t and now - t <= datetime.timedelta(hours=AHEAD_HOURS):
+                got = old
+        payload["ahead"] = got
+        have = {L["league"]: L for L in leagues}
+        for g in done:
+            L = have.get(g["league"])
+            if L is None:
+                L = have[g["league"]] = {"league": g["league"], "games": []}
+                leagues.append(L)
+            if _kick(g) >= last and str(g["id"]) not in {str(x["id"]) for x in L["games"]}:
+                L["games"].append(g)
+    for L in leagues:
+        L["games"] = [g for g in L["games"] if not (_off.played(g) and _kick(g) and _kick(g) < floor)]
+    payload["leagues"] = [L for L in leagues if L["games"]]
+    return payload
+
+
 def refresh(check=False):
     """Fetch every league. `check` fetches without writing the committed file (the gate's retry,
     W-45). Returns the payload, or None when every league failed."""
@@ -410,12 +504,11 @@ def refresh(check=False):
                 out.append({"league": name, "games": g})
         except Exception as e:
             failed.append(f"{name} ({type(e).__name__})")
-    if not out:
+    if not out and failed:
         print("scoreboard: every league failed; committed file left alone")
         return None
-    payload = {"fetched_at": datetime.datetime.now(datetime.timezone.utc)
-                                     .strftime("%Y-%m-%dT%H:%M:%SZ"),
-               "leagues": out, "failed": failed}
+    now = datetime.datetime.now(datetime.timezone.utc)
+    payload = {"fetched_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "leagues": out, "failed": failed}
     # S-60: the time this desk first read each game as final, carried from the last snapshot, so a
     # final card says "Final as of 3:08 PM ET" and the Final tab runs newest first. It is the
     # desk's read, never the league's end time, and the card says "as of".
@@ -424,6 +517,7 @@ def refresh(check=False):
     # against the committed file alone, which changes only when a build is due, a final was seen
     # for the first time again on every tick and its "as of" moved with the clock.
     _prev = last_reading()
+    settle(payload, _prev, now, lambda t: _look_ahead(t, cmap))
     import s60
     s60.stamp_finals(payload, _prev, payload["fetched_at"])
     if check:

@@ -3361,10 +3361,10 @@ article.tk-c:has(.tk-stale){opacity:.88;border-style:dashed}
     scroll-snap-type:x proximity}
   body.sbp .sb-hero .sc-days::-webkit-scrollbar{display:none}
   body.sbp .sb-hero .sc-days .tk-tab{flex:0 0 auto;scroll-snap-align:start;white-space:nowrap}
-  body.sbp .sb-hero-inner .sb-promise:has(+ .sb-tabrow .sc-leagues){display:grid;grid-template-columns:minmax(0,1fr) auto;
+  body.sbp .sb-hero-inner .sb-promise:has(+ .sb-tabrow .sc-leagues){display:grid;grid-template-columns:auto minmax(0,1fr);
     align-items:baseline;gap:0 12px;padding-bottom:0}
   body.sbp .sb-hero-inner .sb-promise:has(+ .sb-tabrow .sc-leagues) .sb-countwrap{display:contents}
-  body.sbp .sb-hero-inner .sb-promise:has(+ .sb-tabrow .sc-leagues) .sb-count{justify-self:end}
+  body.sbp .sb-hero-inner .sb-promise:has(+ .sb-tabrow .sc-leagues) .sb-count{justify-self:end;text-align:right}
   body.sbp .sb-hero-inner .sb-promise:has(+ .sb-tabrow .sc-leagues) .sb-stamp{grid-column:1 / -1;margin-top:4px}
   body.sbp .sb-hero:has(.sc-leagues) .sb-inner{padding-bottom:10px;gap:8px}
   body.sbp .sb-hero:has(.sc-leagues) ~ main{margin-top:8px;padding-top:6px}
@@ -3459,6 +3459,16 @@ body.sbp .sb-hero :is(.sb-count,.sb-stamp){text-shadow:none}
 @media (max-width:719px){.bg-t:last-child:nth-child(odd){grid-column:1 / -1}}
 @media (max-width:480px){.bg-m{font-size:18px}.bg-m small{font-size:10px;margin-right:2px}.bg-m i{margin:0}}
 @media (max-width:360px){.bg{padding:10px 8px}.bg-g{gap:6px}.bg-t{padding:8px 7px}.bg-m{font-size:16px}.bg-k,.bg-w{font-size:10px;letter-spacing:0}}
+
+/* December 16, 2026: football all year. The strip's tiles hold the next dated events in the weeks with
+   no game (an event's name may take two lines), and the Super Bowl alone from the last title game on. */
+.bg-e .bg-m{white-space:normal;overflow-wrap:break-word}
+.bg-e .bg-w{margin-top:auto}
+.bg .bg-g .bg-one{padding:14px 14px 13px;gap:7px}
+.bg-one .bg-m{font-size:30px;white-space:normal}
+.bg-one .bg-k,.bg-one .bg-w{font-size:12px}
+@media (min-width:1100px){.bg-one .bg-m{font-size:44px}.bg-one .bg-k,.bg-one .bg-w{font-size:14px}}
+body.sbp .page p.sb-back{margin:0 0 14px;font:700 14px/1.45 var(--mono);color:var(--sbc-yellow)}
 
 /* the bowl or the playoff round, by the feed's own name, on a card */
 .tk-c p.tk-occ{margin:0;font:700 11px/1.35 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--sbc-cream)}

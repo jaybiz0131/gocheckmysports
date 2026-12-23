@@ -73,30 +73,13 @@ MLB_GAME_TYPES = {"R", "F", "D", "L", "W"}
 # THE DESK'S BEAT, NOT ESPN'S CATALOGUE. Each entry is (label, [(kind, url), ...]) and the
 # sources are tried in order, so a league with a fallback survives one provider failing.
 # Order here is the editorial order on the rail before live games are promoted.
+#
+# FOOTBALL ALL YEAR (Jack, December 16, 2026): the NFL and college football and nothing else. The list
+# held fifteen more leagues, read on every build and in every brief for a file no page has drawn since
+# the scores strip went on September 16.
 LEAGUES = [
-    ("MLB", [("mlb", MLB_URL), ("espn_team", ESPN_BASE + "baseball/mlb/scoreboard")]),
     ("NFL", [("espn_team", ESPN_BASE + "football/nfl/scoreboard")]),
     ("CFB", [("espn_team", ESPN_BASE + "football/college-football/scoreboard")]),
-    ("NBA", [("espn_team", ESPN_BASE + "basketball/nba/scoreboard")]),
-    # The rail gained College Basketball and More Sports, and a lane with no scoreboard
-    # looks dead out of season. The 30-hour window still does the real gating: these
-    # return a full future schedule in September and none of it is in window.
-    ("CBB", [("espn_team", ESPN_BASE + "basketball/mens-college-basketball/scoreboard")]),
-    ("WCBB", [("espn_team", ESPN_BASE + "basketball/womens-college-basketball/scoreboard")]),
-    ("WNBA", [("espn_team", ESPN_BASE + "basketball/wnba/scoreboard")]),
-    ("NHL", [("espn_team", ESPN_BASE + "hockey/nhl/scoreboard")]),
-    ("EPL", [("espn_team", ESPN_BASE + "soccer/eng.1/scoreboard")]),
-    ("La Liga", [("espn_team", ESPN_BASE + "soccer/esp.1/scoreboard")]),
-    ("Serie A", [("espn_team", ESPN_BASE + "soccer/ita.1/scoreboard")]),
-    ("Bundesliga", [("espn_team", ESPN_BASE + "soccer/ger.1/scoreboard")]),
-    ("UCL", [("espn_team", ESPN_BASE + "soccer/uefa.champions/scoreboard")]),
-    ("MLS", [("espn_team", ESPN_BASE + "soccer/usa.1/scoreboard")]),
-    # Tennis is a tournament, not a fixture list: the scoreboard payload carries the event
-    # and hangs the matches off groupings. Singles only, because ESPN sends doubles pairs
-    # with no athlete names and two blank rows is not a score.
-    ("UFC", [("espn_mma", ESPN_BASE + "mma/ufc/scoreboard")]),
-    ("ATP", [("espn_tennis_men", ESPN_BASE + "tennis/atp/scoreboard")]),
-    ("WTA", [("espn_tennis_women", ESPN_BASE + "tennis/wta/scoreboard")]),
 ]
 
 

@@ -80,6 +80,12 @@ def _label(dt):
     return dt.astimezone(ET).strftime("%b %-d, %-I:%M %p")
 
 
+def _day_word(d, today):
+    """"tomorrow", "Saturday", or "Feb 14": a weekday alone names a day only inside the week ahead."""
+    n = (d - today).days
+    return "tomorrow" if n == 1 else d.strftime("%A") if n < 7 else d.strftime("%b %-d")
+
+
 def _count(games, today):
     c = {"total": 0, "final": 0, "scheduled": 0, "in_progress": 0}
     for g in games:
@@ -104,8 +110,15 @@ def build(now, sb_data=None, w2w=None):
             k = _utc(g.get("start_utc"))
             if k:
                 games.append((L.get("league") or g.get("league") or "", g, k.astimezone(ET).date(), k))
+    # the games of the next football week when nothing is on this one's days (scoreboard._look_ahead)
+    held = {str(r[1].get("id")) for r in games}
+    for g in ((sb_data or {}).get("ahead") or {}).get("games") or []:
+        k = _utc(g.get("start_utc"))
+        if k and str(g.get("id")) not in held:
+            games.append((g.get("league") or "", g, k.astimezone(ET).date(), k))
     wk = week_for(now, (w2w or {}).get("weeks"))
-    ws = week_start(now)
+    import offseason
+    ws = offseason.board_start(now, sb_data)      # this week's Tuesday, or the next football week's
     we = ws + datetime.timedelta(days=7)
 
     def pack(rows):
@@ -122,7 +135,7 @@ def build(now, sb_data=None, w2w=None):
     later = sorted({d for _lg, _g, d, _k in games if d > today})
     if later:
         d0 = later[0]
-        slate_date["next_label"] = ("tomorrow" if (d0 - today).days == 1 else d0.strftime("%A"))
+        slate_date["next_label"] = _day_word(d0, today)
         nxt = [r for r in games if r[2] == d0]
         slate_date["next_total"] = len(nxt)
         slate_date["next_by_league"] = {lg: len([1 for r in nxt if r[0] == lg])
@@ -153,7 +166,7 @@ def build(now, sb_data=None, w2w=None):
         "clock": now.astimezone(ET).strftime("%-I:%M %p") + " ET",
         "date": today.isoformat(),
         "week": wk,
-        "week_start_et": ws.strftime("%Y-%m-%d %H:%M %Z"),
+        "week_start_et": week_start(now).strftime("%Y-%m-%d %H:%M %Z"),
         "data_utc": (sb_data or {}).get("fetched_at") or "",
         "data_stamp": (_label(_utc((sb_data or {}).get("fetched_at"))) + " ET")
                       if _utc((sb_data or {}).get("fetched_at")) else "",
@@ -206,7 +219,7 @@ def count_line(m, league=None):
         d0 = datetime.date.fromisoformat(dd["date"])
         k = sum((dd.get("by_league") or {}).get(l) or 0 for l in lgs)
         if d0 > today and k:
-            lab = "tomorrow" if (d0 - today).days == 1 else d0.strftime("%A")
+            lab = _day_word(d0, today)
             return f"No games today \u00b7 {k} {'game' if k == 1 else 'games'} {lab}"
     return "No games scheduled"
 
