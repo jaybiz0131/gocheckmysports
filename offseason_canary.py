@@ -345,9 +345,33 @@ def feed_cases():
     return f
 
 
+def report_cases():
+    """The conditions report over a week with no game: nothing is written. With a game, it is."""
+    import tempfile
+    import conditions_report as cr
+    f = []
+    was = cr.board, cr.REPORTS, cr.in_freeze
+    g = _g("w1", "BUF", "DET", "2027-01-24T20:00:00Z")
+    e = {"status": "forecast", "words": {"temp": "40°", "wind": "Calm", "precip": "0%"}, "flags": {"any": False}, "nws": {}}
+    try:
+        cr.in_freeze = lambda now: False
+        for name, games, data, n in (("with no game on the board", [], {}, 0), ("with its one game under a dome", [g], {"w1": {"status": "indoor"}}, 0),
+                                     ("with only a spring league's game", [dict(g, league="UFL")], {"w1": e}, 0), ("in season", [g], {"w1": e}, 1)):
+            with tempfile.TemporaryDirectory() as t:
+                cr.REPORTS = t
+                cr.board = lambda now, games=games, data=data: (games, {"games": data})
+                rc = cr.main(["--publish"])
+                got = len(os.listdir(t))
+            if rc or got != n:
+                f.append(f"offseason: {name} the conditions report exits {rc} and publishes {got} file(s), expected {n}")
+    finally:
+        cr.board, cr.REPORTS, cr.in_freeze = was
+    return f
+
+
 def offseason_canary():
     f = []
-    for part in (super_cases, block_cases, switch_cases, morning_cases, file_cases, feed_cases):
+    for part in (super_cases, block_cases, switch_cases, morning_cases, file_cases, feed_cases, report_cases):
         try:
             with contextlib.redirect_stdout(io.StringIO()):       # the reads this fails on purpose say so
                 f += part()
