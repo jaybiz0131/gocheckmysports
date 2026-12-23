@@ -16,3 +16,20 @@ Wednesday, December 23, 2026. Jack's ruling of December 16: football all year, i
 - The college transfer window: ten days from the first business day after January 1, so the 2027 window is over before February 15. The next one, January 2028, has no published date.
 - No published time or channel: the combine and the draft.
 - The NFL's opening game of 2027 is not on nfl.com. The Hall of Fame Game, August 5, is on profootballhof.com alone.
+
+## Part 2, the UFL
+
+**What it does.** In the weeks the UFL plays, its games are on the home, on Scores and on Where to Watch, each with a page that carries the forecast at its stadium. No line is kept or printed, no team page is made or linked, and nothing of fantasy's is on its pages. An NFL or college game is always above a UFL game: in the strip, in a day, in a Sunday's windows, in each Scores tab and on Where to Watch.
+
+**theufl.com's dates win.** `data/ufl-schedule.json` holds what theufl.com had published on December 23, 2026: four home openers, each with its page. The rest of the 2027 schedule was not out. Where a row stands, its day, time and channel replace the feed's for that team's game.
+
+**The forecast.** The conditions service this site uses for the NFL and college knows one UFL stadium of ten, so the build reads the National Weather Service directly at each stadium's coordinates (`data/ufl-stadiums.json`, from OpenStreetMap). The marks on the plates use the same limits as every other game: wind of 15 mph, a 40 percent chance of rain, a feel under 32 or over 90 degrees.
+
+**Tests.** `ufl_canary.py`, row 60o, runs in the gate. Thirty-seven breaks were planted, one at a time, and the canary went red on every one: `OFFSEASON-logs/part2-breaks.txt`. The pages were also built from the UFL's real 2026 games, moved 364 days to the 2027 dates.
+
+**What to know.**
+
+- The feed held no 2027 UFL game on December 23. The first real reading is the first one that carries the season.
+- A day of UFL games alone does not build the site every half hour. Its scores still move every five minutes.
+- The morning health gate does not watch UFL scores. Its league list is in a file pinned across the desks.
+- No source gives the title game's day.
