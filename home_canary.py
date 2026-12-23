@@ -189,10 +189,11 @@ def home_canary():
     fails.extend(_fade_canary())
     u, sbd, w2w, doc = _fixture(sb)
     was = (sb._NOW_CACHE, sb.SB_DATA, sb.W2W_DATA, sb.W2W_LIVE, sb.MANIFEST, sb.IA_BOARD,
-           sb.WX_DATA, sb._carriage.load, sb.EDITION_HREF, sb.CR_REPORTS)
+           sb.WX_DATA, sb._carriage.load, sb.EDITION_HREF, sb.CR_REPORTS, sb.LANE_QUIET)
     try:
         # S-2b item 3: the slot is empty with no report this week; a report is checked below
         sb.CR_REPORTS = []
+        sb.LANE_QUIET = {}        # the fixture's own: from March the day's build leaves the Wire quiet here, and the lead with it
         # Thursday 15 October 2026, 9:00 AM ET: the week board for week 6
         sb._NOW_CACHE = u("2026-10-15T09:00")
         sb.SB_DATA, sb.W2W_DATA, sb.W2W_LIVE, sb.WX_DATA = sbd, w2w, True, None
@@ -388,7 +389,7 @@ def home_canary():
                      f"({traceback.format_exc().splitlines()[-3].strip()})")
     finally:
         (sb._NOW_CACHE, sb.SB_DATA, sb.W2W_DATA, sb.W2W_LIVE, sb.MANIFEST, sb.IA_BOARD,
-         sb.WX_DATA, sb._carriage.load, sb.EDITION_HREF, sb.CR_REPORTS) = was
+         sb.WX_DATA, sb._carriage.load, sb.EDITION_HREF, sb.CR_REPORTS, sb.LANE_QUIET) = was
     fails.extend(_report_slot_canary())
     return fails
 
@@ -401,8 +402,9 @@ def _report_slot_canary():
     fails = []
     u, sbd, w2w, doc = _fixture(sb)
     was = (sb._NOW_CACHE, sb.SB_DATA, sb.W2W_DATA, sb.W2W_LIVE, sb.MANIFEST, sb.IA_BOARD,
-           sb.WX_DATA, sb._carriage.load, sb.EDITION_HREF, sb.CR_REPORTS)
+           sb.WX_DATA, sb._carriage.load, sb.EDITION_HREF, sb.CR_REPORTS, sb.LANE_QUIET)
     try:
+        sb.LANE_QUIET = {}
         sb._NOW_CACHE = u("2026-10-15T09:00")
         sb.SB_DATA, sb.W2W_DATA, sb.W2W_LIVE, sb.WX_DATA = sbd, w2w, True, None
         sb.IA_BOARD = {"teams": [], "last_change": ""}
@@ -430,7 +432,7 @@ def _report_slot_canary():
                 fails.append(f"home: with a report, {word!r} is on the page before the footer")
     finally:
         (sb._NOW_CACHE, sb.SB_DATA, sb.W2W_DATA, sb.W2W_LIVE, sb.MANIFEST, sb.IA_BOARD,
-         sb.WX_DATA, sb._carriage.load, sb.EDITION_HREF, sb.CR_REPORTS) = was
+         sb.WX_DATA, sb._carriage.load, sb.EDITION_HREF, sb.CR_REPORTS, sb.LANE_QUIET) = was
     return fails
 
 

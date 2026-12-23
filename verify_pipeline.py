@@ -2106,7 +2106,9 @@ def layer1_canary():
         # games, matched on the team id, so the build still owns it. Exactly one match
         # names the opponent; none or more than one names nothing, because a wrong
         # opponent on an inactives list is worse than no opponent.
-        _check('class="wpw-g"' in _iah and "data-aid=" in _iah, fails,
+        # December 23, 2026: from March the week file holds no NFL game, so there is no panel to carry one
+        _wwb = json.load(open(os.path.join(_ibt, "data", "where-to-watch.json"), encoding="utf-8"))
+        _check(not any(w.get("games") for w in _wwb.get("weeks") or []) or ('class="wpw-g"' in _iah and "data-aid=" in _iah), fails,
                "S-budget canary: the who-plays-when panel carries no game data, so a "
                "list painted after the build cannot say which game it belongs to")
         _check("hits.length === 1" in _iah, fails,

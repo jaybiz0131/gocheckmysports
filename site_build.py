@@ -8720,7 +8720,7 @@ def _ia_week_switch(board, games):
         return ""
     _wkno, _ = _ia_week()
     return ('<nav class="st-nav" aria-label="Weeks">'
-            f'<span class="st-nav-a on">Week {_wkno}</span>'
+            f'<span class="st-nav-a on">{f"Week {_wkno}" if _wkno else "This week"}</span>'
             '<a class="st-nav-a" href="/fantasy/inactives/week-earlier.html">'
             'Earlier</a></nav>')
 
@@ -9178,9 +9178,9 @@ def render_inactives_earlier(board, w2w, dateline):
     body = f"""<main class="wrap"><section class="page">
   <h1 class="lx-h1" style="margin-bottom:6px">Earlier inactives</h1>
   <p class="lx-dek">{n} listing{"" if n == 1 else "s"} across
-     {len(teams)} team{"" if len(teams) == 1 else "s"}, before Week {_wkno}</p>
+     {len(teams)} team{"" if len(teams) == 1 else "s"}{f", before Week {_wkno}" if _wkno else ""}</p>
   <nav class="st-nav" aria-label="Weeks">
-    <a class="st-nav-a" href="/fantasy/inactives.html">Week {_wkno}</a>
+    <a class="st-nav-a" href="/fantasy/inactives.html">{f"Week {_wkno}" if _wkno else "This week"}</a>
     <span class="st-nav-a on">Earlier</span></nav>
   <div class="ia-grid" style="margin-top:18px">
     {"".join(_inactives_team_card(t) for t in teams)}

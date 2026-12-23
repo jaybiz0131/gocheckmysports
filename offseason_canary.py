@@ -369,9 +369,26 @@ def report_cases():
     return f
 
 
+def fantasy_cases():
+    """With no NFL week in the schedule file, the inactives page's heading names no week. It read "Week None"."""
+    import site_build as sb
+    f = []
+    was = sb._ia_earlier, sb._ia_week, sb._inactives_team_card
+    try:
+        sb._ia_earlier, sb._inactives_team_card = (lambda board, games: [{"count": 2}]), (lambda t: "")
+        for wk in (None, 5):
+            sb._ia_week = lambda wk=wk: (wk, None)
+            for name, h in (("page's switch", sb._ia_week_switch({"teams": [1]}, [])), ("earlier lists", sb.render_inactives_earlier({"teams": [1]}, {}, ""))):
+                if "None" in text(h) or ("This week" not in h and wk is None) or (wk and "Week 5" not in h):
+                    f.append(f"offseason: with the week read as {wk} the inactives {name} reads {re.sub(r'(?s).*<nav class=.st-nav. aria-label=.Weeks.>', '', h)[:120]!r}")
+    finally:
+        sb._ia_earlier, sb._ia_week, sb._inactives_team_card = was
+    return f
+
+
 def offseason_canary():
     f = []
-    for part in (super_cases, block_cases, switch_cases, morning_cases, file_cases, feed_cases, report_cases):
+    for part in (super_cases, block_cases, switch_cases, morning_cases, file_cases, feed_cases, report_cases, fantasy_cases):
         try:
             with contextlib.redirect_stdout(io.StringIO()):       # the reads this fails on purpose say so
                 f += part()

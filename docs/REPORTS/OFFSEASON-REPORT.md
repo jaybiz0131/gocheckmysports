@@ -8,7 +8,7 @@ Wednesday, December 23, 2026. Jack's ruling of December 16: football all year, i
 
 **The dates.** `data/offseason-2027.json`. Every row carries the page it came from and the day it was read. A date the source had not published says "date not set". The build warns when the block is up and a row was read more than 45 days ago.
 
-**Tests.** `offseason_canary.py`, row 60n of `docs/TESTS.md`, runs in the gate. Twenty-nine breaks were planted in the code, one at a time, and the canary went red on every one. The list and the commands: `OFFSEASON-logs/part1-breaks.txt`.
+**Tests.** `offseason_canary.py`, row 60n of `docs/TESTS.md`, runs in the gate. Thirty-three breaks were planted in the code, one at a time, and the canary went red on every one. The list and the commands: `OFFSEASON-logs/part1-breaks.txt`.
 
 **What the feed and the sources do not have yet**, read December 23, 2026:
 
