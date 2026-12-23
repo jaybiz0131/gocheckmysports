@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T19:01:00Z",
+ "fetched_at": "2026-12-23T19:05:59Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1276,11 +1276,11 @@
     {
      "id": "401874412",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/23 - 2:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "13:34 - 1st",
+     "detail": "13:34",
+     "period": 1,
      "start_utc": "2026-12-23T19:00Z",
      "network": "ESPN",
      "note": "AWM New Orleans Bowl",
@@ -1293,7 +1293,9 @@
       "rank": null,
       "score": "0",
       "record": "10-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "55",
       "color": "#cc0000",
       "alt_color": "#000000"
@@ -1307,50 +1309,34 @@
       "rank": null,
       "score": "0",
       "record": "9-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "309",
       "color": "#ce181e",
       "alt_color": "#000000"
      },
      "leaders": [
       {
-       "cat": "PASS",
-       "name": "C. Creel",
-       "line": "2852 YDS, 19 TD, 9 INT",
-       "team": "55"
-      },
-      {
        "cat": "RUSH",
-       "name": "C. Creel",
-       "line": "193 CAR, 1003 YDS, 11 TD",
-       "team": "55"
-      },
-      {
-       "cat": "REC",
-       "name": "D. Johnson",
-       "line": "36 REC, 724 YDS, 5 TD",
+       "name": "J. Savage",
+       "line": "2 CAR, 3 YDS",
        "team": "55"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "3rd & 12 at JXST 23",
+     "possession": "55",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.023888888888888876,
      "venue_indoor": true,
      "venue": "Caesars Superdome",
      "venue_id": "3493",
      "venue_city": "New Orleans",
      "venue_state": "LA",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "UL -6.5",
-      "spread": 6.5,
-      "total": 48.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401874413",
