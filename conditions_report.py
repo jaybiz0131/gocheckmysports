@@ -592,6 +592,12 @@ def main(argv=None):
         print(f"conditions report: {rid} is already published; nothing to do")
         return 0
     games, data = board(now)
+    # December 23, 2026 (Jack: football all year, no new articles). From February the slots went on firing over a
+    # board with no game: three reports a week reading "in any of the 0 games". The report is the NFL's and college's.
+    games = [g for g in games if g.get("league") in ("NFL", "CFB")]
+    if a.publish and not any(((data.get("games") or {}).get(str(g.get("id"))) or {}).get("status") == "forecast" for g in games):
+        print("conditions report: no NFL or college game with a forecast this week; nothing published")
+        return 0
     rep = write(games, data, now)
     fails = gate(rep)
     for f in fails:

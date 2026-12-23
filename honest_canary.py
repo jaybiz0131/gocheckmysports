@@ -87,6 +87,8 @@ def home_page(html):
     f = []
     tabs = re.findall(r'<a class="tk-tab wb-t" data-day="([a-z]{3})"[^>]*>[^<]*<small>(\d+)</small>', html)
     secs = re.split(r'<section class="bd-mod wb-day" id="day-', html)[1:]
+    if not tabs and not secs and 'class="bd-src wb-none"' in html and '<article class="tk-c' not in html:
+        return []       # football all year: a week with no game says so, and has no day to count
     if not tabs or not secs:
         return ["honest counts: the home carries no day tabs or no day sections"]
     seen = []

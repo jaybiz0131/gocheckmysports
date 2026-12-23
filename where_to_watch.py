@@ -70,7 +70,7 @@ def window_name(dt_et):
             return "Sunday morning"          # the international window
         if hhmm < 16 * 60:
             return "Sunday afternoon, 1:00 ET"
-        if hhmm < 19 * 60:
+        if hhmm < 18 * 60:
             return "Sunday afternoon, 4:05 and 4:25 ET"
         return "Sunday night"
     return dt_et.strftime("%A")

@@ -58,7 +58,7 @@ def window_key(kick_utc, league):
                 return "early"
             if m < 15 * 60:
                 return "1:00"
-            if m < 19 * 60:
+            if m < 18 * 60:      # 4:05 and 4:25; the 6:30 PM games (a title game, the Super Bowl) are the night's
                 return "4:05-4:25"
             return "night"
         return "night" if m >= 18 * 60 else "afternoon"

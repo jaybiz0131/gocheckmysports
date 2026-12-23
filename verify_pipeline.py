@@ -1705,6 +1705,8 @@ def layer1_canary():
     fails.extend(_run(FIXTURE_TEST, "beauty", _bec.beauty_canary))            # S-DONE point 10: today's games first, the windows named, the wall's plate
     import order_canary as _orc
     fails.extend(_run(FIXTURE_TEST, "order", _orc.order_canary))              # December 15, 2026: the biggest games first, a day's order, the bowls' names
+    import offseason_canary as _ofc
+    fails.extend(_run(FIXTURE_TEST, "offseason", _ofc.offseason_canary))      # December 16, 2026: football all year, the weeks with no game
     fails.extend(_run(FIXTURE_TEST, "words", _orc.words_canary))              # December 15, 2026: the count, the carriers, the Wire's and the lead's times
     import current_canary as _cuc
     fails.extend(_run(FIXTURE_TEST, "current", _cuc.current_canary))          # S-DONE point 7: the fantasy week by date; the stale-lane rule
@@ -2102,7 +2104,9 @@ def layer1_canary():
         # games, matched on the team id, so the build still owns it. Exactly one match
         # names the opponent; none or more than one names nothing, because a wrong
         # opponent on an inactives list is worse than no opponent.
-        _check('class="wpw-g"' in _iah and "data-aid=" in _iah, fails,
+        # December 23, 2026: from March the week file holds no NFL game, so there is no panel to carry one
+        _wwb = json.load(open(os.path.join(_ibt, "data", "where-to-watch.json"), encoding="utf-8"))
+        _check(not any(w.get("games") for w in _wwb.get("weeks") or []) or ('class="wpw-g"' in _iah and "data-aid=" in _iah), fails,
                "S-budget canary: the who-plays-when panel carries no game data, so a "
                "list painted after the build cannot say which game it belongs to")
         _check("hits.length === 1" in _iah, fails,
