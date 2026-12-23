@@ -393,6 +393,25 @@ def empty_cases():
     return f
 
 
+def week_link_cases():
+    """The Scores page's link to the NFL week: there in the regular season, gone from the first playoff game to August."""
+    import site_build as sb
+    f, keep = [], (sb._NOW_CACHE, sb.W2W_DATA)
+    try:
+        for now, kind, n, kick, want in (("2026-12-23T16:00:00Z", 2, 16, "2026-12-27T18:00:00Z", True),
+                                         ("2027-01-14T16:00:00Z", 3, 1, "2027-01-17T18:00:00Z", False),
+                                         ("2027-05-02T16:00:00Z", 3, 5, "2027-02-14T23:30:00Z", False)):
+            sb._NOW_CACHE = _u(now)
+            sb.W2W_DATA = {"weeks": [{"season": 2026, "season_type": kind, "week": n, "games": [
+                {"league": "NFL", "away": "BUF", "home": "DET", "kickoff_utc": kick}], "cfb_games": []}]}
+            link = sb._week_link()
+            if (f"/nfl/week-{n}.html" in link) is not want:
+                f.append(f"offseason: {now[:10]}: the Scores link to the NFL week reads {link!r}")
+    finally:
+        sb._NOW_CACHE, sb.W2W_DATA = keep
+    return f
+
+
 def fantasy_cases():
     """With no NFL week in the schedule file, the inactives page's heading names no week. It read "Week None"."""
     import site_build as sb
@@ -412,7 +431,7 @@ def fantasy_cases():
 
 def offseason_canary():
     f = []
-    for part in (super_cases, block_cases, switch_cases, morning_cases, file_cases, feed_cases, report_cases, empty_cases, fantasy_cases):
+    for part in (super_cases, block_cases, switch_cases, morning_cases, file_cases, feed_cases, report_cases, empty_cases, week_link_cases, fantasy_cases):
         try:
             with contextlib.redirect_stdout(io.StringIO()):       # the reads this fails on purpose say so
                 f += part()

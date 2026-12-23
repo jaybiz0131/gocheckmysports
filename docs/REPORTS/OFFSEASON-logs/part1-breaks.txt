@@ -39,3 +39,7 @@ RED   count label names a weekday eleven days off -> 1 | offseason: February 3: 
 RED   feed's next game left out of the block -> 1 | offseason: June 15: the home leads with ('Next in football', ['release', 'camp']), expected the block with the feed's next game first
 RED   a row without its page -> 1 | offseason: Spring games: no source page on nfl.com, ncaa.com or theufl.com, or no day read
 unproved 0
+
+Added with part 2, `week_link_cases`:
+RED   the link to the NFL week kept after the regular season -> 2 | offseason: 2027-01-14: the Scores link to the NFL week reads "NFL Week 1 schedule"
+RED   the link gone in the regular season too -> 1 | offseason: 2026-12-23: the Scores link to the NFL week reads nothing

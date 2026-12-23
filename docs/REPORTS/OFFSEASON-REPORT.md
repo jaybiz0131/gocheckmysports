@@ -31,6 +31,8 @@ Wednesday, December 23, 2026. Jack's ruling of December 16: football all year, i
 
 **Tests.** `ufl_canary.py`, row 60o, runs in the gate. Thirty-nine breaks were planted, one at a time, and the canary went red on every one: `OFFSEASON-logs/part2-breaks.txt`. The pages were also built from the UFL's real 2026 games, moved 364 days to the 2027 dates.
 
+**Found on the May 2 page.** The feed numbers the playoffs 1 to 5 again and stays on 5 until August, so Scores would have linked to Week 1 of September from the first playoff round and to Week 5 of October all spring. The link is now drawn in the regular season alone, with a case in `offseason_canary.py` seen red twice. The fantasy pages still print the feed's number in those months.
+
 **What to know.**
 
 - The feed held no 2027 UFL game on December 23. The first real reading is the first one that carries the season.

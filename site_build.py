@@ -7462,6 +7462,10 @@ def _week_link():
     wk, _ = nfl_week()
     if not wk:
         return ""
+    # football all year: the feed counts the playoffs 1 to 5 again and stays on 5, the Super Bowl, until August. The
+    # week pages are the regular season's, so in those months this link went to the wrong games.
+    if any(w.get("week") == wk and w.get("season_type") not in (None, 2) for w in (W2W_DATA or {}).get("weeks") or []):
+        return ""
     # N-6: "NFL week 2 and the season" read as a sentence fragment beside two rows of
     # controls. It is a link to a schedule, so it says so and points with an arrow.
     return (f'<a class="wk-link" href="/nfl/week-{wk}.html">'
