@@ -81,9 +81,9 @@ def _label(dt):
 
 
 def _day_word(d, today):
-    """"tomorrow", "Saturday", or "Feb 14": a weekday alone names a day only inside the week ahead."""
+    """"tomorrow", "Saturday", or "Feb 14": a weekday alone names a day up to a week ahead and no further."""
     n = (d - today).days
-    return "tomorrow" if n == 1 else d.strftime("%A") if n < 7 else d.strftime("%b %-d")
+    return "tomorrow" if n == 1 else d.strftime("%A") if n <= 7 else d.strftime("%b %-d")
 
 
 def _count(games, today):
