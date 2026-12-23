@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T00:02:19Z",
+ "fetched_at": "2026-12-23T00:07:19Z",
  "leagues": [
   {
    "league": "NFL",
@@ -3493,8 +3493,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "14:18 - 3rd",
-     "detail": "14:18",
+     "status_short": "11:22 - 3rd",
+     "detail": "11:22",
      "period": 3,
      "start_utc": "2026-12-22T22:00Z",
      "network": "ESPN",
@@ -3539,28 +3539,28 @@
       {
        "cat": "PASS",
        "name": "M. Johnson",
-       "line": "13/20, 115 YDS, 1 TD",
+       "line": "14/21, 121 YDS, 1 TD",
        "team": "290"
       },
       {
        "cat": "RUSH",
-       "name": "C. Walendzak",
-       "line": "6 CAR, 22 YDS",
+       "name": "A. Ison",
+       "line": "7 CAR, 30 YDS",
        "team": "2649"
       },
       {
        "cat": "REC",
        "name": "R. Helms",
-       "line": "2 REC, 50 YDS, 1 TD",
+       "line": "3 REC, 54 YDS, 1 TD",
        "team": "290"
       }
      ],
-     "situation": "2nd & 9 at GASO 20",
-     "possession": "290",
-     "red_zone": false,
+     "situation": "3rd & 4 at GASO 20",
+     "possession": "2649",
+     "red_zone": true,
      "to_home": 1,
      "to_away": 2,
-     "progress": 0.5116666666666667,
+     "progress": 0.5605555555555556,
      "venue_indoor": false,
      "venue": "Acrisure Bounce House",
      "venue_id": "3652",
@@ -7776,11 +7776,11 @@
     {
      "id": "401892983",
      "league": "NHL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/22 - 7:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "20:00 - 1st",
+     "detail": "20:00",
+     "period": 1,
      "start_utc": "2026-12-23T00:00Z",
      "network": "TNT",
      "note": "",
@@ -7793,7 +7793,9 @@
       "rank": null,
       "score": "0",
       "record": "20-12-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "20",
       "color": "#003e7e",
       "alt_color": "#ffffff"
@@ -7807,7 +7809,9 @@
       "rank": null,
       "score": "0",
       "record": "20-14-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "19",
       "color": "#0070b9",
       "alt_color": "#fdb71a"
@@ -7818,29 +7822,23 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.02,
      "venue_indoor": true,
      "venue": "Benchmark International Arena",
      "venue_id": "1396",
      "venue_city": "Tampa",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "TB -238",
-      "spread": -1.5,
-      "total": 5.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401892984",
      "league": "NHL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/22 - 7:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "20:00 - 1st",
+     "detail": "20:00",
+     "period": 1,
      "start_utc": "2026-12-23T00:00Z",
      "network": "MSGSN",
      "note": "",
@@ -7853,7 +7851,9 @@
       "rank": null,
       "score": "0",
       "record": "17-12-7",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "12",
       "color": "#00529b",
       "alt_color": "#f47d31"
@@ -7867,7 +7867,9 @@
       "rank": null,
       "score": "0",
       "record": "19-16-1",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "1",
       "color": "#231f20",
       "alt_color": "#fdb71a"
@@ -7878,20 +7880,14 @@
      "red_zone": false,
      "to_home": null,
      "to_away": null,
-     "progress": null,
+     "progress": 0.02,
      "venue_indoor": true,
      "venue": "UBS Arena",
      "venue_id": "7226",
      "venue_city": "Elmont",
      "venue_state": "NY",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "BOS -118",
-      "spread": 1.5,
-      "total": 6.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401892985",
