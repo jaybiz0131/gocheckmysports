@@ -19,6 +19,8 @@ Wednesday, December 23, 2026. Jack's ruling of December 16: football all year, i
 
 **Found by running the gate with the clock moved.** The gate was run on this tree at February 15, March 10 and June 15, 2027, with that week's schedule. It would have gone red on `main` from the first week with no game, because its count check wanted day tabs on a home that has no games. That is fixed, and so are four things a reader would have seen: "Week None" on the fantasy inactives page, "Back after tonight's games" in June, day tabs and Show buttons over an empty week, and a conditions report three times a week about "0 games".
 
+**Merged.** Gate on `0f084c87`: `LAYER 1 CANARY: PASS`, exit 0, 73 fixture tests. Merged to `main` as `a375811b` on December 23, 2026, at 11:19 AM ET; `HEAD` and `origin/main` both `a375811b`, count 0. The branch has no preview address: Netlify builds one here for a pull request only, and none was asked for. The pages were built with Netlify's own command and read at 375 and 1440 before the merge.
+
 ## Part 2, the UFL
 
 **What it does.** In the weeks the UFL plays, its games are on the home, on Scores and on Where to Watch, each with a page that carries the forecast at its stadium. No line is kept or printed, no team page is made or linked, and nothing of fantasy's is on its pages. An NFL or college game is always above a UFL game: in the strip, in a day, in a Sunday's windows, in each Scores tab and on Where to Watch.

@@ -111,7 +111,7 @@ days N-1 read (its 13 C2 reds were all `plate` and `look rendered`, now canaries
 | 60o | ufl | fixture | fixtures built in the test, at clocks from March 19 to June 15, 2027 | December 23, 2026, `ufl_canary.py` (Jack: football all year, part 2): the opener missing from the home, Scores or Where to Watch, or without a game page and its forecast; a line, a team page or anything of fantasy's on a UFL page; a UFL game over an NFL or college game in the strip, a day, a window or a Scores tab; the feed's day, time or channel standing over theufl.com's; a flag not lit at the Worker's thresholds; June 15 not back on "Next in football" |
 | 61 | runner | fixture | inline plants | a canary that hands the gate a finding; a fixture whose finding is lost; a check of no kind |
 
-72 fixture tests run under the runner and gate the run (56 from S-61, 2 from S-60, 11 from S-DONE: `live` and rows 60b to 60k, 2 from December 15: rows 60l and 60m, 1 from December 23: row 60n), with the inline group beside them; 4 live canaries warn. The gate prints the count it ran on its `checks:` line. Moved from
+74 fixture tests run under the runner and gate the run (56 from S-61, 2 from S-60, 11 from S-DONE: `live` and rows 60b to 60k, 2 from December 15: rows 60l and 60m, 2 from December 23: rows 60n and 60o; the gate counted one more than this list adds to before December 23 too), with the inline group beside them; 4 live canaries warn. The gate prints the count it ran on its `checks:` line. Moved from
 gate to canary by S-61: 4 (`look rendered`, `plate fit and plate same` on the day's pages, `performance`,
 and the 320 widths of every layout check, now `slate layout 320` and the under-375 half of `plate`).
 
