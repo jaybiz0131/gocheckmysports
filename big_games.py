@@ -23,6 +23,8 @@ fetches nothing. order_canary.py holds the rules.
 import datetime
 import re
 
+import ufl as _ufl
+
 try:
     from zoneinfo import ZoneInfo
     ET = ZoneInfo("America/New_York")
@@ -139,6 +141,13 @@ def short(g):
 def weight(g):
     """How big the game is. The scale: a playoff game is over 200; two good records or two ranked
     teams land between FLOOR and 100; everything else is under FLOOR."""
+    if _ufl.junior(g):
+        # Jack, December 16, 2026: an NFL or college game always ranks above a UFL game. Every weight
+        # below is over 0, so the spring league's scale sits under it, its own title game at the top.
+        low = _note(g).lower()
+        s = [x for x in (_share(g.get("away")), _share(g.get("home"))) if x is not None]
+        return -100.0 + (60.0 if "united bowl" in low else 40.0 if "semifinal" in low else 0.0) + 10.0 * (
+            s[0] * s[1] if len(s) == 2 else 0.25) + (2.0 if (_kick(g) and _kick(g).astimezone(ET).hour >= 19) else 0.0)
     n = _note(g)
     a, h = g.get("away") or {}, g.get("home") or {}
     ra, rh = _rank(a), _rank(h)
@@ -184,11 +193,12 @@ def pick(games, day, most=MOST):
     can = [g for g in games if not _off(g) and (g.get("state") != "post" or _day(g) == day)]
     can.sort(key=lambda g: (-weight(g), g.get("start_utc") or "", str(g.get("id"))))
     big = [g for g in can if weight(g) >= FLOOR][:most]
+    spring = all(_ufl.junior(g) for g in can)          # a UFL week is four games: all of them, or it is a list with a hole
     if len(big) < FILL:
-        big = can[:FILL]
+        big = can[:4 if spring else FILL]
     if len(big) < LEAST:
         return []
-    return sorted(big, key=lambda g: (state_order(g), g.get("start_utc") or "", -weight(g)))
+    return sorted(big, key=lambda g: (_ufl.junior(g), state_order(g), g.get("start_utc") or "", -weight(g)))
 
 
 def day_order(rows, urgency=None):
@@ -199,12 +209,12 @@ def day_order(rows, urgency=None):
 
     def key(kg):
         k, g = kg
-        b = state_order(g)
+        b, j = state_order(g), _ufl.junior(g)          # the NFL and college first, whatever a UFL game is doing
         if b == 0:
-            return (0, tuple(live(g)), -weight(g), str(g.get("id")))
+            return (j, 0, tuple(live(g)), -weight(g), str(g.get("id")))
         if b == 1:
-            return (1, (k.timestamp(),), -weight(g), str(g.get("id")))
-        return (b, (-k.timestamp(),), -weight(g), str(g.get("id")))
+            return (j, 1, (k.timestamp(),), -weight(g), str(g.get("id")))
+        return (j, b, (-k.timestamp(),), -weight(g), str(g.get("id")))
     return sorted(rows, key=key)
 
 
@@ -212,4 +222,5 @@ def window_order(groups, order):
     """A Sunday's kickoff windows: one with a game being played first, then those still to come,
     then the finished. Inside each, the clock's own order. `groups` is {window: [(kickoff, game)]}."""
     return sorted((w for w in order if groups.get(w)),
-                  key=lambda w: (min(state_order(g) for _k, g in groups[w]), order.index(w)))
+                  key=lambda w: (min(_ufl.junior(g) for _k, g in groups[w]),
+                                 min(state_order(g) for _k, g in groups[w]), order.index(w)))

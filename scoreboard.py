@@ -44,6 +44,7 @@ STALE_HOURS = 6
 LEAGUES = [
     ("NFL", "football/nfl", "nfl"),
     ("CFB", "football/college-football", "college-football"),
+    ("UFL", "football/ufl", "ufl"),        # the spring league, March to June (part 2 of the ruling)
 ]
 BASE = "https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard"
 
@@ -167,7 +168,7 @@ def _progress(ev, comp, league):
     per = st.get("period")
     if not isinstance(per, (int, float)) or per <= 0:
         return None
-    regulation = {"NFL": 4, "CFB": 4}.get(league)
+    regulation = {"NFL": 4, "CFB": 4, "UFL": 4}.get(league)
     if not regulation:
         return None
     clock = st.get("displayClock") or ""
@@ -225,6 +226,35 @@ def _fbs_events(path, default_failed):
     return out
 
 
+def _ufl_events(path, now=None):
+    """The UFL's games of the board's week and the next one. Its feed answers a month at a time, and its
+    default slate is last June's title game for nine months of the year, so the month reads are the read.
+    A month that fails is skipped; both failing is the league failing."""
+    from zoneinfo import ZoneInfo
+    import build_manifest as bm
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    ws = bm.week_start(now)
+    we = ws + datetime.timedelta(days=14)
+    et = ZoneInfo("America/New_York")
+    months = sorted({t.astimezone(et).strftime("%Y%m") for t in (ws, we)})
+    out, seen, bad = [], set(), None
+    for m in months:
+        try:
+            evs = common.read_once(BASE.format(path=path) + f"?dates={m}", _get).get("events") or []
+        except Exception as e:
+            bad = e
+            print(f"scoreboard: UFL {m} unavailable ({type(e).__name__})")
+            continue
+        for e in evs:
+            k = _kick({"start_utc": e.get("date")})
+            if e.get("id") not in seen and k and ws <= k < we:
+                seen.add(e.get("id"))
+                out.append(e)
+    if bad and not out:
+        raise bad
+    return out
+
+
 def _events(name, path):
     """The league's default slate, plus for the NFL each of the next seven days and for college
     football every FBS game of the board's week (_fbs_events).
@@ -247,9 +277,9 @@ def _events(name, path):
                 seen.add(e.get("id"))
                 out.append(e)
         return out
+    if name == "UFL":
+        return _ufl_events(path)
     out = list((_get(BASE.format(path=path)).get("events")) or [])
-    if name != "NFL":
-        return out
     seen = {e.get("id") for e in out}
     for day in _week_days():
         try:
@@ -381,6 +411,11 @@ def _games(events, name, colorkey, cmap):
             "venue_country": ((comp.get("venue") or {}).get("address") or {}).get("country") or "",
             "line": _line(comp),
         })
+    if name == "UFL":
+        import ufl
+        ufl.correct(games)            # theufl.com's published day, time and channel win over the feed's
+        for g in games:
+            g["line"] = None          # Jack's ruling: no line on a UFL game, should the feed ever carry one
     return games
 
 
@@ -402,7 +437,7 @@ def last_reading(paths=None):
 # ---- football all year: the weeks with no game (Jack, December 16, 2026) ---------------------------
 # In season the reads above always hold a game inside seven days and nothing here runs. When they hold
 # none, the reading says two more things: when football is next played, and what was played last.
-MONTH_LEAGUES = ("NFL",)      # leagues whose feed answers dates=YYYYMM (read December 23, 2026; college ignores it)
+MONTH_LEAGUES = ("NFL", "UFL")      # leagues whose feed answers dates=YYYYMM (read December 23, 2026; college ignores it)
 LOOK_MONTHS = 8               # this month and seven more: February reaches the preseason
 AHEAD_HOURS = 72              # an older answer stands in this long for a look that failed
 OLD_DAYS = 45                 # a final older than this is another season's, unless it is the last one played

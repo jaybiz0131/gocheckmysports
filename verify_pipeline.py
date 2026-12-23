@@ -1707,6 +1707,8 @@ def layer1_canary():
     fails.extend(_run(FIXTURE_TEST, "order", _orc.order_canary))              # December 15, 2026: the biggest games first, a day's order, the bowls' names
     import offseason_canary as _ofc
     fails.extend(_run(FIXTURE_TEST, "offseason", _ofc.offseason_canary))      # December 16, 2026: football all year, the weeks with no game
+    import ufl_canary as _ufc
+    fails.extend(_run(FIXTURE_TEST, "ufl", _ufc.ufl_canary))      # December 16, 2026: football all year, the UFL on the board
     fails.extend(_run(FIXTURE_TEST, "words", _orc.words_canary))              # December 15, 2026: the count, the carriers, the Wire's and the lead's times
     import current_canary as _cuc
     fails.extend(_run(FIXTURE_TEST, "current", _cuc.current_canary))          # S-DONE point 7: the fantasy week by date; the stale-lane rule
@@ -2804,7 +2806,9 @@ def layer1_canary():
     # that belong to every lens declare nothing, because a part that wrongly declares one
     # disappears under the other three and the page still builds and still looks right on
     # the lens it was written for.
+    _sbd_lens, _sb.SB_DATA = _sb.SB_DATA, None      # the control itself, not this week's: a week of UFL games alone draws two
     _lc = _sb.lens_control()
+    _sb.SB_DATA = _sbd_lens
     _check(" hidden" in _lc, fails,
            "B-3 canary: the lens control does not ship hidden, so a reader with no "
            "JavaScript is shown four buttons that do nothing")

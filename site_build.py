@@ -3040,13 +3040,32 @@ def _w2w_games(week):
     """Every NFL and FBS game of the week, with its league, in kickoff order. A game the
     feed gave no kickoff for is left out of a page that is grouped by kickoff."""
     out = []
-    for lg, key in (("NFL", "games"), ("CFB", "cfb_games")):
+    for lg, key in (("NFL", "games"), ("CFB", "cfb_games"), ("UFL", "ufl_games")):
         for g in week.get(key) or []:
             k = _utc_dt(g.get("kickoff_utc") or "")
             if k:
                 out.append((k, dict(g, league=g.get("league") or lg)))
-    out.sort(key=lambda kg: kg[0])
+    out.sort(key=lambda kg: (kg[1]["league"] == "UFL", kg[0]))      # inside a window, the UFL under the NFL and college
     return out
+
+
+def _w2w_spring(week):
+    """The week for Where to Watch with the UFL's games in it, from the scoreboard's reading. In the weeks
+    the NFL and college do not play, the schedule file still holds the last week that was: a page of the
+    UFL's week takes its place, with no week number, and that file's pages keep their addresses."""
+    rows = []
+    for k, g in board_games(SB_DATA):
+        if g.get("league") == "UFL":
+            a, h = g.get("away") or {}, g.get("home") or {}
+            rows.append({"league": "UFL", "id": str(g.get("id")), "away": a.get("abbr"), "home": h.get("abbr"), "kickoff_utc": g.get("start_utc"),
+                         "carriers": [{"name": g["network"], "market": "National"}] if g.get("network") else [],
+                         "state": g.get("state"), "completed": g.get("completed"), "status": g.get("status_short"),
+                         "away_score": _tk_score(a, g), "home_score": _tk_score(h, g)})
+    if not rows:
+        return week
+    if any(g.get("league") != "UFL" for _k, g in board_games(SB_DATA)) and week:
+        return dict(week, ufl_games=rows)
+    return {"season": None, "week": None, "games": [], "cfb_games": [], "ufl_games": rows}
 
 
 def _svc_tag(label, src, cls, attrs=""):
@@ -3080,6 +3099,8 @@ def render_where_to_watch(week, weeks, dateline, current=False):
     4:05 and 4:25, night). Each game: kickoff in ET from the feed, the network from the
     feed's broadcasts, the streams from data/carriage.json, no score before the game and
     the final after. Counts and stamps are the manifest's."""
+    if current:
+        week = _w2w_spring(week)
     slug = _w2w_slug(week)
     url = "/where-to-watch.html" if current else f"/where-to-watch/{slug}.html"
     doc = _carriage.load()
@@ -3126,14 +3147,15 @@ def render_where_to_watch(week, weeks, dateline, current=False):
             body_rows.append('</div>')
         body_rows.append('</section>')
     rm = (doc or {}).get("regional_maps") or {}
-    region = (f'<p class="bd-src w2w-region">{esc(rm.get("label") or "")}: '
+    named = f'Week {week["week"]}' if week.get("week") else "This week"
+    region = "" if not week.get("games") else (f'<p class="bd-src w2w-region">{esc(rm.get("label") or "")}: '
               f'<a href="{esc(rm.get("url") or "")}" rel="noopener">the published coverage maps</a>.</p>'
               if rm.get("url") else "")
     others = "".join(
         f'<a class="bd-more" href="/where-to-watch/{_w2w_slug(w)}.html">Week {w.get("week")}</a>'
-        for w in weeks if w.get("week") != week.get("week"))
+        for w in weeks if week.get("week") and w.get("week") != week.get("week"))
     body = f"""<main class="wrap"><section class="page">
-  <h1 class="lx-h1" style="margin-bottom:6px">Week {esc(str(week.get("week") or ""))}</h1>
+  <h1 class="lx-h1" style="margin-bottom:6px">{esc(named)}</h1>
   {_mf_stamp_p()}
   {region}
   <div class="w2w">{"".join(body_rows)}</div>
@@ -3141,6 +3163,10 @@ def render_where_to_watch(week, weeks, dateline, current=False):
   <p class="bd-src" style="margin-top:14px">Schedule and networks: ESPN. Streams from each
      service's own page.</p>
 </section></main>"""
+    if not week.get("week"):
+        return shell(f"UFL games this week: where to watch - {NAME}",
+                     "Every UFL game this week by day, with the kickoff in Eastern time and the network that carries it.",
+                     "Where to watch", body, dateline, path=url)
     return shell(f"NFL and college football Week {week.get('week')}: where to watch every game - {NAME}",
                  f"Every NFL and FBS game of Week {week.get('week')} by day and kickoff window, "
                  f"with the network and the streams that carry it.",
@@ -3857,7 +3883,7 @@ def push_games_doc():
 # nothing is a fabricated number. A team with no colour in team-colors.json gets the
 # neutral bar the omission table specifies.
 
-SB_TAB_ORDER = ["NFL", "MLB", "CFB", "Soccer", "NBA", "NHL", "WNBA"]
+SB_TAB_ORDER = ["NFL", "MLB", "CFB", "Soccer", "NBA", "NHL", "WNBA", "UFL"]
 
 
 # ---- CFB-1: the school in full, the poll rank, and an order that follows the day ----
@@ -3882,7 +3908,7 @@ SB_TAB_ORDER = ["NFL", "MLB", "CFB", "Soccer", "NBA", "NHL", "WNBA"]
 # Dolphins took Miami's rank, the Texans took Houston's and the Rangers took Texas's.
 # That is exactly the collision the note above says cannot happen, and it cannot only
 # while the lookup is fenced to one sport.
-FULL_NAME_LEAGUES = {"NFL", "MLB", "CFB", "Soccer", "NBA", "NHL", "WNBA"}
+FULL_NAME_LEAGUES = {"NFL", "MLB", "CFB", "Soccer", "NBA", "NHL", "WNBA", "UFL"}
 RANKED_LEAGUES = {"CFB"}     # the only league here that has a poll worth printing
 AP_TOP = 25
 _AP_INDEX = {"key": None, "map": {}}
@@ -4002,7 +4028,7 @@ def _day_league_order(now=None):
     day whose leagues carry no weighting of their own looks exactly as it did before
     this rule existed."""
     return sorted(SB_TAB_ORDER,
-                  key=lambda n: (-_league_weight(n, now), SB_TAB_ORDER.index(n)))
+                  key=lambda n: (n == "UFL", -_league_weight(n, now), SB_TAB_ORDER.index(n)))      # the UFL last on any day
 
 
 def _league_rank(league, now=None):
@@ -4158,7 +4184,7 @@ def _has_game_page(g):
         return False
     if g.get("league") == "NFL":
         return True
-    return g.get("league") == "CFB" and str(g.get("id")) in BOARD_IDS
+    return g.get("league") in ("CFB", "UFL") and str(g.get("id")) in BOARD_IDS
 
 
 def _written_game_href(gid):
@@ -4610,7 +4636,7 @@ def _tk_winprob(g):
             f'<span class="wp-src" data-wp-model="ESPN">ESPN\'s model</span></div>')
 
 
-_TK_REGULATION = {"NFL": 4, "CFB": 4, "NBA": 4, "WNBA": 4, "NHL": 3}
+_TK_REGULATION = {"NFL": 4, "CFB": 4, "UFL": 4, "NBA": 4, "WNBA": 4, "NHL": 3}
 
 
 def _tk_linescore(g):
@@ -5378,7 +5404,7 @@ def sbc_short_venue(g, e=None):
 def sbc_team_name(g, t):
     """What a plate prints: the nickname in the NFL ("Seahawks"), the school in college ("Ohio
     State"), as the artboard sets them; the full name rides in the plate's label."""
-    if (g.get("league") or "") == "NFL":
+    if (g.get("league") or "") in ("NFL", "UFL"):
         return t.get("name") or t.get("abbr") or ""
     return t.get("school") or _team_label(g, t)
 
@@ -5817,12 +5843,18 @@ def lens_control():
     No script, no lens: the control ships hidden and the hiding is done by CSS keyed on
     an attribute only the script sets, so a reader without JavaScript sees the whole
     card and no dead buttons. That is also what a crawler sees.
+
+    A week of UFL games alone has no line and nothing of fantasy's (Jack, December 16, 2026), so
+    those two buttons are not drawn over it: each would answer with nothing.
     """
+    wk = [g for _k, g in board_games(SB_DATA)] if SB_DATA else []
+    wk = wk or [g for L in (SB_DATA or {}).get("leagues") or [] for g in L.get("games") or []]     # else the last week played
+    spring = bool(wk) and all(g.get("league") == "UFL" for g in wk)
     bs = "".join(
         f'<button type="button" class="lens-b{" on" if k == "all" else ""}" '
         f'data-lens="{k}" aria-pressed="{"true" if k == "all" else "false"}" '
         f'title="{esc(why)}">{esc(label)}</button>'
-        for k, label, why in LENSES)
+        for k, label, why in LENSES if not (spring and k in ("lines", "fantasy")))
     return ('<div class="lens" role="group" hidden '
             'aria-label="Choose which facts each card shows">'
             f'<span class="lens-k">Show</span>{bs}</div>')
@@ -6016,7 +6048,7 @@ def _live_urgency(g):
         per = int(per)
     except (TypeError, ValueError):
         per = 0
-    total = {"NFL": 4, "CFB": 4, "NBA": 4, "NHL": 3, "MLB": 9, "WNBA": 4}.get(
+    total = {"NFL": 4, "CFB": 4, "UFL": 4, "NBA": 4, "NHL": 3, "MLB": 9, "WNBA": 4}.get(
         (g.get("league") or "").upper(), 4)
     left = max(0.0, (total - per) / float(total)) if per else 1.0
     # A one-score game in the last period scores near zero; a rout early scores high.
@@ -6382,7 +6414,7 @@ LENS_JS = """<script>(function(){
   }
 
   function read(){
-    try { var v = localStorage.getItem(KEY); return OK[v] ? v : 'all'; }
+    try { var v = localStorage.getItem(KEY); return OK[v] && groups[0].querySelector('[data-lens="'+v+'"]') ? v : 'all'; }
     catch (e) { return 'all'; }
   }
 
@@ -7430,6 +7462,10 @@ def _week_link():
     wk, _ = nfl_week()
     if not wk:
         return ""
+    # football all year: the feed counts the playoffs 1 to 5 again and stays on 5, the Super Bowl, until August. The
+    # week pages are the regular season's, so in those months this link went to the wrong games.
+    if any(w.get("week") == wk and w.get("season_type") not in (None, 2) for w in (W2W_DATA or {}).get("weeks") or []):
+        return ""
     # N-6: "NFL week 2 and the season" read as a sentence fragment beside two rows of
     # controls. It is a link to a schedule, so it says so and points with an arrow.
     return (f'<a class="wk-link" href="/nfl/week-{wk}.html">'
@@ -8161,7 +8197,7 @@ def render_scores_pages(sb, board, dateline, wx=None):
     today = mf["date"]
     week = mf["slate"]["week"]
     mdays = {dd["date"]: dd["by_league"] for dd in week.get("days") or []}
-    feed_order = [L["league"] for L in sb["leagues"]]
+    feed_order = sorted((L["league"] for L in sb["leagues"]), key=BOARD_LEAGUES.index)
     built = _build_now().strftime('%Y-%m-%dT%H:%M:%SZ')
     built_et = _et_clock(_build_now())
 
@@ -9990,7 +10026,8 @@ def render_game_page(g, points, board, wx, items, dateline):
 
     # The inactives block says WHEN a list is expected rather than being absent, so a
     # reader before kickoff learns something instead of nothing (S-20).
-    if not inact and _pre:
+    # The NFL's alone: no other league here posts a list, and a UFL page carries nothing of fantasy's.
+    if not inact and _pre and g.get("league") == "NFL":
         import datetime as _dt
         _d = _utc_dt(g.get("start_utc") or "")
         if _d:
@@ -10042,7 +10079,7 @@ def render_game_page(g, points, board, wx, items, dateline):
     # S-5.1: a played game's description is its title; no promise of conditions or where to watch
     _desc = (_title if _title != gp_title(g) else
              f'{away.get("name")} at {home.get("name")}: the weather at kickoff from the '
-             f'National Weather Service, where to watch, inactives and the score. Facts, '
+             f'National Weather Service, where to watch{", inactives" if g.get("league") == "NFL" else ""} and the score. Facts, '
              f'not advice.')
     _og = f'{ORIGIN}{GAME_CARD_SQ.format(id=g.get("id"))}'
     return shell(_title, _desc,
@@ -11235,7 +11272,7 @@ def render_keepers(items, dateline):
 # Jack's ruling of 12 October 2026 (Program 7): the band and the board, one empty slot for
 # the conditions report, then the footer. Storylines, From the desk and the Record left the
 # home; their pages stay at their URLs and the Archive page and the footer reach them.
-BOARD_LEAGUES = ("NFL", "CFB")
+BOARD_LEAGUES = ("NFL", "CFB", "UFL")      # the UFL since December 16, 2026 (Jack: football all year)
 _WIN_ID = {"early": "early", "1:00": "1pm", "4:05-4:25": "late", "afternoon": "afternoon",
            "night": "night"}
 
@@ -11890,13 +11927,15 @@ def wall(sb_data):
     by_day = {}
     for k, g in drawn:
         by_day.setdefault(k.astimezone(_ET).date(), []).append((k, g))
-    nfl, cfb = [], {}
+    nfl, cfb, spring = [], {}, []
     for d0 in sorted(by_day):                      # the board's own order, day by day (board_day)
         for _k, g in board_day(by_day[d0], d0)[0]:
             if g.get("league") == "NFL":
                 nfl.append(g)
             elif g.get("league") == "CFB":
                 cfb.setdefault(d0, []).append(g)
+            elif g.get("league") == "UFL":
+                spring.append(g)
     for d0 in cfb_hidden:
         cfb.setdefault(d0, [])
     wk, _ = nfl_week()
@@ -11918,6 +11957,13 @@ def wall(sb_data):
                    f'<span>· College football</span></h2></div>'
                    f'<div class="wl-rows">{"".join(wall_row(g) for g in cfb[d])}</div>'
                    + (_home_more(cfb_hidden[d], "wl-src", d) if cfb_hidden.get(d) else "") + '</section>')
+    if spring:
+        lead = head if not nfl else ""
+        name = _big.label(spring[0]) if len(spring) == 1 and _big.label(spring[0]) else "UFL"
+        out.append(f'<section class="wl-board wl-ufl" aria-label="This week\'s UFL games and kickoff weather">'
+                   f'<div class="wl-head"><h2 class="wl-h">{esc(name)} <span>· Kickoff weather</span></h2>{lead}</div>'
+                   f'<div class="wl-rows">{"".join(wall_row(g) for g in spring)}</div>'
+                   f'<p class="wl-src">National Weather Service</p></section>')
     return f'<div class="wl" data-wall>{"".join(out)}</div>'
 
 
@@ -12070,7 +12116,7 @@ def home_lead(items, now=None):
                 + (f'<ul class="cr-list">{lis}</ul>' if lis else "") + '</section>')
     if "wire" in LANE_QUIET:
         return ""        # S-DONE, the stale-lane rule: a quiet Wire is off the home
-    finals = [r for r in _wire_rows(items, now) if r["kind"] == "Final" and r["note"] in ("NFL", "CFB")][:3]
+    finals = [r for r in _wire_rows(items, now) if r["kind"] == "Final" and r["note"] in BOARD_LEAGUES][:3]
     if finals:
         lis = "".join(
             f'<li><a href="{r["href"]}">{esc(r["text"])}</a> '
@@ -13628,8 +13674,8 @@ def build():
     global MANIFEST
     MANIFEST = _bm.build(_build_now(), SB_DATA, _w2w)
     _off_mode = _offs.mode(SB_DATA, _build_now())
-    if _off_mode != "games":
-        W2W_LIVE = True      # Where to Watch names the next televised event with or without a week file
+    if _off_mode != "games" or any(g.get("league") == "UFL" for _k, g in board_games(SB_DATA)):
+        W2W_LIVE = True      # Where to Watch stands with or without a week file: the next televised event, or the UFL's week
     _odoc = _off_doc()
     if not _odoc:
         print("::warning::offseason: no dates file could be read; the home stands without Next in football")
@@ -13807,7 +13853,7 @@ def build():
                 for g in L["games"]]
         # S-2b item 2: and every FBS game on the week board (no box score is fetched for
         # them; the page is the Ticket, where to watch and the conditions)
-        _nfl += [g for L in SB_DATA["leagues"] if L["league"] == "CFB"
+        _nfl += [g for L in SB_DATA["leagues"] if L["league"] in ("CFB", "UFL")
                  for g in L["games"] if _has_game_page(g)]
         # football all year: the next football week's games, read past the days the lists above hold
         _nfl += [g for g in _offs.ahead(SB_DATA) if _has_game_page(g)

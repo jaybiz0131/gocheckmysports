@@ -1,0 +1,115 @@
+{
+ "about": "The UFL's stadiums, for the forecast at kickoff (ufl.py). The conditions Worker's table holds NFL and college stadiums only. Matched by the feed's venue id, else by the exact name and city. The last two are the 2027 teams' homes (theufl.com, September 23, 2026); the feed has given them no id yet. A stadium not listed prints no forecast and the build's log names it.",
+ "rows": [
+  {
+   "espn_venue_id": "7155",
+   "name": "Lynn Family Stadium",
+   "city": "Louisville",
+   "state": "KY",
+   "lat": 38.25933,
+   "lon": -85.73255,
+   "latlon_source": "OpenStreetMap relation 11207578 (Nominatim, leisure=stadium), read 2026-12-23",
+   "roof": "open",
+   "roof_source": "ESPN venue 7155: indoor=false, read 2026-12-23"
+  },
+  {
+   "espn_venue_id": "3494",
+   "name": "The Dome at America's Center",
+   "city": "St. Louis",
+   "state": "MO",
+   "lat": 38.63279,
+   "lon": -90.18855,
+   "latlon_source": "OpenStreetMap way 24963449 (Nominatim, leisure=stadium), read 2026-12-23",
+   "roof": "indoor",
+   "roof_source": "ESPN venue 3494: indoor=true, read 2026-12-23"
+  },
+  {
+   "espn_venue_id": "1400",
+   "name": "Toyota Stadium",
+   "city": "Frisco",
+   "state": "TX",
+   "lat": 33.15422,
+   "lon": -96.83537,
+   "latlon_source": "OpenStreetMap way 40719754 (Nominatim, leisure=stadium), read 2026-12-23",
+   "roof": "open",
+   "roof_source": "ESPN venue 1400: indoor=false, read 2026-12-23"
+  },
+  {
+   "espn_venue_id": "5403",
+   "name": "Inter&Co Stadium",
+   "city": "Orlando",
+   "state": "FL",
+   "lat": 28.5411,
+   "lon": -81.38914,
+   "latlon_source": "OpenStreetMap relation 9219427 (Nominatim, leisure=stadium), read 2026-12-23",
+   "roof": "open",
+   "roof_source": "ESPN venue 5403: indoor=false, read 2026-12-23"
+  },
+  {
+   "espn_venue_id": "931",
+   "name": "Historic Crew Stadium",
+   "city": "Columbus",
+   "state": "OH",
+   "lat": 40.00947,
+   "lon": -82.99114,
+   "latlon_source": "OpenStreetMap relation 11615864 (Nominatim, leisure=stadium), read 2026-12-23",
+   "roof": "open",
+   "roof_source": "ESPN venue 931: indoor=false, read 2026-12-23"
+  },
+  {
+   "espn_venue_id": "3631",
+   "name": "Shell Energy Stadium",
+   "city": "Houston",
+   "state": "TX",
+   "lat": 29.75203,
+   "lon": -95.35234,
+   "latlon_source": "OpenStreetMap way 261098257 (Nominatim, leisure=stadium), read 2026-12-23",
+   "roof": "open",
+   "roof_source": "ESPN venue 3631: indoor=false, read 2026-12-23"
+  },
+  {
+   "espn_venue_id": "6274",
+   "name": "Audi Field",
+   "city": "Washington",
+   "state": "DC",
+   "lat": 38.86826,
+   "lon": -77.01261,
+   "latlon_source": "OpenStreetMap way 910656537 (Nominatim, leisure=stadium), read 2026-12-23",
+   "roof": "open",
+   "roof_source": "ESPN venue 6274: indoor=false, read 2026-12-23"
+  },
+  {
+   "espn_venue_id": "7221",
+   "name": "Protective Stadium",
+   "city": "Birmingham",
+   "state": "AL",
+   "lat": 33.52757,
+   "lon": -86.80906,
+   "latlon_source": "OpenStreetMap way 1020016814 (Nominatim, leisure=stadium), read 2026-12-23",
+   "roof": "open",
+   "roof_source": "ESPN venue 7221: indoor=false, read 2026-12-23"
+  },
+  {
+   "espn_venue_id": "",
+   "name": "Centreville Bank Stadium",
+   "city": "Pawtucket",
+   "state": "RI",
+   "lat": 41.86916,
+   "lon": -71.38299,
+   "latlon_source": "OpenStreetMap way 1363470577 (Nominatim, leisure=stadium), read 2026-12-23",
+   "roof": null,
+   "roof_source": "not published by a source read"
+  },
+  {
+   "espn_venue_id": "",
+   "name": "Weidner Field",
+   "city": "Colorado Springs",
+   "state": "CO",
+   "lat": 38.82625,
+   "lon": -104.82839,
+   "latlon_source": "OpenStreetMap way 816291271 (Nominatim, leisure=stadium), read 2026-12-23",
+   "roof": null,
+   "roof_source": "not published by a source read"
+  }
+ ]
+}
