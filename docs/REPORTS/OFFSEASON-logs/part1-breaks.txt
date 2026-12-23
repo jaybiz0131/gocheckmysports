@@ -1,0 +1,32 @@
+Each line: the break planted, one at a time, in the file named by the tree; the canary's own exit; its failures and the first one. python3 offseason_canary.py, December 23, 2026.
+
+RED   Super Bowl never leads -> 5 | offseason: February 3: the home leads with None, the ruling says the Super Bowl
+RED   Super Bowl stops leading on its own day -> 1 | offseason: February 14 final that night: the home leads with None, the ruling says the Super Bowl
+RED   Pro Bowl counts as the next game -> 1 | offseason: the Pro Bowl took the Super Bowl's place at the top of the home
+RED   board stays on the empty week -> 1 | offseason: February 3: the board is not the Super Bowl's week
+RED   block never drawn -> 9 | offseason: February 15: the home leads with None, expected Next in football with ['combine', 'agency', 'ufl', 'draft', 'spring', 'release']
+RED   undated rows left out -> 3 | offseason: February 15: the home leads with ('Next in football', ['combine', 'agency', 'ufl', 'draft']), expected Next in football with ['combine', 'agency', 'ufl', 
+RED   eight days counts as near -> 1 | offseason: the switch with a game eight days off: games, expected next
+RED   six days only -> 2 | offseason: the switch with a game seven days off: next, expected games
+RED   today's final does not count as a game day -> 2 | offseason: the switch with a game that day, final: next, expected games
+RED   postponed counts -> 1 | offseason: a postponed game holds the block off
+RED   a failed look opens the block -> 3 | offseason: the block opens when the look ahead failed
+RED   a passed event stays -> 4 | offseason: June 15: the home leads with ('Next in football', ['combine', 'agency', 'ufl', 'draft', 'game-hof', 'release']), expected the block with the feed's next g
+RED   an event leaves on its first day -> 2 | offseason: the combine on its last day: not on the home
+RED   calendar day, not the slate's -> 1 | offseason: the combine on 2 AM after its last day: not on the home
+RED   undated row never dropped -> 2 | offseason: June 15: the home leads with ('Next in football', ['game-hof', 'spring', 'release', 'camp']), expected the block with the feed's next game first
+RED   a broken file raises -> 1 | offseason: file_cases did not run (JSONDecodeError: Expecting value: line 1 column 13 (char 12))
+RED   Scores opens on a far day / no line -> 1 | offseason: June 15 with nothing dated: the pages do not say date not set
+RED   no return line on Scores -> 4 | offseason: February 3: Scores does not open on January 31's finals with the day games return
+RED   another league read -> 1 | offseason: scoreboard.py reads ['NFL', 'CFB', 'NHL']; the ruling is football and nothing else
+RED   last week not carried -> 1 | offseason: with the feed empty in June the reading keeps [], expected the last week played: ['sb61']
+RED   another season's final kept -> 1 | offseason: with the feed empty in June the reading keeps ['jun26', 'sb61'], expected the last week played: ['sb61']
+RED   no fallback -> 1 | offseason: a look that failed did not fall back to yesterday's
+RED   fallback of any age -> 1 | offseason: a look that failed fell back to one five days old
+RED   look runs in season -> 1 | offseason: the look ahead ran with a game three days off
+RED   failed look says read -> 1 | offseason: a look ahead whose reads all failed calls itself read
+RED   watch page names nothing -> 2 | offseason: February 3: Where to Watch does not name the Super Bowl and its channel
+RED   count label names a weekday eleven days off -> 1 | offseason: February 3: the home does not say '1 game Feb 14'
+RED   feed's next game left out of the block -> 1 | offseason: June 15: the home leads with ('Next in football', ['release', 'camp']), expected the block with the feed's next game first
+RED   a row without its page -> 1 | offseason: Spring games: no source page on nfl.com, ncaa.com or theufl.com, or no day read
+unproved 0
