@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T22:56:25Z",
+ "fetched_at": "2026-12-24T23:46:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -77,8 +77,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "HOU -6.5",
-      "spread": 6.5,
+      "detail": "HOU -6",
+      "spread": 6.0,
       "total": 35.5,
       "favorite": "away"
      }
@@ -1276,10 +1276,10 @@
     {
      "id": "401874415",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:20 - 4th",
-     "detail": "0:20",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-24T19:30Z",
      "network": "ESPN",
@@ -1292,7 +1292,7 @@
       "mascot": "Green Wave",
       "rank": null,
       "score": "26",
-      "record": "6-6",
+      "record": "6-7",
       "periods": [
        "7",
        "3",
@@ -1311,7 +1311,7 @@
       "mascot": "Cowboys",
       "rank": null,
       "score": "34",
-      "record": "7-5",
+      "record": "8-5",
       "periods": [
        "10",
        "17",
@@ -1325,9 +1325,9 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "L. Sims",
-       "line": "21/29, 258 YDS, 2 TD",
-       "team": "2751"
+       "name": "T. Johnson",
+       "line": "31/39, 268 YDS, 1 TD",
+       "team": "2655"
       },
       {
        "cat": "RUSH",
@@ -1338,23 +1338,24 @@
       {
        "cat": "REC",
        "name": "D. Hill",
-       "line": "7 REC, 86 YDS",
+       "line": "7 REC, 115 YDS",
        "team": "2655"
       }
      ],
      "situation": "",
-     "possession": "2751",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 0,
-     "progress": 0.9944444444444445,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "University Stadium (NM)",
      "venue_id": "3971",
      "venue_city": "Albuquerque",
      "venue_state": "NM",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-24T23:01:25Z"
     },
     {
      "id": "401874416",
@@ -1429,8 +1430,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "UNLV -6.5",
-      "spread": -6.5,
+      "detail": "UNLV -7",
+      "spread": -7.0,
       "total": 50.5,
       "favorite": "home"
      }
