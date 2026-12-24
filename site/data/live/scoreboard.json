@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T00:41:26Z",
+ "fetched_at": "2026-12-24T00:46:27Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1278,8 +1278,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "5:07 - 3rd",
-     "detail": "5:07",
+     "status_short": "3:18 - 3rd",
+     "detail": "3:18",
      "period": 3,
      "start_utc": "2026-12-23T22:30Z",
      "network": "ESPN",
@@ -1340,12 +1340,12 @@
        "team": "2636"
       }
      ],
-     "situation": "3rd & 6 at UTSA 35",
-     "possession": "2005",
+     "situation": "2nd & 7 at UTSA 11",
+     "possession": "2636",
      "red_zone": false,
      "to_home": 3,
      "to_away": 0,
-     "progress": 0.6647222222222222,
+     "progress": 0.6950000000000001,
      "venue_indoor": false,
      "venue": "Amon G. Carter Stadium",
      "venue_id": "3616",
@@ -1441,11 +1441,11 @@
     {
      "id": "401915245",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/23 - 7:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "14:08 - 1st",
+     "detail": "14:08",
+     "period": 1,
      "start_utc": "2026-12-24T00:30Z",
      "network": "CW",
      "note": "San Diego County Credit Union Poinsettia Bowl",
@@ -1458,7 +1458,9 @@
       "rank": null,
       "score": "0",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "204",
       "color": "#dc4405",
       "alt_color": "#000000"
@@ -1470,9 +1472,11 @@
       "school": "Stanford",
       "mascot": "Cardinal",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "7"
+      ],
       "id": "24",
       "color": "#8c1515",
       "alt_color": "#ffffff"
@@ -1480,42 +1484,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "B. Atkinson",
-       "line": "3169 YDS, 25 TD, 3 INT",
-       "team": "204"
+       "name": "D. Warren",
+       "line": "1/1, 69 YDS, 1 TD",
+       "team": "24"
       },
       {
        "cat": "RUSH",
        "name": "M. Ford",
-       "line": "226 CAR, 1142 YDS, 14 TD",
+       "line": "1 CAR, 6 YDS",
        "team": "24"
       },
       {
        "cat": "REC",
-       "name": "J. Legree",
-       "line": "88 REC, 1541 YDS, 16 TD",
-       "team": "204"
+       "name": "J. Hall",
+       "line": "1 REC, 69 YDS, 1 TD",
+       "team": "24"
       }
      ],
      "situation": "",
      "possession": "",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": false,
      "venue": "Snapdragon Stadium",
      "venue_id": "7311",
      "venue_city": "San Diego",
      "venue_state": "CA",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "ORST -1.5",
-      "spread": -1.5,
-      "total": 66.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874414",
