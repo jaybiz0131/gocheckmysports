@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T01:36:48Z",
+ "fetched_at": "2026-12-24T01:41:47Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1274,97 +1274,13 @@
    "league": "CFB",
    "games": [
     {
-     "id": "401874413",
-     "league": "CFB",
-     "state": "post",
-     "completed": true,
-     "status_short": "Final",
-     "detail": "0:00",
-     "period": 4,
-     "start_utc": "2026-12-23T22:30Z",
-     "network": "ESPN",
-     "note": "Lockheed Martin Armed Forces Bowl",
-     "home": {
-      "abbr": "AFA",
-      "full": "Air Force Falcons",
-      "name": "Air Force",
-      "school": "Air Force",
-      "mascot": "Falcons",
-      "rank": null,
-      "score": "31",
-      "record": "10-3",
-      "periods": [
-       "10",
-       "21",
-       "0",
-       "0"
-      ],
-      "id": "2005",
-      "color": "",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "UTSA",
-      "full": "UTSA Roadrunners",
-      "name": "UTSA",
-      "school": "UTSA",
-      "mascot": "Roadrunners",
-      "rank": null,
-      "score": "7",
-      "record": "11-3",
-      "periods": [
-       "0",
-       "0",
-       "0",
-       "7"
-      ],
-      "id": "2636",
-      "color": "#0c2340",
-      "alt_color": "#f15a22"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "O. McCown",
-       "line": "17/29, 189 YDS, 1 TD, 1 INT",
-       "team": "2636"
-      },
-      {
-       "cat": "RUSH",
-       "name": "E. Medders",
-       "line": "13 CAR, 88 YDS, 2 TD",
-       "team": "2005"
-      },
-      {
-       "cat": "REC",
-       "name": "B. Young Jr.",
-       "line": "6 REC, 96 YDS",
-       "team": "2636"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Amon G. Carter Stadium",
-     "venue_id": "3616",
-     "venue_city": "Fort Worth",
-     "venue_state": "TX",
-     "venue_country": "USA",
-     "line": null,
-     "final_seen_utc": "2026-12-24T01:36:25Z"
-    },
-    {
      "id": "401915245",
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "End of 1st",
-     "detail": "0:00",
-     "period": 1,
+     "status_short": "12:43 - 2nd",
+     "detail": "12:43",
+     "period": 2,
      "start_utc": "2026-12-24T00:30Z",
      "network": "CW",
      "note": "San Diego County Credit Union Poinsettia Bowl",
@@ -1378,7 +1294,8 @@
       "score": "7",
       "record": "7-5",
       "periods": [
-       "7"
+       "7",
+       "0"
       ],
       "id": "204",
       "color": "#dc4405",
@@ -1394,7 +1311,8 @@
       "score": "17",
       "record": "7-5",
       "periods": [
-       "17"
+       "17",
+       "0"
       ],
       "id": "24",
       "color": "#8c1515",
@@ -1420,12 +1338,12 @@
        "team": "24"
       }
      ],
-     "situation": "3rd & 5 at ORST 43",
+     "situation": "3rd & Goal at STAN 4",
      "possession": "204",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.25,
+     "progress": 0.28805555555555556,
      "venue_indoor": false,
      "venue": "Snapdragon Stadium",
      "venue_id": "7311",
@@ -1517,6 +1435,90 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-23T22:21:26Z"
+    },
+    {
+     "id": "401874413",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-23T22:30Z",
+     "network": "ESPN",
+     "note": "Lockheed Martin Armed Forces Bowl",
+     "home": {
+      "abbr": "AFA",
+      "full": "Air Force Falcons",
+      "name": "Air Force",
+      "school": "Air Force",
+      "mascot": "Falcons",
+      "rank": null,
+      "score": "31",
+      "record": "10-3",
+      "periods": [
+       "10",
+       "21",
+       "0",
+       "0"
+      ],
+      "id": "2005",
+      "color": "",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "UTSA",
+      "full": "UTSA Roadrunners",
+      "name": "UTSA",
+      "school": "UTSA",
+      "mascot": "Roadrunners",
+      "rank": null,
+      "score": "7",
+      "record": "11-3",
+      "periods": [
+       "0",
+       "0",
+       "0",
+       "7"
+      ],
+      "id": "2636",
+      "color": "#0c2340",
+      "alt_color": "#f15a22"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "O. McCown",
+       "line": "17/29, 189 YDS, 1 TD, 1 INT",
+       "team": "2636"
+      },
+      {
+       "cat": "RUSH",
+       "name": "E. Medders",
+       "line": "13 CAR, 88 YDS, 2 TD",
+       "team": "2005"
+      },
+      {
+       "cat": "REC",
+       "name": "B. Young Jr.",
+       "line": "6 REC, 96 YDS",
+       "team": "2636"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Amon G. Carter Stadium",
+     "venue_id": "3616",
+     "venue_city": "Fort Worth",
+     "venue_state": "TX",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-24T01:36:25Z"
     },
     {
      "id": "401874414",
