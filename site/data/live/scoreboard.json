@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T04:06:47Z",
+ "fetched_at": "2026-12-24T04:11:47Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1274,95 +1274,12 @@
    "league": "CFB",
    "games": [
     {
-     "id": "401915245",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:45 - 4th",
-     "detail": "0:45",
-     "period": 4,
-     "start_utc": "2026-12-24T00:30Z",
-     "network": "CW",
-     "note": "San Diego County Credit Union Poinsettia Bowl",
-     "home": {
-      "abbr": "ORST",
-      "full": "Oregon State Beavers",
-      "name": "Oregon St",
-      "school": "Oregon State",
-      "mascot": "Beavers",
-      "rank": null,
-      "score": "35",
-      "record": "7-5",
-      "periods": [
-       "7",
-       "14",
-       "0",
-       "14"
-      ],
-      "id": "204",
-      "color": "#dc4405",
-      "alt_color": "#000000"
-     },
-     "away": {
-      "abbr": "STAN",
-      "full": "Stanford Cardinal",
-      "name": "Stanford",
-      "school": "Stanford",
-      "mascot": "Cardinal",
-      "rank": null,
-      "score": "50",
-      "record": "7-5",
-      "periods": [
-       "17",
-       "13",
-       "3",
-       "17"
-      ],
-      "id": "24",
-      "color": "#8c1515",
-      "alt_color": "#ffffff"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "D. Warren",
-       "line": "21/32, 349 YDS, 2 TD, 1 INT",
-       "team": "24"
-      },
-      {
-       "cat": "RUSH",
-       "name": "M. Ford",
-       "line": "23 CAR, 89 YDS, 2 TD",
-       "team": "24"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Hall",
-       "line": "3 REC, 99 YDS, 1 TD",
-       "team": "24"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 0,
-     "to_away": 1,
-     "progress": 0.9875,
-     "venue_indoor": false,
-     "venue": "Snapdragon Stadium",
-     "venue_id": "7311",
-     "venue_city": "San Diego",
-     "venue_state": "CA",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
      "id": "401874414",
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "12:20 - 3rd",
-     "detail": "12:20",
+     "status_short": "8:59 - 3rd",
+     "detail": "8:59",
      "period": 3,
      "start_utc": "2026-12-24T02:00Z",
      "network": "ESPN",
@@ -1407,14 +1324,14 @@
       {
        "cat": "PASS",
        "name": "L. Moga",
-       "line": "11/18, 125 YDS, 1 TD",
+       "line": "12/20, 132 YDS, 1 TD",
        "team": "167"
       },
       {
        "cat": "RUSH",
-       "name": "J. Coleman",
-       "line": "5 CAR, 44 YDS",
-       "team": "2335"
+       "name": "K. Sibley",
+       "line": "11 CAR, 70 YDS",
+       "team": "167"
       },
       {
        "cat": "REC",
@@ -1423,12 +1340,12 @@
        "team": "167"
       }
      ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
+     "situation": "4th & 4 at LIB 16",
+     "possession": "167",
+     "red_zone": true,
      "to_home": 3,
      "to_away": 1,
-     "progress": 0.5444444444444445,
+     "progress": 0.6002777777777778,
      "venue_indoor": true,
      "venue": "Ford Center At The Star",
      "venue_id": "5455",
@@ -1604,6 +1521,90 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-24T01:36:25Z"
+    },
+    {
+     "id": "401915245",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-24T00:30Z",
+     "network": "CW",
+     "note": "San Diego County Credit Union Poinsettia Bowl",
+     "home": {
+      "abbr": "ORST",
+      "full": "Oregon State Beavers",
+      "name": "Oregon St",
+      "school": "Oregon State",
+      "mascot": "Beavers",
+      "rank": null,
+      "score": "35",
+      "record": "7-6",
+      "periods": [
+       "7",
+       "14",
+       "0",
+       "14"
+      ],
+      "id": "204",
+      "color": "#dc4405",
+      "alt_color": "#000000"
+     },
+     "away": {
+      "abbr": "STAN",
+      "full": "Stanford Cardinal",
+      "name": "Stanford",
+      "school": "Stanford",
+      "mascot": "Cardinal",
+      "rank": null,
+      "score": "50",
+      "record": "8-5",
+      "periods": [
+       "17",
+       "13",
+       "3",
+       "17"
+      ],
+      "id": "24",
+      "color": "#8c1515",
+      "alt_color": "#ffffff"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "D. Warren",
+       "line": "21/32, 349 YDS, 2 TD, 1 INT",
+       "team": "24"
+      },
+      {
+       "cat": "RUSH",
+       "name": "M. Ford",
+       "line": "23 CAR, 89 YDS, 2 TD",
+       "team": "24"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Hall",
+       "line": "3 REC, 99 YDS, 1 TD",
+       "team": "24"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Snapdragon Stadium",
+     "venue_id": "7311",
+     "venue_city": "San Diego",
+     "venue_state": "CA",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-24T04:11:47Z"
     },
     {
      "id": "401874421",
