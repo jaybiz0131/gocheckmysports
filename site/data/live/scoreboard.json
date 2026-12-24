@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T00:21:26Z",
+ "fetched_at": "2026-12-24T00:26:26Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1278,9 +1278,9 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "Halftime",
-     "detail": "0:00",
-     "period": 2,
+     "status_short": "15:00 - 3rd",
+     "detail": "15:00",
+     "period": 3,
      "start_utc": "2026-12-23T22:30Z",
      "network": "ESPN",
      "note": "Lockheed Martin Armed Forces Bowl",
@@ -1295,7 +1295,8 @@
       "record": "9-3",
       "periods": [
        "10",
-       "21"
+       "21",
+       "0"
       ],
       "id": "2005",
       "color": "",
@@ -1312,6 +1313,7 @@
       "record": "11-2",
       "periods": [
        "0",
+       "0",
        "0"
       ],
       "id": "2636",
@@ -1322,25 +1324,25 @@
       {
        "cat": "PASS",
        "name": "O. McCown",
-       "line": "7/16, 74 YDS, 1 INT",
+       "line": "10/19, 117 YDS, 1 INT",
        "team": "2636"
       },
       {
        "cat": "RUSH",
        "name": "E. Medders",
-       "line": "10 CAR, 103 YDS, 2 TD",
+       "line": "9 CAR, 72 YDS, 2 TD",
        "team": "2005"
       },
       {
        "cat": "REC",
        "name": "B. Young Jr.",
-       "line": "2 REC, 33 YDS",
+       "line": "3 REC, 59 YDS",
        "team": "2636"
       }
      ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
+     "situation": "1st & 10 at AF 16",
+     "possession": "2636",
+     "red_zone": true,
      "to_home": 3,
      "to_away": 0,
      "progress": 0.5,
