@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T05:06:47Z",
+ "fetched_at": "2026-12-24T05:11:47Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1278,8 +1278,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "6:13 - 4th",
-     "detail": "6:13",
+     "status_short": "3:44 - 4th",
+     "detail": "3:44",
      "period": 4,
      "start_utc": "2026-12-24T02:00Z",
      "network": "ESPN",
@@ -1310,13 +1310,13 @@
       "school": "Liberty",
       "mascot": "Flames",
       "rank": null,
-      "score": "10",
+      "score": "17",
       "record": "11-2",
       "periods": [
        "0",
        "3",
        "7",
-       "0"
+       "7"
       ],
       "id": "2335",
       "color": "#0a254e",
@@ -1338,16 +1338,16 @@
       {
        "cat": "REC",
        "name": "M. Jackson",
-       "line": "8 REC, 74 YDS",
+       "line": "9 REC, 95 YDS, 1 TD",
        "team": "2335"
       }
      ],
-     "situation": "1st & 10 at UNM 32",
-     "possession": "2335",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
      "to_home": 3,
      "to_away": 0,
-     "progress": 0.8963888888888889,
+     "progress": 0.9377777777777778,
      "venue_indoor": true,
      "venue": "Ford Center At The Star",
      "venue_id": "5455",
@@ -1357,156 +1357,62 @@
      "line": null
     },
     {
-     "id": "401874412",
+     "id": "401874415",
      "league": "CFB",
-     "state": "post",
-     "completed": true,
-     "status_short": "Final",
+     "state": "pre",
+     "completed": false,
+     "status_short": "12/24 - 2:30 PM EST",
      "detail": "0:00",
-     "period": 4,
-     "start_utc": "2026-12-23T19:00Z",
+     "period": 0,
+     "start_utc": "2026-12-24T19:30Z",
      "network": "ESPN",
-     "note": "AWM New Orleans Bowl",
+     "note": "Isleta New Mexico Bowl",
      "home": {
-      "abbr": "JXST",
-      "full": "Jacksonville State Gamecocks",
-      "name": "Jax State",
-      "school": "Jacksonville State",
-      "mascot": "Gamecocks",
+      "abbr": "TULN",
+      "full": "Tulane Green Wave",
+      "name": "Tulane",
+      "school": "Tulane",
+      "mascot": "Green Wave",
       "rank": null,
-      "score": "25",
-      "record": "10-4",
-      "periods": [
-       "3",
-       "7",
-       "0",
-       "15"
-      ],
-      "id": "55",
-      "color": "#cc0000",
-      "alt_color": "#000000"
+      "score": "0",
+      "record": "6-6",
+      "periods": [],
+      "id": "2655",
+      "color": "#006747",
+      "alt_color": "#418fde"
      },
      "away": {
-      "abbr": "UL",
-      "full": "Louisiana Ragin' Cajuns",
-      "name": "Louisiana",
-      "school": "Louisiana",
-      "mascot": "Ragin' Cajuns",
+      "abbr": "WYO",
+      "full": "Wyoming Cowboys",
+      "name": "Wyoming",
+      "school": "Wyoming",
+      "mascot": "Cowboys",
       "rank": null,
-      "score": "31",
-      "record": "10-3",
-      "periods": [
-       "7",
-       "14",
-       "10",
-       "0"
-      ],
-      "id": "309",
-      "color": "#ce181e",
-      "alt_color": "#000000"
+      "score": "0",
+      "record": "7-5",
+      "periods": [],
+      "id": "2751",
+      "color": "#492f24",
+      "alt_color": "#ffc425"
      },
      "leaders": [
       {
        "cat": "PASS",
-       "name": "J. Moran",
-       "line": "18/29, 211 YDS, 3 INT",
-       "team": "55"
+       "name": "T. Johnson",
+       "line": "1527 YDS, 9 TD, 10 INT",
+       "team": "2655"
       },
       {
        "cat": "RUSH",
-       "name": "S. Blanco",
-       "line": "23 CAR, 104 YDS",
-       "team": "309"
+       "name": "T. Hughes",
+       "line": "113 CAR, 676 YDS, 6 TD",
+       "team": "2751"
       },
       {
        "cat": "REC",
-       "name": "D. Johnson",
-       "line": "5 REC, 81 YDS, 1 TD",
-       "team": "55"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": true,
-     "venue": "Caesars Superdome",
-     "venue_id": "3493",
-     "venue_city": "New Orleans",
-     "venue_state": "LA",
-     "venue_country": "USA",
-     "line": null,
-     "final_seen_utc": "2026-12-23T22:21:26Z"
-    },
-    {
-     "id": "401874413",
-     "league": "CFB",
-     "state": "post",
-     "completed": true,
-     "status_short": "Final",
-     "detail": "0:00",
-     "period": 4,
-     "start_utc": "2026-12-23T22:30Z",
-     "network": "ESPN",
-     "note": "Lockheed Martin Armed Forces Bowl",
-     "home": {
-      "abbr": "AFA",
-      "full": "Air Force Falcons",
-      "name": "Air Force",
-      "school": "Air Force",
-      "mascot": "Falcons",
-      "rank": null,
-      "score": "31",
-      "record": "10-3",
-      "periods": [
-       "10",
-       "21",
-       "0",
-       "0"
-      ],
-      "id": "2005",
-      "color": "",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "UTSA",
-      "full": "UTSA Roadrunners",
-      "name": "UTSA",
-      "school": "UTSA",
-      "mascot": "Roadrunners",
-      "rank": null,
-      "score": "7",
-      "record": "11-3",
-      "periods": [
-       "0",
-       "0",
-       "0",
-       "7"
-      ],
-      "id": "2636",
-      "color": "#0c2340",
-      "alt_color": "#f15a22"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "O. McCown",
-       "line": "17/29, 189 YDS, 1 TD, 1 INT",
-       "team": "2636"
-      },
-      {
-       "cat": "RUSH",
-       "name": "E. Medders",
-       "line": "13 CAR, 88 YDS, 2 TD",
-       "team": "2005"
-      },
-      {
-       "cat": "REC",
-       "name": "B. Young Jr.",
-       "line": "6 REC, 96 YDS",
-       "team": "2636"
+       "name": "D. Hill",
+       "line": "46 REC, 580 YDS, 4 TD",
+       "team": "2655"
       }
      ],
      "situation": "",
@@ -1516,81 +1422,76 @@
      "to_away": null,
      "progress": null,
      "venue_indoor": false,
-     "venue": "Amon G. Carter Stadium",
-     "venue_id": "3616",
-     "venue_city": "Fort Worth",
-     "venue_state": "TX",
+     "venue": "University Stadium (NM)",
+     "venue_id": "3971",
+     "venue_city": "Albuquerque",
+     "venue_state": "NM",
      "venue_country": "USA",
-     "line": null,
-     "final_seen_utc": "2026-12-24T01:36:25Z"
+     "line": {
+      "provider": "DraftKings",
+      "detail": "WYO -1.5",
+      "spread": 1.5,
+      "total": 45.5,
+      "favorite": "away"
+     }
     },
     {
-     "id": "401915245",
+     "id": "401874416",
      "league": "CFB",
-     "state": "post",
-     "completed": true,
-     "status_short": "Final",
+     "state": "pre",
+     "completed": false,
+     "status_short": "12/24 - 7:00 PM EST",
      "detail": "0:00",
-     "period": 4,
-     "start_utc": "2026-12-24T00:30Z",
-     "network": "CW",
-     "note": "San Diego County Credit Union Poinsettia Bowl",
+     "period": 0,
+     "start_utc": "2026-12-25T00:00Z",
+     "network": "ESPN",
+     "note": "Sheraton Hawai\u02bbi Bowl",
      "home": {
-      "abbr": "ORST",
-      "full": "Oregon State Beavers",
-      "name": "Oregon St",
-      "school": "Oregon State",
-      "mascot": "Beavers",
+      "abbr": "UNLV",
+      "full": "UNLV Rebels",
+      "name": "UNLV",
+      "school": "UNLV",
+      "mascot": "Rebels",
       "rank": null,
-      "score": "35",
-      "record": "7-6",
-      "periods": [
-       "7",
-       "14",
-       "0",
-       "14"
-      ],
-      "id": "204",
-      "color": "#dc4405",
-      "alt_color": "#000000"
+      "score": "0",
+      "record": "8-4",
+      "periods": [],
+      "id": "2439",
+      "color": "#cf0a2c",
+      "alt_color": "#cac8c8"
      },
      "away": {
-      "abbr": "STAN",
-      "full": "Stanford Cardinal",
-      "name": "Stanford",
-      "school": "Stanford",
-      "mascot": "Cardinal",
+      "abbr": "SDSU",
+      "full": "San Diego State Aztecs",
+      "name": "San Diego St",
+      "school": "San Diego State",
+      "mascot": "Aztecs",
       "rank": null,
-      "score": "50",
-      "record": "8-5",
-      "periods": [
-       "17",
-       "13",
-       "3",
-       "17"
-      ],
-      "id": "24",
-      "color": "#8c1515",
-      "alt_color": "#ffffff"
+      "score": "0",
+      "record": "6-7",
+      "periods": [],
+      "id": "21",
+      "color": "#a6192e",
+      "alt_color": "#000000"
      },
      "leaders": [
       {
        "cat": "PASS",
-       "name": "D. Warren",
-       "line": "21/32, 349 YDS, 2 TD, 1 INT",
-       "team": "24"
+       "name": "J. Arnold",
+       "line": "2370 YDS, 20 TD, 7 INT",
+       "team": "2439"
       },
       {
        "cat": "RUSH",
-       "name": "M. Ford",
-       "line": "23 CAR, 89 YDS, 2 TD",
-       "team": "24"
+       "name": "J. Kinnard",
+       "line": "154 CAR, 930 YDS, 6 TD",
+       "team": "21"
       },
       {
        "cat": "REC",
-       "name": "J. Hall",
-       "line": "3 REC, 99 YDS, 1 TD",
-       "team": "24"
+       "name": "K. McGee",
+       "line": "26 REC, 609 YDS, 7 TD",
+       "team": "2439"
       }
      ],
      "situation": "",
@@ -1600,13 +1501,18 @@
      "to_away": null,
      "progress": null,
      "venue_indoor": false,
-     "venue": "Snapdragon Stadium",
-     "venue_id": "7311",
-     "venue_city": "San Diego",
-     "venue_state": "CA",
+     "venue": "Clarence T.C. Ching Athletics Complex",
+     "venue_id": "7220",
+     "venue_city": "Honolulu",
+     "venue_state": "HI",
      "venue_country": "USA",
-     "line": null,
-     "final_seen_utc": "2026-12-24T04:11:47Z"
+     "line": {
+      "provider": "DraftKings",
+      "detail": "UNLV -3",
+      "spread": -3.0,
+      "total": 50.5,
+      "favorite": "home"
+     }
     },
     {
      "id": "401874421",
@@ -3041,141 +2947,156 @@
      "final_seen_utc": "2026-12-23T01:42:20Z"
     },
     {
-     "id": "401874415",
+     "id": "401874412",
      "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/24 - 2:30 PM EST",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
      "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-24T19:30Z",
+     "period": 4,
+     "start_utc": "2026-12-23T19:00Z",
      "network": "ESPN",
-     "note": "Isleta New Mexico Bowl",
+     "note": "AWM New Orleans Bowl",
      "home": {
-      "abbr": "TULN",
-      "full": "Tulane Green Wave",
-      "name": "Tulane",
-      "school": "Tulane",
-      "mascot": "Green Wave",
+      "abbr": "JXST",
+      "full": "Jacksonville State Gamecocks",
+      "name": "Jax State",
+      "school": "Jacksonville State",
+      "mascot": "Gamecocks",
       "rank": null,
-      "score": "0",
-      "record": "6-6",
-      "periods": [],
-      "id": "2655",
-      "color": "#006747",
-      "alt_color": "#418fde"
+      "score": "25",
+      "record": "10-4",
+      "periods": [
+       "3",
+       "7",
+       "0",
+       "15"
+      ],
+      "id": "55",
+      "color": "#cc0000",
+      "alt_color": "#000000"
      },
      "away": {
-      "abbr": "WYO",
-      "full": "Wyoming Cowboys",
-      "name": "Wyoming",
-      "school": "Wyoming",
-      "mascot": "Cowboys",
+      "abbr": "UL",
+      "full": "Louisiana Ragin' Cajuns",
+      "name": "Louisiana",
+      "school": "Louisiana",
+      "mascot": "Ragin' Cajuns",
       "rank": null,
-      "score": "0",
-      "record": "7-5",
-      "periods": [],
-      "id": "2751",
-      "color": "#492f24",
-      "alt_color": "#ffc425"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "T. Johnson",
-       "line": "1527 YDS, 9 TD, 10 INT",
-       "team": "2655"
-      },
-      {
-       "cat": "RUSH",
-       "name": "T. Hughes",
-       "line": "113 CAR, 676 YDS, 6 TD",
-       "team": "2751"
-      },
-      {
-       "cat": "REC",
-       "name": "D. Hill",
-       "line": "46 REC, 580 YDS, 4 TD",
-       "team": "2655"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "University Stadium (NM)",
-     "venue_id": "3971",
-     "venue_city": "Albuquerque",
-     "venue_state": "NM",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "WYO -1.5",
-      "spread": 1.5,
-      "total": 45.5,
-      "favorite": "away"
-     }
-    },
-    {
-     "id": "401874416",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/24 - 7:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-25T00:00Z",
-     "network": "ESPN",
-     "note": "Sheraton Hawai\u02bbi Bowl",
-     "home": {
-      "abbr": "UNLV",
-      "full": "UNLV Rebels",
-      "name": "UNLV",
-      "school": "UNLV",
-      "mascot": "Rebels",
-      "rank": null,
-      "score": "0",
-      "record": "8-4",
-      "periods": [],
-      "id": "2439",
-      "color": "#cf0a2c",
-      "alt_color": "#cac8c8"
-     },
-     "away": {
-      "abbr": "SDSU",
-      "full": "San Diego State Aztecs",
-      "name": "San Diego St",
-      "school": "San Diego State",
-      "mascot": "Aztecs",
-      "rank": null,
-      "score": "0",
-      "record": "6-7",
-      "periods": [],
-      "id": "21",
-      "color": "#a6192e",
+      "score": "31",
+      "record": "10-3",
+      "periods": [
+       "7",
+       "14",
+       "10",
+       "0"
+      ],
+      "id": "309",
+      "color": "#ce181e",
       "alt_color": "#000000"
      },
      "leaders": [
       {
        "cat": "PASS",
-       "name": "J. Arnold",
-       "line": "2370 YDS, 20 TD, 7 INT",
-       "team": "2439"
+       "name": "J. Moran",
+       "line": "18/29, 211 YDS, 3 INT",
+       "team": "55"
       },
       {
        "cat": "RUSH",
-       "name": "J. Kinnard",
-       "line": "154 CAR, 930 YDS, 6 TD",
-       "team": "21"
+       "name": "S. Blanco",
+       "line": "23 CAR, 104 YDS",
+       "team": "309"
       },
       {
        "cat": "REC",
-       "name": "K. McGee",
-       "line": "26 REC, 609 YDS, 7 TD",
-       "team": "2439"
+       "name": "D. Johnson",
+       "line": "5 REC, 81 YDS, 1 TD",
+       "team": "55"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": true,
+     "venue": "Caesars Superdome",
+     "venue_id": "3493",
+     "venue_city": "New Orleans",
+     "venue_state": "LA",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-23T22:21:26Z"
+    },
+    {
+     "id": "401874413",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-23T22:30Z",
+     "network": "ESPN",
+     "note": "Lockheed Martin Armed Forces Bowl",
+     "home": {
+      "abbr": "AFA",
+      "full": "Air Force Falcons",
+      "name": "Air Force",
+      "school": "Air Force",
+      "mascot": "Falcons",
+      "rank": null,
+      "score": "31",
+      "record": "10-3",
+      "periods": [
+       "10",
+       "21",
+       "0",
+       "0"
+      ],
+      "id": "2005",
+      "color": "",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "UTSA",
+      "full": "UTSA Roadrunners",
+      "name": "UTSA",
+      "school": "UTSA",
+      "mascot": "Roadrunners",
+      "rank": null,
+      "score": "7",
+      "record": "11-3",
+      "periods": [
+       "0",
+       "0",
+       "0",
+       "7"
+      ],
+      "id": "2636",
+      "color": "#0c2340",
+      "alt_color": "#f15a22"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "O. McCown",
+       "line": "17/29, 189 YDS, 1 TD, 1 INT",
+       "team": "2636"
+      },
+      {
+       "cat": "RUSH",
+       "name": "E. Medders",
+       "line": "13 CAR, 88 YDS, 2 TD",
+       "team": "2005"
+      },
+      {
+       "cat": "REC",
+       "name": "B. Young Jr.",
+       "line": "6 REC, 96 YDS",
+       "team": "2636"
       }
      ],
      "situation": "",
@@ -3185,18 +3106,97 @@
      "to_away": null,
      "progress": null,
      "venue_indoor": false,
-     "venue": "Clarence T.C. Ching Athletics Complex",
-     "venue_id": "7220",
-     "venue_city": "Honolulu",
-     "venue_state": "HI",
+     "venue": "Amon G. Carter Stadium",
+     "venue_id": "3616",
+     "venue_city": "Fort Worth",
+     "venue_state": "TX",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "UNLV -3",
-      "spread": -3.0,
-      "total": 50.5,
-      "favorite": "home"
-     }
+     "line": null,
+     "final_seen_utc": "2026-12-24T01:36:25Z"
+    },
+    {
+     "id": "401915245",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-24T00:30Z",
+     "network": "CW",
+     "note": "San Diego County Credit Union Poinsettia Bowl",
+     "home": {
+      "abbr": "ORST",
+      "full": "Oregon State Beavers",
+      "name": "Oregon St",
+      "school": "Oregon State",
+      "mascot": "Beavers",
+      "rank": null,
+      "score": "35",
+      "record": "7-6",
+      "periods": [
+       "7",
+       "14",
+       "0",
+       "14"
+      ],
+      "id": "204",
+      "color": "#dc4405",
+      "alt_color": "#000000"
+     },
+     "away": {
+      "abbr": "STAN",
+      "full": "Stanford Cardinal",
+      "name": "Stanford",
+      "school": "Stanford",
+      "mascot": "Cardinal",
+      "rank": null,
+      "score": "50",
+      "record": "8-5",
+      "periods": [
+       "17",
+       "13",
+       "3",
+       "17"
+      ],
+      "id": "24",
+      "color": "#8c1515",
+      "alt_color": "#ffffff"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "D. Warren",
+       "line": "21/32, 349 YDS, 2 TD, 1 INT",
+       "team": "24"
+      },
+      {
+       "cat": "RUSH",
+       "name": "M. Ford",
+       "line": "23 CAR, 89 YDS, 2 TD",
+       "team": "24"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Hall",
+       "line": "3 REC, 99 YDS, 1 TD",
+       "team": "24"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Snapdragon Stadium",
+     "venue_id": "7311",
+     "venue_city": "San Diego",
+     "venue_state": "CA",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-24T04:11:47Z"
     },
     {
      "id": "401874417",
