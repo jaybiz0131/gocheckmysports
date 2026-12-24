@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T19:36:00Z",
+ "fetched_at": "2026-12-24T21:11:25Z",
  "leagues": [
   {
    "league": "NFL",
@@ -156,9 +156,9 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "CHI -3.5",
-      "spread": -3.5,
-      "total": 48.5,
+      "detail": "CHI -3",
+      "spread": -3.0,
+      "total": 47.5,
       "favorite": "home"
      }
     },
@@ -1278,9 +1278,9 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "13:50 - 1st",
-     "detail": "13:50",
-     "period": 1,
+     "status_short": "Halftime",
+     "detail": "0:00",
+     "period": 2,
      "start_utc": "2026-12-24T19:30Z",
      "network": "ESPN",
      "note": "Isleta New Mexico Bowl",
@@ -1291,10 +1291,11 @@
       "school": "Tulane",
       "mascot": "Green Wave",
       "rank": null,
-      "score": "0",
+      "score": "10",
       "record": "6-6",
       "periods": [
-       "0"
+       "7",
+       "3"
       ],
       "id": "2655",
       "color": "#006747",
@@ -1307,10 +1308,11 @@
       "school": "Wyoming",
       "mascot": "Cowboys",
       "rank": null,
-      "score": "0",
+      "score": "27",
       "record": "7-5",
       "periods": [
-       "0"
+       "10",
+       "17"
       ],
       "id": "2751",
       "color": "#492f24",
@@ -1318,18 +1320,30 @@
      },
      "leaders": [
       {
+       "cat": "PASS",
+       "name": "L. Sims",
+       "line": "17/21, 210 YDS, 2 TD",
+       "team": "2751"
+      },
+      {
        "cat": "RUSH",
-       "name": "J. Wilson",
-       "line": "1 CAR, 6 YDS",
+       "name": "D. Bruno",
+       "line": "1 CAR, 33 YDS, 1 TD",
+       "team": "2655"
+      },
+      {
+       "cat": "REC",
+       "name": "K. Frendt",
+       "line": "3 REC, 69 YDS, 1 TD",
        "team": "2751"
       }
      ],
-     "situation": "2nd & 4 at 50",
-     "possession": "2751",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
      "to_home": 3,
-     "to_away": 3,
-     "progress": 0.02,
+     "to_away": 1,
+     "progress": 0.5,
      "venue_indoor": false,
      "venue": "University Stadium (NM)",
      "venue_id": "3971",
