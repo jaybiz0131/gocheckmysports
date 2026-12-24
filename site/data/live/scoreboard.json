@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T02:06:48Z",
+ "fetched_at": "2026-12-24T02:11:47Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1278,8 +1278,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "2:00 - 2nd",
-     "detail": "2:00",
+     "status_short": "1:43 - 2nd",
+     "detail": "1:43",
      "period": 2,
      "start_utc": "2026-12-24T00:30Z",
      "network": "CW",
@@ -1322,13 +1322,13 @@
       {
        "cat": "PASS",
        "name": "D. Warren",
-       "line": "11/17, 284 YDS, 2 TD, 1 INT",
+       "line": "12/19, 284 YDS, 2 TD, 1 INT",
        "team": "24"
       },
       {
        "cat": "RUSH",
        "name": "M. Ford",
-       "line": "12 CAR, 47 YDS, 1 TD",
+       "line": "13 CAR, 46 YDS, 1 TD",
        "team": "24"
       },
       {
@@ -1338,17 +1338,94 @@
        "team": "24"
       }
      ],
-     "situation": "1st & 10 at ORST 16",
+     "situation": "4th & 11 at ORST 17",
      "possession": "24",
      "red_zone": true,
-     "to_home": 3,
+     "to_home": 2,
      "to_away": 3,
-     "progress": 0.4666666666666667,
+     "progress": 0.47138888888888886,
      "venue_indoor": false,
      "venue": "Snapdragon Stadium",
      "venue_id": "7311",
      "venue_city": "San Diego",
      "venue_state": "CA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401874414",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "10:34 - 1st",
+     "detail": "10:34",
+     "period": 1,
+     "start_utc": "2026-12-24T02:00Z",
+     "network": "ESPN",
+     "note": "Frisco Bowl",
+     "home": {
+      "abbr": "UNM",
+      "full": "New Mexico Lobos",
+      "name": "New Mexico",
+      "school": "New Mexico",
+      "mascot": "Lobos",
+      "rank": null,
+      "score": "3",
+      "record": "11-2",
+      "periods": [
+       "3"
+      ],
+      "id": "167",
+      "color": "#ba0c2f",
+      "alt_color": "#a7a8aa"
+     },
+     "away": {
+      "abbr": "LIB",
+      "full": "Liberty Flames",
+      "name": "Liberty",
+      "school": "Liberty",
+      "mascot": "Flames",
+      "rank": null,
+      "score": "0",
+      "record": "11-2",
+      "periods": [
+       "0"
+      ],
+      "id": "2335",
+      "color": "#0a254e",
+      "alt_color": "#b72025"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "L. Moga",
+       "line": "3/4, 46 YDS",
+       "team": "167"
+      },
+      {
+       "cat": "RUSH",
+       "name": "K. Sibley",
+       "line": "4 CAR, 2 YDS",
+       "team": "167"
+      },
+      {
+       "cat": "REC",
+       "name": "D. Darling",
+       "line": "1 REC, 19 YDS",
+       "team": "167"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.07388888888888889,
+     "venue_indoor": true,
+     "venue": "Ford Center At The Star",
+     "venue_id": "5455",
+     "venue_city": "Frisco",
+     "venue_state": "TX",
      "venue_country": "USA",
      "line": null
     },
@@ -1519,71 +1596,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-24T01:36:25Z"
-    },
-    {
-     "id": "401874414",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "14:46 - 1st",
-     "detail": "14:46",
-     "period": 1,
-     "start_utc": "2026-12-24T02:00Z",
-     "network": "ESPN",
-     "note": "Frisco Bowl",
-     "home": {
-      "abbr": "UNM",
-      "full": "New Mexico Lobos",
-      "name": "New Mexico",
-      "school": "New Mexico",
-      "mascot": "Lobos",
-      "rank": null,
-      "score": "0",
-      "record": "11-2",
-      "periods": [
-       "0"
-      ],
-      "id": "167",
-      "color": "#ba0c2f",
-      "alt_color": "#a7a8aa"
-     },
-     "away": {
-      "abbr": "LIB",
-      "full": "Liberty Flames",
-      "name": "Liberty",
-      "school": "Liberty",
-      "mascot": "Flames",
-      "rank": null,
-      "score": "0",
-      "record": "11-2",
-      "periods": [
-       "0"
-      ],
-      "id": "2335",
-      "color": "#0a254e",
-      "alt_color": "#b72025"
-     },
-     "leaders": [
-      {
-       "cat": "RUSH",
-       "name": "Team",
-       "line": "1 CAR, 0 YDS",
-       "team": "167"
-      }
-     ],
-     "situation": "1st & 10 at UNM 45",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.02,
-     "venue_indoor": true,
-     "venue": "Ford Center At The Star",
-     "venue_id": "5455",
-     "venue_city": "Frisco",
-     "venue_state": "TX",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401874421",
