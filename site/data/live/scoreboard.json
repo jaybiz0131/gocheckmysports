@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T19:31:00Z",
+ "fetched_at": "2026-12-24T19:36:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1276,11 +1276,11 @@
     {
      "id": "401874415",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/24 - 2:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "13:50 - 1st",
+     "detail": "13:50",
+     "period": 1,
      "start_utc": "2026-12-24T19:30Z",
      "network": "ESPN",
      "note": "Isleta New Mexico Bowl",
@@ -1293,7 +1293,9 @@
       "rank": null,
       "score": "0",
       "record": "6-6",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2655",
       "color": "#006747",
       "alt_color": "#418fde"
@@ -1307,50 +1309,34 @@
       "rank": null,
       "score": "0",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2751",
       "color": "#492f24",
       "alt_color": "#ffc425"
      },
      "leaders": [
       {
-       "cat": "PASS",
-       "name": "T. Johnson",
-       "line": "1527 YDS, 9 TD, 10 INT",
-       "team": "2655"
-      },
-      {
        "cat": "RUSH",
-       "name": "T. Hughes",
-       "line": "113 CAR, 676 YDS, 6 TD",
+       "name": "J. Wilson",
+       "line": "1 CAR, 6 YDS",
        "team": "2751"
-      },
-      {
-       "cat": "REC",
-       "name": "D. Hill",
-       "line": "46 REC, 580 YDS, 4 TD",
-       "team": "2655"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 4 at 50",
+     "possession": "2751",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": false,
      "venue": "University Stadium (NM)",
      "venue_id": "3971",
      "venue_city": "Albuquerque",
      "venue_state": "NM",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "WYO -1.5",
-      "spread": 1.5,
-      "total": 45.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401874416",
