@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T02:01:47Z",
+ "fetched_at": "2026-12-24T02:06:48Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1278,8 +1278,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "5:54 - 2nd",
-     "detail": "5:54",
+     "status_short": "2:00 - 2nd",
+     "detail": "2:00",
      "period": 2,
      "start_utc": "2026-12-24T00:30Z",
      "network": "CW",
@@ -1322,28 +1322,28 @@
       {
        "cat": "PASS",
        "name": "D. Warren",
-       "line": "8/14, 238 YDS, 2 TD, 1 INT",
+       "line": "11/17, 284 YDS, 2 TD, 1 INT",
        "team": "24"
       },
       {
        "cat": "RUSH",
-       "name": "J. Reichle",
-       "line": "6 CAR, 36 YDS, 1 TD",
-       "team": "204"
+       "name": "M. Ford",
+       "line": "12 CAR, 47 YDS, 1 TD",
+       "team": "24"
       },
       {
        "cat": "REC",
        "name": "J. Hall",
-       "line": "2 REC, 81 YDS, 1 TD",
+       "line": "3 REC, 99 YDS, 1 TD",
        "team": "24"
       }
      ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
+     "situation": "1st & 10 at ORST 16",
+     "possession": "24",
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.40166666666666667,
+     "progress": 0.4666666666666667,
      "venue_indoor": false,
      "venue": "Snapdragon Stadium",
      "venue_id": "7311",
@@ -1523,11 +1523,11 @@
     {
      "id": "401874414",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/23 - 9:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "14:46 - 1st",
+     "detail": "14:46",
+     "period": 1,
      "start_utc": "2026-12-24T02:00Z",
      "network": "ESPN",
      "note": "Frisco Bowl",
@@ -1540,7 +1540,9 @@
       "rank": null,
       "score": "0",
       "record": "11-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "167",
       "color": "#ba0c2f",
       "alt_color": "#a7a8aa"
@@ -1554,50 +1556,34 @@
       "rank": null,
       "score": "0",
       "record": "11-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2335",
       "color": "#0a254e",
       "alt_color": "#b72025"
      },
      "leaders": [
       {
-       "cat": "PASS",
-       "name": "D. Purdie",
-       "line": "2586 YDS, 16 TD, 1 INT",
-       "team": "2335"
-      },
-      {
        "cat": "RUSH",
-       "name": "K. Davis",
-       "line": "158 CAR, 1014 YDS, 14 TD",
-       "team": "2335"
-      },
-      {
-       "cat": "REC",
-       "name": "M. Jackson",
-       "line": "43 REC, 853 YDS, 8 TD",
-       "team": "2335"
+       "name": "Team",
+       "line": "1 CAR, 0 YDS",
+       "team": "167"
       }
      ],
-     "situation": "",
+     "situation": "1st & 10 at UNM 45",
      "possession": "",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": true,
      "venue": "Ford Center At The Star",
      "venue_id": "5455",
      "venue_city": "Frisco",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "LIB -1.5",
-      "spread": 1.5,
-      "total": 45.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401874421",
