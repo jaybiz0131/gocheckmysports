@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T03:31:29Z",
+ "fetched_at": "2026-12-25T03:36:29Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "15:00 - 4th",
-     "detail": "15:00",
+     "status_short": "13:40 - 4th",
+     "detail": "13:40",
      "period": 4,
      "start_utc": "2026-12-25T01:15Z",
      "network": "Prime Video",
@@ -73,12 +73,12 @@
        "team": "21"
       }
      ],
-     "situation": "3rd & 7 at PHI 36",
-     "possession": "34",
+     "situation": "3rd & 4 at 50",
+     "possession": "21",
      "red_zone": false,
      "to_home": 3,
      "to_away": 2,
-     "progress": 0.75,
+     "progress": 0.7722222222222223,
      "venue_indoor": false,
      "venue": "Lincoln Financial Field",
      "venue_id": "3806",
@@ -162,7 +162,7 @@
       "provider": "Draft Kings",
       "detail": "CHI -3",
       "spread": -3.0,
-      "total": 48.5,
+      "total": 47.5,
       "favorite": "home"
      }
     },
@@ -1278,90 +1278,6 @@
    "league": "CFB",
    "games": [
     {
-     "id": "401874416",
-     "league": "CFB",
-     "state": "post",
-     "completed": true,
-     "status_short": "Final",
-     "detail": "0:00",
-     "period": 4,
-     "start_utc": "2026-12-25T00:00Z",
-     "network": "ESPN",
-     "note": "Sheraton Hawai\u02bbi Bowl",
-     "home": {
-      "abbr": "UNLV",
-      "full": "UNLV Rebels",
-      "name": "UNLV",
-      "school": "UNLV",
-      "mascot": "Rebels",
-      "rank": null,
-      "score": "47",
-      "record": "9-4",
-      "periods": [
-       "14",
-       "12",
-       "14",
-       "7"
-      ],
-      "id": "2439",
-      "color": "#cf0a2c",
-      "alt_color": "#cac8c8"
-     },
-     "away": {
-      "abbr": "SDSU",
-      "full": "San Diego State Aztecs",
-      "name": "San Diego St",
-      "school": "San Diego State",
-      "mascot": "Aztecs",
-      "rank": null,
-      "score": "25",
-      "record": "6-8",
-      "periods": [
-       "7",
-       "18",
-       "0",
-       "0"
-      ],
-      "id": "21",
-      "color": "#a6192e",
-      "alt_color": "#000000"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Arnold",
-       "line": "18/28, 292 YDS, 4 TD",
-       "team": "2439"
-      },
-      {
-       "cat": "RUSH",
-       "name": "L. Sutton",
-       "line": "11 CAR, 148 YDS, 1 TD",
-       "team": "21"
-      },
-      {
-       "cat": "REC",
-       "name": "K. McGee",
-       "line": "4 REC, 140 YDS, 2 TD",
-       "team": "2439"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Clarence T.C. Ching Athletics Complex",
-     "venue_id": "7220",
-     "venue_city": "Honolulu",
-     "venue_state": "HI",
-     "venue_country": "USA",
-     "line": null,
-     "final_seen_utc": "2026-12-25T03:31:29Z"
-    },
-    {
      "id": "401874415",
      "league": "CFB",
      "state": "post",
@@ -1444,6 +1360,90 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-24T23:01:25Z"
+    },
+    {
+     "id": "401874416",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-25T00:00Z",
+     "network": "ESPN",
+     "note": "Sheraton Hawai\u02bbi Bowl",
+     "home": {
+      "abbr": "UNLV",
+      "full": "UNLV Rebels",
+      "name": "UNLV",
+      "school": "UNLV",
+      "mascot": "Rebels",
+      "rank": null,
+      "score": "47",
+      "record": "9-4",
+      "periods": [
+       "14",
+       "12",
+       "14",
+       "7"
+      ],
+      "id": "2439",
+      "color": "#cf0a2c",
+      "alt_color": "#cac8c8"
+     },
+     "away": {
+      "abbr": "SDSU",
+      "full": "San Diego State Aztecs",
+      "name": "San Diego St",
+      "school": "San Diego State",
+      "mascot": "Aztecs",
+      "rank": null,
+      "score": "25",
+      "record": "6-8",
+      "periods": [
+       "7",
+       "18",
+       "0",
+       "0"
+      ],
+      "id": "21",
+      "color": "#a6192e",
+      "alt_color": "#000000"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "J. Arnold",
+       "line": "18/28, 292 YDS, 4 TD",
+       "team": "2439"
+      },
+      {
+       "cat": "RUSH",
+       "name": "L. Sutton",
+       "line": "11 CAR, 148 YDS, 1 TD",
+       "team": "21"
+      },
+      {
+       "cat": "REC",
+       "name": "K. McGee",
+       "line": "4 REC, 140 YDS, 2 TD",
+       "team": "2439"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Clarence T.C. Ching Athletics Complex",
+     "venue_id": "7220",
+     "venue_city": "Honolulu",
+     "venue_state": "HI",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-25T03:31:29Z"
     },
     {
      "id": "401874421",
