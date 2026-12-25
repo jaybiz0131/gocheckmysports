@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T18:00:05Z",
+ "fetched_at": "2026-12-25T18:05:03Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,11 +7,11 @@
     {
      "id": "401873141",
      "league": "NFL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/25 - 1:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "14:54 - 1st",
+     "detail": "14:54",
+     "period": 1,
      "start_utc": "2026-12-25T18:00Z",
      "network": "Netflix",
      "note": "",
@@ -24,7 +24,9 @@
       "rank": null,
       "score": "0",
       "record": "11-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "3",
       "color": "#0b1c3a",
       "alt_color": "#e64100"
@@ -38,7 +40,9 @@
       "rank": null,
       "score": "0",
       "record": "8-6",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "9",
       "color": "#204e32",
       "alt_color": "#ffb612"
@@ -47,41 +51,29 @@
       {
        "cat": "PASS",
        "name": "J. Love",
-       "line": "3877 YDS, 29 TD, 10 INT",
+       "line": "1/1, 7 YDS",
        "team": "9"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Swift",
-       "line": "198 CAR, 752 YDS, 12 TD",
-       "team": "3"
       },
       {
        "cat": "REC",
-       "name": "C. Watson",
-       "line": "72 REC, 1188 YDS, 11 TD",
+       "name": "J. Smith",
+       "line": "1 REC, 7 YDS",
        "team": "9"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 3 at GB 29",
+     "possession": "9",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": false,
      "venue": "Soldier Field",
      "venue_id": "3933",
      "venue_city": "Chicago",
      "venue_state": "IL",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "CHI -3.5",
-      "spread": -3.5,
-      "total": 47.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401873142",
