@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T01:16:01Z",
+ "fetched_at": "2026-12-25T01:21:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,11 +7,11 @@
     {
      "id": "401873140",
      "league": "NFL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/24 - 8:15 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "12:00 - 1st",
+     "detail": "12:00",
+     "period": 1,
      "start_utc": "2026-12-25T01:15Z",
      "network": "Prime Video",
      "note": "",
@@ -24,7 +24,9 @@
       "rank": null,
       "score": "0",
       "record": "4-10",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "21",
       "color": "#06424d",
       "alt_color": "#000000"
@@ -38,7 +40,9 @@
       "rank": null,
       "score": "0",
       "record": "5-9",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "34",
       "color": "#021018",
       "alt_color": "#eb0028"
@@ -46,42 +50,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "C.J. Stroud",
-       "line": "3729 YDS, 27 TD, 8 INT",
-       "team": "34"
+       "name": "T. McKee",
+       "line": "1/2, YDS",
+       "team": "21"
       },
       {
        "cat": "RUSH",
        "name": "W. Marks",
-       "line": "141 CAR, 496 YDS, 2 TD",
+       "line": "2 CAR, 9 YDS",
        "team": "34"
       },
       {
        "cat": "REC",
-       "name": "N. Collins",
-       "line": "61 REC, 773 YDS, 6 TD",
-       "team": "34"
+       "name": "T. Bigsby",
+       "line": "1 REC, -6 YDS",
+       "team": "21"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "3rd & 1 at HOU 41",
+     "possession": "34",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.04999999999999999,
      "venue_indoor": false,
      "venue": "Lincoln Financial Field",
      "venue_id": "3806",
      "venue_city": "Philadelphia",
      "venue_state": "PA",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "HOU -6.5",
-      "spread": 6.5,
-      "total": 35.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401873141",
@@ -1278,8 +1276,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "6:54 - 2nd",
-     "detail": "6:54",
+     "status_short": "4:21 - 2nd",
+     "detail": "4:21",
      "period": 2,
      "start_utc": "2026-12-25T00:00Z",
      "network": "ESPN",
@@ -1308,11 +1306,11 @@
       "school": "San Diego State",
       "mascot": "Aztecs",
       "rank": null,
-      "score": "22",
+      "score": "25",
       "record": "6-7",
       "periods": [
        "7",
-       "15"
+       "18"
       ],
       "id": "21",
       "color": "#a6192e",
@@ -1322,13 +1320,13 @@
       {
        "cat": "PASS",
        "name": "S. Saunders",
-       "line": "7/13, 153 YDS, 1 TD",
+       "line": "8/14, 152 YDS, 1 TD",
        "team": "21"
       },
       {
        "cat": "RUSH",
-       "name": "J. Kinnard",
-       "line": "6 CAR, 99 YDS",
+       "name": "L. Sutton",
+       "line": "10 CAR, 147 YDS, 1 TD",
        "team": "21"
       },
       {
@@ -1339,11 +1337,11 @@
       }
      ],
      "situation": "",
-     "possession": "21",
+     "possession": "",
      "red_zone": false,
      "to_home": 3,
-     "to_away": 2,
-     "progress": 0.385,
+     "to_away": 1,
+     "progress": 0.4275,
      "venue_indoor": false,
      "venue": "Clarence T.C. Ching Athletics Complex",
      "venue_id": "7220",
