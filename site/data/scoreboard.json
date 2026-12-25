@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T00:16:01Z",
+ "fetched_at": "2026-12-25T01:26:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,11 +7,11 @@
     {
      "id": "401873140",
      "league": "NFL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/24 - 8:15 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "9:02 - 1st",
+     "detail": "9:02",
+     "period": 1,
      "start_utc": "2026-12-25T01:15Z",
      "network": "Prime Video",
      "note": "",
@@ -24,7 +24,9 @@
       "rank": null,
       "score": "0",
       "record": "4-10",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "21",
       "color": "#06424d",
       "alt_color": "#000000"
@@ -38,7 +40,9 @@
       "rank": null,
       "score": "0",
       "record": "5-9",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "34",
       "color": "#021018",
       "alt_color": "#eb0028"
@@ -47,41 +51,35 @@
       {
        "cat": "PASS",
        "name": "C.J. Stroud",
-       "line": "3729 YDS, 27 TD, 8 INT",
+       "line": "2/3, 14 YDS",
        "team": "34"
       },
       {
        "cat": "RUSH",
        "name": "W. Marks",
-       "line": "141 CAR, 496 YDS, 2 TD",
+       "line": "3 CAR, 18 YDS",
        "team": "34"
       },
       {
        "cat": "REC",
-       "name": "N. Collins",
-       "line": "61 REC, 773 YDS, 6 TD",
+       "name": "M. Harrison Jr.",
+       "line": "1 REC, 11 YDS",
        "team": "34"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at PHI 6",
+     "possession": "21",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.09944444444444445,
      "venue_indoor": false,
      "venue": "Lincoln Financial Field",
      "venue_id": "3806",
      "venue_city": "Philadelphia",
      "venue_state": "PA",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "HOU -6",
-      "spread": 6.0,
-      "total": 35.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401873141",
@@ -1278,9 +1276,9 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "8:55 - 1st",
-     "detail": "8:55",
-     "period": 1,
+     "status_short": "3:05 - 2nd",
+     "detail": "3:05",
+     "period": 2,
      "start_utc": "2026-12-25T00:00Z",
      "network": "ESPN",
      "note": "Sheraton Hawai\u02bbi Bowl",
@@ -1291,9 +1289,10 @@
       "school": "UNLV",
       "mascot": "Rebels",
       "rank": null,
-      "score": "6",
+      "score": "20",
       "record": "8-4",
       "periods": [
+       "14",
        "6"
       ],
       "id": "2439",
@@ -1307,10 +1306,11 @@
       "school": "San Diego State",
       "mascot": "Aztecs",
       "rank": null,
-      "score": "0",
+      "score": "25",
       "record": "6-7",
       "periods": [
-       "0"
+       "7",
+       "18"
       ],
       "id": "21",
       "color": "#a6192e",
@@ -1320,19 +1320,19 @@
       {
        "cat": "PASS",
        "name": "J. Arnold",
-       "line": "2/2, 62 YDS, 1 TD",
+       "line": "10/15, 200 YDS, 3 TD",
        "team": "2439"
       },
       {
        "cat": "RUSH",
-       "name": "J. Kinnard",
-       "line": "4 CAR, 43 YDS",
+       "name": "L. Sutton",
+       "line": "10 CAR, 147 YDS, 1 TD",
        "team": "21"
       },
       {
        "cat": "REC",
        "name": "K. McGee",
-       "line": "2 REC, 62 YDS, 1 TD",
+       "line": "4 REC, 140 YDS, 2 TD",
        "team": "2439"
       }
      ],
@@ -1340,8 +1340,8 @@
      "possession": "",
      "red_zone": true,
      "to_home": 3,
-     "to_away": 3,
-     "progress": 0.10138888888888889,
+     "to_away": 1,
+     "progress": 0.4486111111111111,
      "venue_indoor": false,
      "venue": "Clarence T.C. Ching Athletics Complex",
      "venue_id": "7220",
