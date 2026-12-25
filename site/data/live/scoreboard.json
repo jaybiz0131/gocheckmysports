@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T21:40:27Z",
+ "fetched_at": "2026-12-25T21:45:28Z",
  "leagues": [
   {
    "league": "NFL",
@@ -91,11 +91,11 @@
     {
      "id": "401873142",
      "league": "NFL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/25 - 4:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "12:25 - 1st",
+     "detail": "12:25",
+     "period": 1,
      "start_utc": "2026-12-25T21:30Z",
      "network": "Netflix",
      "note": "",
@@ -108,7 +108,9 @@
       "rank": null,
       "score": "0",
       "record": "11-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "7",
       "color": "#0a2343",
       "alt_color": "#fc4c02"
@@ -122,7 +124,9 @@
       "rank": null,
       "score": "0",
       "record": "12-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2",
       "color": "#00338d",
       "alt_color": "#d50a0a"
@@ -130,42 +134,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "J. Allen",
-       "line": "3377 YDS, 24 TD, 14 INT",
-       "team": "2"
+       "name": "B. Nix",
+       "line": "2/3, 13 YDS",
+       "team": "7"
       },
       {
        "cat": "RUSH",
-       "name": "J. Cook III",
-       "line": "290 CAR, 1441 YDS, 13 TD",
-       "team": "2"
+       "name": "R. Harvey",
+       "line": "1 CAR, 7 YDS",
+       "team": "7"
       },
       {
        "cat": "REC",
-       "name": "K. Shakir",
-       "line": "60 REC, 860 YDS, 4 TD",
-       "team": "2"
+       "name": "J. Waddle",
+       "line": "2 REC, 13 YDS",
+       "team": "7"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "3rd & 3 at BUF 43",
+     "possession": "7",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.04305555555555557,
      "venue_indoor": false,
      "venue": "Empower Field at Mile High",
      "venue_id": "3937",
      "venue_city": "Denver",
      "venue_state": "CO",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "BUF -3",
-      "spread": 3.0,
-      "total": 53.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401873143",
