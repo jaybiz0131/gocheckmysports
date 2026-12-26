@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T22:56:30Z",
+ "fetched_at": "2026-12-26T23:26:31Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,9 +9,9 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "0:08 - 2nd",
-     "detail": "0:08",
-     "period": 2,
+     "status_short": "9:52 - 3rd",
+     "detail": "9:52",
+     "period": 3,
      "start_utc": "2026-12-26T21:30Z",
      "network": "NFL Net",
      "note": "",
@@ -22,11 +22,12 @@
       "school": "Indianapolis",
       "mascot": "Colts",
       "rank": null,
-      "score": "13",
+      "score": "16",
       "record": "4-10",
       "periods": [
        "6",
-       "7"
+       "10",
+       "0"
       ],
       "id": "11",
       "color": "#003b75",
@@ -39,11 +40,12 @@
       "school": "Cincinnati",
       "mascot": "Bengals",
       "rank": null,
-      "score": "20",
+      "score": "27",
       "record": "9-5",
       "periods": [
        "7",
-       "13"
+       "13",
+       "7"
       ],
       "id": "4",
       "color": "#fb4f14",
@@ -53,13 +55,13 @@
       {
        "cat": "PASS",
        "name": "A. Richardson Sr.",
-       "line": "10/14, 103 YDS, 1 INT",
+       "line": "11/19, 106 YDS, 2 INT",
        "team": "11"
       },
       {
        "cat": "RUSH",
        "name": "S. Perine",
-       "line": "12 CAR, 108 YDS, 1 TD",
+       "line": "14 CAR, 119 YDS, 1 TD",
        "team": "4"
       },
       {
@@ -69,12 +71,12 @@
        "team": "11"
       }
      ],
-     "situation": "2nd & 10 at CIN 16",
-     "possession": "11",
-     "red_zone": true,
-     "to_home": 0,
-     "to_away": 2,
-     "progress": 0.49777777777777776,
+     "situation": "1st & 10 at CIN 31",
+     "possession": "4",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.5855555555555556,
      "venue_indoor": true,
      "venue": "Lucas Oil Stadium",
      "venue_id": "3812",
@@ -1373,97 +1375,13 @@
    "league": "CFB",
    "games": [
     {
-     "id": "401874418",
-     "league": "CFB",
-     "state": "post",
-     "completed": true,
-     "status_short": "Final",
-     "detail": "0:00",
-     "period": 4,
-     "start_utc": "2026-12-26T19:00Z",
-     "network": "ESPN",
-     "note": "Wasabi Fenway Bowl",
-     "home": {
-      "abbr": "PITT",
-      "full": "Pittsburgh Panthers",
-      "name": "Pitt",
-      "school": "Pittsburgh",
-      "mascot": "Panthers",
-      "rank": null,
-      "score": "17",
-      "record": "6-7",
-      "periods": [
-       "0",
-       "10",
-       "7",
-       "0"
-      ],
-      "id": "221",
-      "color": "#003594",
-      "alt_color": "#ffb81c"
-     },
-     "away": {
-      "abbr": "JMU",
-      "full": "James Madison Dukes",
-      "name": "James Madison",
-      "school": "James Madison",
-      "mascot": "Dukes",
-      "rank": null,
-      "score": "31",
-      "record": "10-3",
-      "periods": [
-       "7",
-       "14",
-       "7",
-       "3"
-      ],
-      "id": "256",
-      "color": "#450084",
-      "alt_color": "#cbb677"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "B. Jackson",
-       "line": "15/34, 204 YDS, 1 TD, 1 INT",
-       "team": "221"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Evans",
-       "line": "15 CAR, 81 YDS, 1 TD",
-       "team": "256"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Lee",
-       "line": "4 REC, 84 YDS, 1 TD",
-       "team": "221"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Fenway Park",
-     "venue_id": "4245",
-     "venue_city": "Boston",
-     "venue_state": "MA",
-     "venue_country": "USA",
-     "line": null,
-     "final_seen_utc": "2026-12-26T22:46:30Z"
-    },
-    {
      "id": "401874419",
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "1:14 - 3rd",
-     "detail": "1:14",
-     "period": 3,
+     "status_short": "4:32 - 4th",
+     "detail": "4:32",
+     "period": 4,
      "start_utc": "2026-12-26T20:30Z",
      "network": "ABC",
      "note": "Duke's Mayo Bowl",
@@ -1479,6 +1397,7 @@
       "periods": [
        "7",
        "0",
+       "0",
        "0"
       ],
       "id": "153",
@@ -1492,12 +1411,13 @@
       "school": "Illinois",
       "mascot": "Fighting Illini",
       "rank": null,
-      "score": "28",
+      "score": "35",
       "record": "6-6",
       "periods": [
        "7",
        "7",
-       "14"
+       "14",
+       "7"
       ],
       "id": "356",
       "color": "#ff5f05",
@@ -1507,28 +1427,28 @@
       {
        "cat": "PASS",
        "name": "D. Eisenmenger",
-       "line": "19/23, 226 YDS, 3 TD",
+       "line": "19/24, 226 YDS, 3 TD",
        "team": "356"
       },
       {
        "cat": "RUSH",
        "name": "J. Anderson",
-       "line": "20 CAR, 60 YDS",
+       "line": "27 CAR, 103 YDS",
        "team": "356"
       },
       {
        "cat": "REC",
-       "name": "T. Robinson",
-       "line": "5 REC, 102 YDS",
-       "team": "356"
+       "name": "J. Shipp",
+       "line": "7 REC, 113 YDS, 1 TD",
+       "team": "153"
       }
      ],
-     "situation": "2nd & 3 at UNC 19",
-     "possession": "153",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
      "to_home": 1,
      "to_away": 2,
-     "progress": 0.7294444444444445,
+     "progress": 0.9244444444444444,
      "venue_indoor": false,
      "venue": "Bank of America Stadium",
      "venue_id": "3628",
@@ -1542,9 +1462,9 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "6:50 - 1st",
-     "detail": "6:50",
-     "period": 1,
+     "status_short": "11:10 - 2nd",
+     "detail": "11:10",
+     "period": 2,
      "start_utc": "2026-12-26T22:30Z",
      "network": "ESPN",
      "note": "68 Ventures Bowl",
@@ -1555,10 +1475,11 @@
       "school": "Central Michigan",
       "mascot": "Chippewas",
       "rank": null,
-      "score": "7",
+      "score": "10",
       "record": "6-6",
       "periods": [
-       "7"
+       "7",
+       "3"
       ],
       "id": "2117",
       "color": "#4c0027",
@@ -1571,10 +1492,11 @@
       "school": "Marshall",
       "mascot": "Thundering Herd",
       "rank": null,
-      "score": "0",
+      "score": "14",
       "record": "7-5",
       "periods": [
-       "0"
+       "7",
+       "7"
       ],
       "id": "276",
       "color": "#00b140",
@@ -1584,14 +1506,14 @@
       {
        "cat": "PASS",
        "name": "M. Beamon",
-       "line": "3/4, 33 YDS",
+       "line": "4/6, 51 YDS",
        "team": "2117"
       },
       {
        "cat": "RUSH",
-       "name": "J. Clerveaux",
-       "line": "4 CAR, 34 YDS",
-       "team": "2117"
+       "name": "T. Lester",
+       "line": "6 CAR, 101 YDS, 1 TD",
+       "team": "276"
       },
       {
        "cat": "REC",
@@ -1600,12 +1522,12 @@
        "team": "2117"
       }
      ],
-     "situation": "1st & 10 at MRSH 35",
-     "possession": "276",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.13611111111111113,
+     "progress": 0.3138888888888889,
      "venue_indoor": false,
      "venue": "Hancock Whitney Stadium",
      "venue_id": "6526",
@@ -1697,6 +1619,90 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-26T20:21:00Z"
+    },
+    {
+     "id": "401874418",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-26T19:00Z",
+     "network": "ESPN",
+     "note": "Wasabi Fenway Bowl",
+     "home": {
+      "abbr": "PITT",
+      "full": "Pittsburgh Panthers",
+      "name": "Pitt",
+      "school": "Pittsburgh",
+      "mascot": "Panthers",
+      "rank": null,
+      "score": "17",
+      "record": "6-7",
+      "periods": [
+       "0",
+       "10",
+       "7",
+       "0"
+      ],
+      "id": "221",
+      "color": "#003594",
+      "alt_color": "#ffb81c"
+     },
+     "away": {
+      "abbr": "JMU",
+      "full": "James Madison Dukes",
+      "name": "James Madison",
+      "school": "James Madison",
+      "mascot": "Dukes",
+      "rank": null,
+      "score": "31",
+      "record": "10-3",
+      "periods": [
+       "7",
+       "14",
+       "7",
+       "3"
+      ],
+      "id": "256",
+      "color": "#450084",
+      "alt_color": "#cbb677"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "B. Jackson",
+       "line": "15/34, 204 YDS, 1 TD, 1 INT",
+       "team": "221"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Evans",
+       "line": "15 CAR, 81 YDS, 1 TD",
+       "team": "256"
+      },
+      {
+       "cat": "REC",
+       "name": "C. Lee",
+       "line": "4 REC, 84 YDS, 1 TD",
+       "team": "221"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Fenway Park",
+     "venue_id": "4245",
+     "venue_city": "Boston",
+     "venue_state": "MA",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-26T22:46:30Z"
     },
     {
      "id": "401874422",
