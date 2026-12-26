@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T22:36:31Z",
+ "fetched_at": "2026-12-26T22:41:30Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "2:34 - 2nd",
-     "detail": "2:34",
+     "status_short": "1:52 - 2nd",
+     "detail": "1:52",
      "period": 2,
      "start_utc": "2026-12-26T21:30Z",
      "network": "NFL Net",
@@ -69,12 +69,12 @@
        "team": "11"
       }
      ],
-     "situation": "2nd & 7 at IND 34",
-     "possession": "11",
+     "situation": "1st & 10 at IND 31",
+     "possession": "4",
      "red_zone": false,
      "to_home": 3,
      "to_away": 2,
-     "progress": 0.4572222222222222,
+     "progress": 0.4688888888888889,
      "venue_indoor": true,
      "venue": "Lucas Oil Stadium",
      "venue_id": "3812",
@@ -1377,8 +1377,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "2:00 - 4th",
-     "detail": "2:00",
+     "status_short": "0:08 - 4th",
+     "detail": "0:08",
      "period": 4,
      "start_utc": "2026-12-26T19:00Z",
      "network": "ESPN",
@@ -1431,7 +1431,7 @@
       {
        "cat": "RUSH",
        "name": "J. Evans",
-       "line": "14 CAR, 80 YDS, 1 TD",
+       "line": "15 CAR, 81 YDS, 1 TD",
        "team": "256"
       },
       {
@@ -1441,12 +1441,12 @@
        "team": "221"
       }
      ],
-     "situation": "",
-     "possession": "221",
-     "red_zone": false,
+     "situation": "4th & 2 at PITT 20",
+     "possession": "256",
+     "red_zone": true,
      "to_home": 0,
      "to_away": 3,
-     "progress": 0.9666666666666667,
+     "progress": 0.9977777777777778,
      "venue_indoor": false,
      "venue": "Fenway Park",
      "venue_id": "4245",
@@ -1460,8 +1460,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "9:31 - 3rd",
-     "detail": "9:31",
+     "status_short": "5:13 - 3rd",
+     "detail": "5:13",
      "period": 3,
      "start_utc": "2026-12-26T20:30Z",
      "network": "ABC",
@@ -1511,8 +1511,8 @@
       },
       {
        "cat": "RUSH",
-       "name": "J. Anderson",
-       "line": "15 CAR, 48 YDS",
+       "name": "C. Wyche II",
+       "line": "7 CAR, 73 YDS",
        "team": "356"
       },
       {
@@ -1522,12 +1522,12 @@
        "team": "356"
       }
      ],
-     "situation": "2nd & 5 at ILL 37",
+     "situation": "1st & 10 at UNC 44",
      "possession": "356",
      "red_zone": false,
      "to_home": 1,
      "to_away": 2,
-     "progress": 0.5913888888888889,
+     "progress": 0.6630555555555555,
      "venue_indoor": false,
      "venue": "Bank of America Stadium",
      "venue_id": "3628",
@@ -1623,11 +1623,11 @@
     {
      "id": "401874420",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/26 - 5:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "15:00 - 1st",
+     "detail": "15:00",
+     "period": 1,
      "start_utc": "2026-12-26T22:30Z",
      "network": "ESPN",
      "note": "68 Ventures Bowl",
@@ -1640,7 +1640,9 @@
       "rank": null,
       "score": "0",
       "record": "6-6",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2117",
       "color": "#4c0027",
       "alt_color": "#fbab18"
@@ -1654,50 +1656,27 @@
       "rank": null,
       "score": "0",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "276",
       "color": "#00b140",
       "alt_color": "#000000"
      },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "C. Del Rio-Wilson",
-       "line": "1495 YDS, 9 TD, 5 INT",
-       "team": "276"
-      },
-      {
-       "cat": "RUSH",
-       "name": "A. Flores",
-       "line": "128 CAR, 618 YDS, 4 TD",
-       "team": "2117"
-      },
-      {
-       "cat": "REC",
-       "name": "X. Turner-Bradshaw",
-       "line": "36 REC, 483 YDS, 5 TD",
-       "team": "276"
-      }
-     ],
-     "situation": "",
+     "leaders": [],
+     "situation": "1st & 10 at CMU 25",
      "possession": "",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": false,
      "venue": "Hancock Whitney Stadium",
      "venue_id": "6526",
      "venue_city": "Mobile",
      "venue_state": "AL",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "MRSH -7",
-      "spread": 7.0,
-      "total": 42.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401874422",
