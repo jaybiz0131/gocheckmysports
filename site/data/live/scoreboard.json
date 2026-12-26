@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T20:35:59Z",
+ "fetched_at": "2026-12-26T20:41:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1377,8 +1377,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "2:46 - 2nd",
-     "detail": "2:46",
+     "status_short": "2:00 - 2nd",
+     "detail": "2:00",
      "period": 2,
      "start_utc": "2026-12-26T19:00Z",
      "network": "ESPN",
@@ -1421,13 +1421,13 @@
       {
        "cat": "PASS",
        "name": "J. Evans",
-       "line": "10/16, 117 YDS, 2 TD, 1 INT",
+       "line": "10/17, 117 YDS, 2 TD, 2 INT",
        "team": "256"
       },
       {
        "cat": "RUSH",
        "name": "J. Evans",
-       "line": "7 CAR, 61 YDS, 1 TD",
+       "line": "8 CAR, 63 YDS, 1 TD",
        "team": "256"
       },
       {
@@ -1437,12 +1437,12 @@
        "team": "256"
       }
      ],
-     "situation": "3rd & 3 at JMU 42",
-     "possession": "256",
+     "situation": "",
+     "possession": "221",
      "red_zone": false,
      "to_home": 1,
      "to_away": 3,
-     "progress": 0.4538888888888889,
+     "progress": 0.4666666666666667,
      "venue_indoor": false,
      "venue": "Fenway Park",
      "venue_id": "4245",
@@ -1538,11 +1538,11 @@
     {
      "id": "401874419",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/26 - 3:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "13:13 - 1st",
+     "detail": "13:13",
+     "period": 1,
      "start_utc": "2026-12-26T20:30Z",
      "network": "ABC",
      "note": "Duke's Mayo Bowl",
@@ -1553,9 +1553,11 @@
       "school": "North Carolina",
       "mascot": "Tar Heels",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "6-6",
-      "periods": [],
+      "periods": [
+       "7"
+      ],
       "id": "153",
       "color": "#7bafd4",
       "alt_color": "#13294b"
@@ -1569,7 +1571,9 @@
       "rank": null,
       "score": "0",
       "record": "6-6",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "356",
       "color": "#ff5f05",
       "alt_color": "#13294b"
@@ -1577,42 +1581,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "K. Houser",
-       "line": "2449 YDS, 20 TD, 10 INT",
-       "team": "356"
+       "name": "T. Burgess",
+       "line": "2/2, 49 YDS, 1 TD",
+       "team": "153"
       },
       {
        "cat": "RUSH",
-       "name": "A. Laughery",
-       "line": "144 CAR, 769 YDS, 2 TD",
-       "team": "356"
+       "name": "J. Jefferson",
+       "line": "1 CAR, 18 YDS",
+       "team": "153"
       },
       {
        "cat": "REC",
-       "name": "C. Dixon",
-       "line": "88 REC, 1179 YDS, 14 TD",
-       "team": "356"
+       "name": "J. Shipp",
+       "line": "2 REC, 11 YDS",
+       "team": "153"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at ILL 38",
+     "possession": "153",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.029722222222222233,
      "venue_indoor": false,
      "venue": "Bank of America Stadium",
      "venue_id": "3628",
      "venue_city": "Charlotte",
      "venue_state": "NC",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "UNC -8.5",
-      "spread": -8.5,
-      "total": 45.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874420",
