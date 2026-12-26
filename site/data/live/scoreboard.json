@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T20:16:00Z",
+ "fetched_at": "2026-12-26T20:21:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1375,10 +1375,10 @@
     {
      "id": "401874417",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:18 - 4th",
-     "detail": "0:18",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-26T17:00Z",
      "network": "ABC",
@@ -1391,7 +1391,7 @@
       "mascot": "Wildcats",
       "rank": null,
       "score": "20",
-      "record": "7-5",
+      "record": "8-5",
       "periods": [
        "0",
        "7",
@@ -1410,7 +1410,7 @@
       "mascot": "Cavaliers",
       "rank": null,
       "score": "14",
-      "record": "7-5",
+      "record": "7-6",
       "periods": [
        "0",
        "7",
@@ -1425,7 +1425,7 @@
       {
        "cat": "PASS",
        "name": "B. Pribula",
-       "line": "18/30, 147 YDS, 1 TD, 1 INT",
+       "line": "20/32, 163 YDS, 1 TD, 1 INT",
        "team": "258"
       },
       {
@@ -1441,27 +1441,28 @@
        "team": "77"
       }
      ],
-     "situation": "4th & 1 at NU 19",
-     "possession": "77",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 0,
-     "progress": 0.995,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Yankee Stadium",
      "venue_id": "4102",
      "venue_city": "Bronx",
      "venue_state": "NY",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-26T20:21:00Z"
     },
     {
      "id": "401874418",
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "9:36 - 2nd",
-     "detail": "9:36",
+     "status_short": "8:50 - 2nd",
+     "detail": "8:50",
      "period": 2,
      "start_utc": "2026-12-26T19:00Z",
      "network": "ESPN",
@@ -1490,11 +1491,11 @@
       "school": "James Madison",
       "mascot": "Dukes",
       "rank": null,
-      "score": "7",
+      "score": "14",
       "record": "9-3",
       "periods": [
        "7",
-       "0"
+       "7"
       ],
       "id": "256",
       "color": "#450084",
@@ -1504,28 +1505,28 @@
       {
        "cat": "PASS",
        "name": "J. Evans",
-       "line": "7/12, 45 YDS, 1 INT",
+       "line": "8/13, 62 YDS, 1 TD, 1 INT",
        "team": "256"
       },
       {
        "cat": "RUSH",
-       "name": "D. Ferguson Jr.",
-       "line": "7 CAR, 29 YDS",
-       "team": "221"
+       "name": "J. Evans",
+       "line": "6 CAR, 54 YDS, 1 TD",
+       "team": "256"
       },
       {
        "cat": "REC",
        "name": "N. Grevious",
-       "line": "1 REC, 18 YDS",
+       "line": "2 REC, 35 YDS, 1 TD",
        "team": "256"
       }
      ],
-     "situation": "1st & 10 at JMU 37",
-     "possession": "256",
+     "situation": "2nd & 8 at PITT 27",
+     "possession": "221",
      "red_zone": false,
      "to_home": 1,
      "to_away": 3,
-     "progress": 0.33999999999999997,
+     "progress": 0.35277777777777775,
      "venue_indoor": false,
      "venue": "Fenway Park",
      "venue_id": "4245",
