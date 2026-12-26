@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T23:41:31Z",
+ "fetched_at": "2026-12-26T23:46:31Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "4:04 - 3rd",
-     "detail": "4:04",
+     "status_short": "2:31 - 3rd",
+     "detail": "2:31",
      "period": 3,
      "start_utc": "2026-12-26T21:30Z",
      "network": "NFL Net",
@@ -71,12 +71,12 @@
        "team": "11"
       }
      ],
-     "situation": "1st & 10 at CIN 23",
-     "possession": "4",
+     "situation": "1st & 15 at IND 16",
+     "possession": "11",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.6822222222222223,
+     "progress": 0.7080555555555555,
      "venue_indoor": true,
      "venue": "Lucas Oil Stadium",
      "venue_id": "3812",
@@ -1375,95 +1375,12 @@
    "league": "CFB",
    "games": [
     {
-     "id": "401874419",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:06 - 4th",
-     "detail": "1:06",
-     "period": 4,
-     "start_utc": "2026-12-26T20:30Z",
-     "network": "ABC",
-     "note": "Duke's Mayo Bowl",
-     "home": {
-      "abbr": "UNC",
-      "full": "North Carolina Tar Heels",
-      "name": "North Carolina",
-      "school": "North Carolina",
-      "mascot": "Tar Heels",
-      "rank": null,
-      "score": "14",
-      "record": "6-6",
-      "periods": [
-       "7",
-       "0",
-       "0",
-       "7"
-      ],
-      "id": "153",
-      "color": "#7bafd4",
-      "alt_color": "#13294b"
-     },
-     "away": {
-      "abbr": "ILL",
-      "full": "Illinois Fighting Illini",
-      "name": "Illinois",
-      "school": "Illinois",
-      "mascot": "Fighting Illini",
-      "rank": null,
-      "score": "35",
-      "record": "6-6",
-      "periods": [
-       "7",
-       "7",
-       "14",
-       "7"
-      ],
-      "id": "356",
-      "color": "#ff5f05",
-      "alt_color": "#13294b"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "D. Eisenmenger",
-       "line": "19/24, 226 YDS, 3 TD",
-       "team": "356"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Anderson",
-       "line": "27 CAR, 103 YDS",
-       "team": "356"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Shipp",
-       "line": "8 REC, 119 YDS, 1 TD",
-       "team": "153"
-      }
-     ],
-     "situation": "1st & 10 at UNC 32",
-     "possession": "356",
-     "red_zone": false,
-     "to_home": 0,
-     "to_away": 1,
-     "progress": 0.9816666666666667,
-     "venue_indoor": false,
-     "venue": "Bank of America Stadium",
-     "venue_id": "3628",
-     "venue_city": "Charlotte",
-     "venue_state": "NC",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
      "id": "401874420",
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "5:08 - 2nd",
-     "detail": "5:08",
+     "status_short": "2:13 - 2nd",
+     "detail": "2:13",
      "period": 2,
      "start_utc": "2026-12-26T22:30Z",
      "network": "ESPN",
@@ -1475,11 +1392,11 @@
       "school": "Central Michigan",
       "mascot": "Chippewas",
       "rank": null,
-      "score": "10",
+      "score": "17",
       "record": "6-6",
       "periods": [
        "7",
-       "3"
+       "10"
       ],
       "id": "2117",
       "color": "#4c0027",
@@ -1506,7 +1423,7 @@
       {
        "cat": "PASS",
        "name": "M. Beamon",
-       "line": "5/7, 68 YDS",
+       "line": "6/8, 75 YDS",
        "team": "2117"
       },
       {
@@ -1523,11 +1440,11 @@
       }
      ],
      "situation": "",
-     "possession": "2117",
+     "possession": "",
      "red_zone": false,
      "to_home": 3,
      "to_away": 2,
-     "progress": 0.41444444444444445,
+     "progress": 0.46305555555555555,
      "venue_indoor": false,
      "venue": "Hancock Whitney Stadium",
      "venue_id": "6526",
@@ -1703,6 +1620,90 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-26T22:46:30Z"
+    },
+    {
+     "id": "401874419",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-26T20:30Z",
+     "network": "ABC",
+     "note": "Duke's Mayo Bowl",
+     "home": {
+      "abbr": "UNC",
+      "full": "North Carolina Tar Heels",
+      "name": "North Carolina",
+      "school": "North Carolina",
+      "mascot": "Tar Heels",
+      "rank": null,
+      "score": "14",
+      "record": "6-7",
+      "periods": [
+       "7",
+       "0",
+       "0",
+       "7"
+      ],
+      "id": "153",
+      "color": "#7bafd4",
+      "alt_color": "#13294b"
+     },
+     "away": {
+      "abbr": "ILL",
+      "full": "Illinois Fighting Illini",
+      "name": "Illinois",
+      "school": "Illinois",
+      "mascot": "Fighting Illini",
+      "rank": null,
+      "score": "35",
+      "record": "7-6",
+      "periods": [
+       "7",
+       "7",
+       "14",
+       "7"
+      ],
+      "id": "356",
+      "color": "#ff5f05",
+      "alt_color": "#13294b"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "D. Eisenmenger",
+       "line": "19/24, 226 YDS, 3 TD",
+       "team": "356"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Anderson",
+       "line": "27 CAR, 103 YDS",
+       "team": "356"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Shipp",
+       "line": "8 REC, 119 YDS, 1 TD",
+       "team": "153"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Bank of America Stadium",
+     "venue_id": "3628",
+     "venue_city": "Charlotte",
+     "venue_state": "NC",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-26T23:46:31Z"
     },
     {
      "id": "401874422",
@@ -4110,7 +4111,7 @@
       "provider": "Draft Kings",
       "detail": "ORE -3",
       "spread": -3.0,
-      "total": 59.5,
+      "total": 60.5,
       "favorite": "home"
      }
     },
