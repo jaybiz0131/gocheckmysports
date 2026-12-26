@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T17:01:00Z",
+ "fetched_at": "2026-12-26T17:30:59Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1375,11 +1375,11 @@
     {
      "id": "401874417",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/26 - 12:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "5:20 - 1st",
+     "detail": "5:20",
+     "period": 1,
      "start_utc": "2026-12-26T17:00Z",
      "network": "ABC",
      "note": "Bad Boy Mowers Pinstripe Bowl",
@@ -1392,7 +1392,9 @@
       "rank": null,
       "score": "0",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "77",
       "color": "#492f92",
       "alt_color": "#ffffff"
@@ -1406,7 +1408,9 @@
       "rank": null,
       "score": "0",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "258",
       "color": "#232d4b",
       "alt_color": "#f84c1e"
@@ -1414,42 +1418,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "B. Pribula",
-       "line": "2135 YDS, 19 TD, 3 INT",
-       "team": "258"
+       "name": "N. Marchiol",
+       "line": "2/2, 18 YDS",
+       "team": "77"
       },
       {
        "cat": "RUSH",
-       "name": "C. Komolafe",
-       "line": "158 CAR, 933 YDS, 6 TD",
-       "team": "77"
+       "name": "J. Middlebrook",
+       "line": "2 CAR, 25 YDS",
+       "team": "258"
       },
       {
        "cat": "REC",
        "name": "G. Wilde",
-       "line": "59 REC, 956 YDS, 6 TD",
+       "line": "2 REC, 18 YDS",
        "team": "77"
       }
      ],
      "situation": "",
-     "possession": "",
+     "possession": "77",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 2,
+     "to_away": 3,
+     "progress": 0.1611111111111111,
      "venue_indoor": false,
      "venue": "Yankee Stadium",
      "venue_id": "4102",
      "venue_city": "Bronx",
      "venue_state": "NY",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "UVA -1.5",
-      "spread": 1.5,
-      "total": 46.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401874418",
@@ -4489,7 +4487,7 @@
       "provider": "DraftKings",
       "detail": "UCLA -6",
       "spread": -6.0,
-      "total": 48.5,
+      "total": 49.5,
       "favorite": "home"
      }
     },
