@@ -1,8 +1,8 @@
 {
  "day": "2026-12-26",
  "first_poll": "2026-12-26T00:00:52Z",
- "last_change": "2026-12-26T20:16:08Z",
- "last_poll": "2026-12-26T20:16:08Z",
+ "last_change": "2026-12-26T23:50:47Z",
+ "last_poll": "2026-12-26T23:50:56Z",
  "source": "ESPN NFL injuries feed",
  "teams": {
   "1": {
@@ -96,7 +96,7 @@
     "4039034": {
      "changed_at": null,
      "detail": "Coach's Decision",
-     "feed_date": "2026-12-26T20:04Z",
+     "feed_date": "2026-12-26T20:20Z",
      "first_seen": "2026-12-26T20:15:42Z",
      "name": "Shane Buechele",
      "pos": "QB",
@@ -462,6 +462,15 @@
      "name": "Jonah Savaiinaea",
      "pos": "G",
      "status": "Out"
+    },
+    "4879212": {
+     "changed_at": null,
+     "detail": "Ankle",
+     "feed_date": "2026-12-26T21:04Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "name": "Trey Moore",
+     "pos": "LB",
+     "status": "Questionable"
     }
    },
    "id": "15",
@@ -477,24 +486,133 @@
     "16772": {
      "changed_at": null,
      "detail": "Hamstring",
-     "feed_date": "2026-12-24T21:50Z",
+     "feed_date": "2026-12-26T23:45Z",
      "first_seen": "2026-12-26T00:00:52Z",
      "name": "Kyle Van Noy",
      "pos": "LB",
      "status": "Out"
     },
-    "4259252": {
+    "2573079": {
      "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-26T23:45Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "name": "Carson Wentz",
+     "pos": "QB",
+     "status": "Out"
+    },
+    "4258198": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-26T23:45Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "name": "Josh Ross",
+     "pos": "LB",
+     "status": "Out"
+    },
+    "4259252": {
+     "changed_at": "2026-12-26T23:50:47Z",
      "detail": "Concussion",
-     "feed_date": "2026-12-24T21:48Z",
+     "feed_date": "2026-12-26T23:45Z",
      "first_seen": "2026-12-26T00:00:52Z",
      "name": "James Pierre",
      "pos": "CB",
-     "status": "Questionable"
+     "status": "Out"
+    },
+    "4360637": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-26T23:45Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "name": "Jeshaun Jones",
+     "pos": "WR",
+     "status": "Out"
+    },
+    "4573398": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-26T23:45Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "name": "Max Brosmer",
+     "pos": "QB",
+     "status": "Out"
+    },
+    "4574008": {
+     "changed_at": null,
+     "detail": "Coach's Decision",
+     "feed_date": "2026-12-26T23:45Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "name": "Kenny Dyson Jr.",
+     "pos": "LB",
+     "status": "Out"
     }
    },
    "id": "16",
-   "players": {},
+   "players": {
+    "16772": {
+     "feed_date": "2026-12-26T23:45Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "jersey": "",
+     "name": "Kyle Van Noy",
+     "pos": "LB",
+     "reason": "Hamstring",
+     "via": "poll"
+    },
+    "2573079": {
+     "feed_date": "2026-12-26T23:45Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "jersey": "",
+     "name": "Carson Wentz",
+     "pos": "QB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4258198": {
+     "feed_date": "2026-12-26T23:45Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "jersey": "",
+     "name": "Josh Ross",
+     "pos": "LB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4259252": {
+     "feed_date": "2026-12-26T23:45Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "jersey": "",
+     "name": "James Pierre",
+     "pos": "CB",
+     "reason": "Concussion",
+     "via": "poll"
+    },
+    "4360637": {
+     "feed_date": "2026-12-26T23:45Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "jersey": "",
+     "name": "Jeshaun Jones",
+     "pos": "WR",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4573398": {
+     "feed_date": "2026-12-26T23:45Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "jersey": "",
+     "name": "Max Brosmer",
+     "pos": "QB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    },
+    "4574008": {
+     "feed_date": "2026-12-26T23:45Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "jersey": "",
+     "name": "Kenny Dyson Jr.",
+     "pos": "LB",
+     "reason": "Coach's Decision",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": null,
    "rows_returned": 25,
@@ -616,31 +734,31 @@
      "status": "Questionable"
     },
     "3929936": {
-     "changed_at": null,
+     "changed_at": "2026-12-26T23:50:47Z",
      "detail": "Ankle",
-     "feed_date": "2026-12-22T00:57Z",
+     "feed_date": "2026-12-26T21:09Z",
      "first_seen": "2026-12-26T00:00:52Z",
      "name": "Jon Runyan",
      "pos": "G",
-     "status": "Questionable"
+     "status": "Out"
     },
     "4040655": {
-     "changed_at": null,
+     "changed_at": "2026-12-26T23:50:47Z",
      "detail": "Knee",
-     "feed_date": "2026-12-25T23:18Z",
+     "feed_date": "2026-12-26T21:34Z",
      "first_seen": "2026-12-26T00:00:52Z",
      "name": "Darnell Mooney",
      "pos": "WR",
-     "status": "Questionable"
+     "status": "Out"
     },
     "4242547": {
-     "changed_at": null,
+     "changed_at": "2026-12-26T23:50:47Z",
      "detail": "Shoulder",
-     "feed_date": "2026-12-22T19:57Z",
+     "feed_date": "2026-12-26T21:08Z",
      "first_seen": "2026-12-26T00:00:52Z",
      "name": "Paulson Adebo",
      "pos": "CB",
-     "status": "Questionable"
+     "status": "Out"
     },
     "4426326": {
      "changed_at": null,
@@ -652,13 +770,13 @@
      "status": "Questionable"
     },
     "4428328": {
-     "changed_at": null,
+     "changed_at": "2026-12-26T23:50:47Z",
      "detail": "Concussion",
-     "feed_date": "2026-12-20T18:50Z",
+     "feed_date": "2026-12-26T21:09Z",
      "first_seen": "2026-12-26T00:00:52Z",
      "name": "Deonte Banks",
      "pos": "CB",
-     "status": "Questionable"
+     "status": "Out"
     }
    },
    "id": "19",
@@ -810,13 +928,13 @@
    "capped": true,
    "designations": {
     "4243375": {
-     "changed_at": null,
+     "changed_at": "2026-12-26T23:50:47Z",
      "detail": "Knee",
-     "feed_date": "2026-12-24T16:23Z",
+     "feed_date": "2026-12-26T22:46Z",
      "first_seen": "2026-12-26T00:00:52Z",
      "name": "Dylan Parham",
      "pos": "G",
-     "status": "Questionable"
+     "status": "Doubtful"
     },
     "4361372": {
      "changed_at": null,
@@ -985,6 +1103,15 @@
   "22": {
    "capped": true,
    "designations": {
+    "3918331": {
+     "changed_at": null,
+     "detail": "Wrist",
+     "feed_date": "2026-12-26T21:15Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "name": "Andrew Wingard",
+     "pos": "S",
+     "status": "Questionable"
+    },
     "4428512": {
      "changed_at": null,
      "detail": "Abdomen",
@@ -1414,7 +1541,7 @@
    "designations": {
     "3127273": {
      "changed_at": null,
-     "detail": "Ankle",
+     "detail": "",
      "feed_date": "2026-12-24T22:30Z",
      "first_seen": "2026-12-26T00:00:52Z",
      "name": "Frankie Luvu",
@@ -1450,7 +1577,26 @@
     }
    },
    "id": "28",
-   "players": {},
+   "players": {
+    "4360378": {
+     "feed_date": "2026-12-24T18:01Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "jersey": "",
+     "name": "Quan Martin",
+     "pos": "S",
+     "reason": "Groin",
+     "via": "poll"
+    },
+    "4567156": {
+     "feed_date": "2026-12-24T17:44Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "jersey": "",
+     "name": "Treylon Burks",
+     "pos": "WR",
+     "reason": "Quadriceps",
+     "via": "poll"
+    }
+   },
    "reconciled_added": 0,
    "reconciled_at": null,
    "rows_returned": 25,
@@ -1730,7 +1876,7 @@
     "3858276": {
      "changed_at": null,
      "detail": "Back",
-     "feed_date": "2026-12-26T19:25Z",
+     "feed_date": "2026-12-26T23:07Z",
      "first_seen": "2026-12-26T20:10:49Z",
      "name": "Jaylinn Hawkins",
      "pos": "S",
@@ -1757,7 +1903,7 @@
     "4601278": {
      "changed_at": "2026-12-26T20:10:49Z",
      "detail": "Concussion",
-     "feed_date": "2026-12-25T19:54Z",
+     "feed_date": "2026-12-26T23:14Z",
      "first_seen": "2026-12-26T00:00:52Z",
      "name": "Nate Wiggins",
      "pos": "CB",
@@ -1984,6 +2130,15 @@
      "pos": "LB",
      "status": "Out"
     },
+    "4685562": {
+     "changed_at": null,
+     "detail": "Knee",
+     "feed_date": "2026-12-26T23:35Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "name": "Shemar Stewart",
+     "pos": "DE",
+     "status": "Questionable"
+    },
     "4689117": {
      "changed_at": null,
      "detail": "Coach's Decision",
@@ -2014,7 +2169,7 @@
     "5092508": {
      "changed_at": "2026-12-26T20:16:08Z",
      "detail": "Ribs",
-     "feed_date": "2026-12-26T20:06Z",
+     "feed_date": "2026-12-26T20:17Z",
      "first_seen": "2026-12-26T00:00:52Z",
      "name": "Colbie Young",
      "pos": "WR",
@@ -2163,7 +2318,7 @@
     "4429676": {
      "changed_at": null,
      "detail": "Knee - ACL + MCL",
-     "feed_date": "2026-12-26T00:32Z",
+     "feed_date": "2026-12-26T22:54Z",
      "first_seen": "2026-12-26T20:10:49Z",
      "name": "Tyler Goodson",
      "pos": "RB",
@@ -2357,7 +2512,7 @@
     "4361529": {
      "changed_at": null,
      "detail": "Ankle",
-     "feed_date": "2026-12-25T23:24Z",
+     "feed_date": "2026-12-26T20:55Z",
      "first_seen": "2026-12-26T00:00:52Z",
      "name": "Isiah Pacheco",
      "pos": "RB",
@@ -2384,7 +2539,7 @@
     "4374302": {
      "changed_at": null,
      "detail": "Ribs",
-     "feed_date": "2026-12-26T17:17Z",
+     "feed_date": "2026-12-26T20:52Z",
      "first_seen": "2026-12-26T00:00:52Z",
      "name": "Amon-Ra St. Brown",
      "pos": "WR",
@@ -2398,6 +2553,15 @@
      "name": "Blake Miller",
      "pos": "OT",
      "status": "Out"
+    },
+    "5144894": {
+     "changed_at": null,
+     "detail": "Illness",
+     "feed_date": "2026-12-26T21:13Z",
+     "first_seen": "2026-12-26T23:50:47Z",
+     "name": "Trevor Nowaske",
+     "pos": "LB",
+     "status": "Questionable"
     },
     "5209589": {
      "changed_at": null,
