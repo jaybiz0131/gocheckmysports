@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T22:26:31Z",
+ "fetched_at": "2026-12-26T22:56:30Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "5:44 - 2nd",
-     "detail": "5:44",
+     "status_short": "0:08 - 2nd",
+     "detail": "0:08",
      "period": 2,
      "start_utc": "2026-12-26T21:30Z",
      "network": "NFL Net",
@@ -39,11 +39,11 @@
       "school": "Cincinnati",
       "mascot": "Bengals",
       "rank": null,
-      "score": "10",
+      "score": "20",
       "record": "9-5",
       "periods": [
        "7",
-       "3"
+       "13"
       ],
       "id": "4",
       "color": "#fb4f14",
@@ -53,28 +53,28 @@
       {
        "cat": "PASS",
        "name": "A. Richardson Sr.",
-       "line": "5/6, 59 YDS",
+       "line": "10/14, 103 YDS, 1 INT",
        "team": "11"
       },
       {
        "cat": "RUSH",
        "name": "S. Perine",
-       "line": "9 CAR, 84 YDS",
+       "line": "12 CAR, 108 YDS, 1 TD",
        "team": "4"
       },
       {
        "cat": "REC",
        "name": "T. Warren",
-       "line": "3 REC, 27 YDS",
+       "line": "4 REC, 35 YDS",
        "team": "11"
       }
      ],
-     "situation": "1st & 10 at 50",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.40444444444444444,
+     "situation": "2nd & 10 at CIN 16",
+     "possession": "11",
+     "red_zone": true,
+     "to_home": 0,
+     "to_away": 2,
+     "progress": 0.49777777777777776,
      "venue_indoor": true,
      "venue": "Lucas Oil Stadium",
      "venue_id": "3812",
@@ -1375,10 +1375,10 @@
     {
      "id": "401874418",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "3:58 - 4th",
-     "detail": "3:58",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-26T19:00Z",
      "network": "ESPN",
@@ -1391,7 +1391,7 @@
       "mascot": "Panthers",
       "rank": null,
       "score": "17",
-      "record": "6-6",
+      "record": "6-7",
       "periods": [
        "0",
        "10",
@@ -1410,7 +1410,7 @@
       "mascot": "Dukes",
       "rank": null,
       "score": "31",
-      "record": "9-3",
+      "record": "10-3",
       "periods": [
        "7",
        "14",
@@ -1431,37 +1431,38 @@
       {
        "cat": "RUSH",
        "name": "J. Evans",
-       "line": "14 CAR, 80 YDS, 1 TD",
+       "line": "15 CAR, 81 YDS, 1 TD",
        "team": "256"
       },
       {
        "cat": "REC",
        "name": "C. Lee",
-       "line": "3 REC, 72 YDS, 1 TD",
+       "line": "4 REC, 84 YDS, 1 TD",
        "team": "221"
       }
      ],
-     "situation": "2nd & 10 at PITT 17",
-     "possession": "221",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 3,
-     "progress": 0.9338888888888889,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Fenway Park",
      "venue_id": "4245",
      "venue_city": "Boston",
      "venue_state": "MA",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-26T22:46:30Z"
     },
     {
      "id": "401874419",
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "12:03 - 3rd",
-     "detail": "12:03",
+     "status_short": "1:14 - 3rd",
+     "detail": "1:14",
      "period": 3,
      "start_utc": "2026-12-26T20:30Z",
      "network": "ABC",
@@ -1491,12 +1492,12 @@
       "school": "Illinois",
       "mascot": "Fighting Illini",
       "rank": null,
-      "score": "20",
+      "score": "28",
       "record": "6-6",
       "periods": [
        "7",
        "7",
-       "0"
+       "14"
       ],
       "id": "356",
       "color": "#ff5f05",
@@ -1506,13 +1507,13 @@
       {
        "cat": "PASS",
        "name": "D. Eisenmenger",
-       "line": "16/19, 185 YDS, 1 TD",
+       "line": "19/23, 226 YDS, 3 TD",
        "team": "356"
       },
       {
        "cat": "RUSH",
        "name": "J. Anderson",
-       "line": "15 CAR, 48 YDS",
+       "line": "20 CAR, 60 YDS",
        "team": "356"
       },
       {
@@ -1522,17 +1523,94 @@
        "team": "356"
       }
      ],
-     "situation": "",
-     "possession": "",
-     "red_zone": true,
+     "situation": "2nd & 3 at UNC 19",
+     "possession": "153",
+     "red_zone": false,
      "to_home": 1,
      "to_away": 2,
-     "progress": 0.5491666666666667,
+     "progress": 0.7294444444444445,
      "venue_indoor": false,
      "venue": "Bank of America Stadium",
      "venue_id": "3628",
      "venue_city": "Charlotte",
      "venue_state": "NC",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401874420",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "6:50 - 1st",
+     "detail": "6:50",
+     "period": 1,
+     "start_utc": "2026-12-26T22:30Z",
+     "network": "ESPN",
+     "note": "68 Ventures Bowl",
+     "home": {
+      "abbr": "CMU",
+      "full": "Central Michigan Chippewas",
+      "name": "C Michigan",
+      "school": "Central Michigan",
+      "mascot": "Chippewas",
+      "rank": null,
+      "score": "7",
+      "record": "6-6",
+      "periods": [
+       "7"
+      ],
+      "id": "2117",
+      "color": "#4c0027",
+      "alt_color": "#fbab18"
+     },
+     "away": {
+      "abbr": "MRSH",
+      "full": "Marshall Thundering Herd",
+      "name": "Marshall",
+      "school": "Marshall",
+      "mascot": "Thundering Herd",
+      "rank": null,
+      "score": "0",
+      "record": "7-5",
+      "periods": [
+       "0"
+      ],
+      "id": "276",
+      "color": "#00b140",
+      "alt_color": "#000000"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Beamon",
+       "line": "3/4, 33 YDS",
+       "team": "2117"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Clerveaux",
+       "line": "4 CAR, 34 YDS",
+       "team": "2117"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Ruffin Jr.",
+       "line": "1 REC, 23 YDS",
+       "team": "2117"
+      }
+     ],
+     "situation": "1st & 10 at MRSH 35",
+     "possession": "276",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.13611111111111113,
+     "venue_indoor": false,
+     "venue": "Hancock Whitney Stadium",
+     "venue_id": "6526",
+     "venue_city": "Mobile",
+     "venue_state": "AL",
      "venue_country": "USA",
      "line": null
     },
@@ -1619,85 +1697,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-26T20:21:00Z"
-    },
-    {
-     "id": "401874420",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/26 - 5:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-26T22:30Z",
-     "network": "ESPN",
-     "note": "68 Ventures Bowl",
-     "home": {
-      "abbr": "CMU",
-      "full": "Central Michigan Chippewas",
-      "name": "C Michigan",
-      "school": "Central Michigan",
-      "mascot": "Chippewas",
-      "rank": null,
-      "score": "0",
-      "record": "6-6",
-      "periods": [],
-      "id": "2117",
-      "color": "#4c0027",
-      "alt_color": "#fbab18"
-     },
-     "away": {
-      "abbr": "MRSH",
-      "full": "Marshall Thundering Herd",
-      "name": "Marshall",
-      "school": "Marshall",
-      "mascot": "Thundering Herd",
-      "rank": null,
-      "score": "0",
-      "record": "7-5",
-      "periods": [],
-      "id": "276",
-      "color": "#00b140",
-      "alt_color": "#000000"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "C. Del Rio-Wilson",
-       "line": "1495 YDS, 9 TD, 5 INT",
-       "team": "276"
-      },
-      {
-       "cat": "RUSH",
-       "name": "A. Flores",
-       "line": "128 CAR, 618 YDS, 4 TD",
-       "team": "2117"
-      },
-      {
-       "cat": "REC",
-       "name": "X. Turner-Bradshaw",
-       "line": "36 REC, 483 YDS, 5 TD",
-       "team": "276"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Hancock Whitney Stadium",
-     "venue_id": "6526",
-     "venue_city": "Mobile",
-     "venue_state": "AL",
-     "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "MRSH -7",
-      "spread": 7.0,
-      "total": 43.5,
-      "favorite": "away"
-     }
     },
     {
      "id": "401874422",
