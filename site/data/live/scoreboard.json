@@ -1,9 +1,86 @@
 {
- "fetched_at": "2026-12-26T01:21:01Z",
+ "fetched_at": "2026-12-26T01:26:01Z",
  "leagues": [
   {
    "league": "NFL",
    "games": [
+    {
+     "id": "401873143",
+     "league": "NFL",
+     "state": "in",
+     "completed": false,
+     "status_short": "8:07 - 1st",
+     "detail": "8:07",
+     "period": 1,
+     "start_utc": "2026-12-26T01:15Z",
+     "network": "Fox",
+     "note": "",
+     "home": {
+      "abbr": "SEA",
+      "full": "Seattle Seahawks",
+      "name": "Seahawks",
+      "school": "Seattle",
+      "mascot": "Seahawks",
+      "rank": null,
+      "score": "0",
+      "record": "9-5",
+      "periods": [
+       "0"
+      ],
+      "id": "26",
+      "color": "#002a5c",
+      "alt_color": "#69be28"
+     },
+     "away": {
+      "abbr": "LAR",
+      "full": "Los Angeles Rams",
+      "name": "Rams",
+      "school": "Los Angeles",
+      "mascot": "Rams",
+      "rank": null,
+      "score": "0",
+      "record": "8-6",
+      "periods": [
+       "0"
+      ],
+      "id": "14",
+      "color": "#003594",
+      "alt_color": "#ffd100"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Stafford",
+       "line": "4/5, 30 YDS",
+       "team": "14"
+      },
+      {
+       "cat": "RUSH",
+       "name": "B. Corum",
+       "line": "5 CAR, 20 YDS",
+       "team": "14"
+      },
+      {
+       "cat": "REC",
+       "name": "T. Higbee",
+       "line": "1 REC, 16 YDS",
+       "team": "14"
+      }
+     ],
+     "situation": "1st & Goal at SEA 1",
+     "possession": "14",
+     "red_zone": true,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.11472222222222223,
+     "venue_indoor": false,
+     "venue": "Lumen Field",
+     "venue_id": "3673",
+     "venue_city": "Seattle",
+     "venue_state": "WA",
+     "venue_country": "USA",
+     "line": null
+    },
     {
      "id": "401873141",
      "league": "NFL",
@@ -171,83 +248,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-26T01:01:01Z"
-    },
-    {
-     "id": "401873143",
-     "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "12:55 - 1st",
-     "detail": "12:55",
-     "period": 1,
-     "start_utc": "2026-12-26T01:15Z",
-     "network": "Fox",
-     "note": "",
-     "home": {
-      "abbr": "SEA",
-      "full": "Seattle Seahawks",
-      "name": "Seahawks",
-      "school": "Seattle",
-      "mascot": "Seahawks",
-      "rank": null,
-      "score": "0",
-      "record": "9-5",
-      "periods": [
-       "0"
-      ],
-      "id": "26",
-      "color": "#002a5c",
-      "alt_color": "#69be28"
-     },
-     "away": {
-      "abbr": "LAR",
-      "full": "Los Angeles Rams",
-      "name": "Rams",
-      "school": "Los Angeles",
-      "mascot": "Rams",
-      "rank": null,
-      "score": "0",
-      "record": "8-6",
-      "periods": [
-       "0"
-      ],
-      "id": "14",
-      "color": "#003594",
-      "alt_color": "#ffd100"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "M. Stafford",
-       "line": "2/3, 9 YDS",
-       "team": "14"
-      },
-      {
-       "cat": "RUSH",
-       "name": "B. Corum",
-       "line": "2 CAR, 9 YDS",
-       "team": "14"
-      },
-      {
-       "cat": "REC",
-       "name": "K. Mumpfield",
-       "line": "1 REC, 5 YDS",
-       "team": "14"
-      }
-     ],
-     "situation": "3rd & 1 at SEA 48",
-     "possession": "14",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.03472222222222221,
-     "venue_indoor": false,
-     "venue": "Lumen Field",
-     "venue_id": "3673",
-     "venue_city": "Seattle",
-     "venue_state": "WA",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401873140",
