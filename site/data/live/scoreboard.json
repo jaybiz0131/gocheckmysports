@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T20:26:00Z",
+ "fetched_at": "2026-12-26T20:31:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1373,6 +1373,85 @@
    "league": "CFB",
    "games": [
     {
+     "id": "401874418",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "4:32 - 2nd",
+     "detail": "4:32",
+     "period": 2,
+     "start_utc": "2026-12-26T19:00Z",
+     "network": "ESPN",
+     "note": "Wasabi Fenway Bowl",
+     "home": {
+      "abbr": "PITT",
+      "full": "Pittsburgh Panthers",
+      "name": "Pitt",
+      "school": "Pittsburgh",
+      "mascot": "Panthers",
+      "rank": null,
+      "score": "10",
+      "record": "6-6",
+      "periods": [
+       "0",
+       "10"
+      ],
+      "id": "221",
+      "color": "#003594",
+      "alt_color": "#ffb81c"
+     },
+     "away": {
+      "abbr": "JMU",
+      "full": "James Madison Dukes",
+      "name": "James Madison",
+      "school": "James Madison",
+      "mascot": "Dukes",
+      "rank": null,
+      "score": "21",
+      "record": "9-3",
+      "periods": [
+       "7",
+       "14"
+      ],
+      "id": "256",
+      "color": "#450084",
+      "alt_color": "#cbb677"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "J. Evans",
+       "line": "10/15, 117 YDS, 2 TD, 1 INT",
+       "team": "256"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Evans",
+       "line": "6 CAR, 54 YDS, 1 TD",
+       "team": "256"
+      },
+      {
+       "cat": "REC",
+       "name": "C. Scott",
+       "line": "4 REC, 69 YDS, 1 TD",
+       "team": "256"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": 1,
+     "to_away": 3,
+     "progress": 0.42444444444444446,
+     "venue_indoor": false,
+     "venue": "Fenway Park",
+     "venue_id": "4245",
+     "venue_city": "Boston",
+     "venue_state": "MA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401874417",
      "league": "CFB",
      "state": "post",
@@ -1455,85 +1534,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-26T20:21:00Z"
-    },
-    {
-     "id": "401874418",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "5:56 - 2nd",
-     "detail": "5:56",
-     "period": 2,
-     "start_utc": "2026-12-26T19:00Z",
-     "network": "ESPN",
-     "note": "Wasabi Fenway Bowl",
-     "home": {
-      "abbr": "PITT",
-      "full": "Pittsburgh Panthers",
-      "name": "Pitt",
-      "school": "Pittsburgh",
-      "mascot": "Panthers",
-      "rank": null,
-      "score": "10",
-      "record": "6-6",
-      "periods": [
-       "0",
-       "10"
-      ],
-      "id": "221",
-      "color": "#003594",
-      "alt_color": "#ffb81c"
-     },
-     "away": {
-      "abbr": "JMU",
-      "full": "James Madison Dukes",
-      "name": "James Madison",
-      "school": "James Madison",
-      "mascot": "Dukes",
-      "rank": null,
-      "score": "14",
-      "record": "9-3",
-      "periods": [
-       "7",
-       "7"
-      ],
-      "id": "256",
-      "color": "#450084",
-      "alt_color": "#cbb677"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Evans",
-       "line": "8/13, 62 YDS, 1 TD, 1 INT",
-       "team": "256"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Evans",
-       "line": "6 CAR, 54 YDS, 1 TD",
-       "team": "256"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Lee",
-       "line": "1 REC, 42 YDS",
-       "team": "221"
-      }
-     ],
-     "situation": "1st & 10 at JMU 25",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 1,
-     "to_away": 3,
-     "progress": 0.4011111111111111,
-     "venue_indoor": false,
-     "venue": "Fenway Park",
-     "venue_id": "4245",
-     "venue_city": "Boston",
-     "venue_state": "MA",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401874419",
