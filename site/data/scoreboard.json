@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T21:16:00Z",
+ "fetched_at": "2026-12-26T21:56:31Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,11 +7,11 @@
     {
      "id": "401873145",
      "league": "NFL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/26 - 4:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "4:09 - 1st",
+     "detail": "4:09",
+     "period": 1,
      "start_utc": "2026-12-26T21:30Z",
      "network": "NFL Net",
      "note": "",
@@ -22,9 +22,11 @@
       "school": "Indianapolis",
       "mascot": "Colts",
       "rank": null,
-      "score": "0",
+      "score": "6",
       "record": "4-10",
-      "periods": [],
+      "periods": [
+       "6"
+      ],
       "id": "11",
       "color": "#003b75",
       "alt_color": "#ffffff"
@@ -36,9 +38,11 @@
       "school": "Cincinnati",
       "mascot": "Bengals",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "9-5",
-      "periods": [],
+      "periods": [
+       "7"
+      ],
       "id": "4",
       "color": "#fb4f14",
       "alt_color": "#000000"
@@ -46,42 +50,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "J. Burrow",
-       "line": "4016 YDS, 32 TD, 8 INT",
-       "team": "4"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Taylor",
-       "line": "251 CAR, 1016 YDS, 10 TD",
+       "name": "A. Richardson Sr.",
+       "line": "3/4, 34 YDS",
        "team": "11"
       },
       {
-       "cat": "REC",
-       "name": "J. Chase",
-       "line": "98 REC, 1297 YDS, 8 TD",
+       "cat": "RUSH",
+       "name": "S. Perine",
+       "line": "2 CAR, 59 YDS",
        "team": "4"
+      },
+      {
+       "cat": "REC",
+       "name": "A. Gould",
+       "line": "1 REC, 17 YDS",
+       "team": "11"
       }
      ],
      "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "possession": "11",
+     "red_zone": true,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.18083333333333335,
      "venue_indoor": true,
      "venue": "Lucas Oil Stadium",
      "venue_id": "3812",
      "venue_city": "Indianapolis",
      "venue_state": "IN",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "CIN -9.5",
-      "spread": 9.5,
-      "total": 53.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401873147",
@@ -155,7 +153,7 @@
      "venue_state": "MN",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "MIN -7",
       "spread": -7.0,
       "total": 41.5,
@@ -570,7 +568,7 @@
      "venue_state": "GA",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "TB -3.5",
       "spread": 3.5,
       "total": 41.5,
@@ -649,7 +647,7 @@
      "venue_state": "FL",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "LAC -4.5",
       "spread": 4.5,
       "total": 42.5,
@@ -728,7 +726,7 @@
      "venue_state": "LA",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "NO -6.5",
       "spread": -6.5,
       "total": 45.5,
@@ -807,7 +805,7 @@
      "venue_state": "NJ",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "NYJ -2.5",
       "spread": -2.5,
       "total": 40.5,
@@ -886,7 +884,7 @@
      "venue_state": "PA",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "CAR -3",
       "spread": 3.0,
       "total": 42.5,
@@ -965,7 +963,7 @@
      "venue_state": "MD",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "BAL -3",
       "spread": -3.0,
       "total": 41.5,
@@ -1044,7 +1042,7 @@
      "venue_state": "NV",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "LV -3",
       "spread": -3.0,
       "total": 51.5,
@@ -1123,7 +1121,7 @@
      "venue_state": "MO",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "SF -2.5",
       "spread": 2.5,
       "total": 46.5,
@@ -1202,7 +1200,7 @@
      "venue_state": "TX",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "JAX -3.5",
       "spread": 3.5,
       "total": 55.5,
@@ -1281,7 +1279,7 @@
      "venue_state": "MI",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "DET -6",
       "spread": -6.0,
       "total": 50.5,
@@ -1360,7 +1358,7 @@
      "venue_state": "OH",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "CIN -7",
       "spread": -7.0,
       "total": 50.5,
@@ -1377,8 +1375,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "14:12 - 3rd",
-     "detail": "14:12",
+     "status_short": "0:58 - 3rd",
+     "detail": "0:58",
      "period": 3,
      "start_utc": "2026-12-26T19:00Z",
      "network": "ESPN",
@@ -1390,12 +1388,12 @@
       "school": "Pittsburgh",
       "mascot": "Panthers",
       "rank": null,
-      "score": "10",
+      "score": "17",
       "record": "6-6",
       "periods": [
        "0",
        "10",
-       "0"
+       "7"
       ],
       "id": "221",
       "color": "#003594",
@@ -1408,12 +1406,12 @@
       "school": "James Madison",
       "mascot": "Dukes",
       "rank": null,
-      "score": "21",
+      "score": "28",
       "record": "9-3",
       "periods": [
        "7",
        "14",
-       "0"
+       "7"
       ],
       "id": "256",
       "color": "#450084",
@@ -1422,29 +1420,29 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "J. Evans",
-       "line": "10/17, 117 YDS, 2 TD, 2 INT",
-       "team": "256"
+       "name": "B. Jackson",
+       "line": "15/32, 204 YDS, 1 TD, 1 INT",
+       "team": "221"
       },
       {
        "cat": "RUSH",
        "name": "J. Evans",
-       "line": "8 CAR, 63 YDS, 1 TD",
+       "line": "9 CAR, 54 YDS, 1 TD",
        "team": "256"
       },
       {
        "cat": "REC",
-       "name": "C. Scott",
-       "line": "4 REC, 69 YDS, 1 TD",
-       "team": "256"
+       "name": "C. Lee",
+       "line": "3 REC, 72 YDS, 1 TD",
+       "team": "221"
       }
      ],
-     "situation": "3rd & 6 at JMU 29",
+     "situation": "1st & 10 at JMU 30",
      "possession": "256",
      "red_zone": false,
-     "to_home": 1,
+     "to_home": 0,
      "to_away": 3,
-     "progress": 0.5133333333333333,
+     "progress": 0.7338888888888889,
      "venue_indoor": false,
      "venue": "Fenway Park",
      "venue_id": "4245",
@@ -1458,8 +1456,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "13:41 - 2nd",
-     "detail": "13:41",
+     "status_short": "0:55 - 2nd",
+     "detail": "0:55",
      "period": 2,
      "start_utc": "2026-12-26T20:30Z",
      "network": "ABC",
@@ -1488,11 +1486,11 @@
       "school": "Illinois",
       "mascot": "Fighting Illini",
       "rank": null,
-      "score": "7",
+      "score": "14",
       "record": "6-6",
       "periods": [
        "7",
-       "0"
+       "7"
       ],
       "id": "356",
       "color": "#ff5f05",
@@ -1501,14 +1499,14 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "T. Burgess",
-       "line": "4/7, 80 YDS, 1 TD, 1 INT",
-       "team": "153"
+       "name": "D. Eisenmenger",
+       "line": "13/15, 120 YDS, 1 TD",
+       "team": "356"
       },
       {
        "cat": "RUSH",
        "name": "J. Anderson",
-       "line": "7 CAR, 26 YDS",
+       "line": "13 CAR, 40 YDS",
        "team": "356"
       },
       {
@@ -1518,12 +1516,12 @@
        "team": "153"
       }
      ],
-     "situation": "1st & 10 at ILL 43",
-     "possession": "356",
+     "situation": "1st & 10 at UNC 22",
+     "possession": "153",
      "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.27194444444444443,
+     "to_home": 1,
+     "to_away": 2,
+     "progress": 0.4847222222222222,
      "venue_indoor": false,
      "venue": "Bank of America Stadium",
      "venue_id": "3628",
@@ -1688,10 +1686,10 @@
      "venue_state": "AL",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "MRSH -7",
       "spread": 7.0,
-      "total": 42.5,
+      "total": 43.5,
       "favorite": "away"
      }
     },
@@ -1767,7 +1765,7 @@
      "venue_state": "AZ",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "UCF -3",
       "spread": -3.0,
       "total": 41.5,
@@ -3782,7 +3780,7 @@
      "venue_state": "MD",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "VT -1.5",
       "spread": -1.5,
       "total": 45.5,
@@ -3861,7 +3859,7 @@
      "venue_state": "CA",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "ARIZ -6.5",
       "spread": -6.5,
       "total": 51.5,
@@ -3940,7 +3938,7 @@
      "venue_state": "AL",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "SC -15.5",
       "spread": -15.5,
       "total": 46.5,
@@ -4019,7 +4017,7 @@
      "venue_state": "FL",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "CLEM -2.5",
       "spread": -2.5,
       "total": 51.5,
@@ -4098,7 +4096,7 @@
      "venue_state": "TX",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "ORE -3",
       "spread": -3.0,
       "total": 58.5,
@@ -4177,7 +4175,7 @@
      "venue_state": "FL",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "AUB -7.5",
       "spread": -7.5,
       "total": 50.5,
@@ -4256,7 +4254,7 @@
      "venue_state": "TN",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "UK -3.5",
       "spread": -3.5,
       "total": 45.5,
@@ -4335,7 +4333,7 @@
      "venue_state": "AZ",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "MIA -1.5",
       "spread": 1.5,
       "total": 59.5,
@@ -4414,7 +4412,7 @@
      "venue_state": "FL",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "FLA -3",
       "spread": 3.0,
       "total": 47.5,
@@ -4493,7 +4491,7 @@
      "venue_state": "TX",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "UCLA -6",
       "spread": -6.0,
       "total": 49.5,
@@ -4572,7 +4570,7 @@
      "venue_state": "NV",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "USC -1.5",
       "spread": 1.5,
       "total": 63.5,
@@ -4651,7 +4649,7 @@
      "venue_state": "TX",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "MIZ -3",
       "spread": -3.0,
       "total": 42.5,
@@ -4730,7 +4728,7 @@
      "venue_state": "TX",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "ND -10",
       "spread": -10.0,
       "total": 43.5,
@@ -4809,7 +4807,7 @@
      "venue_state": "GA",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "UGA -17.5",
       "spread": -17.5,
       "total": 49.5,
@@ -4888,7 +4886,7 @@
      "venue_state": "CA",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "TEX -3",
       "spread": 3.0,
       "total": 50.5,
@@ -4967,7 +4965,7 @@
      "venue_state": "FL",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "OU -3",
       "spread": 3.0,
       "total": 37.5,
@@ -5046,7 +5044,7 @@
      "venue_state": "TX",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "MEM -8.5",
       "spread": 8.5,
       "total": 55.5,
@@ -5125,7 +5123,7 @@
      "venue_state": "AZ",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "NDSU -10",
       "spread": -10.0,
       "total": 44.5,
@@ -5204,7 +5202,7 @@
      "venue_state": "TN",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "LSU -7",
       "spread": -7.0,
       "total": 52.5,
@@ -5283,7 +5281,7 @@
      "venue_state": "TN",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "SDST -1.5",
       "spread": 1.5,
       "total": 52.5,
