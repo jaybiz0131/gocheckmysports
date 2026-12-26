@@ -1,76 +1,234 @@
 {
- "fetched_at": "2026-12-26T04:21:23Z",
+ "fetched_at": "2026-12-26T11:05:44Z",
  "leagues": [
   {
    "league": "NFL",
    "games": [
     {
-     "id": "401873143",
+     "id": "401873145",
+     "league": "NFL",
+     "state": "pre",
+     "completed": false,
+     "status_short": "12/26 - 4:30 PM EST",
+     "detail": "0:00",
+     "period": 0,
+     "start_utc": "2026-12-26T21:30Z",
+     "network": "NFL Net",
+     "note": "",
+     "home": {
+      "abbr": "IND",
+      "full": "Indianapolis Colts",
+      "name": "Colts",
+      "school": "Indianapolis",
+      "mascot": "Colts",
+      "rank": null,
+      "score": "0",
+      "record": "4-10",
+      "periods": [],
+      "id": "11",
+      "color": "#003b75",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "CIN",
+      "full": "Cincinnati Bengals",
+      "name": "Bengals",
+      "school": "Cincinnati",
+      "mascot": "Bengals",
+      "rank": null,
+      "score": "0",
+      "record": "9-5",
+      "periods": [],
+      "id": "4",
+      "color": "#fb4f14",
+      "alt_color": "#000000"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "J. Burrow",
+       "line": "4016 YDS, 32 TD, 8 INT",
+       "team": "4"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Taylor",
+       "line": "251 CAR, 1016 YDS, 10 TD",
+       "team": "11"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Chase",
+       "line": "98 REC, 1297 YDS, 8 TD",
+       "team": "4"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": true,
+     "venue": "Lucas Oil Stadium",
+     "venue_id": "3812",
+     "venue_city": "Indianapolis",
+     "venue_state": "IN",
+     "venue_country": "USA",
+     "line": {
+      "provider": "Draft Kings",
+      "detail": "CIN -8.5",
+      "spread": 8.5,
+      "total": 53.5,
+      "favorite": "away"
+     }
+    },
+    {
+     "id": "401873147",
+     "league": "NFL",
+     "state": "pre",
+     "completed": false,
+     "status_short": "12/26 - 8:00 PM EST",
+     "detail": "0:00",
+     "period": 0,
+     "start_utc": "2026-12-27T01:00Z",
+     "network": "NFL Net",
+     "note": "",
+     "home": {
+      "abbr": "MIN",
+      "full": "Minnesota Vikings",
+      "name": "Vikings",
+      "school": "Minnesota",
+      "mascot": "Vikings",
+      "rank": null,
+      "score": "0",
+      "record": "10-4",
+      "periods": [],
+      "id": "16",
+      "color": "#4f2683",
+      "alt_color": "#ffc62f"
+     },
+     "away": {
+      "abbr": "WSH",
+      "full": "Washington Commanders",
+      "name": "Commanders",
+      "school": "Washington",
+      "mascot": "Commanders",
+      "rank": null,
+      "score": "0",
+      "record": "6-7-1",
+      "periods": [],
+      "id": "28",
+      "color": "#5a1414",
+      "alt_color": "#ffb612"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "J. Daniels",
+       "line": "2219 YDS, 13 TD, 5 INT",
+       "team": "28"
+      },
+      {
+       "cat": "RUSH",
+       "name": "A. Jones Sr.",
+       "line": "172 CAR, 713 YDS, 5 TD",
+       "team": "16"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Jefferson",
+       "line": "83 REC, 983 YDS, 6 TD",
+       "team": "16"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": true,
+     "venue": "U.S. Bank Stadium",
+     "venue_id": "5239",
+     "venue_city": "Minneapolis",
+     "venue_state": "MN",
+     "venue_country": "USA",
+     "line": {
+      "provider": "Draft Kings",
+      "detail": "MIN -7",
+      "spread": -7.0,
+      "total": 42.5,
+      "favorite": "home"
+     }
+    },
+    {
+     "id": "401873140",
      "league": "NFL",
      "state": "post",
      "completed": true,
      "status_short": "Final",
      "detail": "0:00",
      "period": 4,
-     "start_utc": "2026-12-26T01:15Z",
-     "network": "Fox",
+     "start_utc": "2026-12-25T01:15Z",
+     "network": "Prime Video",
      "note": "",
      "home": {
-      "abbr": "SEA",
-      "full": "Seattle Seahawks",
-      "name": "Seahawks",
-      "school": "Seattle",
-      "mascot": "Seahawks",
-      "rank": null,
-      "score": "20",
-      "record": "10-5",
-      "periods": [
-       "3",
-       "7",
-       "0",
-       "10"
-      ],
-      "id": "26",
-      "color": "#002a5c",
-      "alt_color": "#69be28"
-     },
-     "away": {
-      "abbr": "LAR",
-      "full": "Los Angeles Rams",
-      "name": "Rams",
-      "school": "Los Angeles",
-      "mascot": "Rams",
+      "abbr": "PHI",
+      "full": "Philadelphia Eagles",
+      "name": "Eagles",
+      "school": "Philadelphia",
+      "mascot": "Eagles",
       "rank": null,
       "score": "13",
-      "record": "8-7",
+      "record": "4-11",
+      "periods": [
+       "0",
+       "7",
+       "3",
+       "3"
+      ],
+      "id": "21",
+      "color": "#06424d",
+      "alt_color": "#000000"
+     },
+     "away": {
+      "abbr": "HOU",
+      "full": "Houston Texans",
+      "name": "Texans",
+      "school": "Houston",
+      "mascot": "Texans",
+      "rank": null,
+      "score": "17",
+      "record": "6-9",
       "periods": [
        "7",
        "3",
        "0",
-       "3"
+       "7"
       ],
-      "id": "14",
-      "color": "#003594",
-      "alt_color": "#ffd100"
+      "id": "34",
+      "color": "#021018",
+      "alt_color": "#eb0028"
      },
      "leaders": [
       {
        "cat": "PASS",
-       "name": "M. Stafford",
-       "line": "24/41, 191 YDS, 2 INT",
-       "team": "14"
+       "name": "T. McKee",
+       "line": "14/26, 119 YDS",
+       "team": "21"
       },
       {
        "cat": "RUSH",
-       "name": "E. Wilson",
-       "line": "24 CAR, 113 YDS",
-       "team": "26"
+       "name": "T. Bigsby",
+       "line": "12 CAR, 69 YDS, 1 TD",
+       "team": "21"
       },
       {
        "cat": "REC",
-       "name": "J. Smith-Njigba",
-       "line": "9 REC, 121 YDS, 1 TD",
-       "team": "26"
+       "name": "M. Harrison Jr.",
+       "line": "6 REC, 66 YDS, 1 TD",
+       "team": "34"
       }
      ],
      "situation": "",
@@ -80,13 +238,13 @@
      "to_away": null,
      "progress": null,
      "venue_indoor": false,
-     "venue": "Lumen Field",
-     "venue_id": "3673",
-     "venue_city": "Seattle",
-     "venue_state": "WA",
+     "venue": "Lincoln Financial Field",
+     "venue_id": "3806",
+     "venue_city": "Philadelphia",
+     "venue_state": "PA",
      "venue_country": "USA",
      "line": null,
-     "final_seen_utc": "2026-12-26T04:21:23Z"
+     "final_seen_utc": "2026-12-25T04:21:30Z"
     },
     {
      "id": "401873141",
@@ -257,72 +415,72 @@
      "final_seen_utc": "2026-12-26T01:01:01Z"
     },
     {
-     "id": "401873140",
+     "id": "401873143",
      "league": "NFL",
      "state": "post",
      "completed": true,
      "status_short": "Final",
      "detail": "0:00",
      "period": 4,
-     "start_utc": "2026-12-25T01:15Z",
-     "network": "Prime Video",
+     "start_utc": "2026-12-26T01:15Z",
+     "network": "Fox",
      "note": "",
      "home": {
-      "abbr": "PHI",
-      "full": "Philadelphia Eagles",
-      "name": "Eagles",
-      "school": "Philadelphia",
-      "mascot": "Eagles",
+      "abbr": "SEA",
+      "full": "Seattle Seahawks",
+      "name": "Seahawks",
+      "school": "Seattle",
+      "mascot": "Seahawks",
       "rank": null,
-      "score": "13",
-      "record": "4-11",
+      "score": "20",
+      "record": "10-5",
       "periods": [
-       "0",
-       "7",
        "3",
-       "3"
+       "7",
+       "0",
+       "10"
       ],
-      "id": "21",
-      "color": "#06424d",
-      "alt_color": "#000000"
+      "id": "26",
+      "color": "#002a5c",
+      "alt_color": "#69be28"
      },
      "away": {
-      "abbr": "HOU",
-      "full": "Houston Texans",
-      "name": "Texans",
-      "school": "Houston",
-      "mascot": "Texans",
+      "abbr": "LAR",
+      "full": "Los Angeles Rams",
+      "name": "Rams",
+      "school": "Los Angeles",
+      "mascot": "Rams",
       "rank": null,
-      "score": "17",
-      "record": "6-9",
+      "score": "13",
+      "record": "8-7",
       "periods": [
        "7",
        "3",
        "0",
-       "7"
+       "3"
       ],
-      "id": "34",
-      "color": "#021018",
-      "alt_color": "#eb0028"
+      "id": "14",
+      "color": "#003594",
+      "alt_color": "#ffd100"
      },
      "leaders": [
       {
        "cat": "PASS",
-       "name": "T. McKee",
-       "line": "14/26, 119 YDS",
-       "team": "21"
+       "name": "M. Stafford",
+       "line": "24/41, 191 YDS, 2 INT",
+       "team": "14"
       },
       {
        "cat": "RUSH",
-       "name": "T. Bigsby",
-       "line": "12 CAR, 69 YDS, 1 TD",
-       "team": "21"
+       "name": "E. Wilson",
+       "line": "24 CAR, 113 YDS",
+       "team": "26"
       },
       {
        "cat": "REC",
-       "name": "M. Harrison Jr.",
-       "line": "6 REC, 66 YDS, 1 TD",
-       "team": "34"
+       "name": "J. Smith-Njigba",
+       "line": "9 REC, 121 YDS, 1 TD",
+       "team": "26"
       }
      ],
      "situation": "",
@@ -332,171 +490,13 @@
      "to_away": null,
      "progress": null,
      "venue_indoor": false,
-     "venue": "Lincoln Financial Field",
-     "venue_id": "3806",
-     "venue_city": "Philadelphia",
-     "venue_state": "PA",
+     "venue": "Lumen Field",
+     "venue_id": "3673",
+     "venue_city": "Seattle",
+     "venue_state": "WA",
      "venue_country": "USA",
      "line": null,
-     "final_seen_utc": "2026-12-25T04:21:30Z"
-    },
-    {
-     "id": "401873145",
-     "league": "NFL",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/26 - 4:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-26T21:30Z",
-     "network": "NFL Net",
-     "note": "",
-     "home": {
-      "abbr": "IND",
-      "full": "Indianapolis Colts",
-      "name": "Colts",
-      "school": "Indianapolis",
-      "mascot": "Colts",
-      "rank": null,
-      "score": "0",
-      "record": "4-10",
-      "periods": [],
-      "id": "11",
-      "color": "#003b75",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "CIN",
-      "full": "Cincinnati Bengals",
-      "name": "Bengals",
-      "school": "Cincinnati",
-      "mascot": "Bengals",
-      "rank": null,
-      "score": "0",
-      "record": "9-5",
-      "periods": [],
-      "id": "4",
-      "color": "#fb4f14",
-      "alt_color": "#000000"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Burrow",
-       "line": "4016 YDS, 32 TD, 8 INT",
-       "team": "4"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Taylor",
-       "line": "251 CAR, 1016 YDS, 10 TD",
-       "team": "11"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Chase",
-       "line": "98 REC, 1297 YDS, 8 TD",
-       "team": "4"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": true,
-     "venue": "Lucas Oil Stadium",
-     "venue_id": "3812",
-     "venue_city": "Indianapolis",
-     "venue_state": "IN",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "CIN -8.5",
-      "spread": 8.5,
-      "total": 53.5,
-      "favorite": "away"
-     }
-    },
-    {
-     "id": "401873147",
-     "league": "NFL",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/26 - 8:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-27T01:00Z",
-     "network": "NFL Net",
-     "note": "",
-     "home": {
-      "abbr": "MIN",
-      "full": "Minnesota Vikings",
-      "name": "Vikings",
-      "school": "Minnesota",
-      "mascot": "Vikings",
-      "rank": null,
-      "score": "0",
-      "record": "10-4",
-      "periods": [],
-      "id": "16",
-      "color": "#4f2683",
-      "alt_color": "#ffc62f"
-     },
-     "away": {
-      "abbr": "WSH",
-      "full": "Washington Commanders",
-      "name": "Commanders",
-      "school": "Washington",
-      "mascot": "Commanders",
-      "rank": null,
-      "score": "0",
-      "record": "6-7-1",
-      "periods": [],
-      "id": "28",
-      "color": "#5a1414",
-      "alt_color": "#ffb612"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Daniels",
-       "line": "2219 YDS, 13 TD, 5 INT",
-       "team": "28"
-      },
-      {
-       "cat": "RUSH",
-       "name": "A. Jones Sr.",
-       "line": "172 CAR, 713 YDS, 5 TD",
-       "team": "16"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Jefferson",
-       "line": "83 REC, 983 YDS, 6 TD",
-       "team": "16"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": true,
-     "venue": "U.S. Bank Stadium",
-     "venue_id": "5239",
-     "venue_city": "Minneapolis",
-     "venue_state": "MN",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "MIN -7",
-      "spread": -7.0,
-      "total": 42.5,
-      "favorite": "home"
-     }
+     "final_seen_utc": "2026-12-26T04:21:23Z"
     },
     {
      "id": "401873146",
@@ -570,7 +570,7 @@
      "venue_state": "GA",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "TB -3",
       "spread": 3.0,
       "total": 41.5,
@@ -649,7 +649,7 @@
      "venue_state": "FL",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "LAC -4.5",
       "spread": 4.5,
       "total": 42.5,
@@ -728,10 +728,10 @@
      "venue_state": "LA",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "NO -6.5",
       "spread": -6.5,
-      "total": 44.5,
+      "total": 45.5,
       "favorite": "home"
      }
     },
@@ -807,7 +807,7 @@
      "venue_state": "NJ",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "NYJ -3",
       "spread": -3.0,
       "total": 41.5,
@@ -886,7 +886,7 @@
      "venue_state": "PA",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "CAR -2.5",
       "spread": 2.5,
       "total": 42.5,
@@ -965,7 +965,7 @@
      "venue_state": "MD",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "BAL -3",
       "spread": -3.0,
       "total": 41.5,
@@ -1044,7 +1044,7 @@
      "venue_state": "NV",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "LV -3",
       "spread": -3.0,
       "total": 51.5,
@@ -1123,7 +1123,7 @@
      "venue_state": "MO",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "SF -2.5",
       "spread": 2.5,
       "total": 46.5,
@@ -1202,7 +1202,7 @@
      "venue_state": "TX",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "JAX -3.5",
       "spread": 3.5,
       "total": 55.5,
@@ -1281,7 +1281,7 @@
      "venue_state": "MI",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "DET -6",
       "spread": -6.0,
       "total": 50.5,
@@ -1360,7 +1360,7 @@
      "venue_state": "OH",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "CIN -7",
       "spread": -7.0,
       "total": 50.5,
@@ -1372,6 +1372,401 @@
   {
    "league": "CFB",
    "games": [
+    {
+     "id": "401874417",
+     "league": "CFB",
+     "state": "pre",
+     "completed": false,
+     "status_short": "12/26 - 12:00 PM EST",
+     "detail": "0:00",
+     "period": 0,
+     "start_utc": "2026-12-26T17:00Z",
+     "network": "ABC",
+     "note": "Bad Boy Mowers Pinstripe Bowl",
+     "home": {
+      "abbr": "NU",
+      "full": "Northwestern Wildcats",
+      "name": "Northwestern",
+      "school": "Northwestern",
+      "mascot": "Wildcats",
+      "rank": null,
+      "score": "0",
+      "record": "7-5",
+      "periods": [],
+      "id": "77",
+      "color": "#492f92",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "UVA",
+      "full": "Virginia Cavaliers",
+      "name": "Virginia",
+      "school": "Virginia",
+      "mascot": "Cavaliers",
+      "rank": null,
+      "score": "0",
+      "record": "7-5",
+      "periods": [],
+      "id": "258",
+      "color": "#232d4b",
+      "alt_color": "#f84c1e"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "B. Pribula",
+       "line": "2135 YDS, 19 TD, 3 INT",
+       "team": "258"
+      },
+      {
+       "cat": "RUSH",
+       "name": "C. Komolafe",
+       "line": "158 CAR, 933 YDS, 6 TD",
+       "team": "77"
+      },
+      {
+       "cat": "REC",
+       "name": "G. Wilde",
+       "line": "59 REC, 956 YDS, 6 TD",
+       "team": "77"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Yankee Stadium",
+     "venue_id": "4102",
+     "venue_city": "Bronx",
+     "venue_state": "NY",
+     "venue_country": "USA",
+     "line": {
+      "provider": "Draft Kings",
+      "detail": "NU -3",
+      "spread": -3.0,
+      "total": 42.5,
+      "favorite": "home"
+     }
+    },
+    {
+     "id": "401874418",
+     "league": "CFB",
+     "state": "pre",
+     "completed": false,
+     "status_short": "12/26 - 2:00 PM EST",
+     "detail": "0:00",
+     "period": 0,
+     "start_utc": "2026-12-26T19:00Z",
+     "network": "ESPN",
+     "note": "Wasabi Fenway Bowl",
+     "home": {
+      "abbr": "PITT",
+      "full": "Pittsburgh Panthers",
+      "name": "Pitt",
+      "school": "Pittsburgh",
+      "mascot": "Panthers",
+      "rank": null,
+      "score": "0",
+      "record": "6-6",
+      "periods": [],
+      "id": "221",
+      "color": "#003594",
+      "alt_color": "#ffb81c"
+     },
+     "away": {
+      "abbr": "JMU",
+      "full": "James Madison Dukes",
+      "name": "James Madison",
+      "school": "James Madison",
+      "mascot": "Dukes",
+      "rank": null,
+      "score": "0",
+      "record": "9-3",
+      "periods": [],
+      "id": "256",
+      "color": "#450084",
+      "alt_color": "#cbb677"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "C. Coleman",
+       "line": "1882 YDS, 17 TD, 4 INT",
+       "team": "256"
+      },
+      {
+       "cat": "RUSH",
+       "name": "G. Pettaway",
+       "line": "124 CAR, 824 YDS, 8 TD",
+       "team": "256"
+      },
+      {
+       "cat": "REC",
+       "name": "C. Hicks",
+       "line": "39 REC, 760 YDS, 6 TD",
+       "team": "221"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Fenway Park",
+     "venue_id": "4245",
+     "venue_city": "Boston",
+     "venue_state": "MA",
+     "venue_country": "USA",
+     "line": {
+      "provider": "Draft Kings",
+      "detail": "JMU -7",
+      "spread": 7.0,
+      "total": 50.5,
+      "favorite": "away"
+     }
+    },
+    {
+     "id": "401874419",
+     "league": "CFB",
+     "state": "pre",
+     "completed": false,
+     "status_short": "12/26 - 3:30 PM EST",
+     "detail": "0:00",
+     "period": 0,
+     "start_utc": "2026-12-26T20:30Z",
+     "network": "ABC",
+     "note": "Duke's Mayo Bowl",
+     "home": {
+      "abbr": "UNC",
+      "full": "North Carolina Tar Heels",
+      "name": "North Carolina",
+      "school": "North Carolina",
+      "mascot": "Tar Heels",
+      "rank": null,
+      "score": "0",
+      "record": "6-6",
+      "periods": [],
+      "id": "153",
+      "color": "#7bafd4",
+      "alt_color": "#13294b"
+     },
+     "away": {
+      "abbr": "ILL",
+      "full": "Illinois Fighting Illini",
+      "name": "Illinois",
+      "school": "Illinois",
+      "mascot": "Fighting Illini",
+      "rank": null,
+      "score": "0",
+      "record": "6-6",
+      "periods": [],
+      "id": "356",
+      "color": "#ff5f05",
+      "alt_color": "#13294b"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "K. Houser",
+       "line": "2449 YDS, 20 TD, 10 INT",
+       "team": "356"
+      },
+      {
+       "cat": "RUSH",
+       "name": "A. Laughery",
+       "line": "144 CAR, 769 YDS, 2 TD",
+       "team": "356"
+      },
+      {
+       "cat": "REC",
+       "name": "C. Dixon",
+       "line": "88 REC, 1179 YDS, 14 TD",
+       "team": "356"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Bank of America Stadium",
+     "venue_id": "3628",
+     "venue_city": "Charlotte",
+     "venue_state": "NC",
+     "venue_country": "USA",
+     "line": {
+      "provider": "Draft Kings",
+      "detail": "UNC -7.5",
+      "spread": -7.5,
+      "total": 46.5,
+      "favorite": "home"
+     }
+    },
+    {
+     "id": "401874420",
+     "league": "CFB",
+     "state": "pre",
+     "completed": false,
+     "status_short": "12/26 - 5:30 PM EST",
+     "detail": "0:00",
+     "period": 0,
+     "start_utc": "2026-12-26T22:30Z",
+     "network": "ESPN",
+     "note": "68 Ventures Bowl",
+     "home": {
+      "abbr": "CMU",
+      "full": "Central Michigan Chippewas",
+      "name": "C Michigan",
+      "school": "Central Michigan",
+      "mascot": "Chippewas",
+      "rank": null,
+      "score": "0",
+      "record": "6-6",
+      "periods": [],
+      "id": "2117",
+      "color": "#4c0027",
+      "alt_color": "#fbab18"
+     },
+     "away": {
+      "abbr": "MRSH",
+      "full": "Marshall Thundering Herd",
+      "name": "Marshall",
+      "school": "Marshall",
+      "mascot": "Thundering Herd",
+      "rank": null,
+      "score": "0",
+      "record": "7-5",
+      "periods": [],
+      "id": "276",
+      "color": "#00b140",
+      "alt_color": "#000000"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "C. Del Rio-Wilson",
+       "line": "1495 YDS, 9 TD, 5 INT",
+       "team": "276"
+      },
+      {
+       "cat": "RUSH",
+       "name": "A. Flores",
+       "line": "128 CAR, 618 YDS, 4 TD",
+       "team": "2117"
+      },
+      {
+       "cat": "REC",
+       "name": "X. Turner-Bradshaw",
+       "line": "36 REC, 483 YDS, 5 TD",
+       "team": "276"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Hancock Whitney Stadium",
+     "venue_id": "6526",
+     "venue_city": "Mobile",
+     "venue_state": "AL",
+     "venue_country": "USA",
+     "line": {
+      "provider": "Draft Kings",
+      "detail": "MRSH -4",
+      "spread": 4.0,
+      "total": 43.5,
+      "favorite": "away"
+     }
+    },
+    {
+     "id": "401874422",
+     "league": "CFB",
+     "state": "pre",
+     "completed": false,
+     "status_short": "12/26 - 7:30 PM EST",
+     "detail": "0:00",
+     "period": 0,
+     "start_utc": "2026-12-27T00:30Z",
+     "network": "ABC",
+     "note": "Cactus Bowl",
+     "home": {
+      "abbr": "UCF",
+      "full": "UCF Knights",
+      "name": "UCF",
+      "school": "UCF",
+      "mascot": "Knights",
+      "rank": null,
+      "score": "0",
+      "record": "6-6",
+      "periods": [],
+      "id": "2116",
+      "color": "#000000",
+      "alt_color": "#b4a169"
+     },
+     "away": {
+      "abbr": "MINN",
+      "full": "Minnesota Golden Gophers",
+      "name": "Minnesota",
+      "school": "Minnesota",
+      "mascot": "Golden Gophers",
+      "rank": null,
+      "score": "0",
+      "record": "6-6",
+      "periods": [],
+      "id": "135",
+      "color": "#5e0a2f",
+      "alt_color": "#fab41c"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "D. Lindsey",
+       "line": "2310 YDS, 15 TD, 7 INT",
+       "team": "135"
+      },
+      {
+       "cat": "RUSH",
+       "name": "D. Watson",
+       "line": "116 CAR, 717 YDS, 3 TD",
+       "team": "2116"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Derry",
+       "line": "61 REC, 947 YDS, 9 TD",
+       "team": "2116"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Mountain America Stadium",
+     "venue_id": "3947",
+     "venue_city": "Tempe",
+     "venue_state": "AZ",
+     "venue_country": "USA",
+     "line": {
+      "provider": "Draft Kings",
+      "detail": "UCF -3.5",
+      "spread": -3.5,
+      "total": 41.5,
+      "favorite": "home"
+     }
+    },
     {
      "id": "401874421",
      "league": "CFB",
@@ -3309,401 +3704,6 @@
      "final_seen_utc": "2026-12-25T03:31:29Z"
     },
     {
-     "id": "401874417",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/26 - 12:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-26T17:00Z",
-     "network": "ABC",
-     "note": "Bad Boy Mowers Pinstripe Bowl",
-     "home": {
-      "abbr": "NU",
-      "full": "Northwestern Wildcats",
-      "name": "Northwestern",
-      "school": "Northwestern",
-      "mascot": "Wildcats",
-      "rank": null,
-      "score": "0",
-      "record": "7-5",
-      "periods": [],
-      "id": "77",
-      "color": "#492f92",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "UVA",
-      "full": "Virginia Cavaliers",
-      "name": "Virginia",
-      "school": "Virginia",
-      "mascot": "Cavaliers",
-      "rank": null,
-      "score": "0",
-      "record": "7-5",
-      "periods": [],
-      "id": "258",
-      "color": "#232d4b",
-      "alt_color": "#f84c1e"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "B. Pribula",
-       "line": "2135 YDS, 19 TD, 3 INT",
-       "team": "258"
-      },
-      {
-       "cat": "RUSH",
-       "name": "C. Komolafe",
-       "line": "158 CAR, 933 YDS, 6 TD",
-       "team": "77"
-      },
-      {
-       "cat": "REC",
-       "name": "G. Wilde",
-       "line": "59 REC, 956 YDS, 6 TD",
-       "team": "77"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Yankee Stadium",
-     "venue_id": "4102",
-     "venue_city": "Bronx",
-     "venue_state": "NY",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "NU -2.5",
-      "spread": -2.5,
-      "total": 42.5,
-      "favorite": "home"
-     }
-    },
-    {
-     "id": "401874418",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/26 - 2:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-26T19:00Z",
-     "network": "ESPN",
-     "note": "Wasabi Fenway Bowl",
-     "home": {
-      "abbr": "PITT",
-      "full": "Pittsburgh Panthers",
-      "name": "Pitt",
-      "school": "Pittsburgh",
-      "mascot": "Panthers",
-      "rank": null,
-      "score": "0",
-      "record": "6-6",
-      "periods": [],
-      "id": "221",
-      "color": "#003594",
-      "alt_color": "#ffb81c"
-     },
-     "away": {
-      "abbr": "JMU",
-      "full": "James Madison Dukes",
-      "name": "James Madison",
-      "school": "James Madison",
-      "mascot": "Dukes",
-      "rank": null,
-      "score": "0",
-      "record": "9-3",
-      "periods": [],
-      "id": "256",
-      "color": "#450084",
-      "alt_color": "#cbb677"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "C. Coleman",
-       "line": "1882 YDS, 17 TD, 4 INT",
-       "team": "256"
-      },
-      {
-       "cat": "RUSH",
-       "name": "G. Pettaway",
-       "line": "124 CAR, 824 YDS, 8 TD",
-       "team": "256"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Hicks",
-       "line": "39 REC, 760 YDS, 6 TD",
-       "team": "221"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Fenway Park",
-     "venue_id": "4245",
-     "venue_city": "Boston",
-     "venue_state": "MA",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "JMU -6.5",
-      "spread": 6.5,
-      "total": 50.5,
-      "favorite": "away"
-     }
-    },
-    {
-     "id": "401874419",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/26 - 3:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-26T20:30Z",
-     "network": "ABC",
-     "note": "Duke's Mayo Bowl",
-     "home": {
-      "abbr": "UNC",
-      "full": "North Carolina Tar Heels",
-      "name": "North Carolina",
-      "school": "North Carolina",
-      "mascot": "Tar Heels",
-      "rank": null,
-      "score": "0",
-      "record": "6-6",
-      "periods": [],
-      "id": "153",
-      "color": "#7bafd4",
-      "alt_color": "#13294b"
-     },
-     "away": {
-      "abbr": "ILL",
-      "full": "Illinois Fighting Illini",
-      "name": "Illinois",
-      "school": "Illinois",
-      "mascot": "Fighting Illini",
-      "rank": null,
-      "score": "0",
-      "record": "6-6",
-      "periods": [],
-      "id": "356",
-      "color": "#ff5f05",
-      "alt_color": "#13294b"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "K. Houser",
-       "line": "2449 YDS, 20 TD, 10 INT",
-       "team": "356"
-      },
-      {
-       "cat": "RUSH",
-       "name": "A. Laughery",
-       "line": "144 CAR, 769 YDS, 2 TD",
-       "team": "356"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Dixon",
-       "line": "88 REC, 1179 YDS, 14 TD",
-       "team": "356"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Bank of America Stadium",
-     "venue_id": "3628",
-     "venue_city": "Charlotte",
-     "venue_state": "NC",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "UNC -7.5",
-      "spread": -7.5,
-      "total": 47.5,
-      "favorite": "home"
-     }
-    },
-    {
-     "id": "401874420",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/26 - 5:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-26T22:30Z",
-     "network": "ESPN",
-     "note": "68 Ventures Bowl",
-     "home": {
-      "abbr": "CMU",
-      "full": "Central Michigan Chippewas",
-      "name": "C Michigan",
-      "school": "Central Michigan",
-      "mascot": "Chippewas",
-      "rank": null,
-      "score": "0",
-      "record": "6-6",
-      "periods": [],
-      "id": "2117",
-      "color": "#4c0027",
-      "alt_color": "#fbab18"
-     },
-     "away": {
-      "abbr": "MRSH",
-      "full": "Marshall Thundering Herd",
-      "name": "Marshall",
-      "school": "Marshall",
-      "mascot": "Thundering Herd",
-      "rank": null,
-      "score": "0",
-      "record": "7-5",
-      "periods": [],
-      "id": "276",
-      "color": "#00b140",
-      "alt_color": "#000000"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "C. Del Rio-Wilson",
-       "line": "1495 YDS, 9 TD, 5 INT",
-       "team": "276"
-      },
-      {
-       "cat": "RUSH",
-       "name": "A. Flores",
-       "line": "128 CAR, 618 YDS, 4 TD",
-       "team": "2117"
-      },
-      {
-       "cat": "REC",
-       "name": "X. Turner-Bradshaw",
-       "line": "36 REC, 483 YDS, 5 TD",
-       "team": "276"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Hancock Whitney Stadium",
-     "venue_id": "6526",
-     "venue_city": "Mobile",
-     "venue_state": "AL",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "MRSH -3.5",
-      "spread": 3.5,
-      "total": 44.5,
-      "favorite": "away"
-     }
-    },
-    {
-     "id": "401874422",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/26 - 7:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-27T00:30Z",
-     "network": "ABC",
-     "note": "Cactus Bowl",
-     "home": {
-      "abbr": "UCF",
-      "full": "UCF Knights",
-      "name": "UCF",
-      "school": "UCF",
-      "mascot": "Knights",
-      "rank": null,
-      "score": "0",
-      "record": "6-6",
-      "periods": [],
-      "id": "2116",
-      "color": "#000000",
-      "alt_color": "#b4a169"
-     },
-     "away": {
-      "abbr": "MINN",
-      "full": "Minnesota Golden Gophers",
-      "name": "Minnesota",
-      "school": "Minnesota",
-      "mascot": "Golden Gophers",
-      "rank": null,
-      "score": "0",
-      "record": "6-6",
-      "periods": [],
-      "id": "135",
-      "color": "#5e0a2f",
-      "alt_color": "#fab41c"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "D. Lindsey",
-       "line": "2310 YDS, 15 TD, 7 INT",
-       "team": "135"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Watson",
-       "line": "116 CAR, 717 YDS, 3 TD",
-       "team": "2116"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Derry",
-       "line": "61 REC, 947 YDS, 9 TD",
-       "team": "2116"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Mountain America Stadium",
-     "venue_id": "3947",
-     "venue_city": "Tempe",
-     "venue_state": "AZ",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "UCF -3.5",
-      "spread": -3.5,
-      "total": 41.5,
-      "favorite": "home"
-     }
-    },
-    {
      "id": "401874423",
      "league": "CFB",
      "state": "pre",
@@ -3775,7 +3775,7 @@
      "venue_state": "MD",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "VT -1.5",
       "spread": -1.5,
       "total": 48.5,
@@ -3854,7 +3854,7 @@
      "venue_state": "CA",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "ARIZ -5.5",
       "spread": -5.5,
       "total": 51.5,
@@ -3933,7 +3933,7 @@
      "venue_state": "AL",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "SC -15.5",
       "spread": -15.5,
       "total": 46.5,
@@ -4012,7 +4012,7 @@
      "venue_state": "FL",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "CLEM -2.5",
       "spread": -2.5,
       "total": 51.5,
@@ -4091,7 +4091,7 @@
      "venue_state": "TX",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "ORE -3",
       "spread": -3.0,
       "total": 57.5,
@@ -4170,7 +4170,7 @@
      "venue_state": "FL",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "AUB -7.5",
       "spread": -7.5,
       "total": 50.5,
@@ -4249,7 +4249,7 @@
      "venue_state": "TN",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "UK -3",
       "spread": -3.0,
       "total": 45.5,
@@ -4328,7 +4328,7 @@
      "venue_state": "AZ",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "MIA -1.5",
       "spread": 1.5,
       "total": 59.5,
@@ -4407,7 +4407,7 @@
      "venue_state": "FL",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "FLA -3",
       "spread": 3.0,
       "total": 46.5,
@@ -4486,7 +4486,7 @@
      "venue_state": "TX",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "UCLA -4.5",
       "spread": -4.5,
       "total": 49.5,
@@ -4565,7 +4565,7 @@
      "venue_state": "NV",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "USC -1.5",
       "spread": 1.5,
       "total": 62.5,
@@ -4644,7 +4644,7 @@
      "venue_state": "TX",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "MIZ -3",
       "spread": -3.0,
       "total": 42.5,
@@ -4723,7 +4723,7 @@
      "venue_state": "TX",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "ND -10",
       "spread": -10.0,
       "total": 43.5,
@@ -4802,7 +4802,7 @@
      "venue_state": "GA",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "UGA -17.5",
       "spread": -17.5,
       "total": 49.5,
@@ -4881,7 +4881,7 @@
      "venue_state": "CA",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "TEX -3",
       "spread": 3.0,
       "total": 50.5,
@@ -4960,7 +4960,7 @@
      "venue_state": "FL",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "OU -3",
       "spread": 3.0,
       "total": 37.5,
@@ -5039,7 +5039,7 @@
      "venue_state": "TX",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "MEM -8.5",
       "spread": 8.5,
       "total": 55.5,
@@ -5118,7 +5118,7 @@
      "venue_state": "AZ",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "NDSU -10",
       "spread": -10.0,
       "total": 44.5,
@@ -5197,7 +5197,7 @@
      "venue_state": "TN",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "LSU -7",
       "spread": -7.0,
       "total": 52.5,
@@ -5276,7 +5276,7 @@
      "venue_state": "TN",
      "venue_country": "USA",
      "line": {
-      "provider": "DraftKings",
+      "provider": "Draft Kings",
       "detail": "MTST -1.5",
       "spread": -1.5,
       "total": 52.5,
