@@ -1,16 +1,255 @@
 {
- "fetched_at": "2026-12-27T20:45:48Z",
+ "fetched_at": "2026-12-27T21:30:49Z",
  "leagues": [
   {
    "league": "NFL",
    "games": [
     {
-     "id": "401873146",
+     "id": "401873149",
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "5:32 - 4th",
-     "detail": "5:32",
+     "status_short": "0:58 - OT",
+     "detail": "0:58",
+     "period": 5,
+     "start_utc": "2026-12-27T18:00Z",
+     "network": "CBS",
+     "note": "",
+     "home": {
+      "abbr": "BAL",
+      "full": "Baltimore Ravens",
+      "name": "Ravens",
+      "school": "Baltimore",
+      "mascot": "Ravens",
+      "rank": null,
+      "score": "20",
+      "record": "4-9-1",
+      "periods": [
+       "7",
+       "6",
+       "7",
+       "0",
+       "0"
+      ],
+      "id": "33",
+      "color": "#29126f",
+      "alt_color": "#000000"
+     },
+     "away": {
+      "abbr": "CLE",
+      "full": "Cleveland Browns",
+      "name": "Browns",
+      "school": "Cleveland",
+      "mascot": "Browns",
+      "rank": null,
+      "score": "20",
+      "record": "8-6",
+      "periods": [
+       "3",
+       "3",
+       "0",
+       "14",
+       "0"
+      ],
+      "id": "5",
+      "color": "#472a08",
+      "alt_color": "#ff3c00"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "S. Sanders",
+       "line": "23/37, 232 YDS, 1 TD",
+       "team": "5"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Hill",
+       "line": "16 CAR, 102 YDS, 1 TD",
+       "team": "33"
+      },
+      {
+       "cat": "REC",
+       "name": "D. Boston",
+       "line": "5 REC, 79 YDS, 1 TD",
+       "team": "5"
+      }
+     ],
+     "situation": "2nd & 20 at CLE 31",
+     "possession": "33",
+     "red_zone": false,
+     "to_home": 1,
+     "to_away": 0,
+     "progress": 1.0,
+     "venue_indoor": false,
+     "venue": "M&T Bank Stadium",
+     "venue_id": "3814",
+     "venue_city": "Baltimore",
+     "venue_state": "MD",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401873152",
+     "league": "NFL",
+     "state": "in",
+     "completed": false,
+     "status_short": "2:07 - 1st",
+     "detail": "2:07",
+     "period": 1,
+     "start_utc": "2026-12-27T21:05Z",
+     "network": "Fox",
+     "note": "",
+     "home": {
+      "abbr": "LV",
+      "full": "Las Vegas Raiders",
+      "name": "Raiders",
+      "school": "Las Vegas",
+      "mascot": "Raiders",
+      "rank": null,
+      "score": "0",
+      "record": "5-9",
+      "periods": [
+       "0"
+      ],
+      "id": "13",
+      "color": "#000000",
+      "alt_color": "#a5acaf"
+     },
+     "away": {
+      "abbr": "TEN",
+      "full": "Tennessee Titans",
+      "name": "Titans",
+      "school": "Tennessee",
+      "mascot": "Titans",
+      "rank": null,
+      "score": "0",
+      "record": "3-11",
+      "periods": [
+       "0"
+      ],
+      "id": "10",
+      "color": "#4495d2",
+      "alt_color": "#001532"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "F. Mendoza",
+       "line": "10/11, 71 YDS",
+       "team": "13"
+      },
+      {
+       "cat": "RUSH",
+       "name": "A. Jeanty",
+       "line": "5 CAR, 22 YDS",
+       "team": "13"
+      },
+      {
+       "cat": "REC",
+       "name": "I. Thomas",
+       "line": "4 REC, 40 YDS",
+       "team": "13"
+      }
+     ],
+     "situation": "4th & 3 at TEN 4",
+     "possession": "13",
+     "red_zone": true,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.21472222222222223,
+     "venue_indoor": true,
+     "venue": "Allegiant Stadium",
+     "venue_id": "6501",
+     "venue_city": "Las Vegas",
+     "venue_state": "NV",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401873153",
+     "league": "NFL",
+     "state": "in",
+     "completed": false,
+     "status_short": "11:42 - 1st",
+     "detail": "11:42",
+     "period": 1,
+     "start_utc": "2026-12-27T21:25Z",
+     "network": "CBS",
+     "note": "",
+     "home": {
+      "abbr": "KC",
+      "full": "Kansas City Chiefs",
+      "name": "Chiefs",
+      "school": "Kansas City",
+      "mascot": "Chiefs",
+      "rank": null,
+      "score": "0",
+      "record": "9-5",
+      "periods": [
+       "0"
+      ],
+      "id": "12",
+      "color": "#e31837",
+      "alt_color": "#ffb612"
+     },
+     "away": {
+      "abbr": "SF",
+      "full": "San Francisco 49ers",
+      "name": "49ers",
+      "school": "San Francisco",
+      "mascot": "49ers",
+      "rank": null,
+      "score": "0",
+      "record": "13-1",
+      "periods": [
+       "0"
+      ],
+      "id": "25",
+      "color": "#aa0000",
+      "alt_color": "#b3995d"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "B. Purdy",
+       "line": "5/6, 49 YDS",
+       "team": "25"
+      },
+      {
+       "cat": "RUSH",
+       "name": "C. McCaffrey",
+       "line": "1 CAR, 3 YDS",
+       "team": "25"
+      },
+      {
+       "cat": "REC",
+       "name": "D. Robinson",
+       "line": "3 REC, 45 YDS",
+       "team": "25"
+      }
+     ],
+     "situation": "1st & 10 at KC 13",
+     "possession": "25",
+     "red_zone": true,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.05499999999999999,
+     "venue_indoor": false,
+     "venue": "Arrowhead Stadium",
+     "venue_id": "3622",
+     "venue_city": "Kansas City",
+     "venue_state": "MO",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401873146",
+     "league": "NFL",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-27T18:00Z",
      "network": "CBS",
@@ -23,7 +262,7 @@
       "mascot": "Falcons",
       "rank": null,
       "score": "9",
-      "record": "4-10",
+      "record": "4-11",
       "periods": [
        "3",
        "3",
@@ -41,13 +280,13 @@
       "school": "Tampa Bay",
       "mascot": "Buccaneers",
       "rank": null,
-      "score": "23",
-      "record": "5-9",
+      "score": "26",
+      "record": "6-9",
       "periods": [
        "7",
        "13",
        "3",
-       "0"
+       "3"
       ],
       "id": "27",
       "color": "#bd1c36",
@@ -57,13 +296,13 @@
       {
        "cat": "PASS",
        "name": "B. Mayfield",
-       "line": "23/30, 211 YDS, 1 TD",
+       "line": "23/30, 212 YDS, 1 TD",
        "team": "27"
       },
       {
        "cat": "RUSH",
        "name": "S. Tucker",
-       "line": "24 CAR, 110 YDS, 1 TD",
+       "line": "30 CAR, 125 YDS, 1 TD",
        "team": "27"
       },
       {
@@ -73,27 +312,28 @@
        "team": "27"
       }
      ],
-     "situation": "1st & 10 at ATL 34",
-     "possession": "27",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 3,
-     "to_away": 2,
-     "progress": 0.9077777777777778,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Mercedes-Benz Stadium",
      "venue_id": "5348",
      "venue_city": "Atlanta",
      "venue_state": "GA",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-27T21:10:48Z"
     },
     {
      "id": "401873150",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "4:59 - 4th",
-     "detail": "4:59",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-27T18:00Z",
      "network": "Fox",
@@ -106,7 +346,7 @@
       "mascot": "Dolphins",
       "rank": null,
       "score": "20",
-      "record": "1-13",
+      "record": "1-14",
       "periods": [
        "0",
        "7",
@@ -124,13 +364,13 @@
       "school": "Los Angeles",
       "mascot": "Chargers",
       "rank": null,
-      "score": "19",
-      "record": "2-12",
+      "score": "22",
+      "record": "3-12",
       "periods": [
        "3",
        "9",
        "7",
-       "0"
+       "3"
       ],
       "id": "24",
       "color": "#0080c6",
@@ -139,44 +379,45 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "J. Herbert",
-       "line": "21/31, 213 YDS, 1 TD",
-       "team": "24"
+       "name": "M. Willis",
+       "line": "17/30, 233 YDS, 2 INT",
+       "team": "15"
       },
       {
        "cat": "RUSH",
        "name": "O. Hampton",
-       "line": "20 CAR, 64 YDS",
+       "line": "23 CAR, 73 YDS",
        "team": "24"
       },
       {
        "cat": "REC",
        "name": "C. Douglas",
-       "line": "6 REC, 156 YDS",
+       "line": "8 REC, 180 YDS",
        "team": "15"
       }
      ],
-     "situation": "4th & 16 at LAC 29",
-     "possession": "24",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 3,
-     "to_away": 1,
-     "progress": 0.9169444444444445,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Hard Rock Stadium",
      "venue_id": "3948",
      "venue_city": "Miami Gardens",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-27T21:10:48Z"
     },
     {
      "id": "401873148",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "10:37 - 4th",
-     "detail": "10:37",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-27T18:00Z",
      "network": "Fox",
@@ -188,13 +429,13 @@
       "school": "New Orleans",
       "mascot": "Saints",
       "rank": null,
-      "score": "38",
-      "record": "4-10",
+      "score": "41",
+      "record": "5-10",
       "periods": [
        "7",
        "14",
        "10",
-       "7"
+       "10"
       ],
       "id": "18",
       "color": "#d3bc8d",
@@ -208,7 +449,7 @@
       "mascot": "Cardinals",
       "rank": null,
       "score": "16",
-      "record": "4-10",
+      "record": "4-11",
       "periods": [
        "3",
        "13",
@@ -223,14 +464,14 @@
       {
        "cat": "PASS",
        "name": "S. Rattler",
-       "line": "18/25, 293 YDS, 3 TD",
+       "line": "18/27, 293 YDS, 3 TD",
        "team": "18"
       },
       {
        "cat": "RUSH",
-       "name": "J. Love",
-       "line": "12 CAR, 62 YDS",
-       "team": "22"
+       "name": "A. Estime",
+       "line": "15 CAR, 79 YDS, 2 TD",
+       "team": "18"
       },
       {
        "cat": "REC",
@@ -239,27 +480,28 @@
        "team": "18"
       }
      ],
-     "situation": "1st & 10 at NO 44",
-     "possession": "22",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.8230555555555555,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Caesars Superdome",
      "venue_id": "3493",
      "venue_city": "New Orleans",
      "venue_state": "LA",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-27T21:10:48Z"
     },
     {
      "id": "401873151",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "6:49 - 4th",
-     "detail": "6:49",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-27T18:00Z",
      "network": "CBS",
@@ -271,13 +513,13 @@
       "school": "New York",
       "mascot": "Jets",
       "rank": null,
-      "score": "31",
-      "record": "5-9",
+      "score": "34",
+      "record": "6-9",
       "periods": [
        "7",
        "10",
        "14",
-       "0"
+       "3"
       ],
       "id": "20",
       "color": "#115740",
@@ -291,7 +533,7 @@
       "mascot": "Patriots",
       "rank": null,
       "score": "0",
-      "record": "8-6",
+      "record": "8-7",
       "periods": [
        "0",
        "0",
@@ -322,27 +564,28 @@
        "team": "20"
       }
      ],
-     "situation": "3rd & 7 at NE 26",
-     "possession": "20",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 1,
-     "to_away": 3,
-     "progress": 0.8863888888888889,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "MetLife Stadium",
      "venue_id": "3839",
      "venue_city": "East Rutherford",
      "venue_state": "NJ",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-27T21:00:48Z"
     },
     {
      "id": "401873144",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "8:19 - 4th",
-     "detail": "8:19",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-27T18:00Z",
      "network": "Fox",
@@ -354,13 +597,13 @@
       "school": "Pittsburgh",
       "mascot": "Steelers",
       "rank": null,
-      "score": "0",
-      "record": "8-5-1",
+      "score": "6",
+      "record": "8-6-1",
       "periods": [
        "0",
        "0",
        "0",
-       "0"
+       "6"
       ],
       "id": "23",
       "color": "#000000",
@@ -374,7 +617,7 @@
       "mascot": "Panthers",
       "rank": null,
       "score": "16",
-      "record": "8-6",
+      "record": "9-6",
       "periods": [
        "0",
        "7",
@@ -389,276 +632,36 @@
       {
        "cat": "PASS",
        "name": "B. Young",
-       "line": "17/32, 153 YDS, 1 TD",
+       "line": "18/34, 172 YDS, 1 TD",
        "team": "29"
       },
       {
        "cat": "RUSH",
        "name": "C. Hubbard",
-       "line": "20 CAR, 112 YDS, 1 TD",
+       "line": "27 CAR, 124 YDS, 1 TD",
        "team": "29"
       },
       {
        "cat": "REC",
        "name": "T. McMillan",
-       "line": "9 REC, 98 YDS",
+       "line": "10 REC, 117 YDS",
        "team": "29"
       }
      ],
      "situation": "",
-     "possession": "29",
-     "red_zone": true,
-     "to_home": 2,
-     "to_away": 3,
-     "progress": 0.8613888888888889,
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Acrisure Stadium",
      "venue_id": "3752",
      "venue_city": "Pittsburgh",
      "venue_state": "PA",
      "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401873149",
-     "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "3:17 - 4th",
-     "detail": "3:17",
-     "period": 4,
-     "start_utc": "2026-12-27T18:00Z",
-     "network": "CBS",
-     "note": "",
-     "home": {
-      "abbr": "BAL",
-      "full": "Baltimore Ravens",
-      "name": "Ravens",
-      "school": "Baltimore",
-      "mascot": "Ravens",
-      "rank": null,
-      "score": "20",
-      "record": "4-9-1",
-      "periods": [
-       "7",
-       "6",
-       "7",
-       "0"
-      ],
-      "id": "33",
-      "color": "#29126f",
-      "alt_color": "#000000"
-     },
-     "away": {
-      "abbr": "CLE",
-      "full": "Cleveland Browns",
-      "name": "Browns",
-      "school": "Cleveland",
-      "mascot": "Browns",
-      "rank": null,
-      "score": "6",
-      "record": "8-6",
-      "periods": [
-       "3",
-       "3",
-       "0",
-       "0"
-      ],
-      "id": "5",
-      "color": "#472a08",
-      "alt_color": "#ff3c00"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "S. Sanders",
-       "line": "19/32, 214 YDS",
-       "team": "5"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Hill",
-       "line": "12 CAR, 71 YDS, 1 TD",
-       "team": "33"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Lane",
-       "line": "4 REC, 67 YDS",
-       "team": "33"
-      }
-     ],
-     "situation": "1st & Goal at BAL 9",
-     "possession": "5",
-     "red_zone": true,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.9452777777777778,
-     "venue_indoor": false,
-     "venue": "M&T Bank Stadium",
-     "venue_id": "3814",
-     "venue_city": "Baltimore",
-     "venue_state": "MD",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401873152",
-     "league": "NFL",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/27 - 4:05 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-27T21:05Z",
-     "network": "Fox",
-     "note": "",
-     "home": {
-      "abbr": "LV",
-      "full": "Las Vegas Raiders",
-      "name": "Raiders",
-      "school": "Las Vegas",
-      "mascot": "Raiders",
-      "rank": null,
-      "score": "0",
-      "record": "5-9",
-      "periods": [],
-      "id": "13",
-      "color": "#000000",
-      "alt_color": "#a5acaf"
-     },
-     "away": {
-      "abbr": "TEN",
-      "full": "Tennessee Titans",
-      "name": "Titans",
-      "school": "Tennessee",
-      "mascot": "Titans",
-      "rank": null,
-      "score": "0",
-      "record": "3-11",
-      "periods": [],
-      "id": "10",
-      "color": "#4495d2",
-      "alt_color": "#001532"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "C. Ward",
-       "line": "3005 YDS, 17 TD, 6 INT",
-       "team": "10"
-      },
-      {
-       "cat": "RUSH",
-       "name": "T. Pollard",
-       "line": "263 CAR, 1123 YDS, 7 TD",
-       "team": "10"
-      },
-      {
-       "cat": "REC",
-       "name": "B. Bowers",
-       "line": "62 REC, 841 YDS, 6 TD",
-       "team": "13"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": true,
-     "venue": "Allegiant Stadium",
-     "venue_id": "6501",
-     "venue_city": "Las Vegas",
-     "venue_state": "NV",
-     "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "LV -2.5",
-      "spread": -2.5,
-      "total": 52.5,
-      "favorite": "home"
-     }
-    },
-    {
-     "id": "401873153",
-     "league": "NFL",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/27 - 4:25 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-27T21:25Z",
-     "network": "CBS",
-     "note": "",
-     "home": {
-      "abbr": "KC",
-      "full": "Kansas City Chiefs",
-      "name": "Chiefs",
-      "school": "Kansas City",
-      "mascot": "Chiefs",
-      "rank": null,
-      "score": "0",
-      "record": "9-5",
-      "periods": [],
-      "id": "12",
-      "color": "#e31837",
-      "alt_color": "#ffb612"
-     },
-     "away": {
-      "abbr": "SF",
-      "full": "San Francisco 49ers",
-      "name": "49ers",
-      "school": "San Francisco",
-      "mascot": "49ers",
-      "rank": null,
-      "score": "0",
-      "record": "13-1",
-      "periods": [],
-      "id": "25",
-      "color": "#aa0000",
-      "alt_color": "#b3995d"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "P. Mahomes",
-       "line": "3550 YDS, 24 TD, 8 INT",
-       "team": "12"
-      },
-      {
-       "cat": "RUSH",
-       "name": "K. Walker III",
-       "line": "223 CAR, 1104 YDS, 10 TD",
-       "team": "12"
-      },
-      {
-       "cat": "REC",
-       "name": "T. Kelce",
-       "line": "60 REC, 833 YDS, 5 TD",
-       "team": "12"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Arrowhead Stadium",
-     "venue_id": "3622",
-     "venue_city": "Kansas City",
-     "venue_state": "MO",
-     "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "SF -1.5",
-      "spread": 1.5,
-      "total": 47.5,
-      "favorite": "away"
-     }
+     "line": null,
+     "final_seen_utc": "2026-12-27T21:15:47Z"
     },
     {
      "id": "401873154",
@@ -1499,7 +1502,7 @@
       "mascot": "Chargers",
       "rank": null,
       "score": "0",
-      "record": "2-12",
+      "record": "3-12",
       "periods": [],
       "id": "24",
       "color": "#0080c6",
@@ -4625,9 +4628,9 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "FLA -2.5",
-      "spread": 2.5,
-      "total": 46.5,
+      "detail": "FLA -3",
+      "spread": 3.0,
+      "total": 47.5,
       "favorite": "away"
      }
     },
