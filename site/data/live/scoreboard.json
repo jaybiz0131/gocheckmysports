@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T21:30:49Z",
+ "fetched_at": "2026-12-27T21:35:48Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,10 +7,10 @@
     {
      "id": "401873149",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:58 - OT",
-     "detail": "0:58",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final/OT",
+     "detail": "0:00",
      "period": 5,
      "start_utc": "2026-12-27T18:00Z",
      "network": "CBS",
@@ -22,14 +22,14 @@
       "school": "Baltimore",
       "mascot": "Ravens",
       "rank": null,
-      "score": "20",
-      "record": "4-9-1",
+      "score": "23",
+      "record": "5-9-1",
       "periods": [
        "7",
        "6",
        "7",
        "0",
-       "0"
+       "3"
       ],
       "id": "33",
       "color": "#29126f",
@@ -43,7 +43,7 @@
       "mascot": "Browns",
       "rank": null,
       "score": "20",
-      "record": "8-6",
+      "record": "8-7",
       "periods": [
        "3",
        "3",
@@ -75,27 +75,28 @@
        "team": "5"
       }
      ],
-     "situation": "2nd & 20 at CLE 31",
-     "possession": "33",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 1,
-     "to_away": 0,
-     "progress": 1.0,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "M&T Bank Stadium",
      "venue_id": "3814",
      "venue_city": "Baltimore",
      "venue_state": "MD",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-27T21:35:48Z"
     },
     {
      "id": "401873152",
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "2:07 - 1st",
-     "detail": "2:07",
+     "status_short": "1:53 - 1st",
+     "detail": "1:53",
      "period": 1,
      "start_utc": "2026-12-27T21:05Z",
      "network": "Fox",
@@ -107,10 +108,10 @@
       "school": "Las Vegas",
       "mascot": "Raiders",
       "rank": null,
-      "score": "0",
+      "score": "3",
       "record": "5-9",
       "periods": [
-       "0"
+       "3"
       ],
       "id": "13",
       "color": "#000000",
@@ -152,12 +153,12 @@
        "team": "13"
       }
      ],
-     "situation": "4th & 3 at TEN 4",
-     "possession": "13",
-     "red_zone": true,
+     "situation": "2nd & 6 at TEN 26",
+     "possession": "10",
+     "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.21472222222222223,
+     "progress": 0.21861111111111112,
      "venue_indoor": true,
      "venue": "Allegiant Stadium",
      "venue_id": "6501",
@@ -171,8 +172,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "11:42 - 1st",
-     "detail": "11:42",
+     "status_short": "8:13 - 1st",
+     "detail": "8:13",
      "period": 1,
      "start_utc": "2026-12-27T21:25Z",
      "network": "CBS",
@@ -200,10 +201,10 @@
       "school": "San Francisco",
       "mascot": "49ers",
       "rank": null,
-      "score": "0",
+      "score": "3",
       "record": "13-1",
       "periods": [
-       "0"
+       "3"
       ],
       "id": "25",
       "color": "#aa0000",
@@ -213,13 +214,13 @@
       {
        "cat": "PASS",
        "name": "B. Purdy",
-       "line": "5/6, 49 YDS",
+       "line": "6/8, 57 YDS",
        "team": "25"
       },
       {
        "cat": "RUSH",
        "name": "C. McCaffrey",
-       "line": "1 CAR, 3 YDS",
+       "line": "4 CAR, 5 YDS",
        "team": "25"
       },
       {
@@ -229,12 +230,12 @@
        "team": "25"
       }
      ],
-     "situation": "1st & 10 at KC 13",
-     "possession": "25",
+     "situation": "",
+     "possession": "",
      "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.05499999999999999,
+     "progress": 0.11305555555555555,
      "venue_indoor": false,
      "venue": "Arrowhead Stadium",
      "venue_id": "3622",
@@ -1358,7 +1359,7 @@
       "mascot": "Ravens",
       "rank": null,
       "score": "0",
-      "record": "4-9-1",
+      "record": "5-9-1",
       "periods": [],
       "id": "33",
       "color": "#29126f",
