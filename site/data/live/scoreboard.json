@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T03:56:52Z",
+ "fetched_at": "2026-12-27T04:01:56Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "1:57 - 4th",
-     "detail": "1:57",
+     "status_short": "1:52 - 4th",
+     "detail": "1:52",
      "period": 4,
      "start_utc": "2026-12-27T01:00Z",
      "network": "NFL Net",
@@ -56,9 +56,9 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "J. Daniels",
-       "line": "13/19, 218 YDS, 1 TD",
-       "team": "28"
+       "name": "K. Cousins",
+       "line": "27/35, 231 YDS",
+       "team": "16"
       },
       {
        "cat": "RUSH",
@@ -73,12 +73,12 @@
        "team": "28"
       }
      ],
-     "situation": "2nd & 11 at WSH 30",
+     "situation": "1st & Goal at WSH 7",
      "possession": "16",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 0,
-     "to_away": 2,
-     "progress": 0.9675,
+     "to_away": 1,
+     "progress": 0.9688888888888889,
      "venue_indoor": true,
      "venue": "U.S. Bank Stadium",
      "venue_id": "5239",
@@ -1382,90 +1382,6 @@
    "league": "CFB",
    "games": [
     {
-     "id": "401874422",
-     "league": "CFB",
-     "state": "post",
-     "completed": true,
-     "status_short": "Final",
-     "detail": "0:00",
-     "period": 4,
-     "start_utc": "2026-12-27T00:30Z",
-     "network": "ABC",
-     "note": "Cactus Bowl",
-     "home": {
-      "abbr": "UCF",
-      "full": "UCF Knights",
-      "name": "UCF",
-      "school": "UCF",
-      "mascot": "Knights",
-      "rank": null,
-      "score": "24",
-      "record": "7-6",
-      "periods": [
-       "0",
-       "10",
-       "7",
-       "7"
-      ],
-      "id": "2116",
-      "color": "#000000",
-      "alt_color": "#b4a169"
-     },
-     "away": {
-      "abbr": "MINN",
-      "full": "Minnesota Golden Gophers",
-      "name": "Minnesota",
-      "school": "Minnesota",
-      "mascot": "Golden Gophers",
-      "rank": null,
-      "score": "3",
-      "record": "6-7",
-      "periods": [
-       "3",
-       "0",
-       "0",
-       "0"
-      ],
-      "id": "135",
-      "color": "#5e0a2f",
-      "alt_color": "#fab41c"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "A. Barnett III",
-       "line": "10/20, 160 YDS, 1 TD",
-       "team": "2116"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Watson",
-       "line": "12 CAR, 49 YDS",
-       "team": "2116"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Rollerson",
-       "line": "2 REC, 100 YDS, 1 TD",
-       "team": "2116"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Mountain America Stadium",
-     "venue_id": "3947",
-     "venue_city": "Tempe",
-     "venue_state": "AZ",
-     "venue_country": "USA",
-     "line": null,
-     "final_seen_utc": "2026-12-27T03:51:52Z"
-    },
-    {
      "id": "401874417",
      "league": "CFB",
      "state": "post",
@@ -1800,6 +1716,90 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-27T01:56:31Z"
+    },
+    {
+     "id": "401874422",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-27T00:30Z",
+     "network": "ABC",
+     "note": "Cactus Bowl",
+     "home": {
+      "abbr": "UCF",
+      "full": "UCF Knights",
+      "name": "UCF",
+      "school": "UCF",
+      "mascot": "Knights",
+      "rank": null,
+      "score": "24",
+      "record": "7-6",
+      "periods": [
+       "0",
+       "10",
+       "7",
+       "7"
+      ],
+      "id": "2116",
+      "color": "#000000",
+      "alt_color": "#b4a169"
+     },
+     "away": {
+      "abbr": "MINN",
+      "full": "Minnesota Golden Gophers",
+      "name": "Minnesota",
+      "school": "Minnesota",
+      "mascot": "Golden Gophers",
+      "rank": null,
+      "score": "3",
+      "record": "6-7",
+      "periods": [
+       "3",
+       "0",
+       "0",
+       "0"
+      ],
+      "id": "135",
+      "color": "#5e0a2f",
+      "alt_color": "#fab41c"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "A. Barnett III",
+       "line": "10/20, 160 YDS, 1 TD",
+       "team": "2116"
+      },
+      {
+       "cat": "RUSH",
+       "name": "D. Watson",
+       "line": "12 CAR, 49 YDS",
+       "team": "2116"
+      },
+      {
+       "cat": "REC",
+       "name": "C. Rollerson",
+       "line": "2 REC, 100 YDS, 1 TD",
+       "team": "2116"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Mountain America Stadium",
+     "venue_id": "3947",
+     "venue_city": "Tempe",
+     "venue_state": "AZ",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-27T03:51:52Z"
     },
     {
      "id": "401874421",
