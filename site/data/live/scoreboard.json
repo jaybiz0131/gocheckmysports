@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T00:36:31Z",
+ "fetched_at": "2026-12-27T00:41:32Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,10 +7,10 @@
     {
      "id": "401873145",
      "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "0:36 - 4th",
-     "detail": "0:36",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-26T21:30Z",
      "network": "NFL Net",
@@ -23,7 +23,7 @@
       "mascot": "Colts",
       "rank": null,
       "score": "23",
-      "record": "4-10",
+      "record": "4-11",
       "periods": [
        "6",
        "10",
@@ -42,7 +42,7 @@
       "mascot": "Bengals",
       "rank": null,
       "score": "41",
-      "record": "9-5",
+      "record": "10-5",
       "periods": [
        "7",
        "13",
@@ -73,19 +73,20 @@
        "team": "11"
       }
      ],
-     "situation": "2nd & 11 at CIN 48",
-     "possession": "4",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.99,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Lucas Oil Stadium",
      "venue_id": "3812",
      "venue_city": "Indianapolis",
      "venue_state": "IN",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-27T00:41:32Z"
     },
     {
      "id": "401873147",
@@ -1311,7 +1312,7 @@
       "mascot": "Bengals",
       "rank": null,
       "score": "0",
-      "record": "9-5",
+      "record": "10-5",
       "periods": [],
       "id": "4",
       "color": "#fb4f14",
@@ -1381,8 +1382,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "11:56 - 3rd",
-     "detail": "11:56",
+     "status_short": "9:50 - 3rd",
+     "detail": "9:50",
      "period": 3,
      "start_utc": "2026-12-26T22:30Z",
      "network": "ESPN",
@@ -1443,12 +1444,12 @@
        "team": "276"
       }
      ],
-     "situation": "1st & 10 at MRSH 37",
+     "situation": "3rd & 1 at MRSH 16",
      "possession": "2117",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 2,
      "to_away": 0,
-     "progress": 0.5511111111111111,
+     "progress": 0.5861111111111111,
      "venue_indoor": false,
      "venue": "Hancock Whitney Stadium",
      "venue_id": "6526",
@@ -1712,11 +1713,11 @@
     {
      "id": "401874422",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/26 - 7:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "12:02 - 1st",
+     "detail": "12:02",
+     "period": 1,
      "start_utc": "2026-12-27T00:30Z",
      "network": "ABC",
      "note": "Cactus Bowl",
@@ -1729,7 +1730,9 @@
       "rank": null,
       "score": "0",
       "record": "6-6",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2116",
       "color": "#000000",
       "alt_color": "#b4a169"
@@ -1743,7 +1746,9 @@
       "rank": null,
       "score": "0",
       "record": "6-6",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "135",
       "color": "#5e0a2f",
       "alt_color": "#fab41c"
@@ -1751,42 +1756,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "D. Lindsey",
-       "line": "2310 YDS, 15 TD, 7 INT",
-       "team": "135"
+       "name": "A. Barnett III",
+       "line": "3/3, 36 YDS",
+       "team": "2116"
       },
       {
        "cat": "RUSH",
-       "name": "D. Watson",
-       "line": "116 CAR, 717 YDS, 3 TD",
+       "name": "A. Barnett III",
+       "line": "1 CAR, 5 YDS",
        "team": "2116"
       },
       {
        "cat": "REC",
        "name": "J. Derry",
-       "line": "61 REC, 947 YDS, 9 TD",
+       "line": "2 REC, 31 YDS",
        "team": "2116"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 1 at MINN 26",
+     "possession": "2116",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.04944444444444446,
      "venue_indoor": false,
      "venue": "Mountain America Stadium",
      "venue_id": "3947",
      "venue_city": "Tempe",
      "venue_state": "AZ",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "UCF -3.5",
-      "spread": -3.5,
-      "total": 41.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874421",
