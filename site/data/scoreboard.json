@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T01:26:32Z",
+ "fetched_at": "2026-12-27T01:56:31Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,9 +9,9 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "5:57 - 1st",
-     "detail": "5:57",
-     "period": 1,
+     "status_short": "8:10 - 2nd",
+     "detail": "8:10",
+     "period": 2,
      "start_utc": "2026-12-27T01:00Z",
      "network": "NFL Net",
      "note": "",
@@ -22,10 +22,11 @@
       "school": "Minnesota",
       "mascot": "Vikings",
       "rank": null,
-      "score": "7",
+      "score": "10",
       "record": "10-4",
       "periods": [
-       "7"
+       "7",
+       "3"
       ],
       "id": "16",
       "color": "#4f2683",
@@ -41,6 +42,7 @@
       "score": "0",
       "record": "6-7-1",
       "periods": [
+       "0",
        "0"
       ],
       "id": "28",
@@ -51,28 +53,28 @@
       {
        "cat": "PASS",
        "name": "K. Cousins",
-       "line": "3/3, 32 YDS",
+       "line": "8/9, 64 YDS",
        "team": "16"
       },
       {
        "cat": "RUSH",
        "name": "A. Jones Sr.",
-       "line": "4 CAR, 32 YDS",
+       "line": "7 CAR, 45 YDS",
        "team": "16"
       },
       {
        "cat": "REC",
        "name": "J. Jefferson",
-       "line": "1 REC, 13 YDS",
+       "line": "2 REC, 24 YDS",
        "team": "16"
       }
      ],
-     "situation": "3rd & 21 at WSH 47",
-     "possession": "28",
-     "red_zone": false,
+     "situation": "",
+     "possession": "16",
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.15083333333333332,
+     "progress": 0.36388888888888893,
      "venue_indoor": true,
      "venue": "U.S. Bank Stadium",
      "venue_id": "5239",
@@ -574,9 +576,9 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "TB -3",
-      "spread": 3.0,
-      "total": 41.5,
+      "detail": "TB -3.5",
+      "spread": 3.5,
+      "total": 40.5,
       "favorite": "away"
      }
     },
@@ -732,8 +734,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "NO -6.5",
-      "spread": -6.5,
+      "detail": "NO -7",
+      "spread": -7.0,
       "total": 45.5,
       "favorite": "home"
      }
@@ -1208,7 +1210,7 @@
       "provider": "Draft Kings",
       "detail": "JAX -3.5",
       "spread": 3.5,
-      "total": 55.5,
+      "total": 54.5,
       "favorite": "away"
      }
     },
@@ -1378,10 +1380,10 @@
     {
      "id": "401874420",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "8:11 - 4th",
-     "detail": "8:11",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-26T22:30Z",
      "network": "ESPN",
@@ -1394,7 +1396,7 @@
       "mascot": "Chippewas",
       "rank": null,
       "score": "24",
-      "record": "6-6",
+      "record": "6-7",
       "periods": [
        "7",
        "10",
@@ -1412,13 +1414,13 @@
       "school": "Marshall",
       "mascot": "Thundering Herd",
       "rank": null,
-      "score": "38",
-      "record": "7-5",
+      "score": "41",
+      "record": "8-5",
       "periods": [
        "7",
        "14",
        "3",
-       "14"
+       "17"
       ],
       "id": "276",
       "color": "#00b140",
@@ -1428,7 +1430,7 @@
       {
        "cat": "PASS",
        "name": "Z. Turner",
-       "line": "9/14, 133 YDS, 1 TD",
+       "line": "11/16, 147 YDS, 1 TD",
        "team": "276"
       },
       {
@@ -1440,31 +1442,32 @@
       {
        "cat": "REC",
        "name": "X. Turner-Bradshaw",
-       "line": "4 REC, 75 YDS",
+       "line": "5 REC, 85 YDS",
        "team": "276"
       }
      ],
-     "situation": "2nd & 9 at CMU 29",
-     "possession": "276",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 2,
-     "to_away": 0,
-     "progress": 0.8636111111111111,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Hancock Whitney Stadium",
      "venue_id": "6526",
      "venue_city": "Mobile",
      "venue_state": "AL",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-27T01:56:31Z"
     },
     {
      "id": "401874422",
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "13:28 - 2nd",
-     "detail": "13:28",
+     "status_short": "1:40 - 2nd",
+     "detail": "1:40",
      "period": 2,
      "start_utc": "2026-12-27T00:30Z",
      "network": "ABC",
@@ -1476,11 +1479,11 @@
       "school": "UCF",
       "mascot": "Knights",
       "rank": null,
-      "score": "7",
+      "score": "10",
       "record": "6-6",
       "periods": [
        "0",
-       "7"
+       "10"
       ],
       "id": "2116",
       "color": "#000000",
@@ -1507,28 +1510,28 @@
       {
        "cat": "PASS",
        "name": "A. Barnett III",
-       "line": "3/8, 36 YDS",
+       "line": "6/13, 74 YDS",
        "team": "2116"
       },
       {
        "cat": "RUSH",
        "name": "D. Watson",
-       "line": "5 CAR, 23 YDS",
+       "line": "6 CAR, 24 YDS",
        "team": "2116"
       },
       {
        "cat": "REC",
        "name": "J. Derry",
-       "line": "3 REC, 46 YDS, 1 TD",
+       "line": "4 REC, 74 YDS, 1 TD",
        "team": "2116"
       }
      ],
-     "situation": "2nd & 10 at MINN 36",
-     "possession": "135",
+     "situation": "2nd & 6 at UCF 41",
+     "possession": "2116",
      "red_zone": false,
      "to_home": 3,
      "to_away": 1,
-     "progress": 0.27555555555555555,
+     "progress": 0.4722222222222222,
      "venue_indoor": false,
      "venue": "Mountain America Stadium",
      "venue_id": "3947",
