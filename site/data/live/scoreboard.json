@@ -1,9 +1,86 @@
 {
- "fetched_at": "2026-12-27T01:11:32Z",
+ "fetched_at": "2026-12-27T01:16:31Z",
  "leagues": [
   {
    "league": "NFL",
    "games": [
+    {
+     "id": "401873147",
+     "league": "NFL",
+     "state": "in",
+     "completed": false,
+     "status_short": "10:45 - 1st",
+     "detail": "10:45",
+     "period": 1,
+     "start_utc": "2026-12-27T01:00Z",
+     "network": "NFL Net",
+     "note": "",
+     "home": {
+      "abbr": "MIN",
+      "full": "Minnesota Vikings",
+      "name": "Vikings",
+      "school": "Minnesota",
+      "mascot": "Vikings",
+      "rank": null,
+      "score": "0",
+      "record": "10-4",
+      "periods": [
+       "0"
+      ],
+      "id": "16",
+      "color": "#4f2683",
+      "alt_color": "#ffc62f"
+     },
+     "away": {
+      "abbr": "WSH",
+      "full": "Washington Commanders",
+      "name": "Commanders",
+      "school": "Washington",
+      "mascot": "Commanders",
+      "rank": null,
+      "score": "0",
+      "record": "6-7-1",
+      "periods": [
+       "0"
+      ],
+      "id": "28",
+      "color": "#5a1414",
+      "alt_color": "#ffb612"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "K. Cousins",
+       "line": "2/2, 21 YDS",
+       "team": "16"
+      },
+      {
+       "cat": "RUSH",
+       "name": "A. Jones Sr.",
+       "line": "2 CAR, 12 YDS",
+       "team": "16"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Jefferson",
+       "line": "1 REC, 13 YDS",
+       "team": "16"
+      }
+     ],
+     "situation": "1st & 10 at WSH 36",
+     "possession": "16",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.07083333333333333,
+     "venue_indoor": true,
+     "venue": "U.S. Bank Stadium",
+     "venue_id": "5239",
+     "venue_city": "Minneapolis",
+     "venue_state": "MN",
+     "venue_country": "USA",
+     "line": null
+    },
     {
      "id": "401873145",
      "league": "NFL",
@@ -87,64 +164,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-27T00:41:32Z"
-    },
-    {
-     "id": "401873147",
-     "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "15:00 - 1st",
-     "detail": "15:00",
-     "period": 1,
-     "start_utc": "2026-12-27T01:00Z",
-     "network": "NFL Net",
-     "note": "",
-     "home": {
-      "abbr": "MIN",
-      "full": "Minnesota Vikings",
-      "name": "Vikings",
-      "school": "Minnesota",
-      "mascot": "Vikings",
-      "rank": null,
-      "score": "0",
-      "record": "10-4",
-      "periods": [
-       "0"
-      ],
-      "id": "16",
-      "color": "#4f2683",
-      "alt_color": "#ffc62f"
-     },
-     "away": {
-      "abbr": "WSH",
-      "full": "Washington Commanders",
-      "name": "Commanders",
-      "school": "Washington",
-      "mascot": "Commanders",
-      "rank": null,
-      "score": "0",
-      "record": "6-7-1",
-      "periods": [
-       "0"
-      ],
-      "id": "28",
-      "color": "#5a1414",
-      "alt_color": "#ffb612"
-     },
-     "leaders": [],
-     "situation": "1st & 10 at MIN 24",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.02,
-     "venue_indoor": true,
-     "venue": "U.S. Bank Stadium",
-     "venue_id": "5239",
-     "venue_city": "Minneapolis",
-     "venue_state": "MN",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401873140",
@@ -1361,8 +1380,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "12:22 - 4th",
-     "detail": "12:22",
+     "status_short": "11:24 - 4th",
+     "detail": "11:24",
      "period": 4,
      "start_utc": "2026-12-26T22:30Z",
      "network": "ESPN",
@@ -1425,12 +1444,12 @@
        "team": "276"
       }
      ],
-     "situation": "",
+     "situation": "1st & 10 at CMU 15",
      "possession": "",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 2,
      "to_away": 0,
-     "progress": 0.7938888888888889,
+     "progress": 0.81,
      "venue_indoor": false,
      "venue": "Hancock Whitney Stadium",
      "venue_id": "6526",
@@ -1444,8 +1463,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "4:06 - 1st",
-     "detail": "4:06",
+     "status_short": "1:09 - 1st",
+     "detail": "1:09",
      "period": 1,
      "start_utc": "2026-12-27T00:30Z",
      "network": "ABC",
@@ -1502,12 +1521,12 @@
        "team": "2116"
       }
      ],
-     "situation": "2nd & 1 at MINN 33",
-     "possession": "135",
+     "situation": "2nd & 11 at MINN 33",
+     "possession": "2116",
      "red_zone": false,
      "to_home": 3,
      "to_away": 1,
-     "progress": 0.18166666666666667,
+     "progress": 0.23083333333333333,
      "venue_indoor": false,
      "venue": "Mountain America Stadium",
      "venue_id": "3947",
