@@ -1,16 +1,93 @@
 {
- "fetched_at": "2026-12-27T00:31:31Z",
+ "fetched_at": "2026-12-27T01:26:32Z",
  "leagues": [
   {
    "league": "NFL",
    "games": [
     {
-     "id": "401873145",
+     "id": "401873147",
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "2:50 - 4th",
-     "detail": "2:50",
+     "status_short": "5:57 - 1st",
+     "detail": "5:57",
+     "period": 1,
+     "start_utc": "2026-12-27T01:00Z",
+     "network": "NFL Net",
+     "note": "",
+     "home": {
+      "abbr": "MIN",
+      "full": "Minnesota Vikings",
+      "name": "Vikings",
+      "school": "Minnesota",
+      "mascot": "Vikings",
+      "rank": null,
+      "score": "7",
+      "record": "10-4",
+      "periods": [
+       "7"
+      ],
+      "id": "16",
+      "color": "#4f2683",
+      "alt_color": "#ffc62f"
+     },
+     "away": {
+      "abbr": "WSH",
+      "full": "Washington Commanders",
+      "name": "Commanders",
+      "school": "Washington",
+      "mascot": "Commanders",
+      "rank": null,
+      "score": "0",
+      "record": "6-7-1",
+      "periods": [
+       "0"
+      ],
+      "id": "28",
+      "color": "#5a1414",
+      "alt_color": "#ffb612"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "K. Cousins",
+       "line": "3/3, 32 YDS",
+       "team": "16"
+      },
+      {
+       "cat": "RUSH",
+       "name": "A. Jones Sr.",
+       "line": "4 CAR, 32 YDS",
+       "team": "16"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Jefferson",
+       "line": "1 REC, 13 YDS",
+       "team": "16"
+      }
+     ],
+     "situation": "3rd & 21 at WSH 47",
+     "possession": "28",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.15083333333333332,
+     "venue_indoor": true,
+     "venue": "U.S. Bank Stadium",
+     "venue_id": "5239",
+     "venue_city": "Minneapolis",
+     "venue_state": "MN",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401873145",
+     "league": "NFL",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-26T21:30Z",
      "network": "NFL Net",
@@ -23,7 +100,7 @@
       "mascot": "Colts",
       "rank": null,
       "score": "23",
-      "record": "4-10",
+      "record": "4-11",
       "periods": [
        "6",
        "10",
@@ -42,7 +119,7 @@
       "mascot": "Bengals",
       "rank": null,
       "score": "41",
-      "record": "9-5",
+      "record": "10-5",
       "periods": [
        "7",
        "13",
@@ -73,79 +150,6 @@
        "team": "11"
       }
      ],
-     "situation": "3rd & 1 at CIN 29",
-     "possession": "4",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.9527777777777777,
-     "venue_indoor": true,
-     "venue": "Lucas Oil Stadium",
-     "venue_id": "3812",
-     "venue_city": "Indianapolis",
-     "venue_state": "IN",
-     "venue_country": "USA",
-     "line": null
-    },
-    {
-     "id": "401873147",
-     "league": "NFL",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/26 - 8:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-27T01:00Z",
-     "network": "NFL Net",
-     "note": "",
-     "home": {
-      "abbr": "MIN",
-      "full": "Minnesota Vikings",
-      "name": "Vikings",
-      "school": "Minnesota",
-      "mascot": "Vikings",
-      "rank": null,
-      "score": "0",
-      "record": "10-4",
-      "periods": [],
-      "id": "16",
-      "color": "#4f2683",
-      "alt_color": "#ffc62f"
-     },
-     "away": {
-      "abbr": "WSH",
-      "full": "Washington Commanders",
-      "name": "Commanders",
-      "school": "Washington",
-      "mascot": "Commanders",
-      "rank": null,
-      "score": "0",
-      "record": "6-7-1",
-      "periods": [],
-      "id": "28",
-      "color": "#5a1414",
-      "alt_color": "#ffb612"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Daniels",
-       "line": "2219 YDS, 13 TD, 5 INT",
-       "team": "28"
-      },
-      {
-       "cat": "RUSH",
-       "name": "A. Jones Sr.",
-       "line": "172 CAR, 713 YDS, 5 TD",
-       "team": "16"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Jefferson",
-       "line": "83 REC, 983 YDS, 6 TD",
-       "team": "16"
-      }
-     ],
      "situation": "",
      "possession": "",
      "red_zone": false,
@@ -153,18 +157,13 @@
      "to_away": null,
      "progress": null,
      "venue_indoor": true,
-     "venue": "U.S. Bank Stadium",
-     "venue_id": "5239",
-     "venue_city": "Minneapolis",
-     "venue_state": "MN",
+     "venue": "Lucas Oil Stadium",
+     "venue_id": "3812",
+     "venue_city": "Indianapolis",
+     "venue_state": "IN",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "MIN -7",
-      "spread": -7.0,
-      "total": 41.5,
-      "favorite": "home"
-     }
+     "line": null,
+     "final_seen_utc": "2026-12-27T00:41:32Z"
     },
     {
      "id": "401873140",
@@ -1311,7 +1310,7 @@
       "mascot": "Bengals",
       "rank": null,
       "score": "0",
-      "record": "9-5",
+      "record": "10-5",
       "periods": [],
       "id": "4",
       "color": "#fb4f14",
@@ -1347,7 +1346,7 @@
       {
        "cat": "REC",
        "name": "J. Chase",
-       "line": "98 REC, 1297 YDS, 8 TD",
+       "line": "103 REC, 1327 YDS, 9 TD",
        "team": "4"
       }
      ],
@@ -1381,9 +1380,9 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "14:26 - 3rd",
-     "detail": "14:26",
-     "period": 3,
+     "status_short": "8:11 - 4th",
+     "detail": "8:11",
+     "period": 4,
      "start_utc": "2026-12-26T22:30Z",
      "network": "ESPN",
      "note": "68 Ventures Bowl",
@@ -1394,11 +1393,12 @@
       "school": "Central Michigan",
       "mascot": "Chippewas",
       "rank": null,
-      "score": "17",
+      "score": "24",
       "record": "6-6",
       "periods": [
        "7",
        "10",
+       "7",
        "0"
       ],
       "id": "2117",
@@ -1412,12 +1412,13 @@
       "school": "Marshall",
       "mascot": "Thundering Herd",
       "rank": null,
-      "score": "21",
+      "score": "38",
       "record": "7-5",
       "periods": [
        "7",
        "14",
-       "0"
+       "3",
+       "14"
       ],
       "id": "276",
       "color": "#00b140",
@@ -1426,34 +1427,113 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "M. Beamon",
-       "line": "6/9, 75 YDS",
-       "team": "2117"
+       "name": "Z. Turner",
+       "line": "9/14, 133 YDS, 1 TD",
+       "team": "276"
       },
       {
        "cat": "RUSH",
        "name": "T. Lester",
-       "line": "6 CAR, 101 YDS, 1 TD",
+       "line": "10 CAR, 130 YDS, 3 TD",
        "team": "276"
       },
       {
        "cat": "REC",
        "name": "X. Turner-Bradshaw",
-       "line": "3 REC, 61 YDS",
+       "line": "4 REC, 75 YDS",
        "team": "276"
       }
      ],
-     "situation": "1st & 10 at CMU 20",
-     "possession": "2117",
+     "situation": "2nd & 9 at CMU 29",
+     "possession": "276",
      "red_zone": false,
      "to_home": 2,
      "to_away": 0,
-     "progress": 0.5094444444444445,
+     "progress": 0.8636111111111111,
      "venue_indoor": false,
      "venue": "Hancock Whitney Stadium",
      "venue_id": "6526",
      "venue_city": "Mobile",
      "venue_state": "AL",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
+     "id": "401874422",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "13:28 - 2nd",
+     "detail": "13:28",
+     "period": 2,
+     "start_utc": "2026-12-27T00:30Z",
+     "network": "ABC",
+     "note": "Cactus Bowl",
+     "home": {
+      "abbr": "UCF",
+      "full": "UCF Knights",
+      "name": "UCF",
+      "school": "UCF",
+      "mascot": "Knights",
+      "rank": null,
+      "score": "7",
+      "record": "6-6",
+      "periods": [
+       "0",
+       "7"
+      ],
+      "id": "2116",
+      "color": "#000000",
+      "alt_color": "#b4a169"
+     },
+     "away": {
+      "abbr": "MINN",
+      "full": "Minnesota Golden Gophers",
+      "name": "Minnesota",
+      "school": "Minnesota",
+      "mascot": "Golden Gophers",
+      "rank": null,
+      "score": "3",
+      "record": "6-6",
+      "periods": [
+       "3",
+       "0"
+      ],
+      "id": "135",
+      "color": "#5e0a2f",
+      "alt_color": "#fab41c"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "A. Barnett III",
+       "line": "3/8, 36 YDS",
+       "team": "2116"
+      },
+      {
+       "cat": "RUSH",
+       "name": "D. Watson",
+       "line": "5 CAR, 23 YDS",
+       "team": "2116"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Derry",
+       "line": "3 REC, 46 YDS, 1 TD",
+       "team": "2116"
+      }
+     ],
+     "situation": "2nd & 10 at MINN 36",
+     "possession": "135",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 1,
+     "progress": 0.27555555555555555,
+     "venue_indoor": false,
+     "venue": "Mountain America Stadium",
+     "venue_id": "3947",
+     "venue_city": "Tempe",
+     "venue_state": "AZ",
      "venue_country": "USA",
      "line": null
     },
@@ -1708,85 +1788,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-26T23:46:31Z"
-    },
-    {
-     "id": "401874422",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/26 - 7:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-27T00:30Z",
-     "network": "ABC",
-     "note": "Cactus Bowl",
-     "home": {
-      "abbr": "UCF",
-      "full": "UCF Knights",
-      "name": "UCF",
-      "school": "UCF",
-      "mascot": "Knights",
-      "rank": null,
-      "score": "0",
-      "record": "6-6",
-      "periods": [],
-      "id": "2116",
-      "color": "#000000",
-      "alt_color": "#b4a169"
-     },
-     "away": {
-      "abbr": "MINN",
-      "full": "Minnesota Golden Gophers",
-      "name": "Minnesota",
-      "school": "Minnesota",
-      "mascot": "Golden Gophers",
-      "rank": null,
-      "score": "0",
-      "record": "6-6",
-      "periods": [],
-      "id": "135",
-      "color": "#5e0a2f",
-      "alt_color": "#fab41c"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "D. Lindsey",
-       "line": "2310 YDS, 15 TD, 7 INT",
-       "team": "135"
-      },
-      {
-       "cat": "RUSH",
-       "name": "D. Watson",
-       "line": "116 CAR, 717 YDS, 3 TD",
-       "team": "2116"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Derry",
-       "line": "61 REC, 947 YDS, 9 TD",
-       "team": "2116"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Mountain America Stadium",
-     "venue_id": "3947",
-     "venue_city": "Tempe",
-     "venue_state": "AZ",
-     "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "UCF -3.5",
-      "spread": -3.5,
-      "total": 41.5,
-      "favorite": "home"
-     }
     },
     {
      "id": "401874421",
