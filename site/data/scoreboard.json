@@ -1,100 +1,16 @@
 {
- "fetched_at": "2026-12-28T00:01:08Z",
+ "fetched_at": "2026-12-28T00:21:08Z",
  "leagues": [
   {
    "league": "NFL",
    "games": [
     {
-     "id": "401873152",
+     "id": "401873153",
      "league": "NFL",
      "state": "post",
      "completed": true,
      "status_short": "Final",
      "detail": "0:00",
-     "period": 4,
-     "start_utc": "2026-12-27T21:05Z",
-     "network": "Fox",
-     "note": "",
-     "home": {
-      "abbr": "LV",
-      "full": "Las Vegas Raiders",
-      "name": "Raiders",
-      "school": "Las Vegas",
-      "mascot": "Raiders",
-      "rank": null,
-      "score": "16",
-      "record": "6-9",
-      "periods": [
-       "3",
-       "10",
-       "3",
-       "0"
-      ],
-      "id": "13",
-      "color": "#000000",
-      "alt_color": "#a5acaf"
-     },
-     "away": {
-      "abbr": "TEN",
-      "full": "Tennessee Titans",
-      "name": "Titans",
-      "school": "Tennessee",
-      "mascot": "Titans",
-      "rank": null,
-      "score": "10",
-      "record": "3-12",
-      "periods": [
-       "0",
-       "0",
-       "3",
-       "7"
-      ],
-      "id": "10",
-      "color": "#4495d2",
-      "alt_color": "#001532"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "F. Mendoza",
-       "line": "29/35, 241 YDS",
-       "team": "13"
-      },
-      {
-       "cat": "RUSH",
-       "name": "A. Jeanty",
-       "line": "19 CAR, 101 YDS, 1 TD",
-       "team": "13"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Ridley",
-       "line": "6 REC, 101 YDS",
-       "team": "10"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": true,
-     "venue": "Allegiant Stadium",
-     "venue_id": "6501",
-     "venue_city": "Las Vegas",
-     "venue_state": "NV",
-     "venue_country": "USA",
-     "line": null,
-     "final_seen_utc": "2026-12-28T00:01:08Z"
-    },
-    {
-     "id": "401873153",
-     "league": "NFL",
-     "state": "in",
-     "completed": false,
-     "status_short": "3:32 - 4th",
-     "detail": "3:32",
      "period": 4,
      "start_utc": "2026-12-27T21:25Z",
      "network": "CBS",
@@ -107,7 +23,7 @@
       "mascot": "Chiefs",
       "rank": null,
       "score": "20",
-      "record": "9-5",
+      "record": "10-5",
       "periods": [
        "0",
        "6",
@@ -126,7 +42,7 @@
       "mascot": "49ers",
       "rank": null,
       "score": "9",
-      "record": "13-1",
+      "record": "13-2",
       "periods": [
        "3",
        "3",
@@ -140,9 +56,9 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "P. Mahomes",
-       "line": "23/35, 196 YDS, 2 TD, 1 INT",
-       "team": "12"
+       "name": "B. Purdy",
+       "line": "20/33, 206 YDS, 2 INT",
+       "team": "25"
       },
       {
        "cat": "RUSH",
@@ -157,19 +73,20 @@
        "team": "25"
       }
      ],
-     "situation": "4th & 1 at SF 16",
-     "possession": "12",
-     "red_zone": true,
-     "to_home": 3,
-     "to_away": 0,
-     "progress": 0.9411111111111111,
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Arrowhead Stadium",
      "venue_id": "3622",
      "venue_city": "Kansas City",
      "venue_state": "MO",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-28T00:21:08Z"
     },
     {
      "id": "401873146",
@@ -676,6 +593,90 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-27T21:35:48Z"
+    },
+    {
+     "id": "401873152",
+     "league": "NFL",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-27T21:05Z",
+     "network": "Fox",
+     "note": "",
+     "home": {
+      "abbr": "LV",
+      "full": "Las Vegas Raiders",
+      "name": "Raiders",
+      "school": "Las Vegas",
+      "mascot": "Raiders",
+      "rank": null,
+      "score": "16",
+      "record": "6-9",
+      "periods": [
+       "3",
+       "10",
+       "3",
+       "0"
+      ],
+      "id": "13",
+      "color": "#000000",
+      "alt_color": "#a5acaf"
+     },
+     "away": {
+      "abbr": "TEN",
+      "full": "Tennessee Titans",
+      "name": "Titans",
+      "school": "Tennessee",
+      "mascot": "Titans",
+      "rank": null,
+      "score": "10",
+      "record": "3-12",
+      "periods": [
+       "0",
+       "0",
+       "3",
+       "7"
+      ],
+      "id": "10",
+      "color": "#4495d2",
+      "alt_color": "#001532"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "F. Mendoza",
+       "line": "29/35, 241 YDS",
+       "team": "13"
+      },
+      {
+       "cat": "RUSH",
+       "name": "A. Jeanty",
+       "line": "19 CAR, 101 YDS, 1 TD",
+       "team": "13"
+      },
+      {
+       "cat": "REC",
+       "name": "C. Ridley",
+       "line": "6 REC, 101 YDS",
+       "team": "10"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": true,
+     "venue": "Allegiant Stadium",
+     "venue_id": "6501",
+     "venue_city": "Las Vegas",
+     "venue_state": "NV",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2026-12-28T00:01:08Z"
     },
     {
      "id": "401873154",
@@ -1530,7 +1531,7 @@
       "mascot": "Chiefs",
       "rank": null,
       "score": "0",
-      "record": "9-5",
+      "record": "10-5",
       "periods": [],
       "id": "12",
       "color": "#e31837",
