@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T20:51:07Z",
+ "fetched_at": "2026-12-28T00:00:56Z",
  "source": "ESPN NFL scoreboard",
  "weeks": [
   {
@@ -183,10 +183,10 @@
      "id": "401873146",
      "venue_id": "5348",
      "venue_indoor": true,
-     "state": "in",
-     "completed": false,
-     "status": "3:37 - 4th",
-     "away_score": "23",
+     "state": "post",
+     "completed": true,
+     "status": "Final",
+     "away_score": "26",
      "home_score": "9"
     },
     {
@@ -209,10 +209,10 @@
      "id": "401873150",
      "venue_id": "3948",
      "venue_indoor": false,
-     "state": "in",
-     "completed": false,
-     "status": "2:00 - 4th",
-     "away_score": "19",
+     "state": "post",
+     "completed": true,
+     "status": "Final",
+     "away_score": "22",
      "home_score": "20"
     },
     {
@@ -235,11 +235,11 @@
      "id": "401873148",
      "venue_id": "3493",
      "venue_indoor": true,
-     "state": "in",
-     "completed": false,
-     "status": "8:37 - 4th",
+     "state": "post",
+     "completed": true,
+     "status": "Final",
      "away_score": "16",
-     "home_score": "38"
+     "home_score": "41"
     },
     {
      "league": "NFL",
@@ -261,9 +261,9 @@
      "id": "401873151",
      "venue_id": "3839",
      "venue_indoor": false,
-     "state": "in",
-     "completed": false,
-     "status": "2:28 - 4th",
+     "state": "post",
+     "completed": true,
+     "status": "Final",
      "away_score": "0",
      "home_score": "34"
     },
@@ -287,9 +287,9 @@
      "id": "401873144",
      "venue_id": "3752",
      "venue_indoor": false,
-     "state": "in",
-     "completed": false,
-     "status": "5:03 - 4th",
+     "state": "post",
+     "completed": true,
+     "status": "Final",
      "away_score": "16",
      "home_score": "6"
     },
@@ -313,11 +313,11 @@
      "id": "401873149",
      "venue_id": "3814",
      "venue_indoor": false,
-     "state": "in",
-     "completed": false,
-     "status": "2:12 - 4th",
-     "away_score": "13",
-     "home_score": "20"
+     "state": "post",
+     "completed": true,
+     "status": "Final/OT",
+     "away_score": "20",
+     "home_score": "23"
     },
     {
      "league": "NFL",
@@ -339,11 +339,11 @@
      "id": "401873152",
      "venue_id": "6501",
      "venue_indoor": true,
-     "state": "pre",
-     "completed": false,
-     "status": "12/27 - 4:05 PM EST",
-     "away_score": "0",
-     "home_score": "0"
+     "state": "post",
+     "completed": true,
+     "status": "Final",
+     "away_score": "10",
+     "home_score": "16"
     },
     {
      "league": "NFL",
@@ -365,11 +365,11 @@
      "id": "401873153",
      "venue_id": "3622",
      "venue_indoor": false,
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status": "12/27 - 4:25 PM EST",
-     "away_score": "0",
-     "home_score": "0"
+     "status": "3:32 - 4th",
+     "away_score": "9",
+     "home_score": "20"
     },
     {
      "league": "NFL",
@@ -1415,6 +1415,11 @@
        "name": "ESPN",
        "market": "National",
        "type": "TV"
+      },
+      {
+       "name": "ERADM",
+       "market": "National",
+       "type": "Radio"
       }
      ],
      "id": "401874428",
