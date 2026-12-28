@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T20:40:29Z",
+ "fetched_at": "2026-12-28T22:10:29Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1971,9 +1971,9 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "BUF -15.5",
-      "spread": 15.5,
-      "total": 44.5,
+      "detail": "BUF -16.5",
+      "spread": 16.5,
+      "total": 43.5,
       "favorite": "away"
      }
     },
@@ -2538,11 +2538,11 @@
     {
      "id": "401874423",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "Halftime",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
      "detail": "0:00",
-     "period": 2,
+     "period": 4,
      "start_utc": "2026-12-28T19:00Z",
      "network": "ESPN",
      "note": "Freedom Mortgage Military Bowl",
@@ -2553,11 +2553,13 @@
       "school": "Virginia Tech",
       "mascot": "Hokies",
       "rank": null,
-      "score": "12",
-      "record": "6-6",
+      "score": "18",
+      "record": "6-7",
       "periods": [
        "7",
-       "5"
+       "5",
+       "0",
+       "6"
       ],
       "id": "259",
       "color": "#6a2c3e",
@@ -2570,11 +2572,13 @@
       "school": "Army",
       "mascot": "Black Knights",
       "rank": null,
-      "score": "27",
-      "record": "7-5",
+      "score": "34",
+      "record": "8-5",
       "periods": [
        "7",
-       "20"
+       "20",
+       "7",
+       "0"
       ],
       "id": "349",
       "color": "#000000",
@@ -2584,35 +2588,36 @@
       {
        "cat": "PASS",
        "name": "E. Grunkemeyer",
-       "line": "5/7, 40 YDS, 1 INT",
+       "line": "6/10, 52 YDS, 1 INT",
        "team": "259"
       },
       {
        "cat": "RUSH",
        "name": "J. Overton Jr.",
-       "line": "12 CAR, 114 YDS, 1 TD",
+       "line": "21 CAR, 153 YDS, 1 TD",
        "team": "259"
       },
       {
        "cat": "REC",
-       "name": "L. Reynolds",
-       "line": "1 REC, 17 YDS",
-       "team": "259"
+       "name": "Z. Mundell",
+       "line": "2 REC, 27 YDS, 1 TD",
+       "team": "349"
       }
      ],
      "situation": "",
      "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 1,
-     "progress": 0.5,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Navy-Marine Corps Memorial Stadium",
      "venue_id": "3852",
      "venue_city": "Annapolis",
      "venue_state": "MD",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-28T22:10:29Z"
     },
     {
      "id": "401915453",
@@ -5754,10 +5759,10 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "USC -1.5",
-      "spread": 1.5,
-      "total": 65.5,
-      "favorite": "away"
+      "detail": "MISS -1.5",
+      "spread": -1.5,
+      "total": 66.5,
+      "favorite": "home"
      }
     },
     {
