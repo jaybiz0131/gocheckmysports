@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T19:00:01Z",
+ "fetched_at": "2026-12-28T19:05:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2538,11 +2538,11 @@
     {
      "id": "401874423",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/28 - 2:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "14:01 - 1st",
+     "detail": "14:01",
+     "period": 1,
      "start_utc": "2026-12-28T19:00Z",
      "network": "ESPN",
      "note": "Freedom Mortgage Military Bowl",
@@ -2555,7 +2555,9 @@
       "rank": null,
       "score": "0",
       "record": "6-6",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "259",
       "color": "#6a2c3e",
       "alt_color": "#cf4520"
@@ -2569,7 +2571,9 @@
       "rank": null,
       "score": "0",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "349",
       "color": "#000000",
       "alt_color": "#d3bc8d"
@@ -2578,41 +2582,35 @@
       {
        "cat": "PASS",
        "name": "E. Grunkemeyer",
-       "line": "3090 YDS, 23 TD, 7 INT",
+       "line": "2/2, 6 YDS",
        "team": "259"
       },
       {
        "cat": "RUSH",
-       "name": "C. Hellums",
-       "line": "236 CAR, 1107 YDS, 20 TD",
-       "team": "349"
+       "name": "E. Grunkemeyer",
+       "line": "1 CAR, 3 YDS",
+       "team": "259"
       },
       {
        "cat": "REC",
        "name": "Q. Brown",
-       "line": "78 REC, 939 YDS, 6 TD",
+       "line": "2 REC, 6 YDS",
        "team": "259"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "4th & 1 at VT 34",
+     "possession": "259",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": false,
      "venue": "Navy-Marine Corps Memorial Stadium",
      "venue_id": "3852",
      "venue_city": "Annapolis",
      "venue_state": "MD",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "ARMY -5.5",
-      "spread": 5.5,
-      "total": 38.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401915453",
