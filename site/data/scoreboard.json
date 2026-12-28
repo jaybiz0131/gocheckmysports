@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T22:10:29Z",
+ "fetched_at": "2026-12-28T22:20:29Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2368,7 +2368,7 @@
       "provider": "DraftKings",
       "detail": "CHI -4.5",
       "spread": -4.5,
-      "total": 50.5,
+      "total": 51.5,
       "favorite": "home"
      }
     },
@@ -2536,6 +2536,83 @@
    "league": "CFB",
    "games": [
     {
+     "id": "401915453",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "10:12 - 1st",
+     "detail": "10:12",
+     "period": 1,
+     "start_utc": "2026-12-28T22:00Z",
+     "network": "CW",
+     "note": "The Onion Holiday Bowl",
+     "home": {
+      "abbr": "ARIZ",
+      "full": "Arizona Wildcats",
+      "name": "Arizona",
+      "school": "Arizona",
+      "mascot": "Wildcats",
+      "rank": 16,
+      "score": "0",
+      "record": "9-3",
+      "periods": [
+       "0"
+      ],
+      "id": "12",
+      "color": "#cc0033",
+      "alt_color": "#003366"
+     },
+     "away": {
+      "abbr": "DUKE",
+      "full": "Duke Blue Devils",
+      "name": "Duke",
+      "school": "Duke",
+      "mascot": "Blue Devils",
+      "rank": null,
+      "score": "0",
+      "record": "7-5",
+      "periods": [
+       "0"
+      ],
+      "id": "150",
+      "color": "#00539b",
+      "alt_color": "#ffffff"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "D. Mahan",
+       "line": "2/2, 13 YDS",
+       "team": "150"
+      },
+      {
+       "cat": "RUSH",
+       "name": "N. Sheppard",
+       "line": "3 CAR, 25 YDS",
+       "team": "150"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Burton",
+       "line": "1 REC, 9 YDS",
+       "team": "150"
+      }
+     ],
+     "situation": "3rd & 12 at ARIZ 15",
+     "possession": "150",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.07999999999999999,
+     "venue_indoor": false,
+     "venue": "Snapdragon Stadium",
+     "venue_id": "7311",
+     "venue_city": "San Diego",
+     "venue_state": "CA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401874423",
      "league": "CFB",
      "state": "post",
@@ -2618,85 +2695,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-28T22:10:29Z"
-    },
-    {
-     "id": "401915453",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "12/28 - 5:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2026-12-28T22:00Z",
-     "network": "CW",
-     "note": "The Onion Holiday Bowl",
-     "home": {
-      "abbr": "ARIZ",
-      "full": "Arizona Wildcats",
-      "name": "Arizona",
-      "school": "Arizona",
-      "mascot": "Wildcats",
-      "rank": 16,
-      "score": "0",
-      "record": "9-3",
-      "periods": [],
-      "id": "12",
-      "color": "#cc0033",
-      "alt_color": "#003366"
-     },
-     "away": {
-      "abbr": "DUKE",
-      "full": "Duke Blue Devils",
-      "name": "Duke",
-      "school": "Duke",
-      "mascot": "Blue Devils",
-      "rank": null,
-      "score": "0",
-      "record": "7-5",
-      "periods": [],
-      "id": "150",
-      "color": "#00539b",
-      "alt_color": "#ffffff"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "N. Fifita",
-       "line": "3705 YDS, 29 TD, 6 INT",
-       "team": "12"
-      },
-      {
-       "cat": "RUSH",
-       "name": "N. Sheppard",
-       "line": "248 CAR, 1508 YDS, 21 TD",
-       "team": "150"
-      },
-      {
-       "cat": "REC",
-       "name": "I. Mizell",
-       "line": "56 REC, 1033 YDS, 10 TD",
-       "team": "12"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Snapdragon Stadium",
-     "venue_id": "7311",
-     "venue_city": "San Diego",
-     "venue_state": "CA",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "ARIZ -12.5",
-      "spread": -12.5,
-      "total": 50.5,
-      "favorite": "home"
-     }
     },
     {
      "id": "401874421",
@@ -5129,7 +5127,7 @@
       "provider": "DraftKings",
       "detail": "SC -14",
       "spread": -14.0,
-      "total": 46.5,
+      "total": 47.5,
       "favorite": "home"
      }
     },
