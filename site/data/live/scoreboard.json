@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T22:51:29Z",
+ "fetched_at": "2026-12-29T22:56:30Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1897,8 +1897,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "PIT -1.5",
-      "spread": 1.5,
+      "detail": "PIT -2.5",
+      "spread": 2.5,
       "total": 37.5,
       "favorite": "away"
      }
@@ -2620,6 +2620,83 @@
    "league": "CFB",
    "games": [
     {
+     "id": "401874425",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "7:25 - 1st",
+     "detail": "7:25",
+     "period": 1,
+     "start_utc": "2026-12-29T22:30Z",
+     "network": "ESPN2",
+     "note": "Pop-Tarts Bowl",
+     "home": {
+      "abbr": "CLEM",
+      "full": "Clemson Tigers",
+      "name": "Clemson",
+      "school": "Clemson",
+      "mascot": "Tigers",
+      "rank": null,
+      "score": "0",
+      "record": "8-4",
+      "periods": [
+       "0"
+      ],
+      "id": "228",
+      "color": "#f56600",
+      "alt_color": "#ffffff"
+     },
+     "away": {
+      "abbr": "OKST",
+      "full": "Oklahoma State Cowboys",
+      "name": "Oklahoma St",
+      "school": "Oklahoma State",
+      "mascot": "Cowboys",
+      "rank": null,
+      "score": "7",
+      "record": "8-4",
+      "periods": [
+       "7"
+      ],
+      "id": "197",
+      "color": "#fe5c00",
+      "alt_color": "#000000"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "B. Vehrs",
+       "line": "3/5, 15 YDS",
+       "team": "197"
+      },
+      {
+       "cat": "RUSH",
+       "name": "C. Hawkins",
+       "line": "3 CAR, 20 YDS, 1 TD",
+       "team": "197"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Bowick",
+       "line": "2 REC, 17 YDS",
+       "team": "197"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.12638888888888888,
+     "venue_indoor": false,
+     "venue": "Camping World Stadium",
+     "venue_id": "4013",
+     "venue_city": "Orlando",
+     "venue_state": "FL",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401874424",
      "league": "CFB",
      "state": "post",
@@ -2702,83 +2779,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-29T22:46:30Z"
-    },
-    {
-     "id": "401874425",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "8:56 - 1st",
-     "detail": "8:56",
-     "period": 1,
-     "start_utc": "2026-12-29T22:30Z",
-     "network": "ESPN2",
-     "note": "Pop-Tarts Bowl",
-     "home": {
-      "abbr": "CLEM",
-      "full": "Clemson Tigers",
-      "name": "Clemson",
-      "school": "Clemson",
-      "mascot": "Tigers",
-      "rank": null,
-      "score": "0",
-      "record": "8-4",
-      "periods": [
-       "0"
-      ],
-      "id": "228",
-      "color": "#f56600",
-      "alt_color": "#ffffff"
-     },
-     "away": {
-      "abbr": "OKST",
-      "full": "Oklahoma State Cowboys",
-      "name": "Oklahoma St",
-      "school": "Oklahoma State",
-      "mascot": "Cowboys",
-      "rank": null,
-      "score": "0",
-      "record": "8-4",
-      "periods": [
-       "0"
-      ],
-      "id": "197",
-      "color": "#fe5c00",
-      "alt_color": "#000000"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "B. Vehrs",
-       "line": "3/5, 15 YDS",
-       "team": "197"
-      },
-      {
-       "cat": "RUSH",
-       "name": "C. Hawkins",
-       "line": "2 CAR, 14 YDS",
-       "team": "197"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Bowick",
-       "line": "2 REC, 17 YDS",
-       "team": "197"
-      }
-     ],
-     "situation": "2nd & 9 at CLEM 20",
-     "possession": "228",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.10111111111111112,
-     "venue_indoor": false,
-     "venue": "Camping World Stadium",
-     "venue_id": "4013",
-     "venue_city": "Orlando",
-     "venue_state": "FL",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401874426",
@@ -5616,7 +5616,7 @@
       "provider": "Draft Kings",
       "detail": "UTAH -1.5",
       "spread": -1.5,
-      "total": 62.5,
+      "total": 63.5,
       "favorite": "home"
      }
     },
