@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T01:45:54Z",
+ "fetched_at": "2026-12-29T02:45:53Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "15:00 - 2nd",
-     "detail": "15:00",
+     "status_short": "Halftime",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2026-12-29T01:15Z",
      "network": "ESPN",
@@ -22,11 +22,11 @@
       "school": "Detroit",
       "mascot": "Lions",
       "rank": null,
-      "score": "0",
+      "score": "14",
       "record": "11-3",
       "periods": [
        "0",
-       "0"
+       "14"
       ],
       "id": "8",
       "color": "#0076b6",
@@ -42,6 +42,7 @@
       "score": "0",
       "record": "8-5-1",
       "periods": [
+       "0",
        "0"
       ],
       "id": "19",
@@ -52,28 +53,28 @@
       {
        "cat": "PASS",
        "name": "J. Goff",
-       "line": "6/8, 37 YDS",
+       "line": "13/17, 159 YDS, 1 TD",
        "team": "8"
       },
       {
        "cat": "RUSH",
        "name": "J. Gibbs",
-       "line": "6 CAR, 24 YDS",
+       "line": "11 CAR, 55 YDS, 1 TD",
        "team": "8"
       },
       {
        "cat": "REC",
-       "name": "S. LaPorta",
-       "line": "2 REC, 15 YDS",
+       "name": "A. St. Brown",
+       "line": "3 REC, 70 YDS",
        "team": "8"
       }
      ],
-     "situation": "3rd & 9 at 50",
-     "possession": "8",
-     "red_zone": false,
+     "situation": "",
+     "possession": "",
+     "red_zone": true,
      "to_home": 3,
-     "to_away": 2,
-     "progress": 0.25,
+     "to_away": 3,
+     "progress": 0.5,
      "venue_indoor": true,
      "venue": "Ford Field",
      "venue_id": "3727",
@@ -2207,8 +2208,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "SEA -3",
-      "spread": 3.0,
+      "detail": "SEA -3.5",
+      "spread": 3.5,
       "total": 45.5,
       "favorite": "away"
      }
@@ -5133,7 +5134,7 @@
       "provider": "Draft Kings",
       "detail": "SC -14",
       "spread": -14.0,
-      "total": 46.5,
+      "total": 47.5,
       "favorite": "home"
      }
     },
