@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T22:41:30Z",
+ "fetched_at": "2026-12-29T22:46:30Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2622,10 +2622,10 @@
     {
      "id": "401874424",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:56 - 4th",
-     "detail": "1:56",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2026-12-29T19:00Z",
      "network": "ESPN",
@@ -2638,7 +2638,7 @@
       "mascot": "Gamecocks",
       "rank": null,
       "score": "35",
-      "record": "6-6",
+      "record": "7-6",
       "periods": [
        "7",
        "14",
@@ -2657,7 +2657,7 @@
       "mascot": "Pirates",
       "rank": null,
       "score": "27",
-      "record": "7-5",
+      "record": "7-6",
       "periods": [
        "21",
        "3",
@@ -2671,14 +2671,14 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "L. Sellers",
-       "line": "20/31, 258 YDS, 1 TD, 2 INT",
-       "team": "2579"
+       "name": "M. Griffis",
+       "line": "18/34, 301 YDS, 1 TD",
+       "team": "151"
       },
       {
        "cat": "RUSH",
        "name": "T. Engleman Jr.",
-       "line": "21 CAR, 96 YDS, 1 TD",
+       "line": "22 CAR, 96 YDS, 1 TD",
        "team": "151"
       },
       {
@@ -2688,27 +2688,28 @@
        "team": "151"
       }
      ],
-     "situation": "2nd & 10 at ECU 36",
-     "possession": "151",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 0,
-     "progress": 0.9677777777777778,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Protective Stadium",
      "venue_id": "7221",
      "venue_city": "Birmingham",
      "venue_state": "AL",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-29T22:46:30Z"
     },
     {
      "id": "401874425",
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "12:19 - 1st",
-     "detail": "12:19",
+     "status_short": "10:45 - 1st",
+     "detail": "10:45",
      "period": 1,
      "start_utc": "2026-12-29T22:30Z",
      "network": "ESPN2",
@@ -2749,13 +2750,13 @@
       {
        "cat": "PASS",
        "name": "B. Vehrs",
-       "line": "2/2, 17 YDS",
+       "line": "3/5, 15 YDS",
        "team": "197"
       },
       {
        "cat": "RUSH",
        "name": "C. Hawkins",
-       "line": "1 CAR, 5 YDS",
+       "line": "2 CAR, 14 YDS",
        "team": "197"
       },
       {
@@ -2765,12 +2766,12 @@
        "team": "197"
       }
      ],
-     "situation": "3rd & 7 at CLEM 49",
-     "possession": "197",
+     "situation": "",
+     "possession": "228",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.04472222222222222,
+     "progress": 0.07083333333333333,
      "venue_indoor": false,
      "venue": "Camping World Stadium",
      "venue_id": "4013",
@@ -5534,8 +5535,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "UK -2.5",
-      "spread": -2.5,
+      "detail": "UK -1.5",
+      "spread": -1.5,
       "total": 42.5,
       "favorite": "home"
      }
