@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T19:00:59Z",
+ "fetched_at": "2026-12-29T19:06:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2622,11 +2622,11 @@
     {
      "id": "401874424",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/29 - 2:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "13:48 - 1st",
+     "detail": "13:48",
+     "period": 1,
      "start_utc": "2026-12-29T19:00Z",
      "network": "ESPN",
      "note": "JLab Birmingham Bowl",
@@ -2639,7 +2639,9 @@
       "rank": null,
       "score": "0",
       "record": "6-6",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2579",
       "color": "#73000a",
       "alt_color": "#000000"
@@ -2653,7 +2655,9 @@
       "rank": null,
       "score": "0",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "151",
       "color": "#582c83",
       "alt_color": "#ffc72c"
@@ -2662,41 +2666,35 @@
       {
        "cat": "PASS",
        "name": "L. Sellers",
-       "line": "2312 YDS, 18 TD, 8 INT",
+       "line": "2/2, 12 YDS",
        "team": "2579"
       },
       {
        "cat": "RUSH",
-       "name": "T. Engleman Jr.",
-       "line": "142 CAR, 855 YDS, 5 TD",
-       "team": "151"
+       "name": "J. Coleman",
+       "line": "2 CAR, 2 YDS",
+       "team": "2579"
       },
       {
        "cat": "REC",
-       "name": "M. Bennett Jr.",
-       "line": "47 REC, 604 YDS, 5 TD",
+       "name": "D. Black",
+       "line": "1 REC, 10 YDS",
        "team": "2579"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at SC 34",
+     "possession": "151",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": false,
      "venue": "Protective Stadium",
      "venue_id": "7221",
      "venue_city": "Birmingham",
      "venue_state": "AL",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "SC -14.5",
-      "spread": -14.5,
-      "total": 48.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874425",
