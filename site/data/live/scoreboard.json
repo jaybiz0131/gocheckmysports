@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T16:31:33Z",
+ "fetched_at": "2026-12-30T16:36:33Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1276,11 +1276,11 @@
     {
      "id": "401874427",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/30 - 11:30 AM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "13:22 - 1st",
+     "detail": "13:22",
+     "period": 1,
      "start_utc": "2026-12-30T16:30Z",
      "network": "ESPN",
      "note": "TaxSlayer Gator Bowl",
@@ -1293,7 +1293,9 @@
       "rank": 23,
       "score": "0",
       "record": "8-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2",
       "color": "#002b5c",
       "alt_color": "#f26522"
@@ -1307,7 +1309,9 @@
       "rank": null,
       "score": "0",
       "record": "8-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "97",
       "color": "#c9001f",
       "alt_color": "#ffffff"
@@ -1315,42 +1319,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "L. Kienholz",
-       "line": "2889 YDS, 21 TD, 4 INT",
-       "team": "97"
+       "name": "B. Brown",
+       "line": "1/2, 18 YDS",
+       "team": "2"
       },
       {
        "cat": "RUSH",
-       "name": "I. Brown",
-       "line": "120 CAR, 834 YDS, 8 TD",
-       "team": "97"
+       "name": "J. Cobb",
+       "line": "1 CAR, 22 YDS",
+       "team": "2"
       },
       {
        "cat": "REC",
-       "name": "T. Richardson",
-       "line": "61 REC, 855 YDS, 6 TD",
-       "team": "97"
+       "name": "K. Singleton",
+       "line": "1 REC, 18 YDS",
+       "team": "2"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at LOU 26",
+     "possession": "97",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02722222222222223,
      "venue_indoor": false,
      "venue": "EverBank Stadium",
      "venue_id": "3712",
      "venue_city": "Jacksonville",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "AUB -14.5",
-      "spread": -14.5,
-      "total": 52.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874428",
@@ -1427,7 +1425,7 @@
       "provider": "DraftKings",
       "detail": "UK -1.5",
       "spread": -1.5,
-      "total": 43.5,
+      "total": 44.5,
       "favorite": "home"
      }
     },
