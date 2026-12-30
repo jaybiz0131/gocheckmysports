@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T02:02:05Z",
+ "fetched_at": "2026-12-30T02:07:05Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2624,8 +2624,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "1:58 - 4th",
-     "detail": "1:58",
+     "status_short": "1:10 - 4th",
+     "detail": "1:10",
      "period": 4,
      "start_utc": "2026-12-29T22:30Z",
      "network": "ESPN",
@@ -2688,12 +2688,12 @@
        "team": "228"
       }
      ],
-     "situation": "",
-     "possession": "228",
+     "situation": "1st & 10 at OKST 27",
+     "possession": "197",
      "red_zone": false,
-     "to_home": 2,
+     "to_home": 1,
      "to_away": 0,
-     "progress": 0.9672222222222222,
+     "progress": 0.9805555555555556,
      "venue_indoor": false,
      "venue": "Camping World Stadium",
      "venue_id": "4013",
@@ -2789,11 +2789,11 @@
     {
      "id": "401874426",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/29 - 9:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "14:53 - 1st",
+     "detail": "14:53",
+     "period": 1,
      "start_utc": "2026-12-30T02:00Z",
      "network": "ESPN",
      "note": "Valero Alamo Bowl",
@@ -2806,7 +2806,9 @@
       "rank": 17,
       "score": "0",
       "record": "8-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2483",
       "color": "#00934b",
       "alt_color": "#fff41b"
@@ -2820,50 +2822,27 @@
       "rank": 18,
       "score": "0",
       "record": "9-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "248",
       "color": "#c8102e",
       "alt_color": "#ffffff"
      },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "C. Weigman",
-       "line": "2552 YDS, 25 TD, 3 INT",
-       "team": "248"
-      },
-      {
-       "cat": "RUSH",
-       "name": "M. Hughes",
-       "line": "187 CAR, 963 YDS, 9 TD",
-       "team": "248"
-      },
-      {
-       "cat": "REC",
-       "name": "A. Thomas",
-       "line": "66 REC, 932 YDS, 10 TD",
-       "team": "248"
-      }
-     ],
-     "situation": "",
+     "leaders": [],
+     "situation": "1st & 10 at ORE 25",
      "possession": "",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": true,
      "venue": "Alamodome",
      "venue_id": "3604",
      "venue_city": "San Antonio",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "ORE -6.5",
-      "spread": -6.5,
-      "total": 60.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874421",
