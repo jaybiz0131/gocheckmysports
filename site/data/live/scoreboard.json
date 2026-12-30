@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T20:01:33Z",
+ "fetched_at": "2026-12-30T20:06:32Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1360,11 +1360,11 @@
     {
      "id": "401874428",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/30 - 3:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "14:15 - 1st",
+     "detail": "14:15",
+     "period": 1,
      "start_utc": "2026-12-30T20:00Z",
      "network": "ESPN",
      "note": "Liberty Mutual Music City Bowl",
@@ -1377,7 +1377,9 @@
       "rank": 24,
       "score": "0",
       "record": "8-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "96",
       "color": "#0033a0",
       "alt_color": "#ffffff"
@@ -1391,7 +1393,9 @@
       "rank": null,
       "score": "0",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "213",
       "color": "#061440",
       "alt_color": "#ffffff"
@@ -1399,42 +1403,30 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "R. Becht",
-       "line": "2635 YDS, 21 TD, 6 INT",
-       "team": "213"
+       "name": "M. Ponatoski",
+       "line": "2, 0 YDS",
+       "team": "96"
       },
       {
        "cat": "RUSH",
-       "name": "C. Hansen",
-       "line": "115 CAR, 619 YDS, 7 TD",
-       "team": "213"
-      },
-      {
-       "cat": "REC",
-       "name": "C. Sowell",
-       "line": "48 REC, 799 YDS, 6 TD",
-       "team": "213"
+       "name": "J. Barnes",
+       "line": "1 CAR, 6 YDS",
+       "team": "96"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "4th & 4 at UK 23",
+     "possession": "96",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.02,
      "venue_indoor": false,
      "venue": "Nissan Stadium",
      "venue_id": "3810",
      "venue_city": "Nashville",
      "venue_state": "TN",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "UK -3",
-      "spread": -3.0,
-      "total": 44.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874299",
@@ -1509,10 +1501,10 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "UTAH -1.5",
-      "spread": -1.5,
+      "detail": "MIA -1.5",
+      "spread": 1.5,
       "total": 61.5,
-      "favorite": "home"
+      "favorite": "away"
      }
     },
     {
