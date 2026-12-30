@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T02:07:05Z",
+ "fetched_at": "2026-12-30T02:12:05Z",
  "leagues": [
   {
    "league": "NFL",
@@ -2620,85 +2620,79 @@
    "league": "CFB",
    "games": [
     {
-     "id": "401874425",
+     "id": "401874426",
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "1:10 - 4th",
-     "detail": "1:10",
-     "period": 4,
-     "start_utc": "2026-12-29T22:30Z",
+     "status_short": "12:25 - 1st",
+     "detail": "12:25",
+     "period": 1,
+     "start_utc": "2026-12-30T02:00Z",
      "network": "ESPN",
-     "note": "Pop-Tarts Bowl",
+     "note": "Valero Alamo Bowl",
      "home": {
-      "abbr": "CLEM",
-      "full": "Clemson Tigers",
-      "name": "Clemson",
-      "school": "Clemson",
-      "mascot": "Tigers",
-      "rank": null,
-      "score": "21",
+      "abbr": "ORE",
+      "full": "Oregon Ducks",
+      "name": "Oregon",
+      "school": "Oregon",
+      "mascot": "Ducks",
+      "rank": 17,
+      "score": "0",
       "record": "8-4",
       "periods": [
-       "0",
-       "10",
-       "3",
-       "8"
+       "0"
       ],
-      "id": "228",
-      "color": "#f56600",
-      "alt_color": "#ffffff"
+      "id": "2483",
+      "color": "#00934b",
+      "alt_color": "#fff41b"
      },
      "away": {
-      "abbr": "OKST",
-      "full": "Oklahoma State Cowboys",
-      "name": "Oklahoma St",
-      "school": "Oklahoma State",
-      "mascot": "Cowboys",
-      "rank": null,
-      "score": "44",
-      "record": "8-4",
+      "abbr": "HOU",
+      "full": "Houston Cougars",
+      "name": "Houston",
+      "school": "Houston",
+      "mascot": "Cougars",
+      "rank": 18,
+      "score": "0",
+      "record": "9-3",
       "periods": [
-       "7",
-       "17",
-       "10",
-       "10"
+       "0"
       ],
-      "id": "197",
-      "color": "#fe5c00",
-      "alt_color": "#000000"
+      "id": "248",
+      "color": "#c8102e",
+      "alt_color": "#ffffff"
      },
      "leaders": [
       {
        "cat": "PASS",
-       "name": "B. Vehrs",
-       "line": "18/27, 168 YDS, 2 TD",
-       "team": "197"
+       "name": "D. Raiola",
+       "line": "3/3, 20 YDS",
+       "team": "2483"
       },
       {
        "cat": "RUSH",
-       "name": "C. Hawkins",
-       "line": "19 CAR, 137 YDS, 2 TD",
-       "team": "197"
+       "name": "D. Hill Jr.",
+       "line": "2 CAR, 10 YDS",
+       "team": "2483"
       },
       {
        "cat": "REC",
-       "name": "B. Wesco Jr.",
-       "line": "6 REC, 99 YDS",
-       "team": "228"
+       "name": "J. McClellan",
+       "line": "2 REC, 15 YDS",
+       "team": "2483"
       }
      ],
-     "situation": "1st & 10 at OKST 27",
-     "possession": "197",
+     "situation": "2nd & 9 at HOU 47",
+     "possession": "2483",
      "red_zone": false,
-     "to_home": 1,
-     "to_away": 0,
-     "progress": 0.9805555555555556,
-     "venue_indoor": false,
-     "venue": "Camping World Stadium",
-     "venue_id": "4013",
-     "venue_city": "Orlando",
-     "venue_state": "FL",
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.04305555555555557,
+     "venue_indoor": true,
+     "venue": "Alamodome",
+     "venue_id": "3604",
+     "venue_city": "San Antonio",
+     "venue_state": "TX",
      "venue_country": "USA",
      "line": null
     },
@@ -2787,62 +2781,88 @@
      "final_seen_utc": "2026-12-29T22:46:30Z"
     },
     {
-     "id": "401874426",
+     "id": "401874425",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "14:53 - 1st",
-     "detail": "14:53",
-     "period": 1,
-     "start_utc": "2026-12-30T02:00Z",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-29T22:30Z",
      "network": "ESPN",
-     "note": "Valero Alamo Bowl",
+     "note": "Pop-Tarts Bowl",
      "home": {
-      "abbr": "ORE",
-      "full": "Oregon Ducks",
-      "name": "Oregon",
-      "school": "Oregon",
-      "mascot": "Ducks",
-      "rank": 17,
-      "score": "0",
-      "record": "8-4",
+      "abbr": "CLEM",
+      "full": "Clemson Tigers",
+      "name": "Clemson",
+      "school": "Clemson",
+      "mascot": "Tigers",
+      "rank": null,
+      "score": "21",
+      "record": "8-5",
       "periods": [
-       "0"
+       "0",
+       "10",
+       "3",
+       "8"
       ],
-      "id": "2483",
-      "color": "#00934b",
-      "alt_color": "#fff41b"
-     },
-     "away": {
-      "abbr": "HOU",
-      "full": "Houston Cougars",
-      "name": "Houston",
-      "school": "Houston",
-      "mascot": "Cougars",
-      "rank": 18,
-      "score": "0",
-      "record": "9-3",
-      "periods": [
-       "0"
-      ],
-      "id": "248",
-      "color": "#c8102e",
+      "id": "228",
+      "color": "#f56600",
       "alt_color": "#ffffff"
      },
-     "leaders": [],
-     "situation": "1st & 10 at ORE 25",
+     "away": {
+      "abbr": "OKST",
+      "full": "Oklahoma State Cowboys",
+      "name": "Oklahoma St",
+      "school": "Oklahoma State",
+      "mascot": "Cowboys",
+      "rank": null,
+      "score": "44",
+      "record": "9-4",
+      "periods": [
+       "7",
+       "17",
+       "10",
+       "10"
+      ],
+      "id": "197",
+      "color": "#fe5c00",
+      "alt_color": "#000000"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "B. Vehrs",
+       "line": "18/27, 168 YDS, 2 TD",
+       "team": "197"
+      },
+      {
+       "cat": "RUSH",
+       "name": "C. Hawkins",
+       "line": "19 CAR, 137 YDS, 2 TD",
+       "team": "197"
+      },
+      {
+       "cat": "REC",
+       "name": "B. Wesco Jr.",
+       "line": "6 REC, 99 YDS",
+       "team": "228"
+      }
+     ],
+     "situation": "",
      "possession": "",
      "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.02,
-     "venue_indoor": true,
-     "venue": "Alamodome",
-     "venue_id": "3604",
-     "venue_city": "San Antonio",
-     "venue_state": "TX",
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Camping World Stadium",
+     "venue_id": "4013",
+     "venue_city": "Orlando",
+     "venue_state": "FL",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-30T02:12:05Z"
     },
     {
      "id": "401874421",
