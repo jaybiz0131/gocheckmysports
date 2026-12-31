@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T19:11:01Z",
+ "fetched_at": "2026-12-31T19:16:06Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1278,8 +1278,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "7:43 - 3rd",
-     "detail": "7:43",
+     "status_short": "6:50 - 3rd",
+     "detail": "6:50",
      "period": 3,
      "start_utc": "2026-12-31T17:00Z",
      "network": "ESPN",
@@ -1340,12 +1340,12 @@
        "team": "57"
       }
      ],
-     "situation": "3rd & 11 at NEB 36",
-     "possession": "57",
+     "situation": "2nd & 7 at NEB 31",
+     "possession": "158",
      "red_zone": false,
      "to_home": 0,
      "to_away": 1,
-     "progress": 0.6213888888888889,
+     "progress": 0.6361111111111111,
      "venue_indoor": false,
      "venue": "Raymond James Stadium",
      "venue_id": "3886",
@@ -1357,11 +1357,11 @@
     {
      "id": "401874396",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/31 - 2:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "13:02 - 1st",
+     "detail": "13:02",
+     "period": 1,
      "start_utc": "2026-12-31T19:00Z",
      "network": "CBS",
      "note": "Old El Paso Sun Bowl",
@@ -1374,7 +1374,9 @@
       "rank": 15,
       "score": "0",
       "record": "10-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "26",
       "color": "#2774ae",
       "alt_color": "#f2a900"
@@ -1388,7 +1390,9 @@
       "rank": null,
       "score": "0",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2567",
       "color": "#a80000",
       "alt_color": "#0033a1"
@@ -1396,42 +1400,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "K. Jennings",
-       "line": "3514 YDS, 28 TD, 8 INT",
-       "team": "2567"
+       "name": "T. Dieffenbach",
+       "line": "1/1, 13 YDS",
+       "team": "26"
       },
       {
        "cat": "RUSH",
-       "name": "W. Knight",
-       "line": "181 CAR, 1006 YDS, 14 TD",
+       "name": "J. Thomas",
+       "line": "1 CAR, 8 YDS",
        "team": "26"
       },
       {
        "cat": "REC",
-       "name": "Y. Knight",
-       "line": "76 REC, 900 YDS, 6 TD",
-       "team": "2567"
+       "name": "S. Morgan",
+       "line": "1 REC, 13 YDS",
+       "team": "26"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 2 at SMU 36",
+     "possession": "26",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.03277777777777777,
      "venue_indoor": false,
      "venue": "Sun Bowl",
      "venue_id": "3946",
      "venue_city": "El Paso",
      "venue_state": "TX",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "UCLA -10.5",
-      "spread": -10.5,
-      "total": 48.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874430",
