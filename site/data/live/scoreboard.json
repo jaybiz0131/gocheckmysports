@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T20:51:01Z",
+ "fetched_at": "2026-12-31T20:56:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1025,8 +1025,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "Draft Kings",
-      "detail": "CHI -5.5",
-      "spread": -5.5,
+      "detail": "CHI -6",
+      "spread": -6.0,
       "total": 49.5,
       "favorite": "home"
      }
@@ -1439,11 +1439,11 @@
     {
      "id": "401874430",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/31 - 3:45 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "12:32 - 1st",
+     "detail": "12:32",
+     "period": 1,
      "start_utc": "2026-12-31T20:45Z",
      "network": "ESPN",
      "note": "Las Vegas Bowl Presented by AWM",
@@ -1456,7 +1456,9 @@
       "rank": 21,
       "score": "0",
       "record": "8-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "145",
       "color": "#13294b",
       "alt_color": "#cf142b"
@@ -1470,7 +1472,9 @@
       "rank": 12,
       "score": "0",
       "record": "9-3",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "30",
       "color": "#9d2235",
       "alt_color": "#ffc72c"
@@ -1478,42 +1482,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "J. Maiava",
-       "line": "3251 YDS, 25 TD, 9 INT",
-       "team": "30"
+       "name": "T. Chambliss",
+       "line": "2/4, 27 YDS, 1 INT",
+       "team": "145"
       },
       {
        "cat": "RUSH",
-       "name": "K. Miller",
-       "line": "172 CAR, 846 YDS, 6 TD",
+       "name": "W. Jordan",
+       "line": "1 CAR, 9 YDS",
        "team": "30"
       },
       {
        "cat": "REC",
-       "name": "D. Alexander",
-       "line": "62 REC, 854 YDS, 7 TD",
+       "name": "L. Hasz",
+       "line": "1 REC, 19 YDS",
        "team": "145"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 1 at USC 45",
+     "possession": "30",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.0411111111111111,
      "venue_indoor": true,
      "venue": "Allegiant Stadium",
      "venue_id": "6501",
      "venue_city": "Las Vegas",
      "venue_state": "NV",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "MISS -7.5",
-      "spread": -7.5,
-      "total": 71.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874431",
@@ -1590,7 +1588,7 @@
       "provider": "Draft Kings",
       "detail": "MIZ -3.5",
       "spread": -3.5,
-      "total": 45.5,
+      "total": 46.5,
       "favorite": "home"
      }
     },
