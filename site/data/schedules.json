@@ -1,6 +1,8 @@
 {
- "failed": [],
- "fetched_at": "2026-12-28T23:56:07Z",
+ "failed": [
+  "CIN (URLError)"
+ ],
+ "fetched_at": "2026-12-31T23:51:18Z",
  "league": "NFL",
  "teams": {
   "ARI": {
@@ -2641,7 +2643,10 @@
      "opp": "NYG",
      "opp_full": "New York Giants",
      "opp_name": "Giants",
-     "state": "pre",
+     "opp_score": 10,
+     "result": "W",
+     "score": 17,
+     "state": "post",
      "time_set": true,
      "week": 16
     },
@@ -5797,7 +5802,10 @@
      "opp": "DET",
      "opp_full": "Detroit Lions",
      "opp_name": "Lions",
-     "state": "pre",
+     "opp_score": 17,
+     "result": "L",
+     "score": 10,
+     "state": "post",
      "time_set": true,
      "week": 16
     },
