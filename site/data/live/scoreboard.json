@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T00:41:00Z",
+ "fetched_at": "2026-12-31T00:45:59Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1444,11 +1444,11 @@
     {
      "id": "401874299",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/30 - 7:30 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "12:52 - 1st",
+     "detail": "12:52",
+     "period": 1,
      "start_utc": "2026-12-31T00:30Z",
      "network": "TNT",
      "note": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
@@ -1461,7 +1461,9 @@
       "rank": 2,
       "score": "0",
       "record": "13-0",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "254",
       "color": "#be0000",
       "alt_color": "#ffffff"
@@ -1475,7 +1477,9 @@
       "rank": 7,
       "score": "0",
       "record": "12-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "2390",
       "color": "#f47423",
       "alt_color": "#035131"
@@ -1484,41 +1488,35 @@
       {
        "cat": "PASS",
        "name": "D. Mensah",
-       "line": "4330 YDS, 38 TD, 4 INT",
+       "line": "3/3, 34 YDS",
        "team": "2390"
       },
       {
        "cat": "RUSH",
-       "name": "W. Parker",
-       "line": "143 CAR, 802 YDS, 9 TD",
-       "team": "254"
+       "name": "M. Toney",
+       "line": "1 CAR, 5 YDS",
+       "team": "2390"
       },
       {
        "cat": "REC",
        "name": "M. Toney",
-       "line": "101 REC, 1269 YDS, 13 TD",
+       "line": "1 REC, 14 YDS",
        "team": "2390"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at UTAH 44",
+     "possession": "2390",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.03555555555555556,
      "venue_indoor": true,
      "venue": "State Farm Stadium",
      "venue_id": "3970",
      "venue_city": "Glendale",
      "venue_state": "AZ",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "MIA -1.5",
-      "spread": 1.5,
-      "total": 60.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401874421",
