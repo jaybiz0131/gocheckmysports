@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T19:16:06Z",
+ "fetched_at": "2026-12-31T20:31:00Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1264,7 +1264,7 @@
       "provider": "Draft Kings",
       "detail": "GB -3.5",
       "spread": -3.5,
-      "total": 41.5,
+      "total": 40.5,
       "favorite": "home"
      }
     }
@@ -1276,11 +1276,11 @@
     {
      "id": "401874429",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "6:50 - 3rd",
-     "detail": "6:50",
-     "period": 3,
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
      "start_utc": "2026-12-31T17:00Z",
      "network": "ESPN",
      "note": "ReliaQuest Bowl",
@@ -1291,12 +1291,13 @@
       "school": "Nebraska",
       "mascot": "Cornhuskers",
       "rank": null,
-      "score": "8",
+      "score": "22",
       "record": "7-5",
       "periods": [
        "3",
        "5",
-       "0"
+       "0",
+       "14"
       ],
       "id": "158",
       "color": "#e31937",
@@ -1309,12 +1310,13 @@
       "school": "Florida",
       "mascot": "Gators",
       "rank": 19,
-      "score": "15",
+      "score": "18",
       "record": "8-4",
       "periods": [
        "7",
        "0",
-       "8"
+       "8",
+       "3"
       ],
       "id": "57",
       "color": "#0021a5",
@@ -1324,44 +1326,45 @@
       {
        "cat": "PASS",
        "name": "A. Philo",
-       "line": "14/17, 131 YDS",
+       "line": "23/31, 212 YDS",
        "team": "57"
       },
       {
        "cat": "RUSH",
-       "name": "D. Clark",
-       "line": "8 CAR, 82 YDS, 1 TD",
-       "team": "57"
+       "name": "J. Rule",
+       "line": "21 CAR, 104 YDS, 1 TD",
+       "team": "158"
       },
       {
        "cat": "REC",
-       "name": "L. Harpring",
-       "line": "3 REC, 57 YDS",
-       "team": "57"
+       "name": "K. Gilmer",
+       "line": "4 REC, 96 YDS",
+       "team": "158"
       }
      ],
-     "situation": "2nd & 7 at NEB 31",
-     "possession": "158",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
-     "to_home": 0,
-     "to_away": 1,
-     "progress": 0.6361111111111111,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": false,
      "venue": "Raymond James Stadium",
      "venue_id": "3886",
      "venue_city": "Tampa",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2026-12-31T20:31:00Z"
     },
     {
      "id": "401874396",
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "13:02 - 1st",
-     "detail": "13:02",
-     "period": 1,
+     "status_short": "2:00 - 2nd",
+     "detail": "2:00",
+     "period": 2,
      "start_utc": "2026-12-31T19:00Z",
      "network": "CBS",
      "note": "Old El Paso Sun Bowl",
@@ -1372,10 +1375,11 @@
       "school": "UCLA",
       "mascot": "Bruins",
       "rank": 15,
-      "score": "0",
+      "score": "17",
       "record": "10-3",
       "periods": [
-       "0"
+       "7",
+       "10"
       ],
       "id": "26",
       "color": "#2774ae",
@@ -1391,6 +1395,7 @@
       "score": "0",
       "record": "7-5",
       "periods": [
+       "0",
        "0"
       ],
       "id": "2567",
@@ -1400,29 +1405,29 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "T. Dieffenbach",
-       "line": "1/1, 13 YDS",
+       "name": "M. Iamaleava",
+       "line": "4/5, 68 YDS",
        "team": "26"
       },
       {
        "cat": "RUSH",
        "name": "J. Thomas",
-       "line": "1 CAR, 8 YDS",
+       "line": "10 CAR, 44 YDS, 1 TD",
        "team": "26"
       },
       {
        "cat": "REC",
-       "name": "S. Morgan",
-       "line": "1 REC, 13 YDS",
+       "name": "L. Smith",
+       "line": "1 REC, 44 YDS",
        "team": "26"
       }
      ],
-     "situation": "2nd & 2 at SMU 36",
-     "possession": "26",
+     "situation": "",
+     "possession": "2567",
      "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.03277777777777777,
+     "to_home": 1,
+     "to_away": 1,
+     "progress": 0.4666666666666667,
      "venue_indoor": false,
      "venue": "Sun Bowl",
      "venue_id": "3946",
@@ -1506,7 +1511,7 @@
       "provider": "Draft Kings",
       "detail": "MISS -7.5",
       "spread": -7.5,
-      "total": 70.5,
+      "total": 71.5,
       "favorite": "home"
      }
     },
@@ -1585,7 +1590,7 @@
       "provider": "Draft Kings",
       "detail": "MIZ -3.5",
       "spread": -3.5,
-      "total": 44.5,
+      "total": 45.5,
       "favorite": "home"
      }
     },
