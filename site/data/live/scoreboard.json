@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T17:01:00Z",
+ "fetched_at": "2026-12-31T17:06:02Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1276,11 +1276,11 @@
     {
      "id": "401874429",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/31 - 12:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "13:34 - 1st",
+     "detail": "13:34",
+     "period": 1,
      "start_utc": "2026-12-31T17:00Z",
      "network": "ESPN",
      "note": "ReliaQuest Bowl",
@@ -1293,7 +1293,9 @@
       "rank": null,
       "score": "0",
       "record": "7-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "158",
       "color": "#e31937",
       "alt_color": "#ffffff"
@@ -1307,50 +1309,34 @@
       "rank": 19,
       "score": "0",
       "record": "8-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "57",
       "color": "#0021a5",
       "alt_color": "#fa4616"
      },
      "leaders": [
       {
-       "cat": "PASS",
-       "name": "A. Colandrea",
-       "line": "2650 YDS, 21 TD, 8 INT",
-       "team": "158"
-      },
-      {
        "cat": "RUSH",
-       "name": "J. Baugh",
-       "line": "216 CAR, 1057 YDS, 17 TD",
-       "team": "57"
-      },
-      {
-       "cat": "REC",
-       "name": "K. Gilmer",
-       "line": "54 REC, 680 YDS, 8 TD",
+       "name": "M. Nelson",
+       "line": "1 CAR, 8 YDS",
        "team": "158"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at NEB 36",
+     "possession": "158",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.023888888888888876,
      "venue_indoor": false,
      "venue": "Raymond James Stadium",
      "venue_id": "3886",
      "venue_city": "Tampa",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": {
-      "provider": "Draft Kings",
-      "detail": "FLA -1.5",
-      "spread": 1.5,
-      "total": 48.5,
-      "favorite": "away"
-     }
+     "line": null
     },
     {
      "id": "401874396",
