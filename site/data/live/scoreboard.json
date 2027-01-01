@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T20:06:02Z",
+ "fetched_at": "2027-01-01T20:11:02Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1285,8 +1285,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "9:55 - 4th",
-     "detail": "9:55",
+     "status_short": "5:36 - 4th",
+     "detail": "5:36",
      "period": 4,
      "start_utc": "2027-01-01T17:00Z",
      "network": "TNT",
@@ -1333,7 +1333,7 @@
       {
        "cat": "PASS",
        "name": "C. Carr",
-       "line": "25/32, 269 YDS, 3 TD, 1 INT",
+       "line": "28/35, 304 YDS, 3 TD, 1 INT",
        "team": "87"
       },
       {
@@ -1345,16 +1345,16 @@
       {
        "cat": "REC",
        "name": "J. Faison",
-       "line": "5 REC, 98 YDS",
+       "line": "8 REC, 133 YDS",
        "team": "87"
       }
      ],
-     "situation": "1st & 10 at ND 40",
+     "situation": "3rd & 2 at IOWA 18",
      "possession": "87",
-     "red_zone": false,
+     "red_zone": true,
      "to_home": 0,
      "to_away": 0,
-     "progress": 0.8347222222222223,
+     "progress": 0.9066666666666667,
      "venue_indoor": true,
      "venue": "AT&T Stadium",
      "venue_id": "3687",
@@ -4886,85 +4886,6 @@
      }
     },
     {
-     "id": "401874433",
-     "league": "CFB",
-     "state": "pre",
-     "completed": false,
-     "status_short": "1/2 - 4:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
-     "start_utc": "2027-01-02T21:00Z",
-     "network": "ESPN",
-     "note": "SERVPRO First Responder Bowl",
-     "home": {
-      "abbr": "LT",
-      "full": "Louisiana Tech Bulldogs",
-      "name": "Louisiana Tech",
-      "school": "Louisiana Tech",
-      "mascot": "Bulldogs",
-      "rank": null,
-      "score": "0",
-      "record": "9-4",
-      "periods": [],
-      "id": "2348",
-      "color": "#003087",
-      "alt_color": "#cb333b"
-     },
-     "away": {
-      "abbr": "MEM",
-      "full": "Memphis Tigers",
-      "name": "Memphis",
-      "school": "Memphis",
-      "mascot": "Tigers",
-      "rank": null,
-      "score": "0",
-      "record": "8-4",
-      "periods": [],
-      "id": "235",
-      "color": "#004991",
-      "alt_color": "#8e908f"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "M. Stokes",
-       "line": "3307 YDS, 30 TD, 9 INT",
-       "team": "235"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Carter",
-       "line": "216 CAR, 1370 YDS, 17 TD",
-       "team": "235"
-      },
-      {
-       "cat": "REC",
-       "name": "J. Mickens",
-       "line": "70 REC, 894 YDS, 6 TD",
-       "team": "2348"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": false,
-     "venue": "Gerald J. Ford Stadium",
-     "venue_id": "3735",
-     "venue_city": "Dallas",
-     "venue_state": "TX",
-     "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "MEM -11.5",
-      "spread": 11.5,
-      "total": 54.5,
-      "favorite": "away"
-     }
-    },
-    {
      "id": "401874321",
      "league": "CFB",
      "state": "pre",
@@ -5040,6 +4961,85 @@
       "detail": "TEX -3.5",
       "spread": 3.5,
       "total": 49.5,
+      "favorite": "away"
+     }
+    },
+    {
+     "id": "401874433",
+     "league": "CFB",
+     "state": "pre",
+     "completed": false,
+     "status_short": "1/2 - 4:00 PM EST",
+     "detail": "0:00",
+     "period": 0,
+     "start_utc": "2027-01-02T21:00Z",
+     "network": "ESPN",
+     "note": "SERVPRO First Responder Bowl",
+     "home": {
+      "abbr": "LT",
+      "full": "Louisiana Tech Bulldogs",
+      "name": "Louisiana Tech",
+      "school": "Louisiana Tech",
+      "mascot": "Bulldogs",
+      "rank": null,
+      "score": "0",
+      "record": "9-4",
+      "periods": [],
+      "id": "2348",
+      "color": "#003087",
+      "alt_color": "#cb333b"
+     },
+     "away": {
+      "abbr": "MEM",
+      "full": "Memphis Tigers",
+      "name": "Memphis",
+      "school": "Memphis",
+      "mascot": "Tigers",
+      "rank": null,
+      "score": "0",
+      "record": "8-4",
+      "periods": [],
+      "id": "235",
+      "color": "#004991",
+      "alt_color": "#8e908f"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Stokes",
+       "line": "3307 YDS, 30 TD, 9 INT",
+       "team": "235"
+      },
+      {
+       "cat": "RUSH",
+       "name": "J. Carter",
+       "line": "216 CAR, 1370 YDS, 17 TD",
+       "team": "235"
+      },
+      {
+       "cat": "REC",
+       "name": "J. Mickens",
+       "line": "70 REC, 894 YDS, 6 TD",
+       "team": "2348"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": false,
+     "venue": "Gerald J. Ford Stadium",
+     "venue_id": "3735",
+     "venue_city": "Dallas",
+     "venue_state": "TX",
+     "venue_country": "USA",
+     "line": {
+      "provider": "DraftKings",
+      "detail": "MEM -11.5",
+      "spread": 11.5,
+      "total": 54.5,
       "favorite": "away"
      }
     },
