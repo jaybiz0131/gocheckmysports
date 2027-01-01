@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T22:31:22Z",
+ "fetched_at": "2027-01-01T00:31:21Z",
  "leagues": [
   {
    "league": "NFL",
@@ -632,7 +632,7 @@
       "provider": "DraftKings",
       "detail": "BUF -16.5",
       "spread": 16.5,
-      "total": 43.5,
+      "total": 44.5,
       "favorite": "away"
      }
     },
@@ -1025,8 +1025,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "CHI -6",
-      "spread": -6.0,
+      "detail": "CHI -5.5",
+      "spread": -5.5,
       "total": 49.5,
       "favorite": "home"
      }
@@ -1079,8 +1079,8 @@
       },
       {
        "cat": "RUSH",
-       "name": "C. McCaffrey",
-       "line": "196 CAR, 846 YDS, 11 TD",
+       "name": "K. Black",
+       "line": "112 CAR, 490 YDS, 4 TD",
        "team": "25"
       },
       {
@@ -1104,9 +1104,9 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "SF -16.5",
-      "spread": -16.5,
-      "total": 41.5,
+      "detail": "SF -15.5",
+      "spread": -15.5,
+      "total": 39.5,
       "favorite": "home"
      }
     },
@@ -1274,6 +1274,90 @@
    "league": "CFB",
    "games": [
     {
+     "id": "401874430",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2026-12-31T20:45Z",
+     "network": "ESPN",
+     "note": "Las Vegas Bowl Presented by AWM",
+     "home": {
+      "abbr": "MISS",
+      "full": "Ole Miss Rebels",
+      "name": "Ole Miss",
+      "school": "Ole Miss",
+      "mascot": "Rebels",
+      "rank": 21,
+      "score": "35",
+      "record": "9-4",
+      "periods": [
+       "0",
+       "14",
+       "14",
+       "7"
+      ],
+      "id": "145",
+      "color": "#13294b",
+      "alt_color": "#cf142b"
+     },
+     "away": {
+      "abbr": "USC",
+      "full": "USC Trojans",
+      "name": "USC",
+      "school": "USC",
+      "mascot": "Trojans",
+      "rank": 12,
+      "score": "24",
+      "record": "9-4",
+      "periods": [
+       "10",
+       "7",
+       "7",
+       "0"
+      ],
+      "id": "30",
+      "color": "#9d2235",
+      "alt_color": "#ffc72c"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "J. Maiava",
+       "line": "35/58, 369 YDS",
+       "team": "30"
+      },
+      {
+       "cat": "RUSH",
+       "name": "K. Miller",
+       "line": "21 CAR, 127 YDS, 1 TD",
+       "team": "30"
+      },
+      {
+       "cat": "REC",
+       "name": "D. Alexander",
+       "line": "6 REC, 164 YDS, 1 TD",
+       "team": "145"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": true,
+     "venue": "Allegiant Stadium",
+     "venue_id": "6501",
+     "venue_city": "Las Vegas",
+     "venue_state": "NV",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2027-01-01T00:31:21Z"
+    },
+    {
      "id": "401874396",
      "league": "CFB",
      "state": "post",
@@ -1356,85 +1440,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-31T22:31:22Z"
-    },
-    {
-     "id": "401874430",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "Halftime",
-     "detail": "0:00",
-     "period": 2,
-     "start_utc": "2026-12-31T20:45Z",
-     "network": "ESPN",
-     "note": "Las Vegas Bowl Presented by AWM",
-     "home": {
-      "abbr": "MISS",
-      "full": "Ole Miss Rebels",
-      "name": "Ole Miss",
-      "school": "Ole Miss",
-      "mascot": "Rebels",
-      "rank": 21,
-      "score": "14",
-      "record": "8-4",
-      "periods": [
-       "0",
-       "14"
-      ],
-      "id": "145",
-      "color": "#13294b",
-      "alt_color": "#cf142b"
-     },
-     "away": {
-      "abbr": "USC",
-      "full": "USC Trojans",
-      "name": "USC",
-      "school": "USC",
-      "mascot": "Trojans",
-      "rank": 12,
-      "score": "17",
-      "record": "9-3",
-      "periods": [
-       "10",
-       "7"
-      ],
-      "id": "30",
-      "color": "#9d2235",
-      "alt_color": "#ffc72c"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "J. Maiava",
-       "line": "15/27, 201 YDS",
-       "team": "30"
-      },
-      {
-       "cat": "RUSH",
-       "name": "J. Dye",
-       "line": "7 CAR, 113 YDS, 1 TD",
-       "team": "145"
-      },
-      {
-       "cat": "REC",
-       "name": "T. Mosley",
-       "line": "8 REC, 125 YDS",
-       "team": "30"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": 2,
-     "to_away": 0,
-     "progress": 0.5,
-     "venue_indoor": true,
-     "venue": "Allegiant Stadium",
-     "venue_id": "6501",
-     "venue_city": "Las Vegas",
-     "venue_state": "NV",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401874429",
@@ -1595,7 +1600,7 @@
       "provider": "DraftKings",
       "detail": "MIZ -3.5",
       "spread": -3.5,
-      "total": 46.5,
+      "total": 45.5,
       "favorite": "home"
      }
     },
