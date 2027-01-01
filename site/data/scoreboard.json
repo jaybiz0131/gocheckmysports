@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T01:26:22Z",
+ "fetched_at": "2027-01-01T02:11:21Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,9 +9,9 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "9:00 - 1st",
-     "detail": "9:00",
-     "period": 1,
+     "status_short": "7:56 - 2nd",
+     "detail": "7:56",
+     "period": 2,
      "start_utc": "2027-01-01T01:15Z",
      "network": "Prime Video",
      "note": "",
@@ -22,9 +22,10 @@
       "school": "Cincinnati",
       "mascot": "Bengals",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "10-5",
       "periods": [
+       "7",
        "0"
       ],
       "id": "4",
@@ -38,10 +39,11 @@
       "school": "Baltimore",
       "mascot": "Ravens",
       "rank": null,
-      "score": "0",
+      "score": "10",
       "record": "5-9-1",
       "periods": [
-       "0"
+       "0",
+       "10"
       ],
       "id": "33",
       "color": "#29126f",
@@ -50,29 +52,29 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "J. Burrow",
-       "line": "3/3, 20 YDS",
-       "team": "4"
+       "name": "J. Brissett",
+       "line": "8/11, 108 YDS",
+       "team": "33"
       },
       {
        "cat": "RUSH",
-       "name": "D. Henry",
-       "line": "2 CAR, 14 YDS",
+       "name": "Z. Flowers",
+       "line": "1 CAR, 39 YDS",
        "team": "33"
       },
       {
        "cat": "REC",
-       "name": "T. Higgins",
-       "line": "2 REC, 12 YDS",
-       "team": "4"
+       "name": "M. Hibner",
+       "line": "2 REC, 54 YDS",
+       "team": "33"
       }
      ],
-     "situation": "1st & 10 at BAL 34",
-     "possession": "4",
-     "red_zone": false,
+     "situation": "",
+     "possession": "33",
+     "red_zone": true,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.1,
+     "progress": 0.36777777777777776,
      "venue_indoor": false,
      "venue": "Paycor Stadium",
      "venue_id": "3874",
@@ -1276,8 +1278,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "10:02 - 2nd",
-     "detail": "10:02",
+     "status_short": "Halftime",
+     "detail": "0:00",
      "period": 2,
      "start_utc": "2027-01-01T00:30Z",
      "network": "ESPN",
@@ -1289,11 +1291,11 @@
       "school": "Missouri",
       "mascot": "Tigers",
       "rank": null,
-      "score": "13",
+      "score": "21",
       "record": "7-5",
       "periods": [
        "7",
-       "6"
+       "14"
       ],
       "id": "142",
       "color": "#f1b82d",
@@ -1306,11 +1308,11 @@
       "school": "Baylor",
       "mascot": "Bears",
       "rank": null,
-      "score": "0",
+      "score": "3",
       "record": "6-6",
       "periods": [
        "0",
-       "0"
+       "3"
       ],
       "id": "239",
       "color": "#154734",
@@ -1320,7 +1322,7 @@
       {
        "cat": "PASS",
        "name": "M. Zollers",
-       "line": "7/10, 123 YDS, 1 TD",
+       "line": "11/14, 223 YDS, 2 TD",
        "team": "142"
       },
       {
@@ -1331,17 +1333,17 @@
       },
       {
        "cat": "REC",
-       "name": "C. Lee",
-       "line": "1 REC, 30 YDS",
+       "name": "N. Montgomery",
+       "line": "2 REC, 86 YDS, 1 TD",
        "team": "142"
       }
      ],
      "situation": "",
      "possession": "",
-     "red_zone": true,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.3327777777777778,
+     "red_zone": false,
+     "to_home": 1,
+     "to_away": 0,
+     "progress": 0.5,
      "venue_indoor": true,
      "venue": "Reliant Stadium",
      "venue_id": "3891",
