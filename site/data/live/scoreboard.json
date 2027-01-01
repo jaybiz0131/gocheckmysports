@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T21:11:01Z",
+ "fetched_at": "2027-01-01T21:16:01Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1367,11 +1367,11 @@
     {
      "id": "401874342",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "1/1 - 4:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "11:44 - 1st",
+     "detail": "11:44",
+     "period": 1,
      "start_utc": "2027-01-01T21:00Z",
      "network": "ABC",
      "note": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
@@ -1384,7 +1384,9 @@
       "rank": 1,
       "score": "0",
       "record": "12-1",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "61",
       "color": "#ba0c2f",
       "alt_color": "#2c2a29"
@@ -1398,7 +1400,9 @@
       "rank": 8,
       "score": "0",
       "record": "11-2",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "252",
       "color": "#0047ba",
       "alt_color": "#002e5d"
@@ -1406,42 +1410,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "G. Stockton",
-       "line": "2878 YDS, 27 TD, 4 INT",
-       "team": "61"
+       "name": "B. Bachmeier",
+       "line": "4/4, 21 YDS",
+       "team": "252"
       },
       {
        "cat": "RUSH",
        "name": "L. Martin",
-       "line": "116 CAR, 698 YDS, 6 TD",
+       "line": "1 CAR, 3 YDS",
        "team": "252"
       },
       {
        "cat": "REC",
-       "name": "L. Glasker",
-       "line": "57 REC, 902 YDS, 7 TD",
+       "name": "P. Rex",
+       "line": "2 REC, 16 YDS",
        "team": "252"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at BYU 44",
+     "possession": "252",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.054444444444444434,
      "venue_indoor": true,
      "venue": "Mercedes-Benz Stadium",
      "venue_id": "5348",
      "venue_city": "Atlanta",
      "venue_state": "GA",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "UGA -18.5",
-      "spread": -18.5,
-      "total": 48.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874421",
