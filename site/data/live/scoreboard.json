@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T01:16:22Z",
+ "fetched_at": "2027-01-01T01:21:22Z",
  "leagues": [
   {
    "league": "NFL",
@@ -7,11 +7,11 @@
     {
      "id": "401873156",
      "league": "NFL",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "12/31 - 8:15 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "11:29 - 1st",
+     "detail": "11:29",
+     "period": 1,
      "start_utc": "2027-01-01T01:15Z",
      "network": "Prime Video",
      "note": "",
@@ -24,7 +24,9 @@
       "rank": null,
       "score": "0",
       "record": "10-5",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "4",
       "color": "#fb4f14",
       "alt_color": "#000000"
@@ -38,7 +40,9 @@
       "rank": null,
       "score": "0",
       "record": "5-9-1",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "33",
       "color": "#29126f",
       "alt_color": "#000000"
@@ -46,42 +50,36 @@
      "leaders": [
       {
        "cat": "PASS",
-       "name": "J. Burrow",
-       "line": "4133 YDS, 36 TD, 8 INT",
-       "team": "4"
+       "name": "J. Brissett",
+       "line": "2/2, 17 YDS",
+       "team": "33"
       },
       {
        "cat": "RUSH",
        "name": "D. Henry",
-       "line": "260 CAR, 966 YDS, 13 TD",
+       "line": "2 CAR, 14 YDS",
        "team": "33"
       },
       {
        "cat": "REC",
-       "name": "J. Chase",
-       "line": "103 REC, 1327 YDS, 9 TD",
-       "team": "4"
+       "name": "Z. Flowers",
+       "line": "1 REC, 9 YDS",
+       "team": "33"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "1st & 10 at CIN 44",
+     "possession": "4",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.058611111111111114,
      "venue_indoor": false,
      "venue": "Paycor Stadium",
      "venue_id": "3874",
      "venue_city": "Cincinnati",
      "venue_state": "OH",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "CIN -10.5",
-      "spread": -10.5,
-      "total": 52.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401873160",
@@ -1278,8 +1276,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "13:05 - 2nd",
-     "detail": "13:05",
+     "status_short": "11:50 - 2nd",
+     "detail": "11:50",
      "period": 2,
      "start_utc": "2027-01-01T00:30Z",
      "network": "ESPN",
@@ -1322,7 +1320,7 @@
       {
        "cat": "PASS",
        "name": "M. Zollers",
-       "line": "5/6, 65 YDS, 1 TD",
+       "line": "6/8, 95 YDS, 1 TD",
        "team": "142"
       },
       {
@@ -1333,17 +1331,17 @@
       },
       {
        "cat": "REC",
-       "name": "D. Olugbode",
-       "line": "2 REC, 29 YDS",
+       "name": "C. Lee",
+       "line": "1 REC, 30 YDS",
        "team": "142"
       }
      ],
-     "situation": "1st & 10 at MIZ 36",
+     "situation": "3rd & 5 at MIZ 41",
      "possession": "142",
      "red_zone": false,
      "to_home": 3,
      "to_away": 3,
-     "progress": 0.28194444444444444,
+     "progress": 0.3027777777777778,
      "venue_indoor": true,
      "venue": "Reliant Stadium",
      "venue_id": "3891",
