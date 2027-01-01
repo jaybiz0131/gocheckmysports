@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T21:21:27Z",
+ "fetched_at": "2027-01-01T21:26:23Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1281,6 +1281,83 @@
    "league": "CFB",
    "games": [
     {
+     "id": "401874342",
+     "league": "CFB",
+     "state": "in",
+     "completed": false,
+     "status_short": "9:22 - 1st",
+     "detail": "9:22",
+     "period": 1,
+     "start_utc": "2027-01-01T21:00Z",
+     "network": "ABC",
+     "note": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+     "home": {
+      "abbr": "UGA",
+      "full": "Georgia Bulldogs",
+      "name": "Georgia",
+      "school": "Georgia",
+      "mascot": "Bulldogs",
+      "rank": 1,
+      "score": "0",
+      "record": "12-1",
+      "periods": [
+       "0"
+      ],
+      "id": "61",
+      "color": "#ba0c2f",
+      "alt_color": "#2c2a29"
+     },
+     "away": {
+      "abbr": "BYU",
+      "full": "BYU Cougars",
+      "name": "BYU",
+      "school": "BYU",
+      "mascot": "Cougars",
+      "rank": 8,
+      "score": "0",
+      "record": "11-2",
+      "periods": [
+       "0"
+      ],
+      "id": "252",
+      "color": "#0047ba",
+      "alt_color": "#002e5d"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "B. Bachmeier",
+       "line": "4/4, 45 YDS",
+       "team": "252"
+      },
+      {
+       "cat": "RUSH",
+       "name": "N. Frazier",
+       "line": "2 CAR, 14 YDS",
+       "team": "61"
+      },
+      {
+       "cat": "REC",
+       "name": "W. Lyons",
+       "line": "1 REC, 24 YDS",
+       "team": "252"
+      }
+     ],
+     "situation": "2nd & 8 at BYU 26",
+     "possession": "252",
+     "red_zone": false,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.09388888888888888,
+     "venue_indoor": true,
+     "venue": "Mercedes-Benz Stadium",
+     "venue_id": "5348",
+     "venue_city": "Atlanta",
+     "venue_state": "GA",
+     "venue_country": "USA",
+     "line": null
+    },
+    {
      "id": "401874320",
      "league": "CFB",
      "state": "post",
@@ -1363,83 +1440,6 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2027-01-01T20:46:01Z"
-    },
-    {
-     "id": "401874342",
-     "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "10:00 - 1st",
-     "detail": "10:00",
-     "period": 1,
-     "start_utc": "2027-01-01T21:00Z",
-     "network": "ABC",
-     "note": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
-     "home": {
-      "abbr": "UGA",
-      "full": "Georgia Bulldogs",
-      "name": "Georgia",
-      "school": "Georgia",
-      "mascot": "Bulldogs",
-      "rank": 1,
-      "score": "0",
-      "record": "12-1",
-      "periods": [
-       "0"
-      ],
-      "id": "61",
-      "color": "#ba0c2f",
-      "alt_color": "#2c2a29"
-     },
-     "away": {
-      "abbr": "BYU",
-      "full": "BYU Cougars",
-      "name": "BYU",
-      "school": "BYU",
-      "mascot": "Cougars",
-      "rank": 8,
-      "score": "0",
-      "record": "11-2",
-      "periods": [
-       "0"
-      ],
-      "id": "252",
-      "color": "#0047ba",
-      "alt_color": "#002e5d"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "B. Bachmeier",
-       "line": "4/4, 45 YDS",
-       "team": "252"
-      },
-      {
-       "cat": "RUSH",
-       "name": "N. Frazier",
-       "line": "2 CAR, 14 YDS",
-       "team": "61"
-      },
-      {
-       "cat": "REC",
-       "name": "W. Lyons",
-       "line": "1 REC, 24 YDS",
-       "team": "252"
-      }
-     ],
-     "situation": "1st & 10 at BYU 38",
-     "possession": "61",
-     "red_zone": false,
-     "to_home": 3,
-     "to_away": 3,
-     "progress": 0.08333333333333334,
-     "venue_indoor": true,
-     "venue": "Mercedes-Benz Stadium",
-     "venue_id": "5348",
-     "venue_city": "Atlanta",
-     "venue_state": "GA",
-     "venue_country": "USA",
-     "line": null
     },
     {
      "id": "401874421",
@@ -5406,8 +5406,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "ND -7",
-      "spread": 7.0,
+      "detail": "ND -6.5",
+      "spread": 6.5,
       "total": 56.5,
       "favorite": "away"
      }
