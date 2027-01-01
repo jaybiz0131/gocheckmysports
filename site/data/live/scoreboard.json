@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T04:16:57Z",
+ "fetched_at": "2027-01-01T04:21:58Z",
  "leagues": [
   {
    "league": "NFL",
@@ -9,8 +9,8 @@
      "league": "NFL",
      "state": "in",
      "completed": false,
-     "status_short": "0:10 - 4th",
-     "detail": "0:10",
+     "status_short": "End of 4th",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2027-01-01T01:15Z",
      "network": "Prime Video",
@@ -57,7 +57,7 @@
       {
        "cat": "PASS",
        "name": "J. Burrow",
-       "line": "30/49, 336 YDS, 3 TD",
+       "line": "31/51, 349 YDS, 3 TD",
        "team": "4"
       },
       {
@@ -73,12 +73,12 @@
        "team": "4"
       }
      ],
-     "situation": "2nd & 10 at BAL 48",
-     "possession": "4",
+     "situation": "",
+     "possession": "",
      "red_zone": false,
      "to_home": 0,
-     "to_away": 3,
-     "progress": 0.9972222222222222,
+     "to_away": 2,
+     "progress": 1.0,
      "venue_indoor": false,
      "venue": "Paycor Stadium",
      "venue_id": "3874",
@@ -1278,90 +1278,6 @@
    "league": "CFB",
    "games": [
     {
-     "id": "401874431",
-     "league": "CFB",
-     "state": "post",
-     "completed": true,
-     "status_short": "Final",
-     "detail": "0:00",
-     "period": 4,
-     "start_utc": "2027-01-01T00:30Z",
-     "network": "ESPN",
-     "note": "Kinder's Texas Bowl",
-     "home": {
-      "abbr": "MIZ",
-      "full": "Missouri Tigers",
-      "name": "Missouri",
-      "school": "Missouri",
-      "mascot": "Tigers",
-      "rank": null,
-      "score": "31",
-      "record": "8-5",
-      "periods": [
-       "7",
-       "14",
-       "3",
-       "7"
-      ],
-      "id": "142",
-      "color": "#f1b82d",
-      "alt_color": "#000000"
-     },
-     "away": {
-      "abbr": "BAY",
-      "full": "Baylor Bears",
-      "name": "Baylor",
-      "school": "Baylor",
-      "mascot": "Bears",
-      "rank": null,
-      "score": "28",
-      "record": "6-7",
-      "periods": [
-       "0",
-       "3",
-       "19",
-       "6"
-      ],
-      "id": "239",
-      "color": "#154734",
-      "alt_color": "#ffb81c"
-     },
-     "leaders": [
-      {
-       "cat": "PASS",
-       "name": "M. Zollers",
-       "line": "18/25, 286 YDS, 3 TD",
-       "team": "142"
-      },
-      {
-       "cat": "RUSH",
-       "name": "R. Morris",
-       "line": "10 CAR, 109 YDS, 2 TD",
-       "team": "239"
-      },
-      {
-       "cat": "REC",
-       "name": "N. Montgomery",
-       "line": "4 REC, 106 YDS, 1 TD",
-       "team": "142"
-      }
-     ],
-     "situation": "",
-     "possession": "",
-     "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
-     "venue_indoor": true,
-     "venue": "Reliant Stadium",
-     "venue_id": "3891",
-     "venue_city": "Houston",
-     "venue_state": "TX",
-     "venue_country": "USA",
-     "line": null,
-     "final_seen_utc": "2027-01-01T04:06:58Z"
-    },
-    {
      "id": "401874430",
      "league": "CFB",
      "state": "post",
@@ -1612,6 +1528,90 @@
      "venue_country": "USA",
      "line": null,
      "final_seen_utc": "2026-12-31T20:31:00Z"
+    },
+    {
+     "id": "401874431",
+     "league": "CFB",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
+     "period": 4,
+     "start_utc": "2027-01-01T00:30Z",
+     "network": "ESPN",
+     "note": "Kinder's Texas Bowl",
+     "home": {
+      "abbr": "MIZ",
+      "full": "Missouri Tigers",
+      "name": "Missouri",
+      "school": "Missouri",
+      "mascot": "Tigers",
+      "rank": null,
+      "score": "31",
+      "record": "8-5",
+      "periods": [
+       "7",
+       "14",
+       "3",
+       "7"
+      ],
+      "id": "142",
+      "color": "#f1b82d",
+      "alt_color": "#000000"
+     },
+     "away": {
+      "abbr": "BAY",
+      "full": "Baylor Bears",
+      "name": "Baylor",
+      "school": "Baylor",
+      "mascot": "Bears",
+      "rank": null,
+      "score": "28",
+      "record": "6-7",
+      "periods": [
+       "0",
+       "3",
+       "19",
+       "6"
+      ],
+      "id": "239",
+      "color": "#154734",
+      "alt_color": "#ffb81c"
+     },
+     "leaders": [
+      {
+       "cat": "PASS",
+       "name": "M. Zollers",
+       "line": "18/25, 286 YDS, 3 TD",
+       "team": "142"
+      },
+      {
+       "cat": "RUSH",
+       "name": "R. Morris",
+       "line": "10 CAR, 109 YDS, 2 TD",
+       "team": "239"
+      },
+      {
+       "cat": "REC",
+       "name": "N. Montgomery",
+       "line": "4 REC, 106 YDS, 1 TD",
+       "team": "142"
+      }
+     ],
+     "situation": "",
+     "possession": "",
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
+     "venue_indoor": true,
+     "venue": "Reliant Stadium",
+     "venue_id": "3891",
+     "venue_city": "Houston",
+     "venue_state": "TX",
+     "venue_country": "USA",
+     "line": null,
+     "final_seen_utc": "2027-01-01T04:06:58Z"
     },
     {
      "id": "401874421",
