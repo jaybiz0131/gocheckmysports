@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T17:00:58Z",
+ "fetched_at": "2027-01-02T17:30:59Z",
  "leagues": [
   {
    "league": "NFL",
@@ -955,7 +955,7 @@
       "provider": "DraftKings",
       "detail": "LV -4.5",
       "spread": 4.5,
-      "total": 46.5,
+      "total": 45.5,
       "favorite": "away"
      }
     },
@@ -1283,11 +1283,11 @@
     {
      "id": "401874432",
      "league": "CFB",
-     "state": "pre",
+     "state": "in",
      "completed": false,
-     "status_short": "1/2 - 12:00 PM EST",
-     "detail": "0:00",
-     "period": 0,
+     "status_short": "7:07 - 1st",
+     "detail": "7:07",
+     "period": 1,
      "start_utc": "2027-01-02T17:00Z",
      "network": "ABC",
      "note": "Ethos Citrus Bowl",
@@ -1300,7 +1300,9 @@
       "rank": 25,
       "score": "0",
       "record": "8-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "275",
       "color": "#a00000",
       "alt_color": "#ffffff"
@@ -1314,7 +1316,9 @@
       "rank": 14,
       "score": "0",
       "record": "8-4",
-      "periods": [],
+      "periods": [
+       "0"
+      ],
       "id": "201",
       "color": "#990000",
       "alt_color": "#ffffff"
@@ -1323,41 +1327,35 @@
       {
        "cat": "PASS",
        "name": "J. Mateer",
-       "line": "2680 YDS, 19 TD, 10 INT",
+       "line": "1/3, 9 YDS, 1 INT",
        "team": "201"
       },
       {
        "cat": "RUSH",
-       "name": "C. Joseph",
-       "line": "127 CAR, 659 YDS, 8 TD",
-       "team": "275"
+       "name": "J. Jordan",
+       "line": "1 CAR, 13 YDS",
+       "team": "201"
       },
       {
        "cat": "REC",
-       "name": "I. Sategna III",
-       "line": "62 REC, 770 YDS, 5 TD",
+       "name": "P. Livingstone",
+       "line": "1 REC, 9 YDS",
        "team": "201"
       }
      ],
-     "situation": "",
-     "possession": "",
+     "situation": "2nd & 10 at WIS 20",
+     "possession": "275",
      "red_zone": false,
-     "to_home": null,
-     "to_away": null,
-     "progress": null,
+     "to_home": 3,
+     "to_away": 3,
+     "progress": 0.1313888888888889,
      "venue_indoor": false,
      "venue": "Camping World Stadium",
      "venue_id": "4013",
      "venue_city": "Orlando",
      "venue_state": "FL",
      "venue_country": "USA",
-     "line": {
-      "provider": "DraftKings",
-      "detail": "WIS -3.5",
-      "spread": -3.5,
-      "total": 40.5,
-      "favorite": "home"
-     }
+     "line": null
     },
     {
      "id": "401874321",
