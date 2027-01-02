@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T00:16:23Z",
+ "fetched_at": "2027-01-02T00:21:25Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1285,8 +1285,8 @@
      "league": "CFB",
      "state": "in",
      "completed": false,
-     "status_short": "1:54 - 4th",
-     "detail": "1:54",
+     "status_short": "1:11 - 4th",
+     "detail": "1:11",
      "period": 4,
      "start_utc": "2027-01-01T21:00Z",
      "network": "ABC",
@@ -1317,13 +1317,13 @@
       "school": "BYU",
       "mascot": "Cougars",
       "rank": 8,
-      "score": "7",
+      "score": "13",
       "record": "11-2",
       "periods": [
        "0",
        "0",
        "7",
-       "0"
+       "6"
       ],
       "id": "252",
       "color": "#0047ba",
@@ -1349,12 +1349,12 @@
        "team": "61"
       }
      ],
-     "situation": "1st & 10 at UGA 46",
-     "possession": "252",
-     "red_zone": false,
+     "situation": "",
+     "possession": "",
+     "red_zone": true,
      "to_home": 0,
      "to_away": 0,
-     "progress": 0.9683333333333333,
+     "progress": 0.9802777777777778,
      "venue_indoor": true,
      "venue": "Mercedes-Benz Stadium",
      "venue_id": "5348",
@@ -4963,8 +4963,8 @@
      "venue_country": "USA",
      "line": {
       "provider": "DraftKings",
-      "detail": "TEX -3.5",
-      "spread": 3.5,
+      "detail": "TEX -3",
+      "spread": 3.0,
       "total": 49.5,
       "favorite": "away"
      }
@@ -5475,5 +5475,7 @@
    ]
   }
  ],
- "failed": []
+ "failed": [
+  "UFL (URLError)"
+ ]
 }
