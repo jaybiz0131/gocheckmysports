@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T00:21:25Z",
+ "fetched_at": "2027-01-02T00:26:23Z",
  "leagues": [
   {
    "league": "NFL",
@@ -1283,10 +1283,10 @@
     {
      "id": "401874342",
      "league": "CFB",
-     "state": "in",
-     "completed": false,
-     "status_short": "1:11 - 4th",
-     "detail": "1:11",
+     "state": "post",
+     "completed": true,
+     "status_short": "Final",
+     "detail": "0:00",
      "period": 4,
      "start_utc": "2027-01-01T21:00Z",
      "network": "ABC",
@@ -1299,7 +1299,7 @@
       "mascot": "Bulldogs",
       "rank": 1,
       "score": "31",
-      "record": "12-1",
+      "record": "13-1",
       "periods": [
        "0",
        "17",
@@ -1317,13 +1317,13 @@
       "school": "BYU",
       "mascot": "Cougars",
       "rank": 8,
-      "score": "13",
-      "record": "11-2",
+      "score": "15",
+      "record": "11-3",
       "periods": [
        "0",
        "0",
        "7",
-       "6"
+       "8"
       ],
       "id": "252",
       "color": "#0047ba",
@@ -1351,17 +1351,18 @@
      ],
      "situation": "",
      "possession": "",
-     "red_zone": true,
-     "to_home": 0,
-     "to_away": 0,
-     "progress": 0.9802777777777778,
+     "red_zone": false,
+     "to_home": null,
+     "to_away": null,
+     "progress": null,
      "venue_indoor": true,
      "venue": "Mercedes-Benz Stadium",
      "venue_id": "5348",
      "venue_city": "Atlanta",
      "venue_state": "GA",
      "venue_country": "USA",
-     "line": null
+     "line": null,
+     "final_seen_utc": "2027-01-02T00:26:23Z"
     },
     {
      "id": "401874320",
@@ -5414,7 +5415,7 @@
       "provider": "DraftKings",
       "detail": "ND -6.5",
       "spread": 6.5,
-      "total": 56.5,
+      "total": 57.5,
       "favorite": "away"
      }
     },
@@ -5475,7 +5476,5 @@
    ]
   }
  ],
- "failed": [
-  "UFL (URLError)"
- ]
+ "failed": []
 }
